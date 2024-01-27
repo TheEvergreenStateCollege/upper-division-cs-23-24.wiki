@@ -23,7 +23,7 @@ You need the public/private key to exist on your computer to log in ssh to your 
 ## Step 6: Register your ip address with a domain of choice to arcology.builders with these commands:
 * Run >>> `YOUR_SUBDOMAIN= <<your domain name of choice>>.acrology.builders`.
 > Example: YOUR_SUBDOMAIN="blah.arcology.builders"
-* Run >>> `curl -X GET --user infra@arcology.builders:web-infrahttps://mail.arcology.builders/admin/dns/custom/$YOUR_SUBDOMAIN`
+* Run >>> `curl -X PUT --user infra@arcology.builders:web-infra https://mail.arcology.builders/admin/dns/custom/$YOUR_SUBDOMAIN`
 
 ## Step 7: create a new service that will run the above command 
 * subStep 1 >>> sudo vim /etc/systemd/system/dynamic-dns.service
