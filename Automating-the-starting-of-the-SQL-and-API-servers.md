@@ -1,7 +1,3 @@
-Certainly! Below is a formatted version of your instructions for a GitHub wiki page:
-
----
-
 # Auto-Restart Docker PostgreSQL and API Server
 
 ## A. Auto-Restart Docker PostgreSQL:
