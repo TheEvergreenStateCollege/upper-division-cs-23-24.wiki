@@ -56,9 +56,11 @@ Key items are Active and OK, red is bad
 See class discord for additional alternatives to using systemD
 
 ## Step 8: install nvm, pnpm
-* Run >>> `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash . ~/.nvm/nvm.sh`
-* Run >>> `nvm install v20`
-* Run >>> `npm i -g pnpm`
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash. ~/.nvm/nvm.sh
+nvm install v20
+npm i -g pnpm
+```
 
 ## Step 9: make and change into an assignment directory for today, install express
 * Run >>> `mkdir -p <repo_root>/web-24wi/assignment/ppham/week3/api-server`
