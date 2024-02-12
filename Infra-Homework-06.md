@@ -73,5 +73,6 @@ Before, you may have skipped over broken links or any HTTP fetches that did not 
 Now, add the following features to your code:
 1. For any HTTP fetches that result in error codes (anything other than `200`) create `enum` types and save the failed HTTP fetches into a separate list from the successful search hits. (Discard the `200` fetch requests that are not search hits.) You might consider pattern matching.
 2. In addition to crawling `<a>` anchor tags and HTML files, we would also like to now crawl SVG files that are linked in `<img>` image tags. Use generics in your crawling function to handle both these tags and file types, and both HTML and SVG files should still be searched for the search term.
+3. In the comments of your code, include a discussion of how you might incorporate trait bounds, trait implementation functions, and the various lifetimes of trait members for crawling an HTML page that has multiple SVG elements to crawl, as well as outgoing links to other HTML pages.
 
 [You can test your code on this example of a Wikipedia page with an SVG.](https://en.wikipedia.org/wiki/Sankey_diagram) It contains this [SVG diagram](view-source:https://upload.wikimedia.org/wikipedia/commons/2/29/Earth_heat_balance_Sankey_diagram.svg), and you can use the search term `albedo` which should match an SVG text item.
