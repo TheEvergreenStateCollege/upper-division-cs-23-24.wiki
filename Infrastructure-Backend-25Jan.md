@@ -13,6 +13,7 @@ You need the public/private key to exist on your computer to log in ssh to your 
 
 ## Step 3: Clone into the class github repo from your EC2, if needed. 
 * Make a directory called "workspace"
+* Run ```ssh-keygen -t rsa -b 4096 -C "your_email@example.com"```
 * Run >>> `git clone git@github.com:TheEvergreenStateCollege/upper-division-cs.git`
 * Change into upper-division-cs/web-24/assignments
 
