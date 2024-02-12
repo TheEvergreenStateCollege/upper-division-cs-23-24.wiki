@@ -1,5 +1,60 @@
+# Git Workflow
 
+## Conceptual View of Git
 
+```mermaid
+sequenceDiagram
+    participant CleanOnMain
+    participant Untracked
+    participant Tracked
+    participant Staged
+    participant Committed
+    participant Pushed
+    Untracked->>Tracked: `git add <file>`
+    Tracked->>Staged: `git add -u .`
+    Staged->>Committed: `git commit -m "message"`
+    Staged->>Tracked: `git restore <file>`
+    Tracked->>Untracked: `git rm --cached <file>`
+    Committed->>Pushed: `git push -u origin <branch_name>`
+```
+
+## Standard Workflow
+
+```
+# First make sure you are on `main` and your repo is clean.
+cd <repo_dir>/web-24wi/assignments/
+git status
+
+# If you see any changes, commit them to the current branch.
+git commit -m "<description of your changes>"
+# Checkout and create a new branch for your work
+git checkout -b <your_github_username>-<weekx>
+```
+
+Add your work and commit it in self-contained changes, usually every few hours or every 10-50 lines of changes,
+whenever your code compiles or runs cleanly without errors and displays the smallest increase in functionality,
+or the same functionality with fewer lines (refactoring).
+
+```
+git status
+git add <changed_or_new_files>
+git commit -m "<describe changes>"
+git push -u origin <your_github_username>-<weekx>
+```
+
+Click on the given link to create a Pull Request the first time you push to a new remote branch.
+On the GitHub website, type a succinct 50 word or less title that includes the assignment name and the week number.
+You may type any longer description desired in the larger textarea below the title.
+Choose "Create pull request".
+
+## New Config
+
+In your laptop the first time you push a config, or on AWS the first time, you may see this
+message asking you to identify yourself. This is so teammates and other software engineers can
+identify your changes as belonging to the same person who made your other changes.
+
+This message would look like the following
+```
 $ git commit -m "A test commit message to demonstrate the initial config, your message will be different."
 [pham-week4 7b17c6a9] Added prisma schema from class on 1/29 and fixed up relations with npx prisma format.
  Committer: Ubuntu <ubuntu@ip-172-31-31-151.us-west-2.compute.internal>
@@ -17,6 +72,10 @@ After doing this, you may fix the identity used for this commit with:
 
  5 files changed, 221 insertions(+), 18 deletions(-)
  create mode 100644 web-24wi/assignments/ppham/infra/api-server/README.md
+```
+
+Follow the instructions above to add your name and privacy email address.
+
 
 ### Pull Before Push
 
@@ -60,18 +119,3 @@ hint: invocation.
 fatal: Need to specify how to reconcile divergent branches.
 ```
 
-```mermaid
-sequenceDiagram
-    participant CleanOnMain
-    participant Untracked
-    participant Tracked
-    participant Staged
-    participant Committed
-    participant Pushed
-    Untracked->>Tracked: `git add <file>`
-    Tracked->>Staged: `git add -u .`
-    Staged->>Committed: `git commit -m "message"`
-    Staged->>Tracked: `git restore <file>`
-    Tracked->>Untracked: `git rm --cached <file>`
-    Committed->>Pushed: `git push -u origin <branch_name>`
-```
