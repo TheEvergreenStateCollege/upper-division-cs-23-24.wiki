@@ -36,7 +36,12 @@ https://www.digitalocean.com/community/tutorials/how-to-build-a-rest-api-with-pr
 
 You may develop and commit your changes in one of two locations.
 
-Starting with this assignment you may apply the code typed in the videos and class 
+Starting with this assignment you may apply the code typed in the videos and class to your final project
+here
+
+```
+<repo_dir>/web-24wi/projects/<your_project_name>
+```
 
 In either case, follow our [Git Workflow]().
 
@@ -44,8 +49,6 @@ In either case, follow our [Git Workflow]().
 
 For your code interview, you do not have to .
 
-Optionally, you may record a screenrecording video and upload it to Youtube / Vimeo / another screensharing
-service.
 
 
 ## Lap 2: Rust
