@@ -2,11 +2,14 @@
 
 ## Setup
 
+To keep your AWS server up-to-date with new features from our in-class activities,
+follow our week-by-week, comprehensive [AWS Server Setup]()
 
 ## Lap 1: Cloud
 
-For Lap 1 this week in Web Infrastructure, we have one goal
-* allow users to authenticate to our API with JSON Web Tokens (JWTs) or passwords, and learn best practices for both
+For Lap 1 this week in Web Infrastructure, we have these goals
+* allow users to authenticate to our REST API with JSON Web Tokens (JWTs) or passwords, and learn best practices for both
+* handle 
 
 ### Readings and Watchings
 
@@ -31,8 +34,18 @@ https://www.digitalocean.com/community/tutorials/how-to-build-a-rest-api-with-pr
 
 ### Code and Submit on GitHub
 
+You may develop and commit your changes in one of two locations.
+
+Starting with this assignment you may apply the code typed in the videos and class 
+
+In either case, follow our [Git Workflow]().
 
 ### Code Interview
+
+For your code interview, you do not have to .
+
+Optionally, you may record a screenrecording video and upload it to Youtube / Vimeo / another screensharing
+service.
 
 
 ## Lap 2: Rust
