@@ -34,22 +34,32 @@ https://www.digitalocean.com/community/tutorials/how-to-build-a-rest-api-with-pr
 
 ### Code and Submit on GitHub
 
-You may develop and commit your changes in one of two locations.
+You should use this assignment to begin work on your final project. It is okay if you are still looking for
+teammates or only have a rough idea of your project. As you go, you will develop your idea further,
+attract teammates that are right for you, or grow your confidence as a solo programmer.
 
-Starting with this assignment you may apply the code typed in the videos and class to your final project
-here
+You can apply the code that you type from the videos
+and in class, and adapt them for your project in the following directory.
+
+You will need to use the `cd` and `mkdir` commands to change to correct directory and create the
+new directory as necessary.
 
 ```
 <repo_dir>/web-24wi/projects/<your_project_name>
 ```
 
-In either case, follow our [Git Workflow]().
+In either case, follow our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow).
+
+If you get stuck outside of class times or office hours, reach out on the class discord.
 
 ### Code Interview
 
-For your code interview, you do not have to .
+For your code interview, you will be asked to demonstrate hitting two or three of the routes
+with `curl` commands
+from the FrontEndMasters videos above, on your AWS server host or that of your teammate.
 
-
+It does not have to work perfectly for you to request a code interview, just that you be
+willing to attempt to describe what is happening, and to keep making progress on it.
 
 ## Lap 2: Rust
 

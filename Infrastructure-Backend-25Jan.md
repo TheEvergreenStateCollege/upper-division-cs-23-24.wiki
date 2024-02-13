@@ -13,6 +13,7 @@ You need the public/private key to exist on your computer to log in ssh to your 
 
 ## Step 3: Clone into the class github repo from your EC2, if needed. 
 * Make a directory called "workspace"
+* Run ```ssh-keygen -t rsa -b 4096 -C "your_email@example.com"```
 * Run >>> `git clone git@github.com:TheEvergreenStateCollege/upper-division-cs.git`
 * Change into upper-division-cs/web-24/assignments
 
@@ -57,7 +58,7 @@ See class discord for additional alternatives to using systemD
 
 ## Step 8: install nvm, pnpm
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash. ~/.nvm/nvm.sh
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash . ~/.nvm/nvm.sh
 nvm install v20
 npm i -g pnpm
 ```
