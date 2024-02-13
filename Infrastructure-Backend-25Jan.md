@@ -58,7 +58,7 @@ See class discord for additional alternatives to using systemD
 
 ## Step 8: install nvm, pnpm
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash. ~/.nvm/nvm.sh
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash . ~/.nvm/nvm.sh
 nvm install v20
 npm i -g pnpm
 ```
