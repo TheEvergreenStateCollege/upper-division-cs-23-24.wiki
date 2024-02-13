@@ -4,7 +4,7 @@
 
 ### Web Engineering (Front-End + Infra)
 
-[Web Engineering, Winter 2024](web-24wi)
+[Web Engineering, Winter 2024](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
 
 List of wiki pages
 1. [Ground up getting started in infrastructure setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infrastructure-Backend-25Jan): Lists our the steps in getting started with EC2 and setting up Express
