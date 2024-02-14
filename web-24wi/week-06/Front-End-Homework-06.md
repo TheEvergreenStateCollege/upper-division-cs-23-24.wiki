@@ -51,7 +51,6 @@ Our goal in this assignment is to combine our existing knowledge from previous h
 * an HTTP POST request to a backend API server
 and we will now add to it a web `<form>` that lets us register a username and password with our backend server, which will let us login to *authenticate* ourself and *authorize* reading private data.
 
-We will enhance our guessing game "WordMasters" to save words that we guessed correctly, as well as to create a leaderboard of high scores.
 #### Readings and Watchings
 
 Watch the following sections from the ["Web Authentication APIs video course ](https://frontendmasters.com/courses/web-auth-apis/)
@@ -61,10 +60,19 @@ Watch the following sections from the ["Web Authentication APIs video course ](h
 * [Section 3: Classic Login Flow](https://frontendmasters.com/courses/web-auth-apis/enhancing-login-forms/)
 
 You may refer to the [course notes website](https://firtman.github.io/authentication/lessons/classic-login/form-accessibility), however, we ask that keep it (or the video when you pause it) side-by-side with your text editor for typing, and that you do not copy and paste, as explained above.
+
 #### Coding
 
-Do this and all work on your local laptop, GitPod, or GitHub Codespaces (your *development* machine).
-Do not work on your AWS server (your *production* machine, which is where we deploy our code).
+We recommend that you do this and all work on your local laptop, GitPod, or GitHub Codespaces (your *development* machine).
+We suggest that you do not work on your AWS server (your *production* machine, which is where we deploy our code)
+for a number of reasons:
+
+* You can use VSCode with its productivity features on your local dev environment
+* these free tier `t2.micro` AWS machines are not powerful enough to support VSCode remote server well without crashing
+* developing on your AWS machine represents another Git repo to keep in sync, in addition to its `.gitconfig` settings
+* if you share the machine with your team or host multiple services, you would have to share the `ubuntu` user or create additional accounts
+
+Everyone's workflow is different, and we invite you to find one that works for you and your teammates.
 
 Before you start working, make sure you are on `main` branch and you start from a clean working repository.
 
@@ -75,14 +83,4 @@ Your branch is up to date with 'origin/main'.
 nothing to commit, working tree clean
 ```
 
-Follow the git-branch-pull-request workflow that we have been learning in class to submit your work.
-
-We recommend coding, and every 30 minutes to 1 hour, or after you finish a self-contained feature or pass a test, you commit and push.
-
-```
-git add .
-git commit -m "<Describe your change to your future self>"
-
-```
-
-![[Pasted image 20240203214403.png]]
+Follow the [git-branch-pull-request workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow) that we have been learning in class to submit your work.
