@@ -32,11 +32,18 @@
 #### Week 06
 
 * [Infra Homework 06](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-06)
+* [Infra Homework 06](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-06)
 * [2024-02-12 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-12)
 * [2024-02-13 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-13)
 * [2024-02-15 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-15)
+* [2024-02-16 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-16)
 
 #### Week 07
+
+* [Infra Homework 07 TBD]()
+* [2024-02-19 Monday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-19)
+* [2024-02-20 Tuesday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-20)
+* [2024-02-22 Thursday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-22)
 
 #### Week 08
 
