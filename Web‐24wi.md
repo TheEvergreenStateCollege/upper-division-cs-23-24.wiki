@@ -42,6 +42,7 @@
 
 * [2024-02-20 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-20)
 * [2024-02-22 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-22)
+* [2024-02-23 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-23)
 
 #### Week 08
 
