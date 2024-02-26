@@ -397,10 +397,17 @@ This week, we will build on our empty database by building our ORM (Object Relat
 	* Starting with Ruby on Rails in the 2000s, web startups discovered that a key part of keeping consistent data and making reliable web apps was, counter-intuitively, keeping track of all changes to the schema over time.
 	* This may seem weird, 
 
-## Week 6 (TLS Certificates)
+## Week 6 (TLS Certificate)
 
 At the end of this step, you'll be able to host a secure (HTTPS) website viewable at `https://<YOUR_SUBDOMAIN>.arcology.builders`.
  
 First mentioned in
 * https://discord.com/channels/1025093480848035850/1195432037818040391/1205279498170404906
 * https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-12
+
+# Week 7 (Proxy Pass)
+
+You'll be able to forward calls to `https://<YOUR_SUBDOMAIN>.arcology.builders/api` which NGINX will proxy / forward to
+your NodeJS server at `http://localhost:5000` (or any other port you choose).
+
+https://www.digitalocean.com/community/tutorials/how-to-configure-nginx-as-a-reverse-proxy-on-ubuntu-22-04
