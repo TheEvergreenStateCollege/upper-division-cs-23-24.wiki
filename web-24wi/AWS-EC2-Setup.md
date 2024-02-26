@@ -377,7 +377,14 @@ postgres=#
 You can type the `\d` Postgres command to show all existing tables. There won't be any to start with.
 
 
-## Week 5
+## Week 5 (Prisma Schema and Express Route)
+
+At the end of this step, you'll have a Postgres database with a Prisma schema and an Express server that
+can create Users in the database from logins.
+
+First mentioned in
+* https://discord.com/channels/1025093480848035850/1195432037818040391/1204145054177042513
+* https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-05
 
 This week, we will build on our empty database by building our ORM (Object Relational Mapping) with Prisma. The ORM includes the following parts
 * A schema, or model, of what the data looks like.
@@ -389,3 +396,11 @@ This week, we will build on our empty database by building our ORM (Object Relat
 * Migrations
 	* Starting with Ruby on Rails in the 2000s, web startups discovered that a key part of keeping consistent data and making reliable web apps was, counter-intuitively, keeping track of all changes to the schema over time.
 	* This may seem weird, 
+
+## Week 6 (TLS Certificates)
+
+At the end of this step, you'll be able to host a secure (HTTPS) website viewable at `https://<YOUR_SUBDOMAIN>.arcology.builders`.
+ 
+First mentioned in
+* https://discord.com/channels/1025093480848035850/1195432037818040391/1205279498170404906
+* https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-12
