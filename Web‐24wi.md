@@ -53,9 +53,9 @@ Web { Front-End , Infrastructure }
 
 ### Week 08
 
-* [2024-02-26 Monday TBD]()
-* [2024-02-27 Tuesday TBD]()
-* [2024-02-29 Thursday TBD]()
+* [2024-02-26 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-26)
+* [2024-02-27 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-27)
+* [2024-02-29 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-29)
 
 ### Week 09
 
