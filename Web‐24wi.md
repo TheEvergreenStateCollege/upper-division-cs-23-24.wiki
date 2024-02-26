@@ -5,6 +5,8 @@ Web { Front-End , Infrastructure }
 
 ## Class Calendar
 
+
+
 ### Week 01
 
 * [2024-01-08 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-08)
