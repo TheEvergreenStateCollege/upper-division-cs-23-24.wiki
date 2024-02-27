@@ -1,7 +1,9 @@
-[Final Project Guidelines]()
 
 # Web Engineering
 Web { Front-End , Infrastructure }
+
+* [Syllabus](Web-24wi-Syllabus)
+* [Final Project Guidelines]()
 
 ## Class Calendar
 
