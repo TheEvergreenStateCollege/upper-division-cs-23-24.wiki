@@ -9,7 +9,6 @@ follow our week-by-week, comprehensive [AWS Server Setup]()
 
 For Lap 1 this week in Web Infrastructure, we have these goals
 * allow users to authenticate to our REST API with JSON Web Tokens (JWTs) or passwords, and learn best practices for both
-* handle 
 
 ### Readings and Watchings
 
