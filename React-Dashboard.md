@@ -43,3 +43,8 @@ light(selected)
 - Always leave your project in a running state when you are done. If you broke it, and don’t know where or how, use git diff or use the command palette in vscode. Click the top bar, type a > and type: compare active file with… and compare a before and an after file. Comment out your changes and one by one comment them back in to see what caused the breakage.
 - Use `console.log` for debugging and verifying variable values and state changes.
 - Utilize the React Chrome extension for enhanced development capabilities.
+
+## Steps
+### Step 1. Create a directory to build your project, make sure it is in a git tracked directory or run `git init`.
+### Step 2. cd into that new directory
+### Step 3. to be continued (find it in the video)
