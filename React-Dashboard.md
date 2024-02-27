@@ -45,6 +45,6 @@ light(selected)
 - Utilize the React Chrome extension for enhanced development capabilities.
 
 ## Steps
-Step 1. Create a directory to build your project, make sure it is in a git tracked directory or run `git init`.
-Step 2. cd into that new directory
-Step 3. to be continued (find it in the video)
+- Step 1. Create a directory to build your project, make sure it is in a git tracked directory or run `git init`.
+- Step 2. cd into that new directory
+- Step 3. to be continued (find it in the video)
