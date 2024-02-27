@@ -1,4 +1,22 @@
 # AWS Elastic Compute Instance Setup
+
+## Table of Contents
+
+A mildly revisionist history of infrastructure setup in our class, and a howto manual for catching up.
+
+* [Week 1](#week-1): Do You Have an AWS Server?
+* [Week 2](#week-2): Do You Have a Subdomain?
+* [Week 3](#week-3): Do You Have a Database Installed?
+* [Week 4](#week-4): Do You Have a Prisma Schema and a Basic API Router?
+* [Week 5](#week-5): Do You Have a TLS Certificate?
+* [Week 6](#week-6): Do You Have a Reverse Proxy?
+* [Week 7](#week-7): Do You Have SSH Keypair Access With Your Teammate?
+* [Week 8 TBD]: Do You Have An Authenticated API Router?
+* [Week 9 TBD]: Do You Have a Restarting API Service and Continuous Deploys?
+* [Week 10 TBD]: Do you Have Your Own Domain Name?
+
+## Intro
+
 AWS, and any cloud provider, lets you instantiate a virtual private server,
 which acts as your own dedicated machine connected to the public internet.
 It works just as if you had a Linux (or other operating system) machine sitting on the desk in front of you, connected with a network cable to host your services.
@@ -8,7 +26,10 @@ We suggest you create a new AWS account with your Evergreen email address for th
 
 However, but with a web interface to remotely turn it on and off, reboot it, monitor its CPU and disk usage.
 
-## Week 1: Initial Setup of Your Virtual Private Server 
+## Week 1
+Do You Have an AWS Server?
+
+or, Initial Setup of Your Virtual Private Server 
 
 Follow these steps below to create your first EC2 instance.
 ### 1. Go to the AWS Website
@@ -90,6 +111,7 @@ Now you can click the orange "Launch instance" button on the bottom right.
 ### 11. Copy its public IPv4 address
 
 ## Week 2
+Do You Have a Subdomain?
 
 Add dynamic DNS to map a subdomain to your server so that you can log into it,
 and your users can find it, at the same hostname.
@@ -377,7 +399,8 @@ postgres=#
 You can type the `\d` Postgres command to show all existing tables. There won't be any to start with.
 
 
-## Week 5 (Prisma Schema and Express Route)
+## Week 5
+(Prisma Schema and Express Route)
 
 At the end of this step, you'll have a Postgres database with a Prisma schema and an Express server that
 can create Users in the database from logins.
@@ -397,7 +420,8 @@ This week, we will build on our empty database by building our ORM (Object Relat
 	* Starting with Ruby on Rails in the 2000s, web startups discovered that a key part of keeping consistent data and making reliable web apps was, counter-intuitively, keeping track of all changes to the schema over time.
 	* This may seem weird, 
 
-## Week 6 (TLS Certificate)
+## Week 6
+Do You Have a TLS Certificate?
 
 At the end of this step, you'll be able to host a secure (HTTPS) website viewable at `https://<YOUR_SUBDOMAIN>.arcology.builders`.
  
@@ -405,7 +429,8 @@ First mentioned in
 * https://discord.com/channels/1025093480848035850/1195432037818040391/1205279498170404906
 * https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-12
 
-# Week 7 (Proxy Pass)
+# Week 7
+Do You Have a Reverse Proxy?
 
 You'll be able to forward calls to `https://<YOUR_SUBDOMAIN>.arcology.builders/api` which NGINX will proxy / forward to
 your NodeJS server at `http://localhost:5000` (or any other port you choose).
