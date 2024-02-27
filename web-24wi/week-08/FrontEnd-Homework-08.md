@@ -6,77 +6,45 @@ Continue working on getting access to FrontEndMasters via the GitHub Student Dev
   
 [Web Engineering Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/Setup.md)
 
-## How To Apply Homeworks
+Our goal in this assignment is to apply Observable's `Plot` API, or the `D3.js` library, to
+data visualization in your front-end, based on JSON data that would come from your API server (back-end).
 
-Your goal for this homework is to reproduce the "Film Flowers" D3 graphics in the FrontEndMasters video, typing
-character-for-character the examples into your assignment directory
+Observable `Plot` is a simplified version of `D3.js`, from the same authors,
+who conceptualize all visualizations as "marks" with various properties.
+We have already used `Plot`'s bar chart in our random graph exercise in Week 6.
 
-```
+There is no strict reason that Lap 1 students should learn `Plot` vs. `D3.js` or vice versa.
+You may choose one (but only one) of the libraries to learn no matter which Lap you are in.
 
-```
+In many ways, D3 and React do the same thing; they both keep track of a shadow DOM,
+adding, deleting, modifying the actual DOM elements to synchronize with the data.
 
-then to adapt it to produce a data-driven graphic in your own project.
+## How to Apply Homeworks
 
-### Final Project
-Starting with this homework, you'll create a project directory with your team and start applying this assignment to it. Follow the commands below in your laptop/GitPod/GitHub Codespaces 
+Since you are well into your final project and eager to work on them, but still need to
+satisfy [your "5 out of 8" requirement for the homeworks](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-24wi-Syllabus#code-interview), you may wonder,
+how can I apply the homeworks below to my final project?
 
-```
-cd <REPO_DIR>/web-24wi/projects
-mkdir <YOUR_PROJECT_NAME>
-cd <YOUR_PROJECT_NAME>
-```
+The [Observable Plot course below](#lap-1-watchings) includes several project examples, including a search bar, API response measurements, etc.
+These are general enough that they can fit many different final projects. Also, the [Observable Plot example gallery](https://observablehq.com/@observablehq/plot-gallery) contains
+many examples that you will probably find are desirable for your project.
 
-In this case, you will be adding data-driven graphics with D3.js from JSON retrieved from an API server.
-If you are in Web Front-End only, ask your Web Infra teammate to create an API offering the following.
+Likewise, the [D3.js course below](#lap-2-watchings) includes a way to dynamically generate a flower-like avatar based on the unique properties of an object or resource. These are sometimes called [procedurally-generated avatars](https://ui-avatars.com/)
+and are similar to the [whimsical and poetic-sounding random word names of Docker containers](https://github.com/moby/moby/blob/master/pkg/namesgenerator/names-generator.go), and would be ideal for generating SVG icons or avatars for a social
+network, online game, tarot deck, or any kind of abstract concept that needs an artistic representation.
 
-From [FrontEnd Homework 06]()
+Depending on whether one of the above use cases sounds appealing to you, you can choose to
+watch that video course and focus only on using it to create that use case for your final project.
 
-* /auth/register
-* /auth/login
-* /auth/profile
+You are still asked to commit around 50 lines of code into your final project using what you've learned from the videos,
+and to answer questions in a ~ 5 minute code interview for this homework.
 
-At this point in your project, you should have at least three page types.
+## Coding and Commit
 
+For both laps,
+I recommend that you follow this development workflow: [develop locally, deploy globally]().
 
-Don't worry if those are the only pages in your final project so far: it is a good start, and you will add other page types in the weeks ahead.
-
-
-[Final Project Details (work-in-progress)](../../FinalProject)
-
-
-
-### Lap 1: Plain HTML / CSS / JS
-
-Our goal in this assignment is to combine our existing knowledge from previous homeworks of
-* HTML
-* CSS
-* JS
-* the browser's `fetch` functionality
-* an HTTP POST request to a backend API server
-and we will now add to it a web `<form>` that lets us register a username and password with our backend server, which will let us login to *authenticate* ourself and *authorize* reading private data.
-
-#### Readings and Watchings
-
-Watch the following sections from the ["Web Authentication APIs video course ](https://frontendmasters.com/courses/web-auth-apis/)
-
-* [Section 1: Introduction](https://frontendmasters.com/courses/web-auth-apis/introduction/)
-* [Section 2: Web Authentication Strategies](https://frontendmasters.com/courses/web-auth-apis/http-auth-password-security/) 
-* [Section 3: Classic Login Flow](https://frontendmasters.com/courses/web-auth-apis/enhancing-login-forms/)
-
-You may refer to the [course notes website](https://firtman.github.io/authentication/lessons/classic-login/form-accessibility), however, we ask that keep it (or the video when you pause it) side-by-side with your text editor for typing, and that you do not copy and paste, as explained above.
-
-#### Coding
-
-We recommend that you do this and all work on your local laptop, GitPod, or GitHub Codespaces (your *development* machine).
-We suggest that you do not work on your AWS server (your *production* machine, which is where we deploy our code)
-for a number of reasons:
-
-* You can use VSCode with its productivity features on your local dev environment
-* these free tier `t2.micro` AWS machines are not powerful enough to support VSCode remote server well without crashing
-* developing on your AWS machine represents another Git repo to keep in sync, in addition to its `.gitconfig` settings
-* if you share the machine with your team or host multiple services, you would have to share the `ubuntu` user or create additional accounts
-
-Everyone's workflow is different, and we invite you to find one that works for you and your teammates.
+However, we realize that everyone's workflow is different, and we invite you to find one that works for you and your teammates.
 
 Before you start working, make sure you are on `main` branch and you start from a clean working repository.
 
@@ -88,3 +56,39 @@ nothing to commit, working tree clean
 ```
 
 Follow the [git-branch-pull-request workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow) that we have been learning in class to submit your work.
+
+Commit your work in your final project directory.
+
+
+## Code Interview
+
+Be sure the produced graph, artwork, or visual interaction is
+visible on one of the page types of your final project. 
+
+It should be hosted and publicly viewable at `https://<YOUR_SUBDOMAIN>.arcology.builders/<some_route>`
+
+You will be asked to show your committed code on GitHub and answer a few questions about it in a ~5 minute interview.
+
+## Lap 1: Plain HTML / CSS / JS
+
+### Lap 1 Watchings
+
+These video sections from [Data Visualization First Steps](https://frontendmasters.com/courses/data-visualization/)
+
+* [Section 1: Introduction](https://frontendmasters.com/courses/d3/introduction/)
+* [Section 2: Overview](https://frontendmasters.com/courses/data-visualization/data-visualization-use-cases/)
+* [Section 3: Data Attributes](https://frontendmasters.com/courses/data-visualization/setup-project-data-in-plot-exercise/)
+* [Section 4: Analytics](https://frontendmasters.com/courses/data-visualization/analytics-project-data-setup/)
+* [Section 5: API Responses](https://frontendmasters.com/courses/data-visualization/api-response-log-data-setup/)
+
+## Lap 2: React
+
+### Lap 2 Watchings 
+These video sections from [Frontend Masters Introduction to d3]()
+
+* [Section 1: Introduction](https://frontendmasters.com/courses/d3/introduction/)
+* [Section 2: SVG](https://frontendmasters.com/courses/d3/svg-vs-html5-canvas/)
+* [Section 3: API Overview](https://frontendmasters.com/courses/d3/api-overview/)
+* [Section 4: Specifications](https://frontendmasters.com/courses/d3/data-types-visual-channels/)
+* [Section 5: Group Elements](https://frontendmasters.com/courses/d3/what-are-group-elements/)
+
