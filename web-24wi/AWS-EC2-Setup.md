@@ -1,5 +1,7 @@
 # AWS Elastic Compute Instance Setup
 
+[Back to Web Engineering '24 Winter](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
+
 ## Table of Contents
 
 A mildly revisionist history of infrastructure setup in our class, and a howto manual for catching up.
