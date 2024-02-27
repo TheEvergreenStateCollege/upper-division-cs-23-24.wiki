@@ -14,7 +14,7 @@ Here are the main points:
   * one of the models / tables should be User, and be connected with a relation to another table
     * example: all your shopping products are in the cart of a particular user, or all your chess games have two users as players, etc.
   * should use an Object Relational Mapping (can be Prisma, or any other ORM)
-* Serve and use at least the following API endpoints
+* Serve and use at least the following 10 API endpoints
   * GET/POST /signup to serve registration page and receive form submission
   * GET/POST /signin to serve signin page and receive form submission
   * GET/POST for two of your models, including User
@@ -24,6 +24,13 @@ Here are the main points:
   * "effective" loosely means that most other programmers of your skill level who desire your functionality would use a similar number of lines of code to achieve it
 * It should have 5 unit tests (using the Jest framework, covered in Infra HW 08)
 * It should use concepts covered in 5 out of the 7 homeworks for each of Front-End and Infra tracks.
+  * HW 1 - HTML blog, CSS coffeeshop, React adopt me website
+  * HW 2 - JS calculator, React 
+  * HW 3 - JS wordmasters game, React tailwinds
+  * (REQUIRED) HW 6 - user logins, protected routes
+  * HW 8 - SVG / D3 / Plot graphics
+  * HW 9 - Javascript, CSS animations
+  * HW 10 - websockets (TBD)
 * The project should have a two minute demo screenrecording video uploaded to Youtube, Vimeo, etc. describing how to use
 * The project should have a 500 line or more README.md file answering the points below
 * The project should have a userflow / wireframe diagram (can be on paper or in digital form)
