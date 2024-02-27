@@ -11,5 +11,6 @@ List of wiki pages
 2. [Automating Web Server processes](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Automating-the-starting-of-the-SQL-and-API-servers): Details the final step of HW3 and one possible solution.
 3. [Troubleshoot port error](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Troubleshoot-port-error): Details on some occasion when AWS not properly exited.
 4. [Uploading your csv into you PostgreSQL](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Uploading-data-to-Docker): Adding in all your data into one table.
+5. [Creating a React Dashboard](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/React-Dashboard): Creating a fancy dashboard with React for the front end, build and serve it.
 
 ### Networking
