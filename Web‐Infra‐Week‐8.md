@@ -88,10 +88,16 @@ You will need to add all the dependencies as follows.
 
 ### Dependencies
 
-To add a run-time / deploy-time dependency called `some-package` you would run
+To add a run-time / deploy-time dependency called `some-package1` you would run
 
 ```
-pnpm i some-package
+pnpm i some-package1
+```
+
+and you can install all of them at once with a space-separated list
+
+```
+pnpm i some-package1 some-package-2 ...
 ```
 
 You would then see it appear in the `dependencies` key in `package.json`.
@@ -102,10 +108,10 @@ keeping both files around for now.
 
 ### Dev Dependencies
 
-To add a compile-time / development-time dependency called `another-package` you would run
+To add a compile-time / development-time dependencies called `another-package1`, `another-package2` and so forth, you would run
 
 ```
-pnpm i -D another-package
+pnpm i -D another-package1 another-package2 ...
 ```
 
 You would then see it appear in the `devDependencies` key in `package.json`.
