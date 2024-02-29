@@ -266,12 +266,6 @@ pnpm run build
 This will compile (some may say transpile) our Typescript code in `src` into
 Javascript code in `dist`.
 
-The command you'll run is
-
-```
-pnpm run build
-```
-
 Don't worry if you get error messages in this stage. Here's our recommended debugging method in order:
 
 1. Try to understand what the errors mean and what line numbers they occur on.
@@ -280,9 +274,56 @@ Fix them in VSCode or your favorite text editor, and try again. Check the screen
 3. If that doesn't work, formulate a natural language English question and try an internet search engine.
 4. Raise your hand for teaching staff.
 
-(Yes, we know some of you are going to reach first and often for AI chat. Instead, we recommend learning to meditate as you learn to exercise your own problem-solving muscles enough and are able to sit with discomfort and not-yet-understanding.  Relying on AI chat will reinforce you to be an addict who reaches for a bottle of opioids every time they get a headache.)
+> Yes, I know some of you are going to reach first and often for AI chat. Instead, I recommend learning to meditate and exercise your own problem-solving muscles enough until you have some ability to sit with discomfort and not-yet-understanding. Relying on AI too early to solve computational problems will be like driving a forklift when helping a friend move out of their apartment. It may get some heavy jobs done quickly, but it won't relieve you of human judgment. And if you rely on it as your first instinct, you're going to get some strange results and maybe more extra holes punched than you were expecting.
 
 It doesn't have any routes beyond the root route yet, but 
 let's hit it to see the phrase that warms all cold robotic hearts everywhere.
 
 <img width="306" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/12906d6d-d087-4f8c-8d10-cdafab7f6820">
+
+### Router and User Signin
+
+Now we'll add the ability for users to sign-in with a password.
+
+We'll create four files
+* a top-level router for handler methods
+* a module for handling authentication middleware
+* a module for general input validation (making sure we have a valid JSON request body, for example)
+* a handler for creating and reading users
+
+```
+mkdir src/handlers
+mkdir src/modules
+touch src/router.ts
+touch src/modules/auth.ts
+touch src/modules/middleware.ts
+touch src/handlers/users.ts
+```
+
+After these commands, when you run your `tree` command you should see this
+
+```
+$ tree -I node_modules -I dist
+├── package.json
+├── pnpm-lock.yaml|── prisma
+│   ├── migrations
+│   └── schema.prisma
+├── public
+│   ├── index.html
+│   └── map.html
+├── server.js
+├── src
+│   ├── handlers
+│   │   └── users.ts
+│   ├── index.ts
+│   ├── modules
+│   │   ├── auth.ts
+│   │   └── middleware.ts
+│   ├── router.ts
+│   └── server.ts
+└── tsconfig.json
+```
+
+#### `router.ts`
+
+
