@@ -325,6 +325,49 @@ $ tree -I node_modules -I dist
 └── tsconfig.json
 ```
 
-#### `router.ts`
+#### `src/db.ts`
+
+The file `db.ts` encapsulates some imports from Prisma and creates the client once.
+(NodeJS modules are singletons, and run their initialization once when they are first loaded in a NodeJS execution).
+
+<img width="564" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/024f76ee-f0c3-491b-b411-e263aacb23e7">
+
+#### `src/types.ts`
+
+We are breaking out typescript types here, especially since we are trying to augment the
+normal Express `Request` type with an optional extra field, storing the logged in user.
+
+This part doesn't quite work yet. I am working through this LogRocket tutorial for it.
 
 
+<img width="423" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/070866b6-109d-48c1-beca-710429632575">
+
+#### `modules/auth.ts`
+
+This module contains utility functions such as hashing a password, compare a password with its hash,
+and a middleware function to insert into a sub-router later to protect a group of routes.
+
+<img width="862" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1315ac45-060e-4c78-aad9-3e7fa3defa7e">
+
+<img width="787" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/3a129029-23fb-4c1a-8307-85e29f4f5cba">
+
+#### `modules/users.ts`
+
+<img width="686" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8c64f609-d825-4f9c-889f-51958115833b">
+
+<img width="794" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/045e4884-f9e8-4422-8ba8-38989307aeaa">
+
+#### `JWT_SECRET`
+
+You'll need to create a `.env` file to store your secrets and other environment variables for each deploy,
+which should *not* be committed into GitHub.
+
+You can generate a new secret with
+
+```
+openssl rand -base64 32
+```
+
+And you can copy the output and save it into `.env` so it looks like this
+
+<img width="526" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/ea0017d9-6dd5-491a-8bee-b0a87dd04a0d">
