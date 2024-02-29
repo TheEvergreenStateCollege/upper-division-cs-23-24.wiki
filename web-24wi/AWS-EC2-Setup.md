@@ -13,7 +13,7 @@ A mildly revisionist history of infrastructure setup in our class, and a howto m
 * [Week 5](#week-5): Do You Have a TLS Certificate?
 * [Week 6](#week-6): Do You Have a Reverse Proxy?
 * [Week 7](#week-7): Do You Have SSH Keypair Access With Your Teammate?
-* [Week 8 TBD]: Do You Have An Authenticated API Router?
+* [Week 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%90Infra%E2%80%90Week%E2%80%908): Do You Have An Authenticated API Router?
 * [Week 9 TBD]: Do You Have a Restarting API Service and Continuous Deploys?
 * [Week 10 TBD]: Do you Have Your Own Domain Name?
 
