@@ -134,6 +134,7 @@ pnpm init
 
 When you open `package.json` you will see some version of the screenshot below.
 
+<img width="414" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/488206f0-d64e-4c80-b2f9-a336dadea3e3">
 
 Step-by-step, we will work on duplicating all the lines you see,
 and many of them we won't need to type by hand.
