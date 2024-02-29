@@ -1,5 +1,7 @@
 # Web Infrastructure - Homework 06
 
+[Back to Web Engineering '24 Winter](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
+
 ## Setup
 
 To keep your AWS server up-to-date with new features from our in-class activities,
