@@ -1,5 +1,4 @@
-
-# Web Engineering
+# Web Engineering - '24 Winter
 Web { Front-End , Infrastructure }
 
 * [Syllabus](Web-24wi-Syllabus)
