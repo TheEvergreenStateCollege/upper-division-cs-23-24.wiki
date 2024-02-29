@@ -1,7 +1,6 @@
-
-
-
 # Web Infrastructure - Homework 03
+
+[Back to Web Engineering '24 Winter](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
 
 ## Lap 1: Cloud Hosting
 
@@ -19,8 +18,8 @@ Install `tmux` for terminal multiplexing.
 ### Readings and Watchings
 
 Read and/or watch these two sections of the API design with NodeJS and Express course.
-[Section 3: Object Relational Mapping with Prisma](https://frontendmasters.com/courses/api-design-nodejs-v4/object-relational-mapper-orm/)
-[Section 4: Routes and Middleware](https://frontendmasters.com/courses/api-design-nodejs-v4/defining-routes/)
+* [Section 3: Object Relational Mapping with Prisma](https://frontendmasters.com/courses/api-design-nodejs-v4/object-relational-mapper-orm/)
+* [Section 4: Routes and Middleware](https://frontendmasters.com/courses/api-design-nodejs-v4/defining-routes/)
 
 The entire course, just for reference.
 https://frontendmasters.com/courses/api-design-nodejs-v4/
