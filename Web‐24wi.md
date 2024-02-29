@@ -3,7 +3,8 @@
 Web { Front-End , Infrastructure }
 
 * [Syllabus](Web-24wi-Syllabus)
-* [Final Project Guidelines]()
+* [Final Project Guidelines](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Final-Project)
+* [Web Infra Setup (was AWS EC2 Setup)](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AWS-EC2-Setup)
 
 ## Class Calendar
 
