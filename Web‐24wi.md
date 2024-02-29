@@ -23,6 +23,7 @@ Web { Front-End , Infrastructure }
 
 ### Week 03
 
+* [Web Infra HW 03](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-03)
 * [2024-01-22 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-22)
 * [2024-01-23 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-23)
 * [2024-01-25 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-25)
