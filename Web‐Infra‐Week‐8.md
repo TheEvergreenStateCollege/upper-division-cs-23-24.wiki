@@ -304,26 +304,28 @@ touch src/handlers/users.ts
 After these commands, when you run your `tree` command you should see this
 
 ```
-$ tree -I node_modules -I dist
-├── package.json
-├── pnpm-lock.yaml|── prisma
+$ tree -I node_modules -I dist── package.json
+├── pnpm-lock.yaml
+├── prisma
 │   ├── migrations
+│   │   ├── 20240229102550_init
+│   │   │   └── migration.sql
+│   │   └── migration_lock.toml
 │   └── schema.prisma
 ├── public
 │   ├── index.html
 │   └── map.html
-├── server.js
+├── README.md
 ├── src
+│   ├── db.ts
 │   ├── handlers
 │   │   └── users.ts
 │   ├── index.ts
 │   ├── modules
-│   │   ├── auth.ts
-│   │   └── middleware.ts
-│   ├── router.ts
-│   └── server.ts
-└── tsconfig.json
-```
+│   │   └── auth.ts
+│   ├── server.ts
+│   └── types.ts
+└── tsconfig.json```
 
 #### `src/db.ts`
 
