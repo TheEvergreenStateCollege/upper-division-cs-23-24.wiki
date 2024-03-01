@@ -325,7 +325,8 @@ $ tree -I node_modules -I dist── package.json
 │   │   └── auth.ts
 │   ├── server.ts
 │   └── types.ts
-└── tsconfig.json```
+└── tsconfig.json
+```
 
 #### `src/db.ts`
 
