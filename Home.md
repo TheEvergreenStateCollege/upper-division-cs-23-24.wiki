@@ -1,8 +1,12 @@
 # Welcome to the upper-division-cs wiki!
 
-## Current Quarter: Student-Originated Software (SOS)
+## Current Quarter (Winter 2024)
 
-### Web Engineering (Front-End + Infra)
+### Student-Originated Software (SOS)
+
+[Course Catalog Entry](https://www.evergreen.edu/catalog/offering/student-originated-software-39927)
+
+#### Web Engineering (Front-End + Infra)
 
 [Web Engineering, Winter 2024](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
 
@@ -13,4 +17,11 @@ List of wiki pages
 4. [Uploading your csv into you PostgreSQL](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Uploading-data-to-Docker): Adding in all your data into one table.
 5. [Creating a React Dashboard](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/React-Dashboard): Creating a fancy dashboard with React for the front end, build and serve it.
 
-### Networking
+#### Networking
+
+#### Application Security
+
+### Spring 2024 Quarter
+
+[Spring 2024 Quarter]()
+(Tentative and Subject to Change)
