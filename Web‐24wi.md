@@ -58,14 +58,26 @@ Web { Front-End , Infrastructure }
 
 * [Infra Homework 08](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-08)
 * [FrontEnd Homework 08](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-08)
-
 * [2024-02-26 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-26)
 * [2024-02-27 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-27)
 * [2024-02-29 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-02-29)
+* [2024-03-01 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-01)
 
 ### Week 09
 
+* [Infra Homework 09](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-09)
+* [FrontEnd Homework 09](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-09)
+* [2024-03-04 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-04)
+* [2024-03-05 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-05)
+* [2024-03-07 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-07)
+
 ### Week 10
+
+* [Infra Homework 10 TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-10)
+* [FrontEnd Homework 10 TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-10)
+* [2024-03-11 Monday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-11)
+* [2024-03-12 Tuesday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-12)
+* [2024-03-14 Thursday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-14)
 
 ## Useful Links
 
