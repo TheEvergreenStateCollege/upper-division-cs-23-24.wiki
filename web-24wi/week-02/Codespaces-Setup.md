@@ -52,10 +52,20 @@ but will open instantly afterwards.
 
 ## 2. Waiting For Codespace To Start Up
 
-If your codespace has been built but was stopped, you may see this for
+If your codespace has been built but was stopped, you may see one of the screens
+below for
 30 seconds or so while it starts up again.
 
+<img width="900" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/977d1ad5-4d1b-4ac4-9c48-3ff8d2fcbeb9">
+
+
 <img width="1337" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/6a6ae736-b7a6-496a-b18e-f74dd5f03ea5">
+
+If you see this second image, you will want to
+* choose the three bars menu
+* `Terminal`->`New Terminal`
+* Choose `Start in GitHub Codespaces`
+* Choose the smallest instance, `2 cores...` etc.
 
 If you're familiar with virtual machines, this process is similar to
 loading a snapshot of a virtual machine on disk / SSD into a running image
