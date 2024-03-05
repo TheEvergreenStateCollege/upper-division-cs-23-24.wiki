@@ -46,6 +46,23 @@ Click on the given link to create a Pull Request the first time you push to a ne
 On the GitHub website, type a succinct 50 word or less title that includes the assignment name and the week number.
 You may type any longer description desired in the larger textarea below the title.
 Choose "Create pull request".
+```
+$ git push -u origin annie/frontend
+Enumerating objects: 43, done.
+Counting objects: 100% (43/43), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (40/40), done.
+Writing objects: 100% (40/40), 6.55 MiB | 6.92 MiB/s, done.
+Total 40 (delta 5), reused 0 (delta 0), pack-reused 0
+remote: Resolving deltas: 100% (5/5), completed with 3 local objects.
+remote:
+remote: Create a pull request for 'annie/frontend' on GitHub by visiting:
+remote:      https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/new/annie/frontend
+remote:
+To github.com:TheEvergreenStateCollege/upper-division-cs.git
+ * [new branch]        annie/frontend -> annie/frontend
+Branch 'annie/frontend' set up to track remote branch 'annie/frontend' from 'origin'.
+```
 
 ## New Config
 
