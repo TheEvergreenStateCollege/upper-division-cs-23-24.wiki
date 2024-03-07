@@ -56,4 +56,5 @@ PrismaClientValidationError:
 Invalid `prisma.user.create()` invocation in
 /Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/user.js:9:40
 ```
+This error is due to my schema expecting a passwordHash, but it got a password. 
 
