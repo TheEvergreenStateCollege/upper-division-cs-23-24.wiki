@@ -13,3 +13,20 @@ TypeError: Cannot read properties of undefined (reading 'create')
     at Layer.handle [as handle_request] (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/.pnpm/express@4.18.3/node_modules/express/lib/router/layer.js:95:5)
 
 ``` 
+```javascript
+const prisma = require('../db');
+const { hashPassword, comparePasswords } = require('../modules/auth');
+const { createJWT } = require('../modules/auth');
+
+    console.log(JSON.stringify(Object.keys(prisma)));
+
+    exports.createNewUser = async function(req, res) {
+    try {
+        const user = await prisma.user.create({
+            data: {
+                username: req.body.username,
+                password: await hashPassword(req.body.password)
+            }
+        });
+```
+The problem is the create() method. 
