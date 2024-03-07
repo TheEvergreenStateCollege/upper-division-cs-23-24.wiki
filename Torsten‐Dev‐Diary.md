@@ -47,4 +47,13 @@ The create error went away, but now an error about username appeared.
 TypeError: Cannot read properties of undefined (reading 'username')
     at exports.createNewUser (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/user.js:11:36)
 ```
-This that in the line 'username: req.body.username,' that body is undefined. 
+This that in the line 'username: req.body.username,' that body is undefined.
+```
+## New error
+Now when I run `ssh -o ControlMaster=auto -o ControlPath=/tmp/mysshcontrolpath -fNT -L 5432:localhost:5432 ubuntu@tor.arcology.builders`, I get a new error:
+```
+PrismaClientValidationError: 
+Invalid `prisma.user.create()` invocation in
+/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/user.js:9:40
+```
+
