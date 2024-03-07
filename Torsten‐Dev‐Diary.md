@@ -29,4 +29,22 @@ const { createJWT } = require('../modules/auth');
             }
         });
 ```
-The problem is the create() method. 
+
+(*paul: the prisma reference looks like it's null. I think we are not exporting it from another module correctly. )
+once I added the last line of code in my db.js file:
+```
+const { PrismaClient } = require('@prisma/client');
+const{ parsed } = require('dotenv').config();
+
+console.log(parsed['DATABASE_URL']);
+console.log(process.env['DATABASE_URL']);
+const prisma = new PrismaClient();
+
+module.exports = prisma;
+'''
+The create error went away, but now an error about username appeared. 
+```
+TypeError: Cannot read properties of undefined (reading 'username')
+    at exports.createNewUser (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/user.js:11:36)
+```
+This that in the line 'username: req.body.username,' that body is undefined. 
