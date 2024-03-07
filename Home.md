@@ -10,6 +10,8 @@ graph LR
     AppSec ---> SPP(Security Policies Procedures 24sp)
 
 ```
+## Developer Diaries 
+[Torsten Dev Diary]()
 
 ## Current Quarter (Winter 2024)
 
