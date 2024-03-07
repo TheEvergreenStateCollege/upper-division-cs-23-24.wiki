@@ -11,7 +11,7 @@ graph LR
 
 ```
 ## Developer Diaries 
-[Torsten Dev Diary]()
+[Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
 
 ## Current Quarter (Winter 2024)
 
