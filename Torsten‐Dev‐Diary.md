@@ -1,5 +1,7 @@
 # Torsten Dev Diary
 
+[Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Home/_edit#developer-diaries)
+
 ## 2024/3/7 Thursday
 
 in my api directory, I ran `node server.js`, then using thunder client, attempted to create a new user. 
