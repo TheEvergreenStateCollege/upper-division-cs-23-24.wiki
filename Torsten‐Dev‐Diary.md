@@ -63,6 +63,121 @@ This error is due to my schema expecting a passwordHash, but it got a password.
 
 ## 2024/3/8
 
-Today during hackathon, Paul gave me a script I can use to upload my csv into my database. You can see the file at `WEB-24WI/projects/appleWatchHealthData/api-server/handlers`. 
+Today during hackathon, Paul gave me a script I can use to upload my csv into my database. You can see the file at `WEB-24WI/projects/appleWatchHealthData/api-server/scripts`. 
 
-# After
+# AfterWard
+
+After I added a script, I then wanted to work on a POST for dailyWatchData since I was able to successfully POST a user yesterday. 
+I have created a dailyWatchData.js file located in /handlers:
+```javascript
+const prisma = require('../db');
+const { parse, format } = require('date-fns');
+
+
+exports.createDailyWatchData = async (req, res) => {
+  try {
+    const parsedDate = parse(req.body.date, 'MM/dd/yyyy', new Date());
+    const formattedDate = format(parsedDate, "yyyy-MM-dd'T'HH:mm:ss.SSSxxx");
+
+    const newData = await prisma.dailyWatchData.create({
+      data: {
+        date: formattedDate,
+        steps: req.body.steps,
+        distanceMiles: req.body.distanceMiles,
+        flights: req.body.flights,
+        activeEnergyCals: req.body.activeEnergyCals,
+        handwashingSeconds: req.body.handwashingSeconds,
+        restingEnergyCals: req.body.restingEnergyCals,
+        soundLevel: req.body.soundLevel,
+        userId: Number(req.body.userId),
+      },
+    });
+
+    res.json(newData);
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ message: 'Internal server error' });
+  }
+};
+
+```
+I also updated router.js:
+
+```javascript
+const express = require('express');
+const router = express.Router();
+const { createDailyWatchData, updateDailyWatchData, getDailyWatchDataById, deleteDailyWatchData } = require('./handlers/dailyWatchData');
+
+/*
+Daily-Watch-Data
+*/
+router.get('/daily-watch-data', (req, res) => {
+     // Implementation for GET /daily-watch-data
+});
+
+router.get('/daily-watch-data/:id', (req, res) => {
+    // Implementation for GET /daily-watch-data/:id
+});
+
+router.put('/daily-watch-data/:id', (req, res) => {
+    // Implementation for PUT /daily-watch-data/:id
+});
+
+router.post('/daily-watch-data', createDailyWatchData);
+
+router.delete('/daily-watch-data/:id', (req, res) => {
+    // Implementation for DELETE /daily-watch-data/:id
+});
+
+module.exports = router;
+
+```
+Now when I attempt to POST dailyWatchData, I get the following error:
+
+```
+Argument `user` is missing.
+
+(library error messages not in my own files)
+
+ at async exports.createDailyWatchData (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/dailyWatchData.js:10:21) {
+``` 
+This error was caused because in this message:
+const newData = await prisma.dailyWatchData.create({
+       data: {
+         date: "2023-10-13T00:00:00.000-07:00",
+         steps: undefined,
+         distanceMiles: undefined,
+         flights: undefined,
+         activeEnergyCals: undefined,
+         handwashingSeconds: undefined,
+         restingEnergyCals: undefined,
+         soundLevel: undefined,
+         userId: NaN,
+     +   user: {
+     +     create: UserCreateWithoutDailyWatchDataInput | UserUncheckedCreateWithoutDailyWatchDataInput,
+     +     connectOrCreate: UserCreateOrConnectWithoutDailyWatchDataInput,
+     +     connect: UserWhereUniqueInput
+     +   }
+       }
+     })
+
+Argument `user` is missing.
+
+all the fields were undefined and user had no number (NaN ). We fixed this by adding convert.js below, here is part of it:
+
+```javascript
+const main = async() => {
+    for (let i in lines.length){
+        console.log(`Data ${ i } of ${ watchData.length }`)
+        const dataPoint = lines[i].split(',');
+        const jsonBody = {};
+        jsonBody["steps"] = dataPoint["dataPoint"];
+        jsonBody["distance"] = dataPoint["dataPoint"];
+        jsonBody["flights"] = dataPoint["dataPoint"];
+        jsonBody["activeEnergyCals"] = dataPoint["dataPoint"];
+        jsonBody["handwashingSeconds"] = dataPoint["dataPoint"];
+        jsonBody["restingEnergyCals"] = dataPoint["dataPoint"];
+        jsonBody["soundLevel"] = dataPoint["dataPoint"];
+        jsonBody["userId"] = id;
+```
+ 
