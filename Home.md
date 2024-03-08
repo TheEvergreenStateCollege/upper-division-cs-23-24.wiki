@@ -11,7 +11,20 @@ graph LR
 
 ```
 ## Developer Diaries 
-[Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
+
+Dev diaries are a log of your daily work that can be used to substitute for any
+code interview / homework credit in this class. You can see examples from your
+classmates below. You are encouraged to use code blocks (with triple backticks),
+and you can paste screenshots directly into markdown.
+
+### Guiding Principle
+
+* It should be useful and interesting to your classmates facing similar problems
+* or, if you were to time-travel back and give this dev diary to your past self
+
+### Add and Update Yours Here
+* [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
+* [Paul Pham Dev Diary]()
 
 ## Current Quarter (Winter 2024)
 
