@@ -208,4 +208,23 @@ const isValid = await comparePasswords(req.body.password, user.passwordHash);
         }
 ```
 These are some lines from my user.js, before the fix, `user.passwordHash` was `user.password`.
+
+## End of Today
+
+After many hours of work with help from Paul, we made good progress but got an error. I will note it here for the next time I return. 
+
+```
+TypeError: Cannot read properties of undefined (reading 'match')
+    at parseNumericPattern (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/date-fns/parse/_lib/utils.js:27:34)
+    at parseNDigits (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/date-fns/parse/_lib/utils.js:84:14)
+    at MonthParser.parse (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/date-fns/parse/_lib/parsers/MonthParser.js:43:35)
+    at MonthParser.run (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/date-fns/parse/_lib/Parser.js:7:25)
+    at parse (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/date-fns/parse.js:442:34)
+    at exports.createDailyWatchData (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/dailyWatchData.js:7:24)
+    at Layer.handle [as handle_request] (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/express/lib/router/layer.js:95:5)
+POST /daily-Watch-Data 500 8.694 ms - 35
+```
  
