@@ -2,7 +2,7 @@
 
 [Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Home/_edit#developer-diaries)
 
-[2024/3/8](Today's work)
+[Friday 3/8](Work-From-Today)
 
 ## 2024/3/7 Thursday
 
