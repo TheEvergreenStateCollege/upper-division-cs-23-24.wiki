@@ -180,4 +180,22 @@ const main = async() => {
         jsonBody["soundLevel"] = dataPoint["dataPoint"];
         jsonBody["userId"] = id;
 ```
+## Another Fix
+
+another error message I got was this:
+
+```
+Server listening on port 5000
+POST /signin 401 465.060 ms - 28
+Error: data and hash arguments required
+    at Object.compare (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/bcrypt/bcrypt.js:208:17)
+    at /Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/bcrypt/promises.js:29:12
+    at new Promise (<anonymous>)
+    at module.exports.promise (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/bcrypt/promises.js:20:12)
+    at Object.compare (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/bcrypt/bcrypt.js:204:25)
+    at exports.comparePasswords (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/modules/auth.js:6:19)
+    at exports.signin (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/user.js:43:31)
+POST /signin 500 129.231 ms - 35
+```
+This error was because passwordHash was defined in my schema, but I was using password in my code. 
  
