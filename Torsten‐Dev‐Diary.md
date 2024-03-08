@@ -198,4 +198,14 @@ Error: data and hash arguments required
 POST /signin 500 129.231 ms - 35
 ```
 This error was because passwordHash was defined in my schema, but I was using password in my code. 
+
+```javascript
+const isValid = await comparePasswords(req.body.password, user.passwordHash);
+
+        if (!isValid) {
+            res.status(401).json({ message: 'Invalid credentials' });
+            return;
+        }
+```
+These are some lines from my user.js, before the fix, `user.passwordHash` was `user.password`.
  
