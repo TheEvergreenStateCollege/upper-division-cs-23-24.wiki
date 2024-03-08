@@ -2,7 +2,6 @@
 
 [Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Home/_edit#developer-diaries)
 
-[Friday 3/8](Work-From-Today)
 
 ## 2024/3/7 Thursday
 
@@ -53,7 +52,7 @@ TypeError: Cannot read properties of undefined (reading 'username')
 ```
 This that in the line 'username: req.body.username,' that body is undefined.
 ```
-## New error
+### New error
 Now when I run `ssh -o ControlMaster=auto -o ControlPath=/tmp/mysshcontrolpath -fNT -L 5432:localhost:5432 ubuntu@tor.arcology.builders`, I get a new error:
 ```
 PrismaClientValidationError: 
@@ -62,3 +61,8 @@ Invalid `prisma.user.create()` invocation in
 ```
 This error is due to my schema expecting a passwordHash, but it got a password. 
 
+## 2024/3/8
+
+Today during hackathon, Paul gave me a script I can use to upload my csv into my database. You can see the file at `WEB-24WI/projects/appleWatchHealthData/api-server/handlers`. 
+
+# After
