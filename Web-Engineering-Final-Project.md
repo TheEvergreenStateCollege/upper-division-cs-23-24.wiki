@@ -14,12 +14,15 @@ Here are the main points:
   * one of the models / tables should be User, and be connected with a relation to another table
     * example: all your shopping products are in the cart of a particular user, or all your chess games have two users as players, etc.
   * should use an Object Relational Mapping (can be Prisma, or any other ORM)
-* Serve and use at least the following 10 API endpoints
-  * GET/POST /signup to serve registration page and receive form submission
-  * GET/POST /signin to serve signin page and receive form submission
+* Page types
+  * `/` index (landing) page
+  * signin (login) page
+  * signup (registration) page
+* Serve and use at least the following 7 API endpoints
+  * POST /signup to serve registration page and receive form submission
+  * POST /signin to serve signin page and receive form submission
   * GET/POST for two of your models, including User
-  * GET /users to return all users created
-  * GET /api/profile one protected route, that requires a Bearer Token generated via a JWT after you login.
+  * GET /api/profile a protected route, that requires a Bearer Token generated via a JWT after you login.
 * The whole project should have at least 500 lines of effective code committed into the monorepo
   * "effective" loosely means that most other programmers of your skill level who desire your functionality would use a similar number of lines of code to achieve it
 * It should have 5 unit tests (using the Jest framework, covered in Infra HW 08)
@@ -29,8 +32,7 @@ Here are the main points:
   * HW 3 - JS wordmasters game, React tailwinds
   * (REQUIRED) HW 6 - user logins, protected routes
   * HW 8 - SVG / D3 / Plot graphics
-  * HW 9 - Javascript, CSS animations
-  * HW 10 - websockets (TBD)
+  * HW 9 - Javascript, Infra puzzle
 * The project should have a two minute demo screenrecording video uploaded to Youtube, Vimeo, etc. describing how to use
 * The project should have a 500 line or more README.md file answering the points below
 * The project should have a userflow / wireframe diagram (can be on paper or in digital form)
