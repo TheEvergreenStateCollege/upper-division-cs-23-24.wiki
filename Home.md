@@ -2,12 +2,12 @@
 
 ```mermaid
 graph LR
-    DSA(Data Structures & Algorithms 23au) -.-> SOSWi(SOS: Networking & Web Engineering 24wi)
-    SOSWi -.-> SOSSp(SOS: Operating Systems, AI Self-Hosting, Software Construction 24sp)
-    IntroCSec(Intro to Cybersecurity 23au) ---> AppSec(Application Security 24wi)
-    SOSWi ---> NetSec(Network Security 24sp)
-    AppSec ---> NetSec(Network Security 24sp)
-    AppSec ---> SPP(Security Policies Procedures 24sp)
+    DSA(Data Structures & Algorithms\n 23au) -.-> SOSWi(SOS: Networking\n Web Engineering\n 24wi)
+    SOSWi -.-> SOSSp(SOS\n Operating Systems\n AI Self-Hosting\n Software Construction\n 24sp)
+    IntroCSec(Intro to Cybersecurity\n 23au) ---> AppSec(Application Security 24wi)
+    SOSWi ---> NetSec(Network Security\n 24sp)
+    AppSec ---> NetSec(Network Security\n 24sp)
+    AppSec ---> SPP(Security Policies and Procedures\n 24sp)
 
 ```
 ## Developer Diaries 
@@ -23,8 +23,8 @@ and you can paste screenshots directly into markdown.
 * or, if you were to time-travel back and give this dev diary to your past self
 
 ### Add and Update Yours Here
-* [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
-* [Paul Pham Dev Diary]()
+* [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten-Dev-Diary)
+* [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul-Pham-Dev-Diary)
 
 ## Current Quarter (Winter 2024)
 
