@@ -1,5 +1,7 @@
-# Week 01 - Day 02
+# Web Engineering | '24 Winter | Class Notes | Week 01 | Day 02
 9 January 2024 - Tuesday
+
+[Back to Web Engineering '24 wi](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
 
 ### Web Architecture
 
