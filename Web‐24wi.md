@@ -12,7 +12,7 @@ Web { Front-End , Infrastructure }
 ### Week 01
 
 * [2024-01-08 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-08)
-* [2024-01-09 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-09)
+* [2024-01-09 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-2024-01-09)
 * [2024-01-11 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-11)
 
 ### Week 02
