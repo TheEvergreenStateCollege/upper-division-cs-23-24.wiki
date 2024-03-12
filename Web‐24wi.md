@@ -74,11 +74,9 @@ Web { Front-End , Infrastructure }
 
 ### Week 10
 
-* [Infra Homework 10 TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-10)
-* [FrontEnd Homework 10 TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-10)
-* [2024-03-11 Monday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-11)
-* [2024-03-12 Tuesday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-12)
-* [2024-03-14 Thursday TBD](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-14)
+* [2024-03-11 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-11)
+* [2024-03-12 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-12)
+* [2024-03-14 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-14)
 
 ## Useful Links
 
