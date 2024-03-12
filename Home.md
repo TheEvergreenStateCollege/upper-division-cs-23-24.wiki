@@ -28,6 +28,7 @@ and you can paste screenshots directly into markdown.
 * [Jeff Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jeff-Dev-Diary)
 * [MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
 * [Nathan Deanon Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/NathanDeanon%E2%80%90Dev%E2%80%90Diary)
+* [Riley Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary)
 
 ## Current Quarter (Winter 2024)
 
