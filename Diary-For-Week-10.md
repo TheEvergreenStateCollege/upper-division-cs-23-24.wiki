@@ -80,7 +80,7 @@ const jsonBody = {};
         jsonBody["userId"] = id;
 ```
 Before I made the fix, the line `jsonBody["date"] = dataPoint[0];`was not there causing it to say undefined. 
-### The new error
+### The New Error
 Once fixing the last issue, I ran `convert.js` again and got a new error:
 
 ```
@@ -110,3 +110,70 @@ Argument `steps`: Invalid value provided. Expected Int, provided String.
 }
 POST /daily-watch-data 500 0.896 ms - 35
 ``` 
+This error was due to steps printing as a string instead of an Int, the fix:
+
+```javascript
+const newData = await prisma.dailyWatchData.create({
+      data: {
+        date: formattedDate,
+        steps: Number(req.body.steps),
+        distanceMiles: Number(req.body.distanceMiles),
+        flights: Number(req.body.flights),
+        activeEnergyCals: Number(req.body.activeEnergyCals),
+        handwashingSeconds: Number(req.body.handwashingSeconds),
+        restingEnergyCals: Number(req.body.restingEnergyCals),
+        soundLevel: Number(req.body.soundLevel),
+        user:{
+          "connect": {
+            "id":  Number(req.body.userId),
+          }
+        } 
+      },
+```
+
+### The Next Error
+
+After fixing the last error, steps no longer displays a string (yay), now this is the new error:
+
+```
+Argument `user` is missing.
+    at Cn (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:116:5888)
+    at _n.handleRequestError (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:6510)
+    at _n.handleAndLogRequestError (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:6188)
+    at _n.request (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:5896)
+    at async l (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:128:10871)
+    at async exports.createDailyWatchData (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/dailyWatchData.js:11:21) {
+  clientVersion: '5.10.2'
+}
+POST /daily-watch-data 500 0.878 ms - 35
+```
+Here is the fix:
+
+```javascript
+const newData = await prisma.dailyWatchData.create({
+      data: {
+        date: formattedDate,
+        steps: Number(req.body.steps),
+        distanceMiles: Number(req.body.distanceMiles),
+        flights: Number(req.body.flights),
+        activeEnergyCals: Number(req.body.activeEnergyCals),
+        handwashingSeconds: Number(req.body.handwashingSeconds),
+        restingEnergyCals: Number(req.body.restingEnergyCals),
+        soundLevel: Number(req.body.soundLevel),
+        user:{
+          "connect": {
+            "id":  Number(req.body.userId),
+          }
+        } 
+      },
+    });
+
+```
+This line:
+```
+user:{
+          "connect": {
+            "id":  Number(req.body.userId),
+          }
+```
+was the change/fix. 
