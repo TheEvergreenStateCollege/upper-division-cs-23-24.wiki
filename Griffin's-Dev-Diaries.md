@@ -1,0 +1,16 @@
+# Griffin's Dev Diary 01:
+3/12/24<br>
+* goal: create user profile page that reads json objects, and outputs profile entries like below:
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/58b5155f-45c7-4e8a-8e39-7b90ad39a5d6)
+
+For my project I am replacing latitude and longitude with username and the time/day when the user was created. Also I am adding a button to change password.
+
+![Screen Shot 2024-03-12 at 11 49 19 AM](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6837cdaa-0f09-4401-b038-9e25f6d4ad52)
+
+-I need a fetch function to call the get method when the route "/api/profile"<br>
+-For this I will need a route in router.ts. For example: router.get("/api/profile")...<br>
+-I need to pass the fetch function my token. How do I access the token? It is in the req.authorization.header field?<br>
+
+The route should respond with a json object like: { "username": "user", "createdAt": "date/time" }
+I can use profileData = await response.json() to parse JSON
