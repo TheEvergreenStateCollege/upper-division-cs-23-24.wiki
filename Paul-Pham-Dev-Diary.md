@@ -2,6 +2,7 @@
 
 ## 12 March 2024 - Tuesday
 
+### Morning - Web Front-end Class
 I created a static `profile.html` with a hard-coded JSON to practice rendering a logged-in user's data.
 This will come from a `fetch` to a public API when it's ready.
 
@@ -63,3 +64,27 @@ The page rendering two cities currently looks like this
 
 My next step is to add text labels to the fields: latitude, longitude, population,
 and put them on separate lines. Maybe add an image or link to a Google Maps page for that city.
+
+### Office Hours - Afternoon
+
+I worked with Duc to run his API server locally on his windows laptop.
+I recommended moving his local repository to WSL because of a Typescript / npm package signature error.
+
+After moving all these files in `upper-division-cs` into his WSL volume,
+all the files have Dos line endings (!!) and we shouldn't commit these into git.
+
+I found [this Stackoverflow post](https://stackoverflow.com/a/22521008/23554841) which recommended the `find` command with some flags that I wasn't familiar with.
+
+```
+find . -type f -print0 | xargs -0 dos2unix
+```
+
+[This link explains what the `-type f`](https://alvinalexander.com/unix/edu/examples/find.shtml) does:
+
+```
+The -type f option here tells the find command to return only files. If you don’t use it, the find command will returns files, directories, and other things like named pipes and device files that match the name pattern you specify. If you don't care about that, just leave the -type f option off your command.
+```
+
+[This other link  explains the `print0` flag]() which outputs all the files separated by the ASCII null character. This allows filenames to have spaces in them, which could realistically happen in a Windows filesystem, and the Stackoverflow post was just being safe.
+
+The `xargs -0` interprets this null separator correctly, and then converts that standard input into arguments for the `dos2unix` command.
