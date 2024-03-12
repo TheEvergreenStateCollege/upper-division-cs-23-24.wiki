@@ -25,6 +25,7 @@ and you can paste screenshots directly into markdown.
 ### Add and Update Yours Here
 * [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
 * [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul-Pham-Dev-Diary)
+* [Jeff Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jeff-Dev-Diary)
 
 ## Current Quarter (Winter 2024)
 
