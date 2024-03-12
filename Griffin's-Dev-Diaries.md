@@ -12,5 +12,5 @@ For my project I am replacing latitude and longitude with username and the time/
 -For this I will need a route in router.ts. For example: router.get("/api/profile")...<br>
 -I need to pass the fetch function my token. How do I access the token? It is in the req.authorization.header field?<br>
 
-The route should respond with a json object like: { "username": "user", "createdAt": "date/time" }
-I can use profileData = await response.json() to parse JSON
+The route should respond with a json object like: { "username": "user", "createdAt": "date/time" }<br>
+I can use profileData = await response.json() to parse JSON<br>
