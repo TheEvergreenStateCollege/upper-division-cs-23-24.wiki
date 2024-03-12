@@ -2,6 +2,8 @@
 
 [Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Home/_edit#developer-diaries)
 
+[Torsten Dev Diary P2](Diary-For-Week-10)
+
 
 ## 2024/3/7 Thursday
 
