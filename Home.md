@@ -23,7 +23,7 @@ and you can paste screenshots directly into markdown.
 * or, if you were to time-travel back and give this dev diary to your past self
 
 ### Add and Update Yours Here
-* [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten-Dev-Diary)
+* [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
 * [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul-Pham-Dev-Diary)
 
 ## Current Quarter (Winter 2024)
