@@ -84,6 +84,21 @@ Before I made the fix, the line `jsonBody["date"] = dataPoint[0];`was not there 
 Once fixing the last issue, I ran `convert.js` again and got a new error:
 
 ```
+const newData = await prisma.dailyWatchData.create({
+       data: {
+         date: "2023-11-06T00:00:00.000-08:00",
+         steps: "5533",
+                ~~~~~~
+         distanceMiles: undefined,
+         flights: "1",
+         activeEnergyCals: "262",
+         handwashingSeconds: "15",
+         restingEnergyCals: "1671",
+         soundLevel: "69",
+         userId: 8
+       }
+     })
+
 Argument `steps`: Invalid value provided. Expected Int, provided String.
     at Cn (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:116:5888)
     at _n.handleRequestError (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:6510)
