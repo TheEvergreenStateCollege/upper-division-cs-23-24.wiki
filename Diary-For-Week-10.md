@@ -63,3 +63,35 @@ Today in class, I made a profile.html page
 </body>
 </html>
 ```
+## Afternoon Office Hours
+
+I continued to work on [the error from a couple days ago](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary#end-of-today). The error was due to to this part of my code:
+
+```
+const jsonBody = {};
+        jsonBody["date"] = dataPoint[0];
+        jsonBody["steps"] = dataPoint[1];
+        jsonBody["distance"] = dataPoint[2];
+        jsonBody["flights"] = dataPoint[3];
+        jsonBody["activeEnergyCals"] = dataPoint[4];
+        jsonBody["handwashingSeconds"] = dataPoint[5];
+        jsonBody["restingEnergyCals"] = dataPoint[6];
+        jsonBody["soundLevel"] = dataPoint[7];
+        jsonBody["userId"] = id;
+```
+Before I made the fix, the line `jsonBody["date"] = dataPoint[0];`was not there causing it to say undefined. 
+### The new error
+Once fixing the last issue, I ran `convert.js` again and got a new error:
+
+```
+Argument `steps`: Invalid value provided. Expected Int, provided String.
+    at Cn (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:116:5888)
+    at _n.handleRequestError (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:6510)
+    at _n.handleAndLogRequestError (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:6188)
+    at _n.request (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:123:5896)
+    at async l (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/node_modules/@prisma/client/runtime/library.js:128:10871)
+    at async exports.createDailyWatchData (/Users/torstenspieler/workspace/upper-division-cs/web-24wi/projects/AppleWatchHeathData/api-server/handlers/dailyWatchData.js:11:21) {
+  clientVersion: '5.10.2'
+}
+POST /daily-watch-data 500 0.896 ms - 35
+``` 
