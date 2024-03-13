@@ -75,5 +75,11 @@ and here is a pic of user.ts, specifically the signin function:<br>
 <br>
 I think I figured it out! So I need a username field in the body of my POST request. I realized that the input field in the form was named userNameInput instead of username. This name is used as the name for the body field too, so I changed it to username. I'm not sure if it fixed the problem, but now I'm getting a new error: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/bafa0078-9634-4857-a32d-b66437009bdd)
+<br>
+This error seems to be related to password, so I adjusted the name of the password input to password, and oila, it works! <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/5cfb7108-820a-4350-b510-e732b2c75fed)
+<br>
+This is a major win, I'm going to celebrate by eating breakfast.
 
+***
 
