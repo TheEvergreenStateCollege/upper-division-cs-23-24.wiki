@@ -46,5 +46,10 @@ I'm pivoting to work on something else. Instead I'm going to work on connecting 
 <br>
 For now I'll just work in-line.
 
-How it's going to work:
+How it's going to work:<br>
 * When you submit the form 
+
+I already have a function to create new users...
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1458ee2c-273b-45ef-a5ab-db6a116101f6)
+<br>
+
