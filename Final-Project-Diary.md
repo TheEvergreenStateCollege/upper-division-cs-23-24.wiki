@@ -72,5 +72,8 @@ Here is a pic of model User:<br>
 
 and here is a pic of user.ts, specifically the signin function:<br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/c3e57147-c8f4-4d16-8119-7fe16c8b9836)
+<br>
+I think I figured it out! So I need a username field in the body of my POST request. I realized that the input field in the form was named userNameInput instead of username. This name is used as the name for the body field too, so I changed it to username. I'm not sure if it fixed the problem, but now I'm getting a new error: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/bafa0078-9634-4857-a32d-b66437009bdd)
 
 
