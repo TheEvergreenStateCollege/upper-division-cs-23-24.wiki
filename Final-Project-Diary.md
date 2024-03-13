@@ -83,3 +83,5 @@ This is a major win, I'm going to celebrate by eating breakfast.
 
 ***
 
+Alright, I've gotta keep moving.. next lets setup create new user. I need to set the form attributes: method and action, then I need to change the names of the inputs to username and password. Will this conflict with the other form? <br>
+Also to note, I'm not handling errors yet, so if someone creates a duplicate user then the server crashes. <br>
