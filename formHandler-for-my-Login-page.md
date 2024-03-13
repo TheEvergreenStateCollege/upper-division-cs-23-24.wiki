@@ -2,7 +2,7 @@
 
 
 ## formHandler.py
-
+The issue I was having in this Python login formHandler was coming up with how I was going to track a user login session. 
 
 ```
 from flask import Blueprint, request, redirect, url_for, flash, render_template, session
@@ -92,4 +92,11 @@ def logout():
 
 ![Screenshot (479)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/f175a632-0b50-42bb-8044-46ef29d200d6)
 
+
+Using the Email address the user submitted, I my python script ``` login_post(): ``` function to use the email address to authenticate the user. <br>
+Next, as the user logs into the web-app the bcrypt checks the password via the stored csv data to validate and create a session token.<br>
+todo: implement a way that once the user clicks a logout button, they are correctly logged out and the session is closed.
+
+Currently once the user clicks the logout button they are logged out and returned to the my index page, but the end of the user's session is not logged. 
+![Screenshot (483)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/301998fa-eb41-42a3-8ef8-2c14384ee9b1)
 
