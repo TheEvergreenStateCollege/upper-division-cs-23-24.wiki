@@ -49,7 +49,27 @@ For now I'll just work in-line.
 How it's going to work:<br>
 * When you submit the form 
 
-I already have a function to create new users...
+I already have a function to create new users...<br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1458ee2c-273b-45ef-a5ab-db6a116101f6)
 <br>
+
+
+
+
+I am working on the form to login:<br>
+When I submit the form I want it to post the username and password to the /signin route. <br>
+I'm encountering an issue where the form auto submits when I load the page?<br>
+Here is the problem:<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/ea1fca13-ee7c-4e06-9083-1a5de8c06bba)
+<br>
+.. I realized that I was just refreshing the browser, and the browser URL was set to the IP:port/signin, instead of just being IP:port, so i.e. I was using the get method on the /signin route. I still am encountering the error from the picture, however, the page does load. <br>
+
+So it seems that the problem is that nothing is submitted in the body for the username. If I add stuff to the input maybe it'll work.<br>
+It did not work...<br>
+
+Here is a pic of model User:<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/ef516198-ff02-43e1-b38c-6c6e6d14af17)
+
+and here is a pic of user.ts, specifically the signin function:<br>
+
 
