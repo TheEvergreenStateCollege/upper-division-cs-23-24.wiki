@@ -25,4 +25,15 @@ Now I need a script to add songs to the list when they are created. Songs are cr
 
 When "submit" event occurs:<br>
 1. create list item element and append to list: "songs-list"
-2. new element text = nameInput.innerText?
+2. new element text = nameInput.innerText?<br>
+<br>
+I'm stuck.. I'm getting this error when trying to load the script in my html page: 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/b55c1050-44ff-482f-9fdc-36ebe808c6dc)
+<br>
+Both the html file and the javascript file are in the same directory. Here is the script tag in my html page: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6689d70b-e101-4b4c-8f79-4eb39d401612)<br>
+I put the script tag in the line before the closing body tag.<br>
+<br>
+I'm going to go grab a Pepsi, and I'll be back..<br>
+
