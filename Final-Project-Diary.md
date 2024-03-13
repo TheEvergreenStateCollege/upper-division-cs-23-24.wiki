@@ -37,3 +37,14 @@ I put the script tag in the line before the closing body tag.<br>
 <br>
 I'm going to go grab a Pepsi, and I'll be back..<br>
 
+
+***
+
+
+I'm pivoting to work on something else. Instead I'm going to work on connecting my login form and create user form with my login and create new user routes/handlers.<br>
+-I realized that my JavaScript files are getting 404 errors in all of my html pages, so it might be something global? Or my assumptions about paths are completely off.<br>
+<br>
+For now I'll just work in-line.
+
+How it's going to work:
+* When you submit the form 
