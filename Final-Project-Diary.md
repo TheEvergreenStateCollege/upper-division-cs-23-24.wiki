@@ -71,5 +71,6 @@ Here is a pic of model User:<br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/ef516198-ff02-43e1-b38c-6c6e6d14af17)
 
 and here is a pic of user.ts, specifically the signin function:<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/c3e57147-c8f4-4d16-8119-7fe16c8b9836)
 
 
