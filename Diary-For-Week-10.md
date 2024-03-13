@@ -180,7 +180,7 @@ was the change/fix.
 
 # 2024/13/3
 
-Yesterday, I got my `convert.js` script to run with no errors! here is the code:
+Yesterday, I got my `convert.js` script to run with no errors! This script took my csv file with apple watch data and added it to my prisma studio for a test user 'abc'. Here is the code:
 
 ```javascript
 //../../../../dsa-23au/java-dsa/Torsten-David.app/src/main/resources/AppleWatchData_myData.csv 
@@ -308,3 +308,4 @@ POST /daily-watch-data 200 296.279 ms - 225
 11/6/2023
 POST /daily-watch-data 200 297.663 ms - 225
 ```
+While this runs with no errors and posts the watch data to my prisma studio, for some reason, all the distances say 0. 
