@@ -88,3 +88,9 @@ The -type f option here tells the find command to return only files. If you donâ
 [This other link  explains the `print0` flag]() which outputs all the files separated by the ASCII null character. This allows filenames to have spaces in them, which could realistically happen in a Windows filesystem, and the Stackoverflow post was just being safe.
 
 The `xargs -0` interprets this null separator correctly, and then converts that standard input into arguments for the `dos2unix` command.
+
+An equivalent way is to run `dos2unix` first on the output of the file command
+
+```
+dos2unix $(find . -type f)
+```
