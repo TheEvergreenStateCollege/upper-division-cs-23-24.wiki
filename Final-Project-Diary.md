@@ -85,3 +85,13 @@ This is a major win, I'm going to celebrate by eating breakfast.
 
 Alright, I've gotta keep moving.. next lets setup create new user. I need to set the form attributes: method and action, then I need to change the names of the inputs to username and password. Will this conflict with the other form? <br>
 Also to note, I'm not handling errors yet, so if someone creates a duplicate user then the server crashes. <br>
+
+Now that I have the tokens let me check if any of the protected paths work. I hopefully should be able to create a song now.<br>
+Here is an example request using thunderclient: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/f7accdda-4bb7-4de3-8e20-d7a605370a44)
+<br>
+and here is a picture of the authorization header: <br>
+<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/991042ae-6117-4e16-9dae-6304ef239154)
+<br>
+
