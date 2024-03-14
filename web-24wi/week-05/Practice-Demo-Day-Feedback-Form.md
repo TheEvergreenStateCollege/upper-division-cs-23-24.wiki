@@ -58,8 +58,4 @@ What are the different page types and how are they related to each other
 &nbsp;
 ```
 
-## 7. Is the Presenter looking for a teammate?
-Does this project look complex enough to need teammates?
-What skills would you like a teammate to have (front-end, infrastructure, Javascript, etc.) ?
-
 
