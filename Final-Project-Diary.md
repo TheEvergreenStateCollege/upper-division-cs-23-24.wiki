@@ -94,4 +94,16 @@ and here is a picture of the authorization header: <br>
 <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/991042ae-6117-4e16-9dae-6304ef239154)
 <br>
+When someone signs in or creates a new user, they should be redirected to index.html, and should be given a token.<br>
+how do I set request.headers.authorization in a post request?<br> 
+I commented out the line 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/b985ba5f-5148-4d15-a08f-32f94be582c7)
+
+
+
+When I call the route /api, it first calls the protect function, which checks for a token within the authorization header field. So when I send the request, I need to make sure I include the token in the authorization header field.<br>
+Where do I make the call? <br>
+
+
+
 
