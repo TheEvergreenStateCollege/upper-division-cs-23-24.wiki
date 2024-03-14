@@ -4,6 +4,8 @@
 
 [Torsten Dev Diary P2](Diary-For-Week-10)
 
+[Project Demo Frontend](https://youtu.be/Thp3yv15S9k)
+
 
 ## 2024/3/7 Thursday
 
