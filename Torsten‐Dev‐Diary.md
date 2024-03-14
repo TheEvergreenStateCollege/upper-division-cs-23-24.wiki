@@ -6,6 +6,8 @@
 
 [Project Demo Frontend](https://youtu.be/Thp3yv15S9k)
 
+[Project Video Backend (what works)](https://youtu.be/1qcYiom4DvE)
+
 
 ## 2024/3/7 Thursday
 
