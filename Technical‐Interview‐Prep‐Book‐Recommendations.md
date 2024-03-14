@@ -1,0 +1,5 @@
+
+https://www.amazon.com/Problem-Solving-Algorithms-Structures-Python/dp/1590282574/ref=sr_1_1?crid=2KDEZ36V7M3K9&dib=eyJ2IjoiMSJ9.S1jWrC3SzvUBOmNfmps82fJ0yFV-V8TL8VTy0M4xAjH2Oc8m1GPQvFOYq08WTsofXbI52gkeoe3wXGEFFyBXTpPfyYHyCneEZ2TMSyP_bDY_KaUDGW9XIDqrqnMDu8qYRAV1Our-HRkm_Nr5_wqhvQG__HPp4MkwG50p7dOW0rrTlpWfWQF_GFUDDhFnKL37lWcWata2K_tyXODWKF7AoEOdagRj5YYnX5skupuspOo.4SnfQxMqimbKQrYk0nh-mcr8fqaOHPUq80LHba49cvs&dib_tag=se&keywords=problem+solving+with+algorithms&qid=1710433658&s=books&sprefix=problem+solving+with+algorithms%2Cstripbooks%2C110&sr=1-1
+
+https://www.amazon.com/Elements-Programming-Interviews-Python-Insiders/dp/1537713949/ref=asc_df_1537713949/?tag=hyprod-20&linkCode=df0&hvadid=312176709100&hvpos=&hvnetw=g&hvrand=1382031403860577725&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9033506&hvtargid=pla-312217120756&psc=1&mcid=bb0843d1ae7b3d0e9fdaedc64eccf91c&tag=&ref=&adgrpid=60258872537&hvpone=&hvptwo=&hvadid=312176709100&hvpos=&hvnetw=g&hvrand=1382031403860577725&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9033506&hvtargid=pla-312217120756&gclid=Cj0KCQjwwMqvBhCtARIsAIXsZpZGHCm5dUPH7rg5RsHat27Xhnnu9V8MflwUyrcWxiyt7Wh8wLsgJzAaAs24EALw_wcB
+
