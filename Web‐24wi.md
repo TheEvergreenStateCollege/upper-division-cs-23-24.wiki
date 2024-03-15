@@ -77,6 +77,7 @@ Web { Front-End , Infrastructure }
 * [2024-03-11 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-11)
 * [2024-03-12 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-12)
 * [2024-03-14 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-14)
+* [2024-03-15 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-15)
 
 ## Useful Links
 
