@@ -1,7 +1,19 @@
-There are three components to participating and being evaluated in the Web Engineering class.
+## Examples
 
-## Code Interviews
-Face-to-face interviews are the most effective and quickest way to demonstrate your understanding to teaching staff. You can be interviewed in pairs, where the two of you can confer before responding to questions about your respective code. If possible, we encourage you to come to class on-campus to be interviewed in-person, to exchange support with your classmates, and to receive help.
+This is an example of a screenrecording video that would substitute
+for a homework assignment, a final project feature, or a Zoom evaluation conference.
+
+https://youtu.be/nYL4omNg0vg
+
+Your video doesn't have to be this long.
+Duc, Riley, Torsten, and Paul were live debugging.
+
+You can rehearse what 500 lines of code you wish to explain and to demonstrate,
+and make a 20 minute video instead.
 
 ## Open Broadcasting Studio
+
+How to download and install OBS for your operating system,
+record a screenrecording video, and upload to Youtube.
+
 https://www.youtube.com/watch?v=MuKLFrUBDIw
