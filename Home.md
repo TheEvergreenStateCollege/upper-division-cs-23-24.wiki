@@ -8,7 +8,7 @@ graph LR
     SOSWi ---> NetSec(Network Security\n 24sp)
     AppSec ---> NetSec(Network Security\n 24sp)
     AppSec ---> SPP(Security Policies and Procedures\n 24sp)
-
+    SOSWi -.-> Web2(Web \n Design \n II)
 ```
 ## Developer Diaries 
 
