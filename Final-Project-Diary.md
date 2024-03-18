@@ -107,5 +107,13 @@ When I call the route /api, it first calls the protect function, which checks fo
 Where do I make the call? <br>
 
 
+***
+
+Today I'm working on setting up a domain and TLS certificate. <br>
+I've run into this error: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/df9518ff-671f-46ce-a9f7-911c69b2a9c0)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a2d1216a-0792-4578-8c7f-4e96292d83f7)
+
+
 
 
