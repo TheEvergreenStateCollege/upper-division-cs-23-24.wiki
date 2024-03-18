@@ -113,7 +113,9 @@ Today I'm working on setting up a domain and TLS certificate. <br>
 I've run into this error: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/df9518ff-671f-46ce-a9f7-911c69b2a9c0)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a2d1216a-0792-4578-8c7f-4e96292d83f7)
-
+<br>
+I had to rerun the curl command to setup a domain specifically for www.moodmusic.arcology.builders. I only had run this command for moodmusic.arcology.builders. Then I reran the certbot command: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/cce022fb-8af4-4c80-a320-6754c29caf94)
 
 
 
