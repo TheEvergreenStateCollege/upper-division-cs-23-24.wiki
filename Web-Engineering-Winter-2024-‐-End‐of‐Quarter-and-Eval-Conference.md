@@ -68,7 +68,9 @@ you may show your work over screenshare, or by the public URL of your AWS server
 
 ### How to Demonstrate Understanding
 
-* a dev diary entry of at least 100 words (not including code blocks), at least 3 code blocks (including error stack traces), and at least 3 screenshots, covering roughly 500 lines of code.
+* a dev diary entry of at least 100 words (not including code blocks), at least 3 code blocks (including error stack traces), and at least 1 screenshot, covering roughly 500 lines of code.
+  * You will write your dev diary entries publicly to add to the knowledgebase of the class. It can consist mostly of questions that you have.
+  * [You can view examples of dev diary posts from your classmates here.](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries)
 * a narrated screenrecording video uploaded as an unlisted video on Youtube, of at least 2 minutes in length and
   covering roughly 500 lines of code
   *  Follow the OBS instructions and Youtube tutorial on this wiki page
