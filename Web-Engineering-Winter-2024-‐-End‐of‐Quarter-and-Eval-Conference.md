@@ -4,7 +4,7 @@ Please take a moment to read through this wiki page about
 
 * [Question 0: Did I get full credit?](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Winter-2024-%E2%80%90-End%E2%80%90of%E2%80%90Quarter-and-Eval-Conference/_edit#question-0-did-i-get-full-credit)
 * [Question 1: Do I need to attend an eval conference?](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Winter-2024-%E2%80%90-End%E2%80%90of%E2%80%90Quarter-and-Eval-Conference/_edit#question-1-do-i-need-to-attend-an-eval-conference)
-* [Question 2: How do I make progress on my List of Remaining Work to get delayed credit](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Winter-2024-%E2%80%90-End%E2%80%90of%E2%80%90Quarter-and-Eval-Conference/_edit#question-2-how-do-i-make-progress-on-my-list-of-remaining-work-to-get-delayed-credit)
+* [Question 2: How do I make progress on my List of Remaining Work to get delayed credit](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Winter-2024-%E2%80%90-End%E2%80%90of%E2%80%90Quarter-and-Eval-Conference#question-2-how-do-i-make-progress-on-my-list-of-remaining-work-to-get-delayed-credit)
   * before your eval conference in Week 11
   * before end of Spring Quarter, for Incomplete Credit now and delayed Web Engineering credit then
 * [Question 3: What to prepare and expect for an eval conference?](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-Winter-2024-%E2%80%90-End%E2%80%90of%E2%80%90Quarter-and-Eval-Conference/_edit#question-3-what-to-prepare-and-expect-in-an-eval-conference)
