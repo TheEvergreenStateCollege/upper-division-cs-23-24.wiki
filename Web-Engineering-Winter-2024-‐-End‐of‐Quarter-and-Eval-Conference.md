@@ -1,5 +1,8 @@
 You're in the last stretch of Web Engineering this winter quarter.
 
+Register for Eval Conferences here
+https://canvas.evergreen.edu/appointment_groups/4460
+
 You'll receive a personalized Canvas message this weekend with your record of credit from work you've submitted into GitHub over the past 10 weeks, and an initial estimate of your credit this quarter for any tracks that you expressed interest in receiving:
 * Web Front-End (max of 4 credits)
 * Web Infrastructure (max of 4 credits)
