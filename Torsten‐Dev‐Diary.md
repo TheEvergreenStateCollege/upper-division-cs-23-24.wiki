@@ -1,6 +1,6 @@
 # Torsten Dev Diary
 
-[Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Home/_edit#developer-diaries)
+[Back to dev diaries](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries)
 
 [Torsten Dev Diary P2](Diary-For-Week-10)
 
