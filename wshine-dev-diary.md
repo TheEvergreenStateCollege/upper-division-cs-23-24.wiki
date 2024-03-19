@@ -64,10 +64,10 @@ order to keep the connection alive.
 [Login page example](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/d0b5ffd8dd57298fb8ee4f1ac0f6fd2d5fe6e948/web-24wi/projects/LANChess/example.html)
 
 I believe the relevent lines are 102-116 as an example of making a post request
-to the login route. There are some other exampels in that file of making get requests to 
-protected routes using the jwt obtaining from a succesful login.
+to the login route. There are some other examples in that file of making get requests to 
+protected routes using the jwt obtained from a succesful login.
 The file linked to was an example built while developing the server and trying to think
 about how my routes might work from the frontend perspective and what additional routes could be useful.
 I think one route that i decided to include in the final version based on my experience working through this example
 was the `api/game-history` route that would return all games that a user had participated in.
-This would could be used if we wanted to add some sort of profile page for users to see their stats from previous played games.
+This could be useful if we wanted to add some sort of profile page for users to see their stats from previously played games.
