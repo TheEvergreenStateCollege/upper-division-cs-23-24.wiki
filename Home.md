@@ -31,6 +31,7 @@ and you can paste screenshots directly into markdown.
 * [Riley Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary)
 * [Griffin L Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin's-Dev-Diaries)
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
+* [Winston Shine Dev Diary](wiki/wshine-dev-diary.md)
 
 ## Current Quarter (Winter 2024)
 

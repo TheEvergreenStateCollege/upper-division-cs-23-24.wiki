@@ -1,0 +1,63 @@
+## 2024-03-12
+
+### async
+blocking actions can be done asynchronously in order to
+allow other requests to process and working on the 'blocking task' when free.
+
+I believe this is multi threaded or parallel but the async task is able to be 
+worked on while the the process is free.
+
+when using async functions promises are returned.
+promises signify that we are not waiting for the return result to arrive but
+giving a 'promise' that it will arrive.
+
+### testing
+#### jest / supertest
+
+while following the video I ran into problems using `require` statements when
+my project was of type module and mostly used `import` syntax.
+The way i solved this was installing babel along side jest
+and configuring babel as documented at [jest setup](https://jestjs.io/docs/getting-started).
+
+the videos touch on writing unit tests on individual functions and manually creating
+request and response objects, but does not demonstrate how to use modules to
+create these objects for you. I found this difficult and had a much easier time just
+creating unit tests that make http requests to specific routes using `supertest`.
+
+
+### Websockets
+
+ws server has to have definition for events: message, error, close.
+client has to have definition for events: message, close, open.
+
+websockets can be defined with its own route, i decided to just pass the current
+express server as an argument to the creation of a web socket server.
+so any http upgrade request send to "/" will handled by the websocket server.
+
+#### tracking clients/games
+
+currently using two hashmaps.
+
+`games Map<String, Set<String>>` key being the gameid, value being a set of client ids.  
+`clients Map<String, WebSocket>` key being the client id, value being that clients socket.
+
+Not sure if this a the best approach since as clients disconnect we will be
+constantly removing and inserting items into the map. 
+The decision of using maps/set was for ease of looking up which clients to relay
+messages to, and ease of retrieveing that clients socket to actual send them a message.
+
+## 2024-03-14
+### WebSockets
+
+encountering an error when running the server on aws using an SSL cert.
+I believe there was an issue with my nginx config causing this, but I do not know
+what change fixed it. I tried back tracking to reproduce the problem and have not been
+able to.
+
+now that websockets are working over https, I've noticed websockets diconnect after a few minutes
+of idle activity. I believe this is normal behaviour for websockets and to avoid this 
+I would have to specify a longer timeout duration (if thats possible).
+Alternatively and perhaps a better approach is to make use of ping/pong messages in
+order to keep the connection alive.
+
+
