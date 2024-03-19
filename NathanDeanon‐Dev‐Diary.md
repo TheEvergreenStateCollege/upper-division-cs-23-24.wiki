@@ -30,6 +30,9 @@ I did not know how much detail this took, I first had to create the canvas to ho
 ![Creating the map](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136622/c2c60535-b49d-46b9-baf9-2cb09830a549)
 
 
+![Detective](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136622/6e45458e-46a5-4cd8-8e4e-2f8acbc89254)
+
+
 ![Demo](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136622/fce6f6d4-a6e7-4e15-989c-a784c6a2c51c)
 
 
