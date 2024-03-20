@@ -167,3 +167,16 @@ The other great thing about Google Drive is the cloud storage. Cloud storage is 
 One of my favorite website interactions is the Apple website. When looking at certain products, as you scroll down, it seems like there is so much information and details about it. For example, here is the iPad pro website https://www.apple.com/ipad-pro/ . When you are scrolling down, you can see the words move but the iPad stays and then moves. While it does seem overwhelming, it still gives off a minimalistic vibe.   
 
 
+***
+A.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1f9b92f2-3b1e-4fee-bb17-afcb20927774)
+
+This map makes it easy to see where and how frequent cancer is. 
+https://statecancerprofiles.cancer.gov/map/map.noimage.php
+This website allows users to see the rates of different cancers in different counties. This would be useful in doing research into what causes cancers because different locations have different cancer causing contributors.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/4af6798c-976e-4d2b-9451-4204acc8e379)
+
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/54d73b5f-5440-4e0b-9203-3601b0e9f03b)
+
