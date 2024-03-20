@@ -200,4 +200,6 @@ Submit forms–user inputs data and submits it to the server and/or database.
 Facebook is an example, or youtube, etc. (any site with a login form)
 Facebook allows users to enter their usernames/passwords to access their account with specific information attached to each user.
 
-C.
+C. I looked at Julian's examples.
+I really liked the example of Napoleon’s Russian Campaign because it told a story through data visualization. 
+I also found the Egyptian wonders site to be awesome because I find it difficult to imagine how old the pyramids really are. Data visualizations like these give me a more concrete understanding. My favorite example of this is visualizing the depth of the oceans. It’s surreal to believe that all of Earth’s water is only 7 miles deep. I could walk that far in a day.
