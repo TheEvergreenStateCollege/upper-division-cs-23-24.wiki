@@ -204,15 +204,21 @@ C. I looked at Julian's examples.
 I really liked the example of Napoleon’s Russian Campaign because it told a story through data visualization. 
 I also found the Egyptian wonders site to be awesome because I find it difficult to imagine how old the pyramids really are. Data visualizations like these give me a more concrete understanding. My favorite example of this is visualizing the depth of the oceans. It’s surreal to believe that all of Earth’s water is only 7 miles deep. I could walk that far in a day.
 
-Co Creation 2 
 
+Julian Chown 
 A) 
 Three examples of data visualizations :
 what is compelling, useful, or interesting about it to you?
+
+
 Napoleon’s Russian Campaign:
 I enjoyed this visualization as it was able to depict multiple dimensions of data. A geographical map and line graphs were used. The thickness of each line represents the size of the army. While the color is an indicator of temperature during the battle. This visualization effectively communicates the historical event 
+
+
 Flow Map of Coal exports:
 Another example of using line weights in a geographical map. In this instance, larger lines represent higher quantities of coal transportation. I thought the graphic did a good job displaying complex trade routes in an easily digestible manner. 
+
+
 John Snow’s Cholera Map:
 I thought this visualization was interesting. Through plotting the location of cholera cases, citizens of London were able to determine the source of the outbreak. Spatial analysis was used to identify a specific water pump as the source of the outbreak. 
 
