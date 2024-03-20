@@ -176,7 +176,28 @@ https://statecancerprofiles.cancer.gov/map/map.noimage.php
 This website allows users to see the rates of different cancers in different counties. This would be useful in doing research into what causes cancers because different locations have different cancer causing contributors.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/4af6798c-976e-4d2b-9451-4204acc8e379)
-
+This is a 3d visualization of something similar to the 2d map example. I find this view particularly useful for viewing the transitions of data
+https://manpopex.us/
+The bars allow location and frequency to be viewed. I like this website because the bars look like skyscrapers in Manhattan.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/54d73b5f-5440-4e0b-9203-3601b0e9f03b)
+It allows users to compare the data from different time periods. Because of this we are able to see patterns over a long period of time, like climates in weather. 
 
+https://www.nytimes.com/interactive/2021/us/covid-cases.html
+
+This is an interesting visualization because it allows people to see from a bird’s eye view. This website shows how many covid cases are reported per day? over the span of the whole pandemic (from start to present)
+
+B.
+Filters–users can filter data to see a simpler/cleaner visualization
+https://selfiecity.net/selfiexploratory/
+This website takes data about selfies: age, sex, eyes: open or closed, glasses: on/off, and allows users to filter selfies.
+
+Multiple sets of data on the same map–you can turn on/off layers of data to see patterns between different datasets
+https://statecancerprofiles.cancer.gov/map/map.noimage.php
+This website allows users to view multiple sets of data on the same map, and filter between options to see patterns between data
+
+Submit forms–user inputs data and submits it to the server and/or database.
+Facebook is an example, or youtube, etc. (any site with a login form)
+Facebook allows users to enter their usernames/passwords to access their account with specific information attached to each user.
+
+C.
