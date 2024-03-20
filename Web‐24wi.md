@@ -78,6 +78,14 @@ Web { Front-End , Infrastructure }
 * [2024-03-14 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-14)
 * [2024-03-15 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-03-15)
 
+## Video Playlists
+
+* Student-Originated Software (SOS) General
+* Web Infra
+  * https://www.youtube.com/playlist?list=PLiD-4CwtL5TRFm7fId1LqE0Iy3wztTzLU
+* Web Front-End
+  * https://www.youtube.com/playlist?list=PLiD-4CwtL5TSu821BdulY8vv3pK4TOOOk
+
 ## Useful Links
 
 To be categorized or organized.
