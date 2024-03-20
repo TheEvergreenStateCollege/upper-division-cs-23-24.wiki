@@ -203,3 +203,37 @@ Facebook allows users to enter their usernames/passwords to access their account
 C. I looked at Julian's examples.
 I really liked the example of Napoleon’s Russian Campaign because it told a story through data visualization. 
 I also found the Egyptian wonders site to be awesome because I find it difficult to imagine how old the pyramids really are. Data visualizations like these give me a more concrete understanding. My favorite example of this is visualizing the depth of the oceans. It’s surreal to believe that all of Earth’s water is only 7 miles deep. I could walk that far in a day.
+
+Co Creation 2 
+
+A) 
+Three examples of data visualizations :
+what is compelling, useful, or interesting about it to you?
+Napoleon’s Russian Campaign:
+I enjoyed this visualization as it was able to depict multiple dimensions of data. A geographical map and line graphs were used. The thickness of each line represents the size of the army. While the color is an indicator of temperature during the battle. This visualization effectively communicates the historical event 
+Flow Map of Coal exports:
+Another example of using line weights in a geographical map. In this instance, larger lines represent higher quantities of coal transportation. I thought the graphic did a good job displaying complex trade routes in an easily digestible manner. 
+John Snow’s Cholera Map:
+I thought this visualization was interesting. Through plotting the location of cholera cases, citizens of London were able to determine the source of the outbreak. Spatial analysis was used to identify a specific water pump as the source of the outbreak. 
+
+
+what is a website (give the URL) that demonstrates this type of data visualization?
+say a sentence or two about the website you chose
+
+https://www.visualcapitalist.com/cp/mapped-the-ancient-seven-wonders-of-the-world/
+“Great Pyramid of GIZA. Oldest, Greatest and still standing”
+This graph displays age & height in meters. It gives the reader a good sense of the age of the Pyramid as well as its relative scale. 
+
+https://www.visualcapitalist.com/visualized-the-worlds-population-at-8-billion/
+in 2022 the population hit 8 billion people. This graph uses a circle to represent the earth, colors to represent continents and lines to separate countries. The data is presented in a way that is appealing and straightforward. 
+https://www.visualcapitalist.com/visualizing-biggest-tech-mergers-and-acquisitions-of-2020/
+The graphic may be somewhat visually busy but it conveys the companies acquired, deal amount and date in a compelling way. 
+
+Part B Three web interactions that you remember, adapt, or develop offline
+
+One example of an entertainment-based web interaction: Online video games in my formative years. Being able to communicate & collaborate in real time was memorable. This technology also changed the gaming industry/ landscape. 
+Examples: discord, any gaming platform 
+Control F: All of my textbooks have shifted from paperback to digital. Being able to scroll though sections using a keyword as the search parameter saves time. (As opposed to using the table of contents. )
+Drag and Drop: Numerous websites/ application support this feature. It makes file storage/ management much more simplified. 
+Examples: Vs code. Microsoft 365 etc
+
