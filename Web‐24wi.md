@@ -10,18 +10,23 @@ Web { Front-End , Infrastructure }
 
 ### Week 01
 
+* [Web Front-End HW 01](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-01)
+* [Web Infra HW 01](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-01)
 * [2024-01-08 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-08)
 * [2024-01-09 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Engineering-2024-01-09)
 * [2024-01-11 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-11)
 
 ### Week 02
 
+* [Web Front-End HW 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-02)
+* [Web Infra HW 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-02)
 * [2024-01-16 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-16)
 * [2024-01-18 Thursday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-18)
 * [2024-01-19 Friday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-19)
 
 ### Week 03
 
+* [Web Front-End HW 03](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/FrontEnd-Homework-03)
 * [Web Infra HW 03](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infra-Homework-03)
 * [2024-01-22 Monday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-22)
 * [2024-01-23 Tuesday](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/2024-01-23)
