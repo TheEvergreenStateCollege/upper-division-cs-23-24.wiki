@@ -1,5 +1,47 @@
 # Paul Pham Dev Diary
 
+## 26 March 2024 - Tuesday
+
+I started reading Chapters 1 and 2 of Sebastian Rashka's "Build a Large Language Model (LLM) from Scratch)
+published by Manning.
+
+There is no code in Chapter 1, just a brief introduction to how artificial intelligence is related to
+other terms that have become popular in computation:
+
+* machine learning
+* deep learning
+* generative AI
+
+I agree with most of the definitions, and the Venn diagrams are helpful.
+
+How are Large Language Models related to Generative Pre-trained Transformers?
+Are both AI *systems*, in the sense that they are a data structure which
+represents trained weights and parameters (the model), as well as algorithms which builds
+that model from an input training dataset and then uses the model to perform inference tasks?
+
+Is inference the same as running the model in reverse with randomness to do the generative part?
+
+Where does the randomness come from?
+
+According to Rashka, there are LLMs which are not GPTs, and vice versa,
+so that neither one is a proper subset of the other. I remain skeptical and will keep
+looking for examples.
+
+Other useful demos to get students in the right frame of mind:
+
+* MNIST demo of handwritten digit recognition, to generate and visualize a neural network
+* Eleven Labs, or whichever zero-shot TTS voice offshoot I tried this summer, that grew out of a paper I tried to read
+
+Some questions I want to explore tomorrow are related to the parameters of LLMs
+
+* How is the size of the encoding related to the number of parameters?
+  * For example, calling GPT-3 a 175 billion parameter model
+  * I downloaded and tried to use LLaMa's 13 billion parameter version, but it needed about 40 GB to load
+
+I'm working on translating this Python code into Rust
+
+https://github.com/rasbt/LLMs-from-scratch/blob/main/ch02/01_main-chapter-code/ch02.ipynb
+
 ## 12 March 2024 - Tuesday
 
 ### Morning - Web Front-end Class
