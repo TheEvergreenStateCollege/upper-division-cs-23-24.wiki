@@ -1,5 +1,17 @@
 # Welcome to the upper-division-cs wiki!
 
+## Current Quarter (Spring 2024)
+
+### Student-Originated Software (SOS)
+
+[Course Catalog Entry](https://www.evergreen.edu/catalog/offering/student-originated-software-39927)
+
+[Operating Systems]()
+
+[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software%E2%80%90Construction%E2%80%9024sp)
+
+[AI Self-Hosting]()
+
 ## 2023-2024 Classes and Pre-requisites
 ```mermaid
 graph LR
@@ -52,7 +64,7 @@ and you can paste screenshots directly into markdown.
 * [Winston Shine Dev Diary](wiki/wshine-dev-diary)
 * [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary)
 
-## Current Quarter (Winter 2024)
+## Past Quarters (Winter 2024)
 
 ### Student-Originated Software (SOS)
 
@@ -72,8 +84,3 @@ List of wiki pages
 #### Networking
 
 #### Application Security
-
-### Spring 2024 Quarter
-
-[Spring 2024 Quarter]()
-(Tentative and Subject to Change)
