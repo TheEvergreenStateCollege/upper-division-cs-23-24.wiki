@@ -2,10 +2,11 @@
 
 ## General Information
 
-[Textbook 1: Building Large Language Models from Scratch]()
-[Textbook 2: Deep Learning]()
-[Syllabus]()
-[Final Project]()
+* [Rust Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Rust%E2%80%90Setup)
+* [Textbook 1: Building Large Language Models from Scratch]()
+* [Textbook 2: Deep Learning]()
+* [Syllabus]()
+* [Final Project]()
 
 ## Schedule
 
