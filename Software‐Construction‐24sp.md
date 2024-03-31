@@ -12,20 +12,57 @@
 
 ### Week 1
 
+Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-04
+
+* [2024-04-01 Monday Morning TBD]()
+* [2024-04-01 Monday Afternoon TBD]()
+
 ### Week 2
+
+Git-Tac-Toe Commits / Conflicts / Merging; Rustlings 05-06
+
+* [2024-04-08 Monday Morning TBD]()
+* [2024-04-08 Monday Morning TBD]()
 
 ### Week 3
 
+Git-Tac-Toe Branches, Rustlings 07-08
+
+* [2024-04-15 Monday Morning TBD]()
+* [2024-04-15 Monday Morning TBD]()
+
 ### Week 4
+
+Git-Tac-Toe , Rustlings 09-10
+
+* [2024-04-22 Monday Morning TBD]()
+* [2024-04-22 Monday Morning TBD]()
 
 ### Week 5
 
+* [2024-04-29 Monday Morning TBD]()
+* [2024-04-29 Monday Morning TBD]()
+
 ### Week 6
+
+* [2024-05-06 Monday Morning TBD]()
+* [2024-05-06 Monday Morning TBD]()
 
 ### Week 7
 
+* [2024-05-13 Monday Morning TBD]()
+* [2024-05-13 Monday Morning TBD]()
+
 ### Week 8
+
+* [2024-05-20 Monday Morning TBD]()
+* [2024-05-20 Monday Morning TBD]()
 
 ### Week 9
 
+2024-05-27 is Memorial Day, no classes.
+
 ### Week 10
+
+* [2024-06-03 Monday Morning TBD]()
+* [2024-06-03 Monday Morning TBD]()
