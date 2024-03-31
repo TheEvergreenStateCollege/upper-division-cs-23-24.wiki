@@ -12,33 +12,10 @@
 
 [AI Self-Hosting]()
 
-## 2023-2024 Classes and Pre-requisites
-```mermaid
-graph LR
-    DSA(Data Structures & Algorithms\n 23au) -.-> SOSWi(SOS: Networking\n Web Engineering\n 24wi)
-    SOSWi -.-> SOSSp(SOS\n Operating Systems\n AI Self-Hosting\n Software Construction\n 24sp)
-    IntroCSec(Intro to Cybersecurity\n 23au) ---> AppSec(Application Security 24wi)
-    SOSWi ---> NetSec(Network Security\n 24sp)
-    AppSec ---> NetSec(Network Security\n 24sp)
-    AppSec ---> SPP(Security Policies and Procedures\n 24sp)
-    SOSWi -.-> Web2(Web \n Design \n II)
-```
-Course Catalog Entries
-* [SOS '24wi](https://www.evergreen.edu/catalog/offering/student-originated-software-39927)
+## Computer Science at Evergreen
 
-## 2024-2025 Classes and Pre-requisites (Tentative)
-```mermaid
-graph LR
-    DSA(Data Structures & Algorithms\n 24au) -.-> AdvWi(Advanced\n Computing: \n Software Construction\n AI Self-Hosting\n, TBD\n 25wi)
-    AdvWi -.-> AdvSp(Advanced\n Computing: \n Reinforcement Learning\n, 25sp)
-    IntroCSec(Intro to Cybersecurity\n 24au) ---> AppSec(Application Security 25wi)
-    Net(Networking \n 25wi) ---> NetSec(Network Security\n 25sp)
-    AppSec ---> NetSec(Network Security\n 25sp)
-    AppSec ---> SPP(Security Policies and Procedures\n 25sp)
-    Web1(Web\n Design\n I \n 24au) -.-> WebP(Web \n Programming \n 25wi)
-    WebP -.-> WebE(Web \n Engineering \n 25sp)
-    WebP -.-> Web2(Web \n Design \n II \n 25sp)
-```
+* [Curriculum, Course Catalog, Registration](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Curriculum%E2%80%90Course%E2%80%90Catalog%E2%80%90Registration)
+* [Archive of Past Quarters](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Archive%E2%80%90of%E2%80%90Past%E2%80%90Quarters)
 
 ## Developer Diaries 
 
@@ -63,16 +40,6 @@ and you can paste screenshots directly into markdown.
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
 * [Winston Shine Dev Diary](wiki/wshine-dev-diary)
 * [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary)
-
-## Past Quarters (Winter 2024)
-
-### Student-Originated Software (SOS)
-
-[Course Catalog Entry](https://www.evergreen.edu/catalog/offering/student-originated-software-39927)
-
-#### Web Engineering (Front-End + Infra)
-
-[Web Engineering, Winter 2024](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web%E2%80%9024wi)
 
 List of wiki pages
 1. [Ground up getting started in infrastructure setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infrastructure-Backend-25Jan): Lists out the steps in getting started with EC2 and setting up Express.
