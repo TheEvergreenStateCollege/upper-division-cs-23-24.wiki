@@ -113,14 +113,6 @@ and `O`, and take turns drawing your symbols.
 
 [Here are rules how to play.](https://en.wikipedia.org/wiki/Tic-tac-toe)
 
-To play with another person, you may have questions how to proceed. What are some questions you have, or vagueness in the rules?
-Collect three with your partner.
-
-Questions
-1.
-2.
-3.
-
 Now, think back on your game and how you would define this problem more precisely so that you could write a program to play
 the game automatically (a `TicTacToeSolver`).
 
@@ -139,6 +131,62 @@ We'll call it **Git-Tac-Toe** (groans are appropriate here) and play it on an AS
 
 
 [Graphs in Game Theory](https://medium.com/@jshreyas12/graphs-in-game-theory-8c6c09fa5d45)
+
+### Example Game
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e4312b22-53e7-49b5-919e-8df74c5f1b58)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/3b5a07e2-c2bf-44e8-8c47-45b52ace157c)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e78b5c27-28d9-463a-be63-ebf85d10ff8f)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e28fe1a4-a847-4d5e-bcd8-768930e5518f)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/ab230b7c-97d4-4b40-b3dc-437c9bb316ce)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/484fff50-f481-4f0a-aefd-beb28efb9b22)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/078253b4-1431-45f3-8751-ec8956ce9ff2)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8ab0e2bd-4138-45e4-8c21-1e440252b828)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/14b259e5-058b-49a7-9d4b-e12f5f335d6d)
+
+### Same Example with Git Commits
+
+Now let's actually play tic-tac-toe in text files and commit it to git to see the correspondence between the git graph
+and the game graph.
+
+If two people edit a file at the same time (let's say you and your opponent both add your names to the README.md file)
+you might be heading for a merge conflict. This is a normal part of software projects with more than one user (and
+sometimes you can even have conflicts with yourself working on different machines).
+
+If one of your commits and pushes their changes to the remote (GitHub) first, the other one will see this message
+saying that their local and remote repos have diverged.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/caddc39c-e91e-48b3-b02d-efceebdc127c)
+
+What to do next? Well, it is not possible to push in this case and expect GitHub to know how to merge this.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/34d6135b-7f95-447d-88bd-a9019b8c142d)
+
+Git is telling you that as far as it can tell, you are the one without the latest changes, so if you want to push, you
+have to first pull and resolve the merges to your satisfaction locally, then commit and push again.
+
+"Fast-forward merges" between a local and remote mean that one of them is just a subset of the other, and
+different commits can be added in a straight line to sync them.
+
+```mermaid
+gitGraph
+  commit id: "abc123"
+  commit id: "def456"
+```
+
+```mermaid
+gitGraph
+  commit id: "abc123"
+  commit id: "def456"
+```
+
 
 ## Credits
 
