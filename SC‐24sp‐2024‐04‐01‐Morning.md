@@ -1,6 +1,9 @@
 # Software Construction, Spring 2024
 2024-04-01 - Week 01 - Morning
 
+[Back to Software Construction, Spring '24]()
+[Link to 2024-04-01 Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
+
 ## Welcome
 
 What is software construction?
