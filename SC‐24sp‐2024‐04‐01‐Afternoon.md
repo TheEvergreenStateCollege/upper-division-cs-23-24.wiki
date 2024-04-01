@@ -58,7 +58,22 @@ rustup -v
 
 ## Questions and In-Class Activity Notes from the Morning
 
-Questions:
+### In-class Activity #1
+
+Play tic-tac-toe on paper with a partner
+
+Consider:
+
+Abstraction:
+* What are the details of a tic-tac-toe game that can be hidden / abstracted away to write a software solver
+* What data types (you can just use English names) do you need to express an abstraction?
+
+Specification:
+* What questions / parameters would you need to tell someone (including yourself) to write a tic-tac-toe solver this afternoon?
+
+You may need a few games to think about this.
+
+### Questions:
 
 1. How many possible *board states* of tic-tac-toe are there?
 
@@ -88,12 +103,12 @@ Is this around 1000?
     e.g. can’t be all 9 O’s, or all 9 X’s
 
 
-Abstraction for a Tic-Tac-Toe Game:
+### Abstraction for a Tic-Tac-Toe Game:
 
 * keep track of what move you are on
 
 
-In-Class Activity: 5 minutes until break
+### In-Class Activity: 5 minutes until break
 
 * Discuss with your partner
   * Consider the straw-person abstraction / design. What do the parts mean?
@@ -101,7 +116,7 @@ In-Class Activity: 5 minutes until break
      * MoveChooser
      * BoardValidator
 
-Interesting Thoughts:
+### Interesting Thoughts:
 * For overestimating board states:
   * are some board states double-counted?
   * does it matter whether X’s are indistinguishable from each other? Or O’s?
