@@ -5,52 +5,18 @@
 
 Follow this [Software Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Rust%E2%80%90Setup) to get a working GitPod workspace on a school computer, or your own personal laptop.
 
-### Reading
+This homework has three parts.
+1. Git-Tac-Toe
+2. Reading
+3. Rustlings
 
-Read and do the exercises in The Rust Interaction Book for the first four chapters:
+Do the `Git-Tac-Toe` part first while you are in lab, since it requires a partner and it is easiest to do when you are both together.
 
-[Rust Book: Chapter 01 - Getting Started](https://rust-book.cs.brown.edu/ch01-00-getting-started.html)
+The other parts can be done offline and by yourself, although you are welcome to discuss and collaborate with others as well.
 
-[Rust Book: Chapter 02 - Guessing Game](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html)
+[Each student will be checked off and asked about their work individually.](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9001/_edit#checkoff)
 
-[Rust Book: Chapter 03 - Concepts](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html)
-
-[Rust Book: Chapter 04 - Ownership](https://rust-book.cs.brown.edu/ch04-00-understanding-ownership.html)
-
-### Rustlings
-
-In your GitPod workspace, change into the `sc-24sp/rustlings` directory and run the command
-
-```
-rustlings watch
-```
-
-You can open another terminal and change to the same `sc-24sp/rustlings` directory to run the command
-
-```
-rustlings hint <exercise_file_name>
-```
-
-as needed.
-
-As shown in the screenshot below, complete the Rustlings exercises by typing into the files
-* `00-intro`
-* `01-variables`
-* `02-functions`
-* `03-if`
-* `04-primitive-types`
-* `05-vecs`
-* `06-move-semantics`
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/03705dd6-24e6-435d-8ad8-5c7c85baf6d9)
-
-In GitPod, your files are autosaved as you type, and the `rustlings watch` terminal will automatically recompile
-and let you know whether your current exercise file is complete, or the compile error in the next file if you remove the
-comment line `// I AM NOT DONE`
-
-Do not add or commit 
-
-### Git-Tac-Toe
+### Part 1. Git-Tac-Toe
 
 From the morning session, you'll be assigned a partner to play a tic-tac-toe game by editing text files in one of the `game-xx` repositories following the instructions below.
 
@@ -115,6 +81,51 @@ Consider the following questions for your checkoff.
 
 2. If there is a winning strategy, how would you describe it in English?
   * Is there a way to express this strategy in pseudo-code?
+
+### Part 2. Reading
+
+Read and do the exercises in The Rust Interaction Book for the first four chapters:
+
+[Rust Book: Chapter 01 - Getting Started](https://rust-book.cs.brown.edu/ch01-00-getting-started.html)
+
+[Rust Book: Chapter 02 - Guessing Game](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html)
+
+[Rust Book: Chapter 03 - Concepts](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html)
+
+[Rust Book: Chapter 04 - Ownership](https://rust-book.cs.brown.edu/ch04-00-understanding-ownership.html)
+
+### Part 3. Rustlings
+
+In your GitPod workspace, change into the `sc-24sp/rustlings` directory and run the command
+
+```
+rustlings watch
+```
+
+You can open another terminal and change to the same `sc-24sp/rustlings` directory to run the command
+
+```
+rustlings hint <exercise_file_name>
+```
+
+as needed.
+
+As shown in the screenshot below, complete the Rustlings exercises by typing into the files
+* `00-intro`
+* `01-variables`
+* `02-functions`
+* `03-if`
+* `04-primitive-types`
+* `05-vecs`
+* `06-move-semantics`
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/03705dd6-24e6-435d-8ad8-5c7c85baf6d9)
+
+In GitPod, your files are autosaved as you type, and the `rustlings watch` terminal will automatically recompile
+and let you know whether your current exercise file is complete, or the compile error in the next file if you remove the
+comment line `// I AM NOT DONE`
+
+Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d and you'll be [checked off in-person](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9001/_edit#checkoff).
 
 ### Checkoff
 
