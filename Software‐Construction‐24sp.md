@@ -14,8 +14,8 @@
 
 Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-04
 
-* [2024-04-01 Monday Morning TBD]()
-* [2024-04-01 Monday Afternoon TBD]()
+* [2024-04-01 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Morning)
+* [2024-04-01 Monday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
 
 ### Week 2
 
