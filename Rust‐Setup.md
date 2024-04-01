@@ -28,3 +28,9 @@ or in GitPod's in-browser VSCode, to get type-checking,
 code completion, and other advanced features for Rust development.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b3fe4ef1-c225-47a0-8e54-df477176dd1f)
+
+## Rust Documentation
+
+### Rust By Example
+
+https://doc.rust-lang.org/rust-by-example/index.html
