@@ -55,3 +55,57 @@ up-to-date. It is
 ```
 rustup -v
 ```
+
+## Questions and In-Class Activity Notes from the Morning
+
+Questions:
+
+1. How many possible *board states* of tic-tac-toe are there?
+
+
+Over-estimate:
+
+9!  = 9 * 8 * 7 * 6 * 5 * 4 * 3 * 2 * 1
+2^9
+3^9 
+
+Is this around 1000?
+  10,000?
+  100,000?   
+  1,000,000?
+
+2. Why is this an over-estimate?
+
+3. How many winning board states are there?
+
+4. What strategy should you use in between a
+    * completely empty board to start
+    * one of few winning conditions at the end
+
+   Is there more than one strategy that you can run at the same time, and how do you decide between them?
+
+5. What are conditions to detect a valid board?
+    e.g. can’t be all 9 O’s, or all 9 X’s
+
+
+Abstraction for a Tic-Tac-Toe Game:
+
+* keep track of what move you are on
+
+
+In-Class Activity: 5 minutes until break
+
+* Discuss with your partner
+  * Consider the straw-person abstraction / design. What do the parts mean?
+  * What do the two submodules do?
+     * MoveChooser
+     * BoardValidator
+
+Interesting Thoughts:
+* For overestimating board states:
+  * are some board states double-counted?
+  * does it matter whether X’s are indistinguishable from each other? Or O’s?
+* Is a while loop structure useful?
+  * What is the termination condition?
+  * What is in the body of the loop?
+
