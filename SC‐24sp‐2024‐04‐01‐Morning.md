@@ -129,8 +129,8 @@ We'll call it **Git-Tac-Toe** (groans are appropriate here) and play it on an AS
  1 2 3
 ```
 
-
 [Graphs in Game Theory](https://medium.com/@jshreyas12/graphs-in-game-theory-8c6c09fa5d45)
+
 
 ### Example Game
 
@@ -309,6 +309,146 @@ After that, `O` make the third move, and the screenshot above shows how you will
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/ebdac073-0283-4b49-8996-3059cb72841e)
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/fd65919a-9cb0-4b8b-bd1a-654a21192839)
+
+Below, we go back in time so that `O` can make a new Move 5 to change the game's outcome.
+We checkout a specific past commit, and then use the new `git switch` command to create a new branch starting at that point.
+
+Note that `main` was our only branch before, and was the same as `HEAD`, but now as we create a new branch,
+`HEAD` follows `redo` and `main` stays with the original game where `X` won.
+
+We can see that Git branches are just labels or sticky notes. They don't refer to the whole timeline, just a particular
+commit in a timeline, usually the latest one, and they can be moved around.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/ead1bb56-3272-496e-bfe2-3c2505028a1a)
+
+A lot of mayhem can follow if you don't keep your branch names straight between local and remote.
+In the next screenshot, we try to push without specify a branch name, and Git reminds us to be explicit,
+and strongly recommends that we keep the local and remote branch names the same.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/4bc0f024-a8ff-4061-bca7-120ebbf27e25)
+
+Here is the Pull Request that results from us going "back in time" to make a new Move 5.
+
+https://github.com/TheEvergreenStateCollege/game-00/pull/1
+
+The merge conflict is not surprising, remember. Both the `redo` and the `main` branch have changes to the same file `board.txt`
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a9761929-b264-4bbc-93c0-2463a8e2ebd9)
+
+At this point we end our demonstration, but in the afternoon lab, you are asked to
+play the game to the (bitter?) end to show that its outcome is indeed different than the original game.
+
+Then merge your `redo` branch into `main` locally, resolve any conflicts, add, commit, push, merge, and close the Pull Request.
+
+This follows our [standard Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow) that we've been developing and following for the past two quarters,
+and that is very common in industry.
+
+## Hello Rust
+
+### Creating a New Cargo Project
+
+```
+cargo new <project_name>
+cd <project_name>
+cargo build
+cargo run
+```
+
+### Rust Types
+
+```
+use std::mem::size_of;
+  
+fn main() {
+
+    // For each of lines below, try picking a value that you think will cause typechecking to fail
+    let a: u8 = 1;
+    let b: u16 = 1;
+    let c: u32 = 1;
+    let d: u64 = 1;
+    let e: i8 = -1;
+    let f: i16 = -1;
+    let g: i32 = -1;
+    let h: i64 = -1;
+
+    let i: char = '🥸';
+    let j: bool = false;
+    let k: f32  = 1.0;
+    let l: f64 = 2.2;
+    let m: [u8; 2] = [1,1];
+    let n: (u16, bool) = (2, true);
+    let o: i32 = 1;
+    let p: i64 = 1;
+
+    let q: usize = size_of::<u8>();
+    let r: usize = m.len();
+
+    // Try and guess what number if printed out for each of these;
+    println!("sizeof u8 {}", size_of::<u8>());
+    println!("sizeof u16 {}", size_of::<u16>());
+    println!("sizeof u32 {}", size_of::<u32>());
+    println!("sizeof u64 {}", size_of::<u64>());
+    println!("sizeof i8 {}", size_of::<i8>());
+    println!("sizeof i16 {}", size_of::<i16>());
+    println!("sizeof i32 {}", size_of::<i32>());
+    println!("sizeof i64 {}", size_of::<i64>());
+
+    println!("sizeof bool {}", size_of::<bool>());
+    println!("sizeof char {}", size_of::<char>());
+    println!("sizeof f32 {}", size_of::<f32>());
+    println!("sizeof f64 {}", size_of::<f64>());
+    println!("sizeof [u8; 2] {}", size_of::<[u8; 2]>());
+    println!("sizeof [u64; 100] {}", size_of::<[u64; 100]>());
+
+}
+```
+
+### The High-Level Interface
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/4a55eb2b-fedb-429a-ba10-9ccb31cde183)
+
+Although we will learn more about Rust types and basic programming language primitives in the afternoon, we can begin to
+sketch out here an *interface* for our top-level solver.
+
+```
+enum Cell {
+    EMPTY,
+    X,
+    O
+}
+  
+struct Move {
+    target: (u8, u8),
+    player: Cell,
+}
+  
+struct Board {
+    cells: Vec<Vec<Cell>>,
+    player_to_move: Cell,
+}
+  
+// Takes in a current board state, including the player to move next
+// and returns the sequence of moves which brings the game to shortest conclusion
+fn solve(board: Board) -> Vec<Move> {
+
+}
+```
+
+## Questions to Consider For Next Time
+
+This week, we talked in very general terms about Requirements Engineering: we want to make a tic-tac-toe solver.
+
+Next week, we'll begin talking about the first part of turning that into a design, and that's by
+
+* Abstracting away many differences between winning board states and moves and
+* Specifying different modules and interfaces between them.
+
+As you learn about Rust types and functions, try to come up with pseudocode function signatures (function name, typed arguments, return type)
+that might be needed in a tic-tac-toe solver.
+
+
+ 
 ## Credits
 
 1. <a name="footnote-01">From https://www.planradar.com/gb/software-for-construction/</a>
