@@ -75,4 +75,4 @@ This could be useful if we wanted to add some sort of profile page for users to 
 
 ## 2024-04-03
 
-[Neural network activity](wiki/wshine/neural-network-activity.md)
+[Neural network activity](wiki/wshine-neural-network-activity.md)
