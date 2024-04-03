@@ -10,7 +10,7 @@ worked on while the the process is free.
 when using async functions promises are returned.
 promises signify that we are not waiting for the return result to arrive but
 giving a 'promise' that it will arrive.
-
+026531
 ### testing
 #### jest / supertest
 
@@ -71,3 +71,8 @@ about how my routes might work from the frontend perspective and what additional
 I think one route that i decided to include in the final version based on my experience working through this example
 was the `api/game-history` route that would return all games that a user had participated in.
 This could be useful if we wanted to add some sort of profile page for users to see their stats from previously played games.
+
+
+## 2024-04-03
+
+[Neural network activity](wiki/wshine/neural-network-activity.md)
