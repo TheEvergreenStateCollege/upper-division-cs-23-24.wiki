@@ -15,7 +15,6 @@
 * AI History
 * The ML Model as a Compiled Training Set
 * What is a Neural Network
-* [Unjust Enrichment Lawsuit: Actors' Strike 2023 and Grand Moff Tarkin](https://www.rosieburbidge.com/post/peter-cushing-performers-rights)
 
 * [2024-04-03 Wednesday Morning]()
 * [2024-04-04 Thursday Afternoon]()
