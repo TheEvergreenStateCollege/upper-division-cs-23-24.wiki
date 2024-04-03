@@ -10,7 +10,7 @@
 
 [Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software%E2%80%90Construction%E2%80%9024sp)
 
-[AI Self-Hosting]()
+[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)
 
 ## Computer Science at Evergreen
 
