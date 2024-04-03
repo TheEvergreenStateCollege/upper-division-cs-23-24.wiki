@@ -129,39 +129,6 @@ What is Self-Hosting and Why?
 * ownership vs. licensing intellectual property
 	* end-user licenses
 
-### Reading and Writing  No 01 for Next Time
-
-
-Brandeis Marshall
-Data Conscience - 
-
-
-
-## Monday Afternoon - Lab
-
-
-### MNIST 
-
-## Week 2
-
-Review and discussion: neural network readings, Chapter 1
-Implement: MNIST handwritten digits
-### Why Are Large AI Models Being Red-Teamed?
-https://getpocket.com/read/4022750809?utm_source=firefox_pocket_save_button
-
-What is red-teaming in cybersecurity?
-What is blue-teaming?
-
-What would these mean in terms 
-### Civil Society Letter to Secretary Raimondo
-https://datasociety.net/wp-content/uploads/2024/03/Civil-Society-Letter-to-Secretary-Raimondo-2024.pdf
-
-What are "algorithmic harms" according to the letter?
-
-Why is this letter addressed to the Secretary of Commerce of the United States?
-
-## Week 3
-
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/cf7b3432-765b-46b1-8cf5-487017ec3ca2)
 
  
