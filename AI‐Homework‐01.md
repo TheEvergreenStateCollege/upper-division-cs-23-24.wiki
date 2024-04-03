@@ -1,3 +1,10 @@
+
+This homework has three parts
+
+* [Technical reading and dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001/_edit#ai-technical-reading)
+* [Programming MNIST classifier in Python]()
+* [Human writing and dev diary]()
+
 ## AI Technical Reading
 
 [Read pages 1 through 11 of the Deep Learning book](https://www.deeplearningbook.org/contents/intro.html)
@@ -35,7 +42,42 @@ Answer the following questions in a dev diary entry wiki page, [linked to from y
 
 <img width="315" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1f5503a2-9188-48c7-a1c2-dee3568e5a1d">
 
-* Describe three sections from the Deep Learning Book that are similar to sections
+## Python Programming MNIST Classifier
+
+[Read Chapter 1 of Mike Nielsen's Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/chap1.html)
+
+Don't worry if you don't understand all the details at first. We will be using *progressive reading*,
+where we read a difficult work multiple times, each time collecting questions in English, writing experiments in Python,
+trying, and then repeating until we can answer our own questions.
+
+We will be using Python and the same software setup as in Software Construction:
+* a GitPod workspace
+* your own laptop with VSCode or your favorite editor
+
+Clone the class monorepo is you are working on your own laptop.
+
+```
+git clone git@github.com:TheEvergreenStateCollege/upper-division-cs.git
+```
+
+or change to your local repo if you've already cloned it and update
+
+```
+cd <repo_dir>
+git branch # make sure you are on main
+git pull
+```
+
+Create and change to the following directory in the class monorepo
+
+```
+mkdir -p ai-24sp/assignments/<your_github_username>
+cd ai-24sp/assignments/<your_github_username>
+```
+
+Type the Python code character-for-character into this directory.
+According to our [Git Workflow]():
+* Add, commit, checkout a personal branch, push, and create a Pull Request asking for feedback from one of your classmates.
 
 ## Human Writing
 
@@ -46,21 +88,10 @@ We want to connect what we're learning about artificial intelligence to better u
 
 These include topics such as creativity, rhetoric, debate, politics, governance, ethics, sociology, and art.
 
-[Read/listen Part I of an interview of David Deutsch by Naval Ravikant and Brett Hall](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Reading%E2%80%90Deutsch%E2%80%90Files%E2%80%90I)
+Read the following article.
+* [Unjust Enrichment Lawsuit: Actors' Strike 2023 and Grand Moff Tarkin](https://www.rosieburbidge.com/post/peter-cushing-performers-rights)
 
-Write a response to this piece of 500 words or more. You may choose one of the following two topics.
-Use the questions to guide your thinking, or react against them.
+Write a 100 to 200 word response, describing the points of view on both sides of this legal case as you understand it.
+Drawing comparisons and contrasts to at least one other, similar news event.
 
-* Form and describe your own philosophy of AI use. When and in what contexts will you choose to use AI in your own life?
-  * Are there any principles that led you to choose this personal policy?
-  * Are there specific examples of situations that have guided your choices for or against?
-  * What is David Deutsch's apparent philosophy of AI use? How have his thoughts affected your policy if at all?
-* What is creativity?
-  * What is David Deutsch's apparent definition of creativity, or some anti-definitions? 
-  * Is it necessary for AIs to be creative in order to be considered intelligent? Why or why not?
-  * Is creativity and its training important? Why or why not?
-    * Expand your answer above to include both your own personal preferences and circumstances, as well as within human society as a whole.
-  * Are there any negative effects of creativity or creative freedom? Why or why not?
-  * What is a specific example from your own life, or history, that exemplifies creativity to you?
-
-Write your response as a dev diary entry wiki page, [linked to from your personal dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
+Add this as a dev diary entry wiki page, [linked to from your personal dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
