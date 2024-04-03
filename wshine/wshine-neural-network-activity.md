@@ -18,7 +18,7 @@
     was only slightly gray. I'm unsure but I imagine a secondary function/processer
     might need to handle cases where the output was unclear. a kind of backup plan 
     in case we are not confident in an output.
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/70d4cdab-73d8-43b9-826a-91dfb7df5d81)
+![network test](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/185145e6-e483-4854-b66a-b0f8d41370b2)
 
 6. I think i get and mostly agree with this analogy. A compiled binary that doesn't
     need the internet might still use the environment of the system it's run on and
