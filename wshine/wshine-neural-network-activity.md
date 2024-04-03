@@ -18,6 +18,7 @@
     was only slightly gray. I'm unsure but I imagine a secondary function/processer
     might need to handle cases where the output was unclear. a kind of backup plan 
     in case we are not confident in an output.
+
 ![network test](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/185145e6-e483-4854-b66a-b0f8d41370b2)
 
 6. I think i get and mostly agree with this analogy. A compiled binary that doesn't
