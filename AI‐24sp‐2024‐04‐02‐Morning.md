@@ -29,8 +29,11 @@ What is Artificial Intelligence and Why?
 
 ### AI and Cybernetics
 
-<a href="
-https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/27988844-41ea-4816-8cc3-3c0e80f7716a)
+<a href="#footnote-04">
+  <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/27988844-41ea-4816-8cc3-3c0e80f7716a" />
+</a>
+
+
 
 	* Dartmouth Summer Research Workshop
 
@@ -164,6 +167,7 @@ Why is this letter addressed to the Secretary of Commerce of the United States?
  
 ## Credits
 
-1. https://www.nationalgeographic.com/science/article/alan-turing-test-artificial-intelligence-life-history
-1. https://sitn.hms.harvard.edu/flash/2012/ai/
-1. https://www.alanturing.net/turing_archive/pages/reference%20articles/theturingtest.html
+1. <a id="footnote-01">https://www.nationalgeographic.com/science/article/alan-turing-test-artificial-intelligence-life-history</a>
+2. <a id="footnote-02">https://sitn.hms.harvard.edu/flash/2012/ai/</a>
+3. <a id="footnote-03">https://www.alanturing.net/turing_archive/pages/reference%20articles/theturingtest.html</a>
+4. <a id="footnote-04">https://en.wikipedia.org/wiki/Mechanical_Turk</a>
