@@ -73,16 +73,6 @@ What is Artificial Intelligence and Why...?
   <img width="400" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bedf3600-2ea3-48cb-8112-65b3e76354f2" />
 </a>
 
-### Sentience and Intelligence
-
-“The question of whether a computer can think is no more interesting than the question of whether a submarine can swim.” --Edsger Dijkstra
-
-[Is intelligence the same as sentience?](https://builtin.com/artificial-intelligence/sentient-ai)
-* Sentience is often described as self-awareness, the ability to have a subjective and/or emotional experience
-* In the systems below, do the systems display one but not the other?
-* Is sentience necessary for general intelligence?
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/ec43e82d-e057-4e71-b7bd-4454e588c731)
-
 ### AI and Cybernetics
 
 * [The Mechanical Turk](https://en.wikipedia.org/wiki/Mechanical_Turk), an illusion purporting to be a chess-playing automaton built in 1770
