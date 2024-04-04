@@ -32,8 +32,8 @@ What is the difference between the *label* file and the *image* file?
 https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/_edit#training-set-image-file-train-images-idx3-ubyte
 
 * [File Formats for the MNIST Database](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon#file-formats-for-the-mnist-database)
-* [Training Set Label File Format](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/_edit#training-set-label-file-train-labels-idx1-ubyte)
-* [Training Set Image File Format](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/_edit#training-set-image-file-train-images-idx3-ubyte)
+* [Training Set Label File Format](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/training-set-label-file-train-labels-idx1-ubyte)
+* [Training Set Image File Format](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/training-set-image-file-train-images-idx3-ubyte)
 * [Test Set Label File Format]()
 * [Test Set Image File Format]()
 
