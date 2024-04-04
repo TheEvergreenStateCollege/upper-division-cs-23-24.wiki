@@ -35,6 +35,17 @@ curl http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz -o t10k-images-i
 curl http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz -o t10k-labels-idx1-ubyte.gz
 ```
 
+You can list the data to show that you have expected file sizes:
+
+```
+
+```
+
+You can now unzip this data with `gunzip`
+
+```
+
+```
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/68f4faff-b8b9-45a5-8d1c-ee558bc8d437)
 
 
