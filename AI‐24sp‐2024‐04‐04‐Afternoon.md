@@ -8,7 +8,8 @@ Goals in Class Today:
 * Open up a GitPod workspace (the same one you use for Software Construction is fine).
 * Change to the directory of your assigned prototype for today
 ```
-ai-24sp/prototypes/prototype-xx
+mkdir -p ai-24sp/prototypes/prototype-xx
+cd ai-24sp/prototypes/prototype-xx
 ```
 
 * Practice downloading and parsing the MNIST training dataset, following our script from Wednesday morning.
