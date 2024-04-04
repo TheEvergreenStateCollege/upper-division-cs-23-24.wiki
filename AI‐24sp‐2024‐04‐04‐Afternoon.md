@@ -38,14 +38,25 @@ curl http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz -o t10k-labels-i
 You can list the data to show that you have expected file sizes:
 
 ```
-
+$ ls -lh *.gz
+-rw-r--r-- 1 gitpod gitpod 1.6M Jul 21  2000 t10k-images-idx3-ubyte.gz
+-rw-r--r-- 1 gitpod gitpod 4.5K Jul 21  2000 t10k-labels-idx1-ubyte.gz
+-rw-r--r-- 1 gitpod gitpod 9.5M Jul 21  2000 train-images-idx3-ubyte.gz
+-rw-r--r-- 1 gitpod gitpod  29K Jul 21  2000 train-labels-idx1-ubyte.gz
 ```
 
-You can now unzip this data with `gunzip`
+You can now unzip this data with `gunzip` and list again to make sure you have larger file sizes
+for uncompressed data.
 
 ```
-
+$ gunzip *.gz
+$ ls -lh *-ubyte
+-rw-r--r-- 1 gitpod gitpod 7.5M Jul 21  2000 t10k-images-idx3-ubyte
+-rw-r--r-- 1 gitpod gitpod 9.8K Jul 21  2000 t10k-labels-idx1-ubyte
+-rw-r--r-- 1 gitpod gitpod  45M Jul 21  2000 train-images-idx3-ubyte
+-rw-r--r-- 1 gitpod gitpod  59K Jul 21  2000 train-labels-idx1-ubyte
 ```
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/68f4faff-b8b9-45a5-8d1c-ee558bc8d437)
 
 
@@ -54,7 +65,7 @@ You can now unzip this data with `gunzip`
 * Type in and understand the basic neural network from Mike Nielsen's notes
 http://neuralnetworksanddeeplearning.com/chap1.html#implementing_our_network_to_classify_digits
 
-* Run your network loader.
+* Run your `network.py`
 
 * Document in the README.md of your prototype how far you got, in a Dev Diary entry.
   * include at least one screenshot
