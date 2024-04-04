@@ -13,6 +13,8 @@ ai-24sp/prototypes/prototype-xx
 
 * Practice downloading and parsing the MNIST training dataset, following our script from Wednesday morning.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/68f4faff-b8b9-45a5-8d1c-ee558bc8d437)
+
 
 <img width="505" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/05b2f2b6-31a1-4118-bd14-7a850bed1cd2">
 
