@@ -28,8 +28,8 @@ Try using [our local mirror below, especially for the file formats](https://gith
 ### MNIST File Formats
 
 What is the difference between the *label* file and the *image* file?
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e7001f3a-0e59-47b9-8845-c3614ed0f773)
 
-https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/_edit#training-set-image-file-train-images-idx3-ubyte
 
 * [File Formats for the MNIST Database](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon#file-formats-for-the-mnist-database)
 * [Training Set Label File Format](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon/training-set-label-file-train-labels-idx1-ubyte)
