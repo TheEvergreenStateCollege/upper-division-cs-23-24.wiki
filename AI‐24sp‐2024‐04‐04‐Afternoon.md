@@ -13,6 +13,19 @@ ai-24sp/prototypes/prototype-xx
 
 * Practice downloading and parsing the MNIST training dataset, following our script from Wednesday morning.
 
+You'll need to download the training images and labels,
+and test images and labels, from Yann LeCun's website
+http://yann.lecun.com/exdb/mnist/
+
+You can use `wget`
+
+```
+wget http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz
+wget http://yann.lecun.com/exdb/mnist/train-labels-idx1-ubyte.gz
+wget http://yann.lecun.com/exdb/mnist/t10k-images-idx3-ubyte.gz
+http://yann.lecun.com/exdb/mnist/t10k-labels-idx1-ubyte.gz
+```
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/68f4faff-b8b9-45a5-8d1c-ee558bc8d437)
 
 
