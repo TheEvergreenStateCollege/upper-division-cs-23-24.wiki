@@ -16,7 +16,8 @@ cd ai-24sp/prototypes/prototype-xx
 
 You'll need to download the training images and labels,
 and test images and labels, from Yann LeCun's website
-http://yann.lecun.com/exdb/mnist/
+
+https://yann.lecun.com/exdb/mnist/
 
 You can use `wget`
 
