@@ -28,19 +28,25 @@ only slightly, or slightly less
 Click on your hand-drawn digit to reset the demo, and draw a new digit. <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/2d8bed10-0233-418a-98a5-fca843faaf56)
 Click on some hidden nodes (in the second layer). Do you think the color (weight) of these edges are the same as from your previous hand-drawn digit? <br>
-I'm not sure what this is asking, so I'll come back.
+I'm not sure what this is asking, so I'll come back. <br>
 <br>
 Reset the demo and draw another hand-drawn digit to test your theory.
 Whether it's the same or different, describe in English why this is the case.
 Conceptually, what would the author of this website have to do
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/85ed1749-72e1-41e0-91bf-c7ef4be7e6b1)<br>
-It looks like the image on the left side doesn't change either time, so I'm guessing it's not changing, or only changing slightly. The image on the right however is the one I draw, and each drawing overlays differently over the image on the left.
+It looks like the image on the left side doesn't change either time, so I'm guessing it's not changing, or only changing slightly. The image on the right however is the one I draw, and each drawing overlays differently over the image on the left. <br>
 <br>
-Reset the demo and draw a digit to be as ambiguous as possible (for example, halfway between a 4 and a 9).
+Reset the demo and draw a digit to be as ambiguous as possible (for example, halfway between a 4 and a 9).<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/3e82fd1e-bb25-4796-8077-ee9c28857b3b)<br>
+
 Run the network forward to check the digit. See if you can get a halfway gray color between two or more output nodes (in the last layer), indicating equal (un)certainty.
 What would you do in this case, if you needed this network to classify the digit definitely? (e.g. if you work for the U.S. Postal Service)
 A machine learning model is trained from data, like a binary executable file is compiled from source files.
+<br>
 In what ways could this be a valid analogy? Consider this prediction:
 if i give you a binary executable program which doesn't need the internet to run (for example, a tic-tac-toe game), and you airgap yourself from the internet, do you have everything you need to run the game?
+<br>
 if I give you an ML model and all input images that I need to have classified on the same computer, and you airgap yourself from the internet, do you have everything you need to classify the input images?
-Name some differences in this analogy; that is, how is an ML model trained from data different than a compiled binary file?
+<br>
+Name some differences in this analogy; that is, how is an ML model trained from data different than a compiled binary file?<br>
+* a machine learning program is like an extension of an executable because it is an executable, but the program takes time to learn. 
