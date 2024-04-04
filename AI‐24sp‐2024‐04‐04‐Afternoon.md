@@ -76,6 +76,23 @@ $ ls -lh *-ubyte
 -rw-r--r-- 1 gitpod gitpod  59K Jul 21  2000 train-labels-idx1-ubyte
 ```
 
+### Add a `.gitignore`
+
+You don't want to commit the MNIST data files, whether they are `gz`'d or uncompressed.
+At a file called `.gitignore` in your prototype `prototype-xx` directory with these contents>
+
+```
+*.gz
+*ubyte
+```
+
+Then add and commit these.
+
+```
+git add .gitignore *.py
+git commit -m "Ignore MNIST data files and add beginning Python scripts."
+```
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/68f4faff-b8b9-45a5-8d1c-ee558bc8d437)
 
 
