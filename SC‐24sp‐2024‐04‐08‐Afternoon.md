@@ -27,7 +27,7 @@ Feel free to improve and refactor any of the code as you go along to use
 more idiomatic Rust and best programming practices.
 
 As you go along, please document your work for this prototype in a `README.md` file using
-[dev diary guidelines]().
+[dev diary guidelines](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
 
 This will be asked for as part of SC Homework 02, and help other teams continue your
 work when we switch prototypes.
@@ -59,8 +59,16 @@ Empty for now.
 The `impl Board<'static'>` at the bottom in gray is not to be typed in.
 That was added by `rust-analyzer`.
 
+### Switch Driver and Navigator
+
+The driver should add, commit, push, create a pull request, and merge according to our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow#git-workflow).
+
 Switch drivers and navigators here.
+
 This is roughly the halfway point.
+
+The new driver will pull from `main` on their preferred development environment, and the new navigator
+will read to them the remaining files.
 
 #### `mod.rs`
 
@@ -115,7 +123,19 @@ diag1 was winning
  by O
 ```
 
-## Goal
+## Make Progress on Solver
+
+### Switch Driver and Navigator
+
+The driver should add, commit, push, create a pull request, and merge according to our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow#git-workflow).
+
+Switch drivers and navigators here.
+
+The new driver will pull from `main` on their preferred development environment, and the new navigator
+can look up documentation or help guide the discussion.
+
+* [Rust Interactive Book](https://rust-book.cs.brown.edu/)
+* [Rust-by-Example](https://doc.rust-lang.org/rust-by-example/)
 
 Your goal this afternoon, and part of SC Homework 02, is to make progress on improving and refactor your assignment prototype
 to fix these two issues:
