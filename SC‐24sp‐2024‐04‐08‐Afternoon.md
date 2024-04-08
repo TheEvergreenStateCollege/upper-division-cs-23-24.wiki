@@ -32,6 +32,14 @@ As you go along, please document your work for this prototype in a `README.md` f
 This will be asked for as part of SC Homework 02, and help other teams continue your
 work when we switch prototypes.
 
+## Type in Files
+
+Choose a driver who will type the code in their preferred development environment,
+while the navigator reads out code from the screenshots below.
+
+Feel free to pause and ask questions and discuss anything that seems interesting
+or unclear (or both) about the code and Rust.
+
 ## `moves/`
 
 ### `mod.rs`
@@ -51,8 +59,8 @@ Empty for now.
 The `impl Board<'static'>` at the bottom in gray is not to be typed in.
 That was added by `rust-analyzer`.
 
-<img width="469" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2817d5be-6f1c-4efd-acb0-ccff23ce23ab">
-
+Switch drivers and navigators here.
+This is roughly the halfway point.
 
 ### `mod.rs`
 
@@ -72,3 +80,4 @@ That was added by `rust-analyzer`.
 ## `main.rs`
 
 <img width="497" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7704b92c-630c-47cd-91ce-b24eda7f1bc4">
+
