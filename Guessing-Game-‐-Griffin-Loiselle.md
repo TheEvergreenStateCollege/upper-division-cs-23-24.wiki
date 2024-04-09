@@ -21,3 +21,5 @@ I asked ChatGPT, and they said to try to make the directories/files manually: <b
 <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/b321bc62-bda9-49df-b5b4-8c292c637156)
 <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a79c2ab2-9e98-4dd7-86d7-6f7347dfd58b)
+
