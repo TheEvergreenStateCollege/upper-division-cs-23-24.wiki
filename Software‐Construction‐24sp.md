@@ -21,8 +21,7 @@ Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-04
 
 Git-Tac-Toe Commits / Conflicts / Merging; Rustlings 05-06
 
-* [2024-04-08 Monday Morning TBD]()
-* [2024-04-08 Monday Morning TBD]()
+* [2024-04-08 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Morning)
 
 ### Week 3
 
