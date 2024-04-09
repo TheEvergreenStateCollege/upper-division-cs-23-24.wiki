@@ -63,6 +63,34 @@ order to keep the connection alive.
 ## 2024-03-19
 [Login page example](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/d0b5ffd8dd57298fb8ee4f1ac0f6fd2d5fe6e948/web-24wi/projects/LANChess/example.html)
 
+```javascript
+    const login_button = document.getElementById("submit");
+    const username = document.getElementById("input-username");
+    const password = document.getElementById("input-password");
+    login_button.addEventListener("click", async (event) => {
+        event.preventDefault();
+        console.log(username.value);
+        console.log(password.value);
+        const res = await fetch("login", {
+            "method": "POST",
+            "headers": {
+                "Content-Type": "application/json",
+            },
+            "body": JSON.stringify({"username": username.value, "password": password.value}),
+        });
+        const data = await res.json();
+        console.log(res.status);
+        if (res.status === 200) {
+            localStorage.setItem("token", data["token"]);
+            localStorage.setItem("userid", data["id"])
+            console.log(localStorage.getItem("token"));
+            console.log(localStorage.getItem("userid"));
+            ws.user_id = data["id"];
+            console.log(ws.user_id);
+            activateGameForm();
+        }
+    });
+```
 I believe the relevent lines are 102-116 as an example of making a post request
 to the login route. There are some other examples in that file of making get requests to 
 protected routes using the jwt obtained from a succesful login.
