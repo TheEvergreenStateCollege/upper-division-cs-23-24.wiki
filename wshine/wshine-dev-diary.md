@@ -100,6 +100,19 @@ I think one route that i decided to include in the final version based on my exp
 was the `api/game-history` route that would return all games that a user had participated in.
 This could be useful if we wanted to add some sort of profile page for users to see their stats from previously played games.
 
+login form
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/1622f890-1678-47fd-8a9a-8e7dd071e2c9)
+
+successful login
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/264fea59-be3e-4a92-96f9-1ff5b8d22eed)
+
+selecting a game from listbox
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/cc9e4000-e76f-4841-89ce-3ebeeef73f55)
+
+
 
 ## 2024-04-03
 
