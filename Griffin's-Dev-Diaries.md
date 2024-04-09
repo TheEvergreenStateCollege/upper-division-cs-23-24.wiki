@@ -1,6 +1,6 @@
 # Griffin's Dev Diaries:
 * AI DAY 1: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-Day-1<br>
-* SC Guessing Game: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/_new
+* SC Guessing Game: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Guessing-Game-%E2%80%90-Griffin-Loiselle
 
 
 # Griffin's Dev Diary 01:
