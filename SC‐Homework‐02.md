@@ -83,7 +83,7 @@ by taking turns committing and pushing to a common branch.
 
 #### Read (20 points)
 
-Examine the new file [`ranker.rs`]() and [`winning.rs`](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1344/files#diff-fc0c6dbb04d10fc50d2166799cbe863d56d3d9cbd08a36905783b72cc73bb8b6) that has been added since our last lab.
+Examine the new file [`ranker.rs`](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1344/files#diff-0cb4773870bbc318121781bef8c75d97b273081417dc2aab95b390d6f3b27ab2) and [`winning.rs`](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1344/files#diff-fc0c6dbb04d10fc50d2166799cbe863d56d3d9cbd08a36905783b72cc73bb8b6) that has been added since our last lab.
 
 You are allowed to copy and use these files if you wish in your solution, but you are not required to.
 
@@ -206,6 +206,10 @@ Alternate between Partner X and Partner O doing the steps above
 * fixing files or making changes
 * communicating in the Pull Request conversation, Discord, in person, or otherwise, with your partner how to proceed
 * pushing to GitHub and then pulling your partner's changes
+
+If all files are fixed and compile, then you should fill in code here in your `ranker.rs` in order for your solver to actually play back against the human player, and stop forfeiting.
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1344/files#diff-0cb4773870bbc318121781bef8c75d97b273081417dc2aab95b390d6f3b27ab2R19
 
 After Partner X and Partner O have both had a chance to each commit twice and document their changes in the README.md, you've completed this assignment.
 
