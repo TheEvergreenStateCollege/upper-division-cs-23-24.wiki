@@ -8,7 +8,7 @@
 
 [Project Video Backend (what works)](https://youtu.be/1qcYiom4DvE)
 
-[Tors Ai Homework](Ai-Homework)
+[Tors Ai Homework](Ai-Homework-Torsten)
 
 
 ## 2024/3/7 Thursday
