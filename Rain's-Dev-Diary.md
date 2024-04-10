@@ -378,3 +378,114 @@ The output of this program will be:50
 Context: The array a has the element 5 repeated 10 times, therefore its sum is 50. The answer is not 15 --- note that the syntax [5; 10] is different from [5, 10].
 
 ## Chapter 4
+
+### 4.1
+**Question 1** Which of the following best describes the difference between the stack and the heap?
+
+Answer: The stack holds data associated with a specific function, while the heap holds data that can outlive a function
+
+Context: Frames in the stack are associated with a specific function, and are deallocated when the function returns. Data on the heap can live indefinitely. Note that both stack and heap data can be mutable and can be copyable. The heap is allowed to contain pointers (even to the stack, as we will see later).
+
+**Question 2** Consider the execution of the following snippet, with the final state shown:
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136741/feeedb7a-2cf8-472b-bc7f-eabf98e876b1)
+
+In the final state, how many copies of the number 15 live anywhere in memory? Write your answer as a digit, such as 0 or 1.
+
+Answer: 2
+
+**Question 1** Which of the following is NOT a kind of undefined behavior?
+
+Answer: Having a pointer to freed memory in a stack frame
+
+Context: It can be perfectly safe to have a pointer to freed memory in a stack frame. The important thing is to not use that pointer again, e.g. by reading it or freeing it.
+
+**Question 2**Determine whether the program will pass the compiler. If it passes, write the expected output of the program if it were executed.
+
+     fn add_suffix(mut s: String) -> String {
+
+       s.push_str(" world");
+
+       s
+
+     }
+
+
+     fn main() {
+
+       let s = String::from("hello");
+
+       let s2 = add_suffix(s);
+
+       println!("{}", s2);
+
+     }
+
+Answer:This program does compile.
+
+The output of this program will be: hello world
+
+Context: This program is valid because s is not used after moving it into add_suffix.
+
+
+**Question 3**
+
+Determine whether the program will pass the compiler. If it passes, write the expected output of the program if it were executed.
+
+     fn main() {
+
+       let s = String::from("hello");
+
+       let s2;
+
+       let b = false;
+
+       if b {
+
+         s2 = s;
+
+       }
+
+       println!("{}", s);
+
+     }
+
+Answer:This program does not compile.
+
+Context: Because s could be moved inside of the if-statement, it is illegal to use it on line 8. While the if-statement will never execute in this program because b is always false, Rust does not in general try to determine whether if-statements will or won't execute. Rust just assumes that it might be executed, and therefore s might be moved.
+
+**Question 4** Say we have a function that moves a box, like this:
+
+     fn move_a_box(b: Box<i32>) {
+
+       // This space intentionally left blank
+
+     }
+
+Below are four snippets which are rejected by the Rust compiler. Imagine that Rust instead allowed these snippets to compile and run. Select each snippet that would cause undefined behavior, or select "None of these snippets" if none of these snippets would cause undefined behavior.
+
+
+Answer:
+
+         let b = Box::new(0);
+         let b2 = b;
+         move_a_box(b);
+
+         let b = Box::new(0);
+         move_a_box(b);
+         println!("{}", b);
+
+         let b = Box::new(0);
+         move_a_box(b);
+         let b2 = b;
+
+Context: The key idea is that when a box is passed to move_a_box, its memory is deallocated after move_a_box ends. Therefore:
+
+   * Reading b via println after move_a_box is undefined behavior, as it reads freed memory.
+   *  Giving b a second owner is undefined behavior, as it would cause Rust to free the box a second time on behalf of b2. It doesn't matter whether the let b2 = b binding happens before or after move_a_box.
+
+However, doing let b2 = b and then println is not undefined behavior. Although b is moved, its data is not deallocated until move_a_box is called at the end. Therefore this program is technically safe, although still rejected by Rust.
+### 4.2
+### 4.3
+### 4.4
+### 4.5
