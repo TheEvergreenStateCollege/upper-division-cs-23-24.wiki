@@ -8,7 +8,7 @@
 
 [Project Video Backend (what works)](https://youtu.be/1qcYiom4DvE)
 
-[Ai Homework 01](Ai-Homework-01)
+[Ai Homework](Ai-Homework-01)
 
 
 ## 2024/3/7 Thursday
