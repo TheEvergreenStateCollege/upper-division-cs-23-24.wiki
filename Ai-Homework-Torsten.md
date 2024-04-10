@@ -1,1 +1,21 @@
 # Ai Homework 01
+
+## Part 1 Python Programming MNIST Classifier
+
+In this part we were assigned prototypes with a partner. our group did prototype 02. you can find our work with this path in our class repo:
+
+```ai24-sp/prototypes/prototype-02 ```
+
+## Part 2 Human Writing
+
+In the 2016 film "Rogue One" a character named Grand Moff Tarkin appears. The actor who played the character whose name was Peter Cushing passed away in 1994. However, in the the 2016 film, the people who made Rogue One wanted to bring Tarkin back to life using CGI.
+A company called Tyburn Film Productions says they should have control over whether or not Tarkin comes back to life in movies. They say they made a deal back in 1993 that gives them this control. But the people who made "Rogue One" and Peter Cushing's family disagree. They say they had the right to bring Tarkin back to life in the movie because of some agreements made before. They argue that they didn't do anything wrong by bringing Tarkin back.
+
+This big case is all about who has the right to to decide what happens to a character in a movie or show, especially if the actor is no longer alive. If I was an actor myself, I would hate companies using ai to make me look alive again and use me when I am not alive. But that is just my opinion, I would not know how Cushing would feel about it, maybe some people are ok with it, and others are not which makes this topic difficult.  
+
+
+
+
+
+
+
