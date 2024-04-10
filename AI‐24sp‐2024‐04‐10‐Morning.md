@@ -23,6 +23,13 @@ Each node in our network is like
 
 <img width="766" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/f5945e9b-de98-4d5d-a9a1-c96b2a721d70">
 
+
+## Google Colab
+
+If you have a Google account, you can join this shared notebook to try evaluation math expressions for this class.
+
+https://colab.research.google.com/drive/1E4MfdKbZ8r_fhRewM3Zv5cXLP3iAR0sW?usp=sharing
+
 ## Questions to Think About in Small Groups
 
 1. Let's look at these weights and inputs for a single neuron (a neural network of one)
@@ -35,10 +42,11 @@ Each node in our network is like
 * $input2 = a_2 = 105$
 * $input3 = a_3 = 211$
 
-Try guessing whether this neural node will "fire", that is, output a positive or negative value by evaluating this formula
+Try guessing whether this neural node will "fire", that is, output a positive or negative value by evaluating this formula,
+and checking whether it is greater than 0, or less than 0.
 
 $$
-w_1 
+w_1 a_1 + w_2 a_2 + w_3 a_3 + b
 $$
 
 What about the output after we pass it through a sigmoid function to normalize or "squish" the output for children of this node?
@@ -51,11 +59,7 @@ What about the output after we pass it through a sigmoid function to normalize o
 
 <img width="822" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1d139166-868d-497b-a022-5b591cc7a0e4">
 
-3. If you or your partner have a Google account, you can log into Colab (their Python notebook)
-
-https://colab.research.google.com
-
-and try typing these lines
+3. If you can access Google Colab, start a new Notebook and try typing the following
 
 <img width="427" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b6879eae-6db4-4915-b95f-6a5e03932d98">
 
