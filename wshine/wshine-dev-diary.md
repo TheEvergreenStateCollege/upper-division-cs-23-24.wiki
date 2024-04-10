@@ -112,6 +112,9 @@ selecting a game from listbox
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/cc9e4000-e76f-4841-89ce-3ebeeef73f55)
 
+I believe this example could be improved to use absolute paths for the requests made. Since the page the requests are being made from is `/example`. I would expect these relative paths to actually resolve to `/example/api/...` which should return 404. but they do not and I'm unsure why. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114693487/aa925ad9-5881-4e69-bf6a-9aa44329ad08)
 
 
 ## 2024-04-03
