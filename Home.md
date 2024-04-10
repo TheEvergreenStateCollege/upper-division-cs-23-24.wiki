@@ -40,6 +40,8 @@ and you can paste screenshots directly into markdown.
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
 * [Winston Shine Dev Diary](wiki/wshine-dev-diary)
 * [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary)
+* [Morgan Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Morgan-Dev-Diary)
+
 
 List of wiki pages
 1. [Ground up getting started in infrastructure setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infrastructure-Backend-25Jan): Lists out the steps in getting started with EC2 and setting up Express.
