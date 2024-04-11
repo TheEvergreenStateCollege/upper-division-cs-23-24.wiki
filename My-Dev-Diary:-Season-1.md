@@ -1,4 +1,5 @@
 ***[Video Presentation showcasing how it works](https://youtu.be/WHl3nI-w2O0)***
+
 ***[SOS part 2(SC, AI, OS)](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary:-Season-2)***
 
 ## Tuesday, March 12, 2024
