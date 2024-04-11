@@ -6,8 +6,8 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
   * @Gavin-Bowers
   * @nathanMCL
 * prototype-02
-  * @pointmeathesky
-  * @JonahEadieEvergreen
+  * @AkinaSS
+  * @DawsonWhi
 * prototype-03
   * @AbyssalRemark
   * @whereismyprozac
@@ -18,8 +18,8 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
   * @pswish
   * @Thalia
 * prototype-06
-  * @AkinaSS
-  * @DawsonWhi
+  * @pointmeathesky
+  * @JonahEadieEvergreen
 * prototype-07
   * @deo2E
   * @faulkdf
