@@ -20,7 +20,7 @@
 ## Developer Diaries 
 
 Dev diaries are a log of your daily work that can be used to substitute for any
-code interview / homework credit in this class. You can see examples from your
+code interview/homework credit in this class. You can see examples from your
 classmates below. You are encouraged to use code blocks (with triple backticks),
 and you can paste screenshots directly into markdown.
 
@@ -49,6 +49,7 @@ List of wiki pages
 3. [Troubleshoot port error](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Troubleshoot-port-error): Details on some occasion when AWS not properly exited.
 4. [Uploading your csv into you PostgreSQL](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Uploading-data-to-Docker): Adding in all your data into one table.
 5. [Creating a React Dashboard](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/React-Dashboard): Creating a fancy dashboard with React for the front end, build and serve it.
+6. [AWS repair, re-mount instances/volume](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AWS-repair,-re%E2%80%90mount-instances-volume): Provide a fix on how to regain access to an instance that has been disconnected by losing PEM files or a misconfigured firewall
 
 #### Networking
 
