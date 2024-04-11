@@ -15,6 +15,9 @@ This big case is all about who has the right to to decide what happens to a char
 
 ## Part 3 AI Technical Reading
 
+The reading talks about artificial intelligence (AI), to be more specific, a focus on deep learning which involves building complex concepts  from simpler ones in a layered graph structure. In the beginning of the reading, it mentioned a successful Ai achievement which involved IBM’s Deep Blue chess-playing system defeating world champion Garry Kasparov in 1997.  
+
+
 
 
 
