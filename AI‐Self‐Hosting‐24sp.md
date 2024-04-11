@@ -24,7 +24,7 @@
 MNIST Neural Networks, Week 2
 
 * [2024-04-10 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9010%E2%80%90Morning)
-* [2024-04-11 Thursday Afternoon]()
+* [2024-04-11 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9011%E2%80%90Afternoon)
 
 ### Week 3
 
