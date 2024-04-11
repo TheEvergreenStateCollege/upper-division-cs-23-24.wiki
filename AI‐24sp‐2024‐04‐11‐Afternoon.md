@@ -48,4 +48,4 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
 
 1. Start your GitPod workspace, or open your laptop to your locally cloned `upper-division-cs` on the `main` branch, to a clean working directory.
 
-2. 
+2. If you need to, re-download the MNIST data from [Yann Lecun's website following Week 01 Afternoon's notes](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon).
