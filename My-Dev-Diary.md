@@ -1,5 +1,7 @@
 # Duc's Dev Diary
 
+# [Video Presentation showcasing how it works](https://youtu.be/WHl3nI-w2O0)
+
 ## Tuesday, March 12, 2024
 
 I was working with Paul and we tried to solve the sign-in with a bearer token. During the way, we did trials and errors and transitioned to WSL, on the way we encountered this error about the User.ts properties not being readable
@@ -75,9 +77,8 @@ Turns out there's also another listen that's currently active alongside my code 
 
 This evening, Paul gathers us again for his office hour last check before Thursday's main demo day. We help each other with our work, making each of me, Torsten, and Riley server's running. We also did the disaster server scenario again to let Riley share with Torsten's server after he couldn't log in, from there, we both set our separate servers inside the Nginx and made our server running
 
-Late night commit
-
-Today's presentation date
+#####################
+I think this is how you can commit things without stuck in the main branch, at least that helps me in the late night doing all of these work
 
 ```
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$ git merge origin/branch
@@ -100,10 +101,9 @@ To https://github.com/TheEvergreenStateCollege/upper-division-cs.git
    986d73cc..07a59457  branch -> branch
 Branch 'branch' set up to track remote branch 'branch' from 'origin'.
 ```
-how you can commit things in without stuck in the main branch
 
-###
-After the project, I went back home and think about adding an extra feature, but on the way, I encountered a error about committing git, I don't have much to say so I leave the whole stack trace here for checking things
+#############
+After the project, I went back home and thought about adding an extra feature, but on the way, I encountered an error about committing git, I don't have much to say so I left the whole stack trace here. I mostly forgot about what happened but I think it's related on the git commit problem, either it's a detached head or I just have a bunch of thing
 
 ```
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$ git push -u AkinaSS-myownthing main
@@ -707,3 +707,265 @@ Your branch is up to date with 'origin/main'.
 nothing to commit, working tree clean
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$
 ```
+
+In general, I think to solve this, you need to resolve or restore the file and not commit them yet unless you know that it's going to work well. When you stuck, you need to merge the commit with main by doing `git push -u origin main` or `git merge`. I don't really know but a preventative measure is to creates a new branch every time you start working on something new in the repo
+
+#################
+Mon, Mar 25, 2024
+Today, I'm adding unit test for the project, just for fun and completionist stuff. I add them with the help of a copilot since I don't got the general theme about them yet, even with the help of chatgpt. The only thing I got so far is it's like a condition test, but more extensive
+
+```
+import express from 'express';
+import supertest from 'supertest';
+import app from './server';
+
+describe('Server Tests', () => {
+  it('should respond with status 200 for the root endpoint', async () => {
+    const response = await supertest(app).get('/');
+    expect(response.status).toBe(200);
+  });
+
+  it('should respond with status 200 for the login endpoint', async () => {
+    const response = await supertest(app).post('/login');
+    expect(response.status).toBe(200);
+  });
+
+  it('should respond with status 200 for the cart endpoint', async () => {
+    const response = await supertest(app).post('/cart');
+    expect(response.status).toBe(200);
+  });
+
+  // Add more test cases as needed
+}); //server.ts
+```
+```
+import express from 'express';
+import supertest from 'supertest';
+import router from './router';
+
+const app = express();
+app.use(router);
+
+describe('Router Tests', () => {
+  it('should respond with status 200 for the root endpoint', async () => {
+    const response = await supertest(app).get('/');
+    expect(response.status).toBe(200);
+  });
+
+  it('should respond with status 200 for the login endpoint', async () => {
+    const response = await supertest(app).post('/login');
+    expect(response.status).toBe(200);
+  });
+
+  it('should respond with status 200 for the cart endpoint', async () => {
+    const response = await supertest(app).post('/cart');
+    expect(response.status).toBe(200);
+  });
+
+  // Add more test cases for other routes as needed
+}); //router.ts
+```
+
+###############
+Tue, Mar 26, 2024
+
+Today I started adding the wishlist feature to the project, unfortunately, I'm having trouble on how to make it work because of the schema logic, my product depends on my wishlist to create but in reality, it should be the reverse, and my wishlist should depend on my product
+
+I finally found a fix, by making a many-to-many relation for both product and wishlist, that a product can appear in many wishlists and a wishlist can have many products. For some reason, the last time I implemented these I got a lot of unresolved errors related to User, maybe I made a mistake in a wishlist to have many users?
+
+I added some more stuff inside and made the system temporarily work in the backend if I submit things straight to Prisma Studio, now it's time for the buggy log-in. I want to implement a system where after a user log-in, it'll take the user straight back to the main page without having to go back. But for the current time, it seems like they just successfully log in and stay there
+
+It seems I found the correct way to do them by making use of `window.location.href` but for some reason, it doesn't work very well, it keeps getting to the page repeatedly
+
+It turns out that the default href for the page locked the button to go to that page every time, I just need to remove the href and attach an Id to the button so the function can repeatedly work, however, it makes the button ugly without the pointer press in like all the other pages did
+
+I decide to go to the main CSS file, `style.css` to fix it, however, I encounter a different error
+
+`) expectedcss(css-rparentexpected`
+
+This error occur in this specific code
+
+```
+@supports (scroll-snap-type) {
+    .slider > a {
+      display: none;
+    }
+}
+```
+
+While there's no parenthesis missing as expected, I spent a lot of time checking this and I'm positive that this is the correct syntax.
+
+There are no answers or fixes related to how it's causing this as I search everywhere including using chatgpt, which always gives false positive information on this, I guess that it conflicts with either of my vs code extensions or default vs code listing since Annie doesn't mention any of this error initially when we talked, however, it works without issue so I'll leave it as it is
+
+This is the final products of the code:
+```
+document.addEventListener('DOMContentLoaded', function() {
+        const signInButton = document.querySelector('#signInButton');
+    
+        signInButton.addEventListener('click', function() {
+            // Check if the user is already logged in, if true, alert the user and ask if they want to log out
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            
+            // Convert the value to a boolean
+            const isLoggedInBool = isLoggedIn === 'true';
+
+            // Check if the user is logged in
+            if (isLoggedInBool) {
+                // Pass the condition directly to confirm() function
+                if (confirm('You are already logged in!, do you want to log out?')) {
+                    // Remove the token and shopping cart from localStorage
+                    localStorage.removeItem('token');
+                    localStorage.clear();
+                    localStorage.setItem('isLoggedIn', 'false');
+                    window.location.href = 'logIn.html';
+                }
+                else {
+                    window.location.href = 'index.html';
+                }
+            } else {
+                // Redirect to logIn.html
+                if (confirm('You are not logged in. Redirecting to logIn.html')) {
+                    window.location.href = 'logIn.html';
+                } else {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+});
+```
+
+Now to start adding the wishlist functionality to the code and make it workable
+
+The idea I have is to use an ID system base to get the ID of the product through the script, attach each button to each id then extract them through the script. This method only works if you have a limited number of items on the shelf and it won't work at a database level since you have to manually add the ID of the product bound to each button every time you have something new and it's not very efficient. However, it's just a school project, plus there are 12 different items only so I chose this
+
+################
+Wed, Mar 27, 2024
+
+I successfully post a request to create a wishlist like the following stack trace, however, it doesn't fully register to the database for some reason
+
+```
+Hello from express, check out http://AkinaSS.arcology.builders:5000/ for result
+{"username":"test@test.com","password":"123"}
+{"username":"test@test.com","password":"123"}
+POST /signin 200 214.673 ms - 212
+POST /cart 200 1.105 ms - 2357
+POST /cart 200 0.963 ms - 2357
+{"username":"test@test.com","password":"123"}
+{"username":"test@test.com","password":"123"}
+POST /signin 200 242.077 ms - 212
+POST /cart 200 0.813 ms - 2357
+```
+
+It turns out I remember that from the frontend master API class, everything other than the user route has been protected through the API sub-route, and I should post there instead of doing it like what I did with a User
+
+now I have an unauthorized error, it needs a bearer token and I forgot to install it
+
+Update at 1:57 am that day: I successfully posted them to the thunder client but for some reason, it doesn't work on the functions themselves in the script, it gives me an unauthorize and the content type is different since it sends a text/HTML instead of application/JSON
+
+##########
+Thu, Mar 28, 2024
+I decided to call Paul for help looking at the code since I was too buried in it and couldn't find an answer for myself. It turns out that my bearer token has an extra double quote("") on the token, which should not be there because I using JSON stringify which strings my token, I also found out it was because of my error handling that made it send a text/html content instead, which is not related to the error but also have some connection because I wired a failed case to it. All of these were for the help of Paul pointing out
+
+Paul also gave me some advice on what should be the correct relationship between database models in my schema, but when I tested it, it gave me more errors than I expected. When I re-checking the router and handler, it seemed to be hardcoded and took a long time to change, so I decided to shorter the work and post what it is
+
+Paul also proposed a wishlist model that could also be included, with the correct relations on what it should be if a user can have multiple wishlists, unfortunately, it gave me more errors than expected and I was completely burned on this project, including other work I haven't finished, so I add it in comments and keep the old one for a working version, I also intend to add some more functionality like a user can have multiple wishlists, being able to add multiple products (now that I have already added a many to many relations to my product and wishlist model and the prototype for this idea is fully working if you use Prisma studio to manually added the product in) but I think it's the best time to call it a day, write some entries and close the project for the sake of getting my credits, I also didn't finish much from Richard as well so I need to caught up on that
+
+Anyway, here's the working version that can add products to your account and create a wishlist at the same time if you don't have them:
+```
+// Get the cart icon and the cart number element
+const cartIcon = document.querySelector('.cart button');
+const cartNum = document.getElementById('cartNum');
+
+// Initialize cart count and cart items array
+let cartCount = 0;
+const cartItems = [];
+
+const isLoggedIn = localStorage.getItem('isLoggedIn');
+            
+// Convert the value to a boolean
+const isLoggedInBool = isLoggedIn === 'true';
+
+// Add event listener to all "Add to Cart" buttons
+const addToCartButtons = document.querySelectorAll('.products button');
+addToCartButtons.forEach((button, index) => {
+    button.addEventListener('click', async (event) => {
+        // Check if the user is already logged in, if false, alert the user and ask if they want to log in
+        if (!isLoggedInBool) {
+            // Pass the condition directly to confirm() function
+            if (confirm('You are not logged in. Redirecting to logIn.html')) {
+                window.location.href = 'logIn.html';
+            }
+            else {
+                window.location.href = 'index.html';
+            }
+        } else {
+
+            // Retrieve the bearer token from local storage
+            const token = localStorage.getItem('token');
+
+            // Continue with the wishlist functionality
+            // Increment cart count
+            cartCount++;
+
+            // Update cart number
+            cartNum.textContent = cartCount;
+
+            // Add product to cart
+            const product = {
+                name: button.parentElement.querySelector('h3').textContent,
+                description: button.parentElement.querySelector('p').textContent,
+                image: button.parentElement.querySelector('img').getAttribute('src')
+            };
+            cartItems.push(product);
+
+            // Get the parent element (div) of the button
+            var uuidDiv = event.target.closest('[data-uuid]');
+
+            // Check if the parent element exists
+            if (uuidDiv) {
+                // Get the UUID from the data-uuid attribute of the parent element
+                var uuid = uuidDiv.getAttribute('data-uuid');
+
+                // Add product to cart database version
+                const response = await fetch('/api/cart', {
+                    method: 'post',
+                    headers: {
+                        'Accept': 'application/json',
+                        "Content-Type": "application/json",
+                        "Authorization": `Bearer ${token}`
+                    },
+                    body: JSON.stringify({"name": button.parentElement.querySelector('h3').textContent, "body": button.parentElement.querySelector('p').textContent, "productId": uuid}),
+                });
+                if (response.status === 401) {
+                    const { message } = await response.json();
+                    alert(message);
+                    return;
+                }
+            } else {
+                // Handle the case when the parent element is not found
+                console.error('Parent element not found');
+            }
+
+            // Save cart items to localStorage (optional)
+            localStorage.setItem('cartItems', JSON.stringify(cartItems));
+            
+        }
+    });
+});
+
+// Add event listener to cart icon to navigate to cart.html
+cartIcon.addEventListener('click', () => {
+    if (cartItems.length != 0) {
+        // Update cart number
+        cartCount = cartItems.length;
+        cartNum.textContent = cartCount;
+    }
+    // Redirect to cart.html
+    window.location.href = 'cart.html';
+});
+```
+
+
+
+
+
