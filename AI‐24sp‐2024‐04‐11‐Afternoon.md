@@ -18,8 +18,9 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
   * @pswish
   * @Thalia
 * prototype-06
+  * Needs to be created from scratch
+  * @poperigby
   * @pointmeathesky
-  * @JonahEadieEvergreen
 * prototype-07
   * @deo2E
   * @faulkdf
@@ -33,5 +34,5 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
   * @EvergreenSpock
   * @zimbabwe1
 * prototype-11
-  * @poperigby
-  * <tbd>
+  * @JonahEadieEvergreen
+  * @rilesbe
