@@ -1,4 +1,11 @@
-## Load and Train MNIST Classifier
+## Goals in Class Today
+
+* Work with your partner on the assigned prototype below.
+* Finish typing from the Mike Nielsen notes into `network.py` and the `load_mnist.py`
+* Download the MNIST data from Yann Lecun's website again if you don't have it on this workspace.
+* Load the training data and begin training a model on your neural network.
+
+## Teams
 
 We will continue typing and updating the MNIST Classifier from Mike Nielsen's notes. You will be assigned a random prototype from the list below:
 
@@ -36,3 +43,9 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
 * prototype-11
   * @JonahEadieEvergreen
   * @rilesbe
+
+## Instructions
+
+1. Start your GitPod workspace, or open your laptop to your locally cloned `upper-division-cs` on the `main` branch, to a clean working directory.
+
+2. 
