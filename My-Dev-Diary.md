@@ -1,6 +1,7 @@
 # Duc's Dev Diary
 
-# [Video Presentation showcasing how it works](https://youtu.be/WHl3nI-w2O0)
+## [Video Presentation showcasing how it works](https://youtu.be/WHl3nI-w2O0)
+## [SOS part 2(SC, AI, OS)]()
 
 ## Tuesday, March 12, 2024
 
@@ -60,7 +61,7 @@ After I rest for a while and come back, it gets a new error again. god forbid me
 
 it turns out that when my laptop got reset, it resets the autossh connection. I just need to turn on the ssh command again, later on I substitute it with a background-implemented one
 
-##########
+###########
 Today I wake up and try to solve the problem that I got yesterday night about the conditions in this code execute the wrong way. For more information, when I run this code 
 
 ```
@@ -710,8 +711,7 @@ chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignment
 
 In general, I think to solve this, you need to resolve or restore the file and not commit them yet unless you know that it's going to work well. When you stuck, you need to merge the commit with main by doing `git push -u origin main` or `git merge`. I don't really know but a preventative measure is to creates a new branch every time you start working on something new in the repo
 
-#################
-Mon, Mar 25, 2024
+## Mon, Mar 25, 2024
 Today, I'm adding unit test for the project, just for fun and completionist stuff. I add them with the help of a copilot since I don't got the general theme about them yet, even with the help of chatgpt. The only thing I got so far is it's like a condition test, but more extensive
 
 ```
@@ -766,8 +766,7 @@ describe('Router Tests', () => {
 }); //router.ts
 ```
 
-###############
-Tue, Mar 26, 2024
+## Tue, Mar 26, 2024
 
 Today I started adding the wishlist feature to the project, unfortunately, I'm having trouble on how to make it work because of the schema logic, my product depends on my wishlist to create but in reality, it should be the reverse, and my wishlist should depend on my product
 
@@ -838,8 +837,7 @@ Now to start adding the wishlist functionality to the code and make it workable
 
 The idea I have is to use an ID system base to get the ID of the product through the script, attach each button to each id then extract them through the script. This method only works if you have a limited number of items on the shelf and it won't work at a database level since you have to manually add the ID of the product bound to each button every time you have something new and it's not very efficient. However, it's just a school project, plus there are 12 different items only so I chose this
 
-################
-Wed, Mar 27, 2024
+## Wed, Mar 27, 2024
 
 I successfully post a request to create a wishlist like the following stack trace, however, it doesn't fully register to the database for some reason
 
@@ -965,7 +963,51 @@ cartIcon.addEventListener('click', () => {
 });
 ```
 
+## Fri, Mar 29, 2024
 
+I started to construct the coffee shop, the calculator, and the word master, with that, I conclude this quarter's web engineering
 
+I don't have any trouble creating coffeeshop based on my HTML/CSS knowledge but I have some trouble making a working calculator interface along with a working word master game
 
+I ended up borrowing Annie's design and trying to rebuild it with my own JS using what she had for a challenge, for the calculator, I decided to make a makeshift Apple calculator with its color theme, for the word master, I just left it as it is, I ended successfully make the calculator working in some ways, but there're some small cases and flaws I need to fix
 
+On the way, when I tested her calculator code and compared it with mine, I noticed that she has some this bug, most recognizable in this code:
+
+```
+if (buffer === "0") {
+        return;
+    }
+```
+
+This code makes some edge cases that don't work well when using an operator with 0 as a leading number because it just quit the function right away after it was activated, so I decided to substitute it with this code:
+
+```
+if (buffer === "0") {
+        runningTotal = parseInt(buffer);
+    }
+```
+
+This will include the 0 and calculate it correctly
+
+I also worked on streamlining the calculator in the same time by tweaking the number handling function, this is what I got so far:
+
+```
+function handleNumber(number) {
+    if (buffer === "0") {
+        buffer = number;
+    } else if (buffer && buffer.trim().length > 0) {
+        buffer = "0";
+        buffer += number;
+    } else {
+        buffer += number;
+    }
+}
+```
+
+This makes the code work on the small numbers but not bigger numbers since they are still stuck with the leading 0 she set as a buffer. I decided to add a small fix that makes the number still brute-force itself through the counter. However, it still wasn't working. But in general, it works in some ways, so I just leave it as a record for now
+
+I got burnt out so I decided to borrow Annie's code and check everyone's version for the word master and observe how they did it, then implement the same way, I can't say much because I can't think well on this
+
+With that, I ended the diary of the web design portion of SOS here. thank you, Paul, Paul Swish, and Quinn as they all provided help on the making of the backend design system and portion of this project and helps streamlining it at the same time, like a penultimate mark that helps the project to what it is. Thank you Annie for providing a wonderful front-end design that makes everyone in awe. Good luck on the path you chose and hope that our paths and choices will let us converge again someday in the future, Quinn.
+
+[The Journey continues here]()
