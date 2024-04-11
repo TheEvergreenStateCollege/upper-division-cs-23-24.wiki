@@ -54,3 +54,41 @@ cd <repo_dir>/ai-24sp/prototypes/prototype-xx
 ```
 
 3. If you need to, re-download the MNIST data from [Yann Lecun's website following Week 01 Afternoon's notes](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon).
+
+Extract the data so the files end in `*ubyte` and not `*.gz`
+
+4. Install two Python libraries
+```
+pip3 install numpy pillow
+```
+
+5. Run `load_mnist.py` and make sure that it creates one file `mnist.png` that you can view in VSCode.
+
+```
+$ python3 load_mnist.py
+```
+
+6. Finish typing `network.py` from the Mike Nielsen notes.
+
+7. Add a function to `load_mnist` to load all images, reshape them as Numpy arrays, and zips them together with labels.
+
+We will do this part on screen together in lab.
+
+...
+
+8. Add a function to import `network` and instantiate a neural network with the training and validation data in the expected format.
+
+9. Run `load_mnist` again. You should see epoch training messages.
+
+```
+Epoch 0: 9129 / 10000
+Epoch 1: 9295 / 10000
+Epoch 2: 9348 / 10000
+...
+Epoch 27: 9528 / 10000
+Epoch 28: 9542 / 10000
+Epoch 29: 9534 / 10000
+```
+
+10. Stretch Goal: Save the trained model (weights and biases) as a Python3 pickled object,
+so that we can see its file size, and you can ship it to another team next week.
