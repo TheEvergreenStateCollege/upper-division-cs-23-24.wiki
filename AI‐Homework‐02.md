@@ -9,14 +9,51 @@ This homework has three parts
 
 [Read pages 12 through 26 of the Deep Learning book](https://www.deeplearningbook.org/contents/intro.html)
 
+Connect three paragraphs in your reading with the 3Blue1Brown Notes and with the Mike Nielsen chapter 1 notes.
 
-## Python Programming MNIST Classifier
+## Load and Train MNIST Classifier
 
-[Read Chapter 1 of Mike Nielsen's Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/chap1.html)
+We will continue typing and updating the MNIST Classifier from Mike Nielsen's notes.
+You will be assigned a random prototype from the list below:
 
-Don't worry if you don't understand all the details at first. We will be using *progressive reading*,
-where we read a difficult work multiple times, each time collecting questions in English, writing experiments in Python,
-trying, and then repeating until we can answer our own questions.
+```
+* prototype-01
+  * @Gavin-Bowers
+  * @nathanMCL
+* prototype-02
+  * @pointmeathesky
+  * @JonahEadieEvergreen
+* prototype-03
+  * @AbyssalRemark
+  * @whereismyprozac
+* prototype-04
+  * @ddnsc
+  * @Ryan-Geiser
+* prototype-05
+  * @pswish
+  * @Thalia
+* prototype-06
+  * @AkinaSS
+  * @DawsonWhi
+* prototype-07
+  * @deo2E
+  * @faulkdf
+* prototype-08
+  * @emoleary
+  * @kvothethm
+* prototype-09
+  * @MrTimmyJ
+  * @ndeanon25
+* prototype-10
+  * @EvergreenSpock
+  * @zimbabwe1
+* prototype-11
+  * @poperigby
+  * <tbd>
+```
+
+[Chapter 1 of Mike Nielsen's Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/chap1.html)
+
 
 We will be using Python and the same software setup as in Software Construction:
 * a GitPod workspace
