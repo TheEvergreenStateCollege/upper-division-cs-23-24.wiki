@@ -13,6 +13,7 @@ A company called Tyburn Film Productions says they should have control over whet
 
 This big case is all about who has the right to to decide what happens to a character in a movie or show, especially if the actor is no longer alive. If I was an actor myself, I would hate companies using ai to make me look alive again and use me when I am not alive. But that is just my opinion, I would not know how Cushing would feel about it, maybe some people are ok with it, and others are not which makes this topic difficult.  
 
+## Part 3 AI Technical Reading
 
 
 
