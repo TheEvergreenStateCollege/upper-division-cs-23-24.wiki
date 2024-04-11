@@ -1,7 +1,7 @@
 ## Goals in Class Today
 
 * Work with your partner on the assigned prototype below.
-* Finish typing from the Mike Nielsen notes into `network.py` and the `load_mnist.py`
+* Finish typing from the [Mike Nielsen notes into `network.py`](http://neuralnetworksanddeeplearning.com/chap1.html) and the [`load_mnist.py`](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/ai-24sp/prototypes/prototype-00/load_mnist.py)
 * Download the MNIST data from Yann Lecun's website again if you don't have it on this workspace.
 * Load the training data and begin training a model on your neural network.
 
