@@ -1,7 +1,5 @@
-# Duc's Dev Diary
-
 ## [Video Presentation showcasing how it works](https://youtu.be/WHl3nI-w2O0)
-## [SOS part 2(SC, AI, OS)]()
+## [SOS part 2(SC, AI, OS)](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary:-Season-2)
 
 ## Tuesday, March 12, 2024
 
@@ -55,14 +53,15 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 
 I realize that it doesn't work because the Express request wasn't inside the scope of the findUser function and the request wasn't defined anywhere on this file
 
-I later encountered a problem during sign-in, it seems that the sign-in signup wasn't working. Therefore I asked Quinn for help and he pointed out that my if statement is compromised both as the res.sendFile function needs a special file parameter but it won't able to find it because I sent an Object instead, which is not one of the type and the if function doesn't working because I intercept the parameter in the wrong place and that it just went through with the wrong outcome, there's also another problem I encounter later on using sign-in which I realize that it has been conflicted with the previous handmade localStorage save system while I substitute it with my own database call
+I later encountered a problem during sign-in, it seems that the sign-in signup wasn't working. Therefore I asked Quinn for help and he pointed out that my if statement is compromised both as the res.sendFile function needs a special file parameter but it won't able to find it because I sent an Object instead, which is not one of the type and the if function doesn't working because I intercept the parameter in the wrong place and that it just went through with the wrong outcome, there's also another problem I encounter later on using sign-in which I realize that it has been conflicted with the previous handmade localStorage save system while I substitute it with my database call
 
 After I rest for a while and come back, it gets a new error again. god forbid me to be successful in something important, even if it's a last-minute change
 
-it turns out that when my laptop got reset, it resets the autossh connection. I just need to turn on the ssh command again, later on I substitute it with a background-implemented one
+it turns out that when my laptop got reset, it resets the autossh connection. I just need to turn on the ssh command again, later on, I substitute it with a background-implemented one
 
-###########
-Today I wake up and try to solve the problem that I got yesterday night about the conditions in this code execute the wrong way. For more information, when I run this code 
+## The Start
+
+Today I woke up and tried to solve the problem that I got yesterday night about the conditions in this code executing the wrong way. For more information, when I run this code 
 
 ```
 // Check if user exists and password matches
@@ -78,8 +77,9 @@ Turns out there's also another listen that's currently active alongside my code 
 
 This evening, Paul gathers us again for his office hour last check before Thursday's main demo day. We help each other with our work, making each of me, Torsten, and Riley server's running. We also did the disaster server scenario again to let Riley share with Torsten's server after he couldn't log in, from there, we both set our separate servers inside the Nginx and made our server running
 
-#####################
-I think this is how you can commit things without stuck in the main branch, at least that helps me in the late night doing all of these work
+## In progress...
+
+I think this is how you can commit things without being stuck in the main branch, at least that helps me late night doing all of this work
 
 ```
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$ git merge origin/branch
@@ -103,8 +103,9 @@ To https://github.com/TheEvergreenStateCollege/upper-division-cs.git
 Branch 'branch' set up to track remote branch 'branch' from 'origin'.
 ```
 
-#############
-After the project, I went back home and thought about adding an extra feature, but on the way, I encountered an error about committing git, I don't have much to say so I left the whole stack trace here. I mostly forgot about what happened but I think it's related on the git commit problem, either it's a detached head or I just have a bunch of thing
+## Part 2
+
+After the project, I went back home and thought about adding an extra feature, but on the way, I encountered an error about committing git, I don't have much to say so I left the whole stack trace here. I mostly forgot about what happened but I think it's related to the git commit problem, either it's a detached head or I just have a bunch of things
 
 ```
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$ git push -u AkinaSS-myownthing main
@@ -709,10 +710,10 @@ nothing to commit, working tree clean
 chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs-2024/web-24wi/assignments/AkinaSS/Intro to web/web-hosting$
 ```
 
-In general, I think to solve this, you need to resolve or restore the file and not commit them yet unless you know that it's going to work well. When you stuck, you need to merge the commit with main by doing `git push -u origin main` or `git merge`. I don't really know but a preventative measure is to creates a new branch every time you start working on something new in the repo
+In general, I think to solve this, you need to resolve or restore the file and not commit them yet unless you know that it's going to work well. When you are stuck, you need to merge the commit with main by doing `git push -u origin main` or `git merge`. I don't know but a preventative measure is to create a new branch every time you start working on something new in the repo
 
 ## Mon, Mar 25, 2024
-Today, I'm adding unit test for the project, just for fun and completionist stuff. I add them with the help of a copilot since I don't got the general theme about them yet, even with the help of chatgpt. The only thing I got so far is it's like a condition test, but more extensive
+Today, I'm adding a unit test for the project, just for fun and completionist stuff. I add them with the help of a copilot since I don't get the general theme about them yet, even with the help of chatgpt. The only thing I got so far is it's like a condition test, but more extensive
 
 ```
 import express from 'express';
@@ -772,17 +773,17 @@ Today I started adding the wishlist feature to the project, unfortunately, I'm h
 
 I finally found a fix, by making a many-to-many relation for both product and wishlist, that a product can appear in many wishlists and a wishlist can have many products. For some reason, the last time I implemented these I got a lot of unresolved errors related to User, maybe I made a mistake in a wishlist to have many users?
 
-I added some more stuff inside and made the system temporarily work in the backend if I submit things straight to Prisma Studio, now it's time for the buggy log-in. I want to implement a system where after a user log-in, it'll take the user straight back to the main page without having to go back. But for the current time, it seems like they just successfully log in and stay there
+I added some more stuff inside and made the system temporarily work in the backend if I submit things straight to Prisma Studio, now it's time for the buggy log-in. I want to implement a system where after a user logs in, it'll take the user straight back to the main page without having to go back. But for the current time, it seems like they just successfully log in and stay there
 
 It seems I found the correct way to do them by making use of `window.location.href` but for some reason, it doesn't work very well, it keeps getting to the page repeatedly
 
-It turns out that the default href for the page locked the button to go to that page every time, I just need to remove the href and attach an Id to the button so the function can repeatedly work, however, it makes the button ugly without the pointer press in like all the other pages did
+It turns out that the default href for the page locked the button to go to that page every time, I just need to remove the href and attach an ID to the button so the function can repeatedly work, however, it makes the button ugly without the pointer press in like all the other pages did
 
 I decide to go to the main CSS file, `style.css` to fix it, however, I encounter a different error
 
 `) expectedcss(css-rparentexpected`
 
-This error occur in this specific code
+This error occurs in this specific code
 
 ```
 @supports (scroll-snap-type) {
@@ -796,7 +797,7 @@ While there's no parenthesis missing as expected, I spent a lot of time checking
 
 There are no answers or fixes related to how it's causing this as I search everywhere including using chatgpt, which always gives false positive information on this, I guess that it conflicts with either of my vs code extensions or default vs code listing since Annie doesn't mention any of this error initially when we talked, however, it works without issue so I'll leave it as it is
 
-This is the final products of the code:
+This is the final product of the code:
 ```
 document.addEventListener('DOMContentLoaded', function() {
         const signInButton = document.querySelector('#signInButton');
@@ -860,8 +861,7 @@ now I have an unauthorized error, it needs a bearer token and I forgot to instal
 
 Update at 1:57 am that day: I successfully posted them to the thunder client but for some reason, it doesn't work on the functions themselves in the script, it gives me an unauthorize and the content type is different since it sends a text/HTML instead of application/JSON
 
-##########
-Thu, Mar 28, 2024
+## Thu, Mar 28, 2024
 I decided to call Paul for help looking at the code since I was too buried in it and couldn't find an answer for myself. It turns out that my bearer token has an extra double quote("") on the token, which should not be there because I using JSON stringify which strings my token, I also found out it was because of my error handling that made it send a text/html content instead, which is not related to the error but also have some connection because I wired a failed case to it. All of these were for the help of Paul pointing out
 
 Paul also gave me some advice on what should be the correct relationship between database models in my schema, but when I tested it, it gave me more errors than I expected. When I re-checking the router and handler, it seemed to be hardcoded and took a long time to change, so I decided to shorter the work and post what it is
@@ -1010,4 +1010,4 @@ I got burnt out so I decided to borrow Annie's code and check everyone's version
 
 With that, I ended the diary of the web design portion of SOS here. thank you, Paul, Paul Swish, and Quinn as they all provided help on the making of the backend design system and portion of this project and helps streamlining it at the same time, like a penultimate mark that helps the project to what it is. Thank you Annie for providing a wonderful front-end design that makes everyone in awe. Good luck on the path you chose and hope that our paths and choices will let us converge again someday in the future, Quinn.
 
-[The Journey continues here]()
+[The Journey continues here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary:-Season-2)
