@@ -10,7 +10,7 @@
 We will continue typing and updating the MNIST Classifier from Mike Nielsen's notes. You will be assigned a random prototype from the list below:
 
 * prototype-01
-  * @Gavin-Bowers
+  * @
   * @nathanMCL
 * prototype-02
   * @AkinaSS
@@ -22,11 +22,11 @@ We will continue typing and updating the MNIST Classifier from Mike Nielsen's no
   * @ddnsc
   * @Ryan-Geiser
 * prototype-05
-  * @pswish
-  * @Thalia
+  * Needs to be created from scratch
+  * @JulianC
+  * @Gavin-Bowers
 * prototype-06
   * Needs to be created from scratch
-  * @poperigby
   * @pointmeathesky
 * prototype-07
   * @deo2E
