@@ -1,4 +1,20 @@
-## 2024-03-12
+
+## AI self-Hosting s24
+
+#### in class exercises
+
+[Neural network activity](wshine-neural-network-activity) 2024-04-03
+
+#### Homework
+
+[Ai Homework 1](wshine-ai-hw1)
+
+
+
+
+## winter24 SOS
+
+### 2024-03-12
 
 ### async
 blocking actions can be done asynchronously in order to
@@ -100,7 +116,3 @@ I think one route that i decided to include in the final version based on my exp
 was the `api/game-history` route that would return all games that a user had participated in.
 This could be useful if we wanted to add some sort of profile page for users to see their stats from previously played games.
 
-
-## 2024-04-03
-
-[Neural network activity](wshine-neural-network-activity)
