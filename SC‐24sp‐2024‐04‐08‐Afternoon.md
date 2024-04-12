@@ -140,12 +140,44 @@ can look up documentation or help guide the discussion.
 Your goal this afternoon, and part of SC Homework 02, is to make progress on improving and refactor your assignment prototype
 to fix these two issues:
 
-### Issue 1: Illegal Moves Don't Confuse Whose Turn is Next
+### Issue 1: Illegal Moves Shouldn't Confuse Whose Turn is Next
 * Illegal moves cause the solver to misunderstand whose turn is next. You should handle these two kinds of illegal moves:
   * Unparseable moves from the human player
   * Either human or solver trying to make a move on a board cell that is not Empty.
 
-### Issue 2: Solver Should Always Win or Draw Against a Human Player
+### Issue 2: Solver Should Rank Moves According to Preventing a Win
+
+The overall goal is complete the solver so that it either always draws against a human player,
+or wins if a win is possible when the human player deviates from the optimal strategy.
+
+You have complete freedom to modify the code, introduce new modules and functions, to solve this problem.
+
+Here is one suggested approach
+
+#### Suggestion 1: Rank Moves According to Closeness to a Win Condition
+
+In `validators/mod.rs` we have a function that checks for all known
+win conditions on a tic-tac-toe board.
+
+If we express these win conditions as a `Vec` of `Set`s of three `Move`s,
+
+```
+let win_
+```
+
+then we can make use of this `Vec` of `Set`s in two ways.
+
+1. We can directly compare a current board if it contains the `Move`s of a `Set` all matching the same player,
+and return a win in a more uniform way than checking columns three down first, rows three across first, etc.
+2. We can measure how close each 
 
 As discussed in class, no matter which player goes first,
 it should always be possible for the other player to end the game in a draw or a win.
+
+To make progress in this direction, add in `ranker.rs` with a pub function that
+takes in a board, and all available moves (created from `list_moves` in `crate::moves::enumerator` module)
+and returns a new 
+
+```
+pub fn ranked_moves_iter(board: &Board, move_list: &Vec<&Move>) -> Iter
+```

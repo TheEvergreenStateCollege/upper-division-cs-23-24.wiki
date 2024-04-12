@@ -20,7 +20,7 @@
 ## Developer Diaries 
 
 Dev diaries are a log of your daily work that can be used to substitute for any
-code interview / homework credit in this class. You can see examples from your
+code interview/homework credit in this class. You can see examples from your
 classmates below. You are encouraged to use code blocks (with triple backticks),
 and you can paste screenshots directly into markdown.
 
@@ -39,7 +39,10 @@ and you can paste screenshots directly into markdown.
 * [Griffin L Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin's-Dev-Diaries)
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
 * [Winston Shine Dev Diary](wiki/wshine-dev-diary)
-* [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary)
+* [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary:-Season-1)
+* [Morgan Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Morgan-Dev-Diary)
+* [Dante Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Dante-Dev-Diary)
+
 
 List of wiki pages
 1. [Ground up getting started in infrastructure setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Infrastructure-Backend-25Jan): Lists out the steps in getting started with EC2 and setting up Express.
@@ -47,6 +50,7 @@ List of wiki pages
 3. [Troubleshoot port error](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Troubleshoot-port-error): Details on some occasion when AWS not properly exited.
 4. [Uploading your csv into you PostgreSQL](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Uploading-data-to-Docker): Adding in all your data into one table.
 5. [Creating a React Dashboard](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/React-Dashboard): Creating a fancy dashboard with React for the front end, build and serve it.
+6. [AWS repair, re-mount instances/volume](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AWS-repair,-re%E2%80%90mount-instances-volume): Provide a fix on how to regain access to an instance that has been disconnected by losing PEM files or a misconfigured firewall
 
 #### Networking
 

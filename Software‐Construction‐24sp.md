@@ -12,27 +12,29 @@
 
 ### Week 1
 
-Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-04
+Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-07, Rust Book Chapters 01-04
 
 * [2024-04-01 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Morning)
 * [2024-04-01 Monday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
 
 ### Week 2
 
-Git-Tac-Toe Commits / Conflicts / Merging; Rustlings 05-06
+Rustlings 08-11, Rust Book Chapters 05-07
+
+* [SC Homework 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9002)
 
 * [2024-04-08 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Morning)
 
 ### Week 3
 
-Git-Tac-Toe Branches, Rustlings 07-08
+Git-Tac-Toe Commits / Conflicts / Merging; 
 
 * [2024-04-15 Monday Morning TBD]()
 * [2024-04-15 Monday Morning TBD]()
 
 ### Week 4
 
-Git-Tac-Toe , Rustlings 09-10
+Git-Tac-Toe Branches
 
 * [2024-04-22 Monday Morning TBD]()
 * [2024-04-22 Monday Morning TBD]()
