@@ -29,4 +29,12 @@ How does a perceptron learn? <br>
 -by adjusting weights, i.e. overtime, the importance of inputs are adjusted overtime. <br>
 
 
+***
 
+## Human Writing
+
+https://www.rosieburbidge.com/post/peter-cushing-performers-rights
+
+Summary: The actor who played Moff Tarkin in the original Star Wars died before the filming of Rogue One so they used a CGI resurrection of him--It looks and sounds like him.
+
+I believe the family, or someone who is named in an actor's will, should have control of who can resurrect the actor. It's awesome to be able to see an actor's work continue posthumously, but there is something eery/off about Moff Tarkin in Rogue One. I can see how it might make the family feel uncomfortable. I heard that Snoop Dogg had to perform a concert with a hologram of Tupac. He left the stage and couldn't perform because it was too emotional. Alternatively, a family might find closure/relief seeing their loved one alive again. Ultimately it's uncertain how everyone will feel, and therefore the loved ones of a dead actor should have control over if the actor is resurrected. 
