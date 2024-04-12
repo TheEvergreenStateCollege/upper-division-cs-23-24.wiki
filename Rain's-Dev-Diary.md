@@ -485,7 +485,30 @@ Context: The key idea is that when a box is passed to move_a_box, its memory is 
    *  Giving b a second owner is undefined behavior, as it would cause Rust to free the box a second time on behalf of b2. It doesn't matter whether the let b2 = b binding happens before or after move_a_box.
 
 However, doing let b2 = b and then println is not undefined behavior. Although b is moved, its data is not deallocated until move_a_box is called at the end. Therefore this program is technically safe, although still rejected by Rust.
+
 ### 4.2
+**Question 1** Consider the following program, showing the state of memory after the last line:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136741/56b715e1-84f0-4a7f-8bce-4ddae84dd50a)
+
+If you wanted to copy out the number 0 through y, how many dereferences would you need to use? Write your answer as a digit. For example, if the correct expression is *y, then the answer is 1. 
+
+Answer: 3
+
+Context: ***y is the correct expression. y has the type Box<&Box<i32>>. It is a heap pointer to a stack reference to a heap pointer. Therefore y must be dereferenced three times, once for each layer of indirection.
+
+Question 2
+
+Consider the following program, showing the state of memory after the last line:
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136741/1b4510cc-378b-430b-ad7c-db238329aa67)
+
+
+Which of the following best explains why v is not deallocated after calling get_first?
+
+Answer:vr is a reference which does not own the vector it points to
+
+Context: References are non-owning pointers. Therefore passing &v to get_first does not move ownership of v into get_first, and subsequently v is not deallocated after get_first ends.
+
 ### 4.3
 ### 4.4
 ### 4.5
