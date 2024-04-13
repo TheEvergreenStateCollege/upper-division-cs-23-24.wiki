@@ -1,3 +1,4 @@
+# ai-24sp
 ## Week 01
 ### 2024-04-03, Wednesday in class
 [Neural Network Activity](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/ai-24sp/assignments/ddnsc/activities/neural_network_activity/neural_network_activity.md)
