@@ -42,6 +42,7 @@ and you can paste screenshots directly into markdown.
 * [Duck Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/My-Dev-Diary:-Season-1)
 * [Morgan Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Morgan-Dev-Diary)
 * [Dante Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Dante-Dev-Diary)
+* [Dee Dee Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Dee-Dee-Dev-Diary)
 
 
 List of wiki pages
