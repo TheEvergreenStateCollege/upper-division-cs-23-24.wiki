@@ -1,6 +1,6 @@
 ## Week 01
 ### 2024-04-03, Wednesday in class
-[Neural Network Activity]() (link path to be added)
+[Neural Network Activity](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/ai-24sp/assignments/ddnsc/activities/neural_network_activity/neural_network_activity.md)
 
 ### 2024-04-04, Thursday in class
 [Prototype-09](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/ai-24sp/prototypes/prototype-09)
