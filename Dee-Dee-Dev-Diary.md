@@ -1,4 +1,3 @@
-# Dee Dee's Dev Diary
 ## Week 01
 ### 2024-04-03, Wednesday in class
 [Neural Network Activity]() (link path to be added)
