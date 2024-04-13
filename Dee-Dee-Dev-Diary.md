@@ -1,3 +1,46 @@
+# sc-24sp
+## Week 01
+### 2024-04-01, Monday Morning in class
+Lecture on:
+- Software Construction
+  - requirements engineering
+  - design
+  - specification
+  - refactoring
+  - testing
+  - maintenance
+- Course roadmap
+- Git-Tac-Toe
+
+### 2024-04-01, Monday Afternoon in class
+Team: Dee Dee & Paul Swisher
+
+- Created and played a tic-tac-toe game that ended in a draw.
+- We used GitPod to commit and pull our changes. 
+- The first game ended in a draw. 
+- The second game we went back a few commits to the move that blocked one of Paul Swisher's winning moves and changed it so that he won instead of the game being a draw.
+- This is the only screenshot I managed:
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/91648500/9eeb3c2e-41f6-482f-b4a4-a30cd8d0495c)
+
+### Homework 01
+#### Part 1. Git-Tac-Toe 
+completed in class with Paul Swisher
+#### Part 2. Reading 
+completed reading and quizzes chapter 1-4
+#### Part 3. Rustlings 
+completed rustlings:
+- `00-intro`
+- `01-variables`
+- `02-functions`
+- `03-if`
+- `04-primitive-types`
+- `05-vecs`
+- `06-move-semantics`
+
+
+"There is nothing to submit online for this assignment. You'll be checked off in-person by Paul during the Monday afternoon session."
+
 # ai-24sp
 ## Week 01
 ### 2024-04-03, Wednesday in class
