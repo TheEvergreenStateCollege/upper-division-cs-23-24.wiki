@@ -1,0 +1,37 @@
+# SC HW 1
+Griffin Loiselle
+
+Rustlings:
+
+***
+
+How do I **compile** rust code? <br>
+rustc name.rs <br>
+-compiles the file <br>
+
+./name <br>
+-executes file <br>
+
+Example: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/808f95fe-5d47-463e-839e-f3df5dfd8f21) <br>
+
+
+***
+Variables:
+
+Variables 5 has two interesting errors: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/4b3738f0-1cee-49dc-8522-83897faa940e)
+Here is the code: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/85c63602-7db7-4c50-8c30-c2388af20d06)
+<br>
+For the first error there is a type mismatch. The variable number is assigned an integer value, and then is reassigned the value of an integer. This brings up another error; the variable number is not mutable, so it should not be able to have its value reassigned. <br>
+First I'll make the variable mutable. Then I'll cast the number three to be a string. To do this I can add quotes around the 3 to make it a string, or I could call the .to_string() method on 3. Note: adding parentheses doesn't technically cast it to integer, instead it assigns the value as a string initially. <br>
+<br>
+Now for the second error: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/2b4ddad4-4e18-48d0-b05c-ff48281e3804) <br>
+
+A string and an integer are being added together, so we receive type mismatch error. <br>
+I believe if I cast the int to a String that the values will be appended, so that won't work. Instead I'll need to cast the variable number to an integer. I'm wondering if this will work. I don't know how casting works with owner ship. <br>
+I used the hint command and it seems my approach is off. They want me to use shadowing: https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing <br>
+
+
