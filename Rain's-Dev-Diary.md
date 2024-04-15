@@ -512,3 +512,17 @@ Context: References are non-owning pointers. Therefore passing &v to get_first d
 ### 4.3
 ### 4.4
 ### 4.5
+
+# Software Construction
+
+## 04/15/24
+
+**Questions**
+
+1) If a value is Copyable (implementing the Copy trait) or being a primitive type, can it always be *moved* (ownership can be transferred in a function call)? yes
+
+      
+2) Can we fix the Move/Copy error by passing a reference? no
+      
+      
+3) If so, how would you change the code below to use references? make a mutable reference
