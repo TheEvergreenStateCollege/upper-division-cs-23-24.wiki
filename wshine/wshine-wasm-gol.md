@@ -39,7 +39,7 @@ firefox available via `apt` which actually installs via snap... not sure why thi
 [install firefox on linux](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-from-your-distribution-package-manager-recommended)
 
 using wsl version 2 and a firefox installation that was not a snap package I was able to
-get headless and non headless tests works using `wasm-pack test --firefox`.
+get headless and non headless tests working when using `wasm-pack test --firefox`.
 
 ##### debugging
 
