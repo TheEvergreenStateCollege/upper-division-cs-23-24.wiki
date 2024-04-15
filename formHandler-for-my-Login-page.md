@@ -1,6 +1,26 @@
 ## NMac Dev Diary
 
+## Rust soo..o far,
 
+What I like about Rust is that when you start a new project with the following command in the WSL terminal: 
+```
+cargo new project-01
+```
+'cargo' being Rust's project manager.<br>
+'new' means to build the directory.<br>
+'project-01' is the name of the project we want to build.<br>
+Rust builds a working directory based on the name you give it. The directory offers the .toml, .lock, and
+src directory.
+
+
+
+
+
+
+
+
+
+_______________________________________________________________________<br>
 ## formHandler.py
 The issue I was having in this Python login formHandler was coming up with how I was going to track a user login session. 
 
