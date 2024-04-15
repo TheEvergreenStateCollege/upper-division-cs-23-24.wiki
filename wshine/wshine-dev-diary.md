@@ -9,6 +9,12 @@
 
 [Ai Homework 1](wshine-ai-hw1)
 
+## Software Construction s24
+
+#### Homework
+
+[wasm_gol](wshine-wasm-gol)
+
 
 
 
