@@ -3,10 +3,11 @@
 ## General Information
 
 * [Rust Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Rust%E2%80%90Setup)
-* [Textbook 1: Building Large Language Models from Scratch](https://www.manning.com/books/build-a-large-language-model-from-scratch)
-* [Textbook 2: Deep Learning](https://www.deeplearningbook.org/)
+* [Online Textbook 1: The Interactive Rust Book (with Quizzes)](https://doc.rust-lang.org/book/)
+* [Online Textbook 2: Rust By Example](https://doc.rust-lang.org/rust-by-example/)
 * [Syllabus]()
-* [Final Project]()
+* Final Project TBD
+  * Our final project in this class will be implementing and modifying the [Game of Life in Rust and WebAssembly]()
 
 ## Schedule
 
@@ -22,22 +23,22 @@ Git-Tac-Toe, Games-by-Mail, Graphs, Solver, Rustlings 00-07, Rust Book Chapters 
 Rustlings 08-11, Rust Book Chapters 05-07
 
 * [SC Homework 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9002)
-
 * [2024-04-08 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Morning)
+* [2024-04-08 Monday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Morning)
 
 ### Week 3
 
-Git-Tac-Toe Commits / Conflicts / Merging; 
+Abstraction, Ranking Moves in Tic-Tac-Toe
 
-* [2024-04-15 Monday Morning TBD]()
-* [2024-04-15 Monday Morning TBD]()
+* [2024-04-15 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9015%E2%80%90Morning)
+* [2024-04-15 Monday Afternoon]()
 
 ### Week 4
 
-Git-Tac-Toe Branches
+Specification, Documentation, rustdoc
 
-* [2024-04-22 Monday Morning TBD]()
-* [2024-04-22 Monday Morning TBD]()
+* 2024-04-22 Monday Morning TBD
+* 2024-04-22 Monday Afternoon TBD
 
 ### Week 5
 
