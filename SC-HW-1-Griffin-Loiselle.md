@@ -53,3 +53,36 @@ In Variables6 I learned two things:
 In Rust you can specify a return type using -> <br>
 Also Rust automatically returns the last expression in a function if not specified. <br>
 Note: take off the semi colon of the last expression
+
+
+***
+
+### If
+
+
+***
+
+### Primitive Types
+
+How do I create an **array**? <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/3ffc9ef4-2478-43f3-8ea2-fadfa52f2fb2) <br>
+This solution would take a lot of time to make if there are 100 elements, so how can I create an array with 100 elements? <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/999d9396-b79a-41c1-b2e1-775a8c5ebc59) <br>
+This solution ^^ also has the same problem as above. <br>
+<br>
+So here is a solution where I can populate each element in the array with the same value. This way I don't have to manually assign each element a value. <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a6268dd7-8632-46a1-81d9-192cf7ab931b) <br>
+
+How would I loop through an array and assign each element a value?
+Would the array need to be mutable? <br>
+
+The Slice Type: <br>
+-A way to reference a contiguous sequence of elements in a collection <br>
+-a type of reference, so it does not have ownership <br>
+
+
+
+
+***
+
+### Vecs
