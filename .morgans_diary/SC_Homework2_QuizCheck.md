@@ -9,7 +9,9 @@
 
 <details>
   <summary>Chapter 6</summary>
+
 ![6 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f29c96bc-8426-4709-b137-1cb7073613ca)
+
 </details>
 
 ![6 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/221da53c-a3d6-4af5-829c-9f48607b40d9)
