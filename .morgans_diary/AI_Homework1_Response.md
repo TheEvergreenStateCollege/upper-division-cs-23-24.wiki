@@ -4,4 +4,5 @@ The Unjust Enrichment Lawsuit illustrates a side-effect of the progression of ar
 
 Earlier this year, the voices of elementary-school and high-school age children were- according to the direction of their parents- revived, briefly, to take part in a campaign to reform American gun laws. This campaign parallels the efforts to reanimate the dead, a commonly taboo subject, but with an exceedingly positive response. These childrens’ voices weren’t used to generate profit for the parents, but few people would question that the terse synthesized message stating their identities, and their fates, didn’t reflect the wishes of the deceased. In the event of the film production introduced above, it feels less clear that the film actor was being honored in the film’s depiction of him rather than exploited for the attention posthumous role spawned.
 
+:books: [return to diary...](Morgan-Dev-Diary) :book: 
 
