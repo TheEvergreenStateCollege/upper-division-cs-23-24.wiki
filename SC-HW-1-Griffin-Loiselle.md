@@ -1,7 +1,7 @@
 # SC HW 1
 Griffin Loiselle
 
-Rustlings:
+## Rustlings:
 
 ***
 
@@ -17,7 +17,7 @@ Example: <br>
 
 
 ***
-Variables:
+### Variables:
 
 Variables 5 has two interesting errors: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/4b3738f0-1cee-49dc-8522-83897faa940e)
@@ -32,6 +32,24 @@ Now for the second error: <br>
 
 A string and an integer are being added together, so we receive type mismatch error. <br>
 I believe if I cast the int to a String that the values will be appended, so that won't work. Instead I'll need to cast the variable number to an integer. I'm wondering if this will work. I don't know how casting works with owner ship. <br>
+<br>
 I used the hint command and it seems my approach is off. They want me to use shadowing: https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing <br>
+<br>
+**Shadowing** is when you create a variable with the same name as another variable. The compiler refers to the second variable from that point forth. <br>
+<br>
+So I'm going to reapproach the problem using shadowing. <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/52e59687-1f08-4e93-a31f-42aba854bbec)
+<br>
+<br>
+In Variables6 I learned two things:
+* constants can be declared in any scope, including globally
+* the type must be stated
 
 
+***
+
+### Functions
+
+In Rust you can specify a return type using -> <br>
+Also Rust automatically returns the last expression in a function if not specified. <br>
+Note: take off the semi colon of the last expression
