@@ -1,10 +1,26 @@
 <details>
   <summary>Chapter 6</summary>
+<details>
+  <summary>Chapter 6</summary>
 ![5 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/1796f2c1-e10c-4555-9e5f-f748fb5eb316)
 
+</details>
+<details>
+  <summary>Chapter 6</summary>
+
 ![5 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/0823b792-c8a3-418a-b7f8-34cbc37b6309)
+</details>
+<details>
+  <summary>Chapter 6</summary>
+
 ![5 3a](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f5c1a4b7-a897-4db9-8224-d2c84481030d)
+
+</details>
+<details>
+  <summary>Chapter 6</summary>
 ![5 3b](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/a3aaf4bd-b8f5-4c01-a6bb-2cdf814604a9)
+</details>
+
 </details>
 
 
