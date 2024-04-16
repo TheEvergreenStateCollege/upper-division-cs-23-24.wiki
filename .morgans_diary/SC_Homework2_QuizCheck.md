@@ -1,3 +1,5 @@
+
+![7 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/682ed021-7d7e-4a92-8cf4-7a4000d11dc6)
 <details>
   <summary>Chapter 5</summary>
   Section 1:
