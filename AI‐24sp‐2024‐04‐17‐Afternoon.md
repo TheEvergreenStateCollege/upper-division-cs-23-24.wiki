@@ -25,15 +25,27 @@ what needs to be done.
 ### 1. Complete your `network.py` and `load_mnist.py`
 
 [Make sure you have data downloaded and unzipped from previous labs]()
+and that you have a [`requirements.txt`](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/ai-24sp/prototypes/prototype-00/requirements.txt) file with any Python packages you need. Currently it should contain
 
-You can list the files you have and check the sizes. (Your username and group name will look different.)
+```
+pillow
+numpy
+```
+
+You can install the packages in this file by running this command:
+
+```
+pip3 install -r requirements.txt
+```
+
+You can list the data files you have and check the sizes. (Your username and group name will look different.)
 
 ```
 $ ls -lh *ubyte
--rw-r--r--  1 cryptogoth  staff   7.5M Jul 21  2000 t10k-images-idx3-ubyte
--rw-r--r--  1 cryptogoth  staff   9.8K Jul 21  2000 t10k-labels-idx1-ubyte
--rw-r--r--  1 cryptogoth  staff    45M Apr  2 18:04 train-images-idx3-ubyte
--rw-r--r--  1 cryptogoth  staff    59K Apr  2 18:04 train-labels-idx1-ubyte
+-rw-r--r--  1 username  staff   7.5M Jul 21  2000 t10k-images-idx3-ubyte
+-rw-r--r--  1 username  staff   9.8K Jul 21  2000 t10k-labels-idx1-ubyte
+-rw-r--r--  1 username  staff    45M Apr  2 18:04 train-images-idx3-ubyte
+-rw-r--r--  1 username  staff    59K Apr  2 18:04 train-labels-idx1-ubyte
 ```
 
 Also make sure that you are gitignoring them
@@ -53,9 +65,12 @@ diff ./network.py ../prototype-00/network.py
 diff ./load_mnist.py ../prototype-00/load_mnist.py
 ```
 
-This will reveal any typographical errors, which you can fix or copy over.
+This will reveal any typographical errors.
 
-Try running the sc
+Try running the script `load_mnist.py` and correlate any errors you are seeing with the
+diffs revealed above.
+
+You can fix the typo's or copy over files to resolve the differences.
 
 #### Alternative 
 You may also use files from this repo
@@ -84,4 +99,8 @@ You can then run this to start training to compare
 python3 run.py
 ```
 
-### 2. 
+### 2. Log your training runs
+
+After you've resolved any differences, when you run 
+
+You can persist 
