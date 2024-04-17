@@ -17,7 +17,7 @@ This big case is all about who has the right to to decide what happens to a char
 
 The reading talks about artificial intelligence (AI), to be more specific, a focus on deep learning which involves building complex concepts  from simpler ones in a layered graph structure. In the beginning of the reading, it mentioned a successful Ai achievement which involved IBM’s Deep Blue chess-playing system defeating world champion Garry Kasparov in 1997. AI systems need the ability to acquire their own knowledge, by extracting patterns from raw data. This capability is known as machine learning. Machine learning allowed computers to tackle problems involving knowledge of the real world and make decisions that appear subjective. A simple machine learning algorithm called logistic regression can determine whether to recommend cesarean delivery (Mor-Yosef et al., 1990). Another simple machine learning algorithm called naive Bayes can separate legitimate e-mail from spam e-mail. How these machines perform depends on how much data they are given. 
 
-
+# Ai Homework 03
 
 
 
