@@ -1,3 +1,4 @@
+[Back to AI Self-Hosting Spring 2024](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)
 
 ## Gradient Descent
 
