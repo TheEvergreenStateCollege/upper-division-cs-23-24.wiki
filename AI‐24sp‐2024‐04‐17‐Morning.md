@@ -1,7 +1,7 @@
 
 ## Gradient Descent
 
-[3Blue1Brown Notes Gradient Descent Notes]()
+[3Blue1Brown Notes Gradient Descent Notes](https://www.3blue1brown.com/lessons/gradient-descent)
 
 ### Review
 
@@ -11,12 +11,48 @@
 
 ### Models as Probabilistic Compiled Output of Training
 
-* Parameters (weights and biases). How many parameters 
+* Each model is just a collection of parameters that can be *trained*, that can be run as part of *inference*
+  * For neural networks, these parameters weights and biases
+  * For other machine learning algorithms, they may be different
+    * e.g. Support Vector Machines (SVMs or Nearest Neighbor Clustering, which can be used to classify spam
+    * Generative Pre-trained Transformers (GPTs) 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/802dfa2c-e773-4e77-bedf-b0e9b4ab9ab8)
+
+* How many parameters for the MNIST neural network from 3blue1brown?
+  * How many parameters for the Mike Nielsen code that we are typing in lab?
+  * Are they different?
+* If each weight or bias is a 64-bit floating point number, how big should a model file be?
 * How many parameters are on some popular HuggingFace models?
+
+### Cost Function
+
+* We can calculate the cost (or "error") for a single training example (datapoint) by
+  * Presenting the input data to the input layer (it's a 784-pixel image for MNIST)
+  * Calculating each next layer based on the weights from the previous layer, and comparing to biases
+  * At the output layer, comparing it to our label
+* But there are many many (60,000) training examples.
+  * What does the value of the cost function for each one mean?
+
+### Hyperparameters
+
+* Learning rate $\eta$
+  * how quickly we move around the "cost function landscape", or explore
+* Mini batch size
+  * how many datapoints we average at each step of SGD
+* Number of epochs
+  * how many times we run through all the datapoints, in chunks of mini-batches
 
 ### Data and Labels
 
-* For supervised learning: for tuples of `(data, label)`,is the training different than 
-* What is the difference between 
+* For supervised learning: training data looks like tuples of `(data, label)`
+* What is the difference between training data and test data?
 
-### Cost Function
+## Our Goal in Lab on Thursday
+
+In teams or solo:
+* Do a complete training run on MNIST data
+* Save our model parameters as a file (Python pickle)
+* Load it again, so we don't have to train each time, and classify some MNIST digits from the validation set
+* Exchange it with another team and compare our files.
+* What to pass along about the model's training
