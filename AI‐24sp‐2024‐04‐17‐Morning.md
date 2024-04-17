@@ -48,6 +48,10 @@
 * For supervised learning: training data looks like tuples of `(data, label)`
 * What is the difference between training data and test data?
 
+## In-Class Activity
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003
+
 ## Our Goal in Lab on Thursday
 
 In teams or solo:
