@@ -1,5 +1,6 @@
 # Paul Pham Dev Diary
 
+[2024-04-16 MNIST Training](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9016)
 [2024-04-06 GPU Installation](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9006)
 
 ## 26 March 2024 - Tuesday
