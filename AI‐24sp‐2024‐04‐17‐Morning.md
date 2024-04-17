@@ -3,6 +3,10 @@
 
 [3Blue1Brown Notes Gradient Descent Notes](https://www.3blue1brown.com/lessons/gradient-descent)
 
+We'll all create Dev Diary entries describing our training runs as it explores the landscape via gradient descent
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9016
+
 ### Review
 
 * We downloaded MNIST handwritten digit data
