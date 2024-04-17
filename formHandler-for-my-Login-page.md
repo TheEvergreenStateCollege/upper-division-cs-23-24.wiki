@@ -1,6 +1,7 @@
 ## NMac Dev Diary
 
-## Rust soo..o far,
+## Rust soo..o far, <br>
+4/15/2024
 
 What I like about Rust is that when you start a new project with the following command in the WSL terminal: 
 ```
