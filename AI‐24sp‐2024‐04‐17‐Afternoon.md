@@ -38,6 +38,7 @@ and that you have a [`requirements.txt`](https://github.com/TheEvergreenStateCol
 ```
 pillow
 numpy
+pbjson
 ```
 
 You can install the packages in this file by running this command:
