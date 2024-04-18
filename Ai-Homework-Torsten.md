@@ -26,6 +26,13 @@ This After, Duck and I trained prototype 04. Before we began the training, we ha
 ```
 ```
 
+### AI Technical Reading
+
+This is where my answers will go
+
+
+### Human Writing 
+
 
 
 
