@@ -11,7 +11,7 @@ cargo new project-01
 'new' means to build the directory.<br>
 'project-01' is the name of the project we want to build.<br>
 Rust builds a working directory based on the name you give it. The directory offers the .toml, .lock, and
-src directory.
+src directory with the ```project-01.rs```<br> file.
 
 
 
