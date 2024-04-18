@@ -24,7 +24,60 @@ The reading talks about artificial intelligence (AI), to be more specific, a foc
 This After, Duck and I trained prototype 04. Before we began the training, we had to add ```train.py``` , ```run_model.py``` , and ```load_mnist``` to our prototype 04 directory. Below is the result from our training:
 
 ```
+Number of images 60000
+width 28
+height 28
+start image data at byte 16
+end image data at byte 47040016
+length of sliced 1D image data <class 'list'>
+Shape of data straight from file (60000, 784, 1)
+Training image shape (60000, 784, 1)
+Number of training labels 60000
+Training labels shape (60000, 10, 1)
+Number of images 10000
+width 28
+height 28
+start image data at byte 16
+end image data at byte 7840016
+length of sliced 1D image data <class 'list'>
+Shape of data straight from file (10000, 784, 1)
+Number of training labels 10000
+/workspace/upper-division-cs/ai-24sp/prototypes/prototype-04/network.py:137: RuntimeWarning: overflow encountered in exp
+  return 1.0/(1.0+np.exp(-z))
+Epoch 0: 4020 / 10000
+Epoch 1: 5030 / 10000
+Epoch 2: 5107 / 10000
+Epoch 3: 5453 / 10000
+Epoch 4: 5970 / 10000
+Epoch 5: 5978 / 10000
+Epoch 6: 6129 / 10000
+Epoch 7: 6135 / 10000
+Epoch 8: 6240 / 10000
+Epoch 9: 6163 / 10000
+Epoch 10: 6265 / 10000
+Epoch 11: 6356 / 10000
+Epoch 12: 6787 / 10000
+Epoch 13: 6906 / 10000
+Epoch 14: 6861 / 10000
+Epoch 15: 6906 / 10000
+Epoch 16: 7168 / 10000
+Epoch 17: 7321 / 10000
+Epoch 18: 7119 / 10000
+Epoch 19: 7475 / 10000
+Epoch 20: 7539 / 10000
+Epoch 21: 7354 / 10000
+Epoch 22: 7672 / 10000
+Epoch 23: 7472 / 10000
+Epoch 24: 7540 / 10000
+Epoch 25: 7661 / 10000
+Epoch 26: 7684 / 10000
+Epoch 27: 7664 / 10000
+Epoch 28: 7661 / 10000
+Epoch 29: 7658 / 10000
+Epoch 30: 7540 / 10000
+Epoch 31: 7546 / 10000
 ```
+Did not finish because it was too slow and I had to go to work.
 
 ### AI Technical Reading
 
