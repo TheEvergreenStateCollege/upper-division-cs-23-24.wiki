@@ -209,11 +209,15 @@ You can publish your `.pbjson` file to exchange with another team by creating a 
 
 https://github.com/TheEvergreenStateCollege/upper-division-cs/releases
 
+You can use the tag `mnist-unoptimized-models`
+
 You can also post in the Discord channel, attach to an email, or another
 method. Committing and pushing to the class monorepo is discouraged, as this is a generated file and many of your classmates
 may be generating similar ones.
 
 Try a model from another team and see if it can classify some of the same images yours can.
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/releases/tag/mnist-unoptimized-models
 
 Print out the model's `sizes`, `num_layers` to see that they are the same,
 and that the `weights` and `biases` members are the same *shape*, but will contain different values.
