@@ -10,4 +10,10 @@ Next, we want to increase the success rate of the model by adjusting the paramet
 
 But before we can adjust the code and execute it we need to install Numpy and Pillow using PIP. 
 
-We are encountering indentation errors in our code. 
+We are encountering indentation errors in our code.
+We fixed the indentation by correctly defining the function in scope.
+
+We were able to run the program, but it's taking a long time...
+
+
+
