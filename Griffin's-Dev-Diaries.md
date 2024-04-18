@@ -3,7 +3,7 @@
 * SC Guessing Game: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Guessing-Game-%E2%80%90-Griffin-Loiselle
 * AI HW 01: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-HW-01-Griffin
 * SC HW 2: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-2-Griffin-Loiselle
-* AI Training -- https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Training-Prototype-06
+* AI Training: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Training-Prototype-06
 
 
 # Griffin's Dev Diary 01:
