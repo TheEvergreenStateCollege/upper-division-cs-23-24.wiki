@@ -21,7 +21,7 @@ The reading talks about artificial intelligence (AI), to be more specific, a foc
 
 ### Ai Afternoon session 4-18-2024
 
-This After, Duck and I trained prototype 04. Before we began the training, we had to add ```train.py``` , ```run_model.py``` , and ```load_mnist``` to our prototype 04 directory. Below is thr result from our training:
+This After, Duck and I trained prototype 04. Before we began the training, we had to add ```train.py``` , ```run_model.py``` , and ```load_mnist``` to our prototype 04 directory. Below is the result from our training:
 
 ```
 ```
