@@ -1,4 +1,11 @@
+## Goals
 
+Today we will progress towards
+* Training an MNIST classifier through 30 epochs
+* Tuning it through hyperparameters to increase the success rate from its initial value
+* Saving the model (its parameters) into a file
+* Loading the model (its parameters) from a file to validate our model
+* Understanding stochastic gradient descent (SGD), in preparation for understanding backpropagation next week
 
 ### 0. Change to your prototype directory
 
@@ -101,6 +108,38 @@ python3 run.py
 
 ### 2. Log your training runs
 
-After you've resolved any differences, when you run 
+After you've resolved any differences, when you run `load_mnist.py` you will start
+training an MNIST classifier with some default hyperparameters:
 
-You can persist 
+* learning rate (`eta`) of 5.0
+* 30 epochs, complete runs through all mini batches
+* a mini-batch size of 10, the number of datapoints from the training data to consider together in order to take one step in SGD
+
+Create a [dev diary entry](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) for AI Homework 03, dated today, and log your training runs to show
+the progress you've made, including the success rate (number of images successfully classified out of the 
+test set of 10,000), and the hyperparameter settings you used to achieve it.
+
+### 3. Persist your models
+
+Currently, after your training run is over, your model is lost.
+No matter how high of a success rate you achieved, you can't reuse that classifier
+or distribute it.
+
+Not to worry, now we will add some lines to your `network.py` to persist your MNIST
+classifier to a file, using the package [`pbjson`](), or Packed Binary Javascript Object Notation.
+
+Those of you who have taken web programming courses before will recognize the JSON format.
+This is merely a binary-optimized version of it that saves space through compression.
+
+Add these lines to `network.py` (without the plus signs or the other diff format characters)
+
+<img width="474" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e1a04776-8fdd-4d20-ba13-578b534dfa17">
+
+At the end of `load_mnist.py` add the following line
+
+```
+nn.saveToPBJSON("model.pbjson")
+```
+
+where you can change the filename `model.pbjson` here,
+or rename it after its been created and your know its success rate.
