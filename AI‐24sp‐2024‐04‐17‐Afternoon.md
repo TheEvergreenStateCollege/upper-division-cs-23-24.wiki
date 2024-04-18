@@ -66,11 +66,16 @@ $ cat ../.gitignore
 *.gz
 ```
 
-Create a diff to show the difference between the current Python files and the one in `prototype-00`.
+You can copy files from this pull request
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1372/files
+
+If you save them over files in your prototype directory, you can run `git diff` to show changes
 
 ```
-diff ./network.py ../prototype-00/network.py
+git diff ./network.py 
 ```
+
 The diffs may reveal typographical errors.
 
 You should copy over three new files which you can use to do the following tests.
