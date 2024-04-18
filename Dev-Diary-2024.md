@@ -13,6 +13,7 @@ cargo new project-01
 Rust builds a working directory based on the name you give it. The directory offers the .toml, .lock, and
 src directory with the ```project-01.rs```<br> file. <br>
 
+![Screenshot (502)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/76b489db-524c-4a2b-8c75-31c2ebc63308)
 
 
 
