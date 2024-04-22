@@ -1,6 +1,8 @@
-Week 1: Team prototype work, week1. We worked on transcribing the provided code then proceeded to refactor and trace down errors. Team leveraged current Rust knowledge to continue improving. Teammate G continued on their own after class
-Week 2: Team prototype 11, team worked on implementing latest code changes from prototype 0, 111 was basically empty. Began factoring the win condition. 
-Week 4: Worked on trying to refactor the avenue and street function in the rust address problem. 
+* Week 1: Team prototype work, week1. We worked on transcribing the provided code then proceeded to refactor and trace down errors. Team leveraged current Rust knowledge to continue improving. Teammate G continued on their own after class
+
+* Week 2: Team prototype 11, team worked on implementing latest code changes from prototype 0, 111 was basically empty. Began factoring the win condition. 
+
+* Week 4: Worked on trying to refactor the avenue and street function in the rust address problem. 
 I ended the day with chasing a theory:
 ```
 use rand::Rng;
