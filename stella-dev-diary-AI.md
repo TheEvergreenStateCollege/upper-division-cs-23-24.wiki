@@ -1,4 +1,7 @@
+HW1
 
+
+HW3
 1. Connectionism and Distributed Representation Approach:
    Connectionism uses artificial neural networks to simulate brain-like information flow.
    Distributed representation encodes knowledge across many neurons.
