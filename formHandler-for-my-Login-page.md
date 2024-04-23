@@ -16,8 +16,30 @@ src directory with the ```project-01.rs```<br> file. <br>
 ![Screenshot (502)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/76b489db-524c-4a2b-8c75-31c2ebc63308)
 
 
+## 04/23/2024
+### Rustlings...
+I cloned the rustlings git repo to through my WSL terminal. While using VS code, none of the <br> 
+```rustlings run exercisename.rs``` or``` rustc exercisename.rs``` followed by ```./exercisename.rs```commands worked.<br>
+I recieve a rustlings command not found...<br>
 
+next I ran this command ``` cargo install --path . ```<br>
+While still in my Windows VS code environment, through the WSL Ubuntu terminal...<br>
 
+it appears I was able to set up the Rustlings Git repository.
+```
+⚠️  Compiling of exercises/00_intro/intro2.rs failed! Please try again. Here's the output:
+error: cannot find macro `printline` in this scope
+  --> exercises/00_intro/intro2.rs:11:5
+   |
+11 |     printline!("Hello there!")
+   |     ^^^^^^^^^ help: a macro with a similar name exists: `println`
+  --> /rustc/25ef9e3d85d934b27d9dada2f9dd52b1dc63bb04/library/std/src/macros.rs:138:1
+   |
+   = note: similarly named macro `println` defined here
+
+error: aborting due to 1 previous error
+```
+This let me know that ```rustlings verify```'s path was set and the ```rustlings``` commands should work now.<br>
 
 
 
