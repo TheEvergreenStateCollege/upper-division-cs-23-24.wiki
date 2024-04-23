@@ -18,7 +18,7 @@ src directory with the ```project-01.rs```<br> file. <br>
 
 ## 04/23/2024
 ### Rustlings...
-I cloned the rustlings git repo to through my WSL terminal. While using VS code, none of the <br> 
+I cloned the rustlings git repo through my WSL terminal. While using VS code, none of the <br> 
 ```rustlings run exercisename.rs``` or``` rustc exercisename.rs``` followed by ```./exercisename.rs```commands worked.<br>
 I recieve a rustlings command not found...<br>
 
