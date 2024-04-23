@@ -37,7 +37,7 @@ Abstraction, Ranking Moves in Tic-Tac-Toe
 
 Specification, Documentation, rustdoc
 
-* 2024-04-22 Monday Morning TBD
+* [2024-04-22 Monday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9022%E2%80%90Morning)
 * 2024-04-22 Monday Afternoon TBD
 
 ### Week 5
