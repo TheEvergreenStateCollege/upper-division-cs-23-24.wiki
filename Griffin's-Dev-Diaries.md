@@ -4,6 +4,8 @@
 * AI HW 01: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-HW-01-Griffin
 * SC HW 2: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-2-Griffin-Loiselle
 * AI Training: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Training-Prototype-06
+* AI HW 03: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-Homework-03
+
 
 
 # Griffin's Dev Diary 01:
