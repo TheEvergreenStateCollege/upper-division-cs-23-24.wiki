@@ -161,20 +161,19 @@ Choices (choose all that apply)
 
 ## Human Writing
 
-[Read/listen Part I of an interview of David Deutsch by Naval Ravikant and Brett Hall](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Reading%E2%80%90Deutsch%E2%80%90Files%E2%80%90I)
+Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise.
+(You don't have to complete it first).
 
-Write a response to this piece of 500 words or more.
-Use any of the questions below to guide your thinking or react against them.
+Use the questions below to choose a topic about AI ethics.
 
-* Form and describe a potential philosophy of AI use. When and in what contexts might you choose to use AI in your own life?
-  * Are there any principles that led you to choose this personal policy?
-  * Are there specific examples of situations that have guided your choices for or against?
-  * What is David Deutsch's apparent philosophy of AI use? How have his thoughts affected your policy if at all?
-* What is creativity?
-  * What is David Deutsch's apparent definition of creativity? Or, what does he think creativity is not? (anti-definitions)
-  * Is it necessary for AIs to be creative in order to be considered intelligent, or vice versa?
-  * Is creativity important? Why or why not?
-    * Expand your answer above to include both your own personal preferences and circumstances, as well as within human society as a whole.
-  * Are there any negative effects of creativity or creative freedom? Why or why not?
+* Consider the Warren Buffett voice cloning demonstration.
+  * How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
+  * [$25million lost in AI-generated video call fraud](https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/)
+  * What safeguards if any should govern the right to voice clone actors or public figures from freely available recordings on the internet?
+* What thoughts or feelings do you have right now, before hearing your synthesized voice?
+  * Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?
+  * Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died.
+    * Should family members have the right to create AI simulated personalities of the deceased?
+    * If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
 
 Write your response as a dev diary entry wiki page, [linked to from your personal dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
