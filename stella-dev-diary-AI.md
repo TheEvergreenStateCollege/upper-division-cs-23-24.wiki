@@ -48,4 +48,33 @@ HW3
    The term "stochastic" refers to using random samples (mini-batches) from the training data for weight updates.
    Unlike normal gradient descent (which uses the entire dataset), SGD processes smaller subsets, making it faster and more adaptable.
    SGD can escape local minima and handle large datasets efficiently.
+HW 4
+Symbols
 
+A. 
+
+B. 
+
+C. 
+
+D. 
+
+Meanings
+
+i. Activations from previous layer C
+
+ii. Bias of this neuron, or threshold for firing D
+
+iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range? A
+
+iv. Weights from the previous layer to this neuron B
+1.
+
+2.
+3.
+4. changes to the weights of all the neurons "requested" by each training data
+5. a cautious person calculating how to get down a hill
+making a small change to one law at a time chosen by random groups of 
+ people, until everyone in the country has been asked at least once
+6. 12
+7. 
