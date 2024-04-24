@@ -8,9 +8,18 @@ https://sebastianraschka.com/faq/docs/gradient-optimization.html
 
 ## Questions
 
+[Today's Colab Notebook](https://colab.research.google.com/drive/1cYp0gCDZE_Jr38zqcLQsRg_bIuLNSQWf?usp=sharing)
+
 [AI Homework 04](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004)
 
 ## Finetuning Demo
+
+What is finetuning? Any kind of additional training to "improve" a model with a second dataset,
+that is "close to" the original dataset, that is usually faster and less expensive.
+
+For example: if you have a model that recognizes Spanish, you can finetune it to recognize Italian more easily than languages.
+For our MNIST classifier: we could probably finetune it to recognize handwritten letters as well as numeric digits,
+with the right dataset.
 
 We will do some or most parts of this activity tomorrow in Thursday afternoon lab.
 
