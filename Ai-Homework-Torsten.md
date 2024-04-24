@@ -84,7 +84,9 @@ Did not finish because it was too slow and I had to go to work.
 #### Deep learning Questions
 Connectionism in terms of this class is the study of how the neurons in a neural network connect, meaning how they work together. Distributed representation is a way of encoding information in a system where each input is represented by many features, and each feature is involved in the representation of many possible inputs. For example in the text, it talked about a system that can recognize cars, trucks, and birds. "One way of representing these inputs would be to have a separate neuron or hidden unit that activates for each of the nine possible combinations: red truck, red car, redbird, green truck, and so on. This requires nine diﬀerent neurons, and each neuron must independently learn the concept of color and object identity. One way to improve on this situation is to use a distributed representation, with three neurons describing the color and three neurons describing the object identity. This requires only six neurons total instead of nine, and the neuron describing redness is able to learn about redness from images of cars, trucks and birds, not just from images of one speciﬁc category of objects." -Deep learning book
 
+A factor that has led to recent progress in the ability of deep learning to mimic intelligent human tasks is the growth of neural networks. older neural networks were trained on smaller amounts of datasets. Now with faster computers with larger memories and the availability of larger datasets, larger networks are able to achieve higher accuracy on more complex tasks. This trend looks like it is set to continue for decades. Also the availability of GPUs and CPUs has helped make this models more powerful.  
 
+ 
 
 
 
