@@ -81,7 +81,9 @@ Did not finish because it was too slow and I had to go to work.
 
 ### AI Technical Reading
 
-This is where my answers will go
+#### Deep learning Questions
+Connectionism in terms of this class is the study of how the neurons in a neural network connect, meaning how they work together.  
+
 
 
 ### Human Writing 
