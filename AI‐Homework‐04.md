@@ -3,7 +3,7 @@ Homework 04
 
 ## Reading and Questions
 
-### Backpropagation
+### Backpropagation Overview
 
 [3Blue1Brown Chapter 3: Backpropagation](https://www.3blue1brown.com/lessons/backpropagation)
 
@@ -24,9 +24,13 @@ After reading the chapter, attempt an answer to these questions in a dev diary e
   D. $b$
 
 * Meanings
+
  i. Activations from previous layer
+
  ii. Bias of this neuron, or threshold for firing
+
  iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?
+
  iv. Weights from the previous layer to this neuron
 
 
@@ -92,8 +96,71 @@ Remember in our MNIST `train.py` in last week's lab, the mini-batch size was 10.
 
 ### Backpropagation Calculus
 
-[3Blue1Brown Chapter 4: Backpropagation Calculus]()
+[3Blue1Brown Chapter 4: Backpropagation Calculus](https://www.3blue1brown.com/lessons/backpropagation-calculus)
 
+#### Question #1
+
+For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the $$\nabla C$$ (cost function changes)
+matrix below:
+
+<img width="254" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/9015c1d6-b8a4-4fdf-a1bf-7dca5b9ba637">
+
+Answer the question again for this smaller neural network
+
+<img width="719" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df4f85be-6276-4323-920d-271d666b55f7">
+
+#### Question #3
+
+
+
+#### Question #2
+
+<img width="311" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/89b8692d-8036-4644-b299-54171b4bcdf8">
+
+* Symbols
+
+  A. $\sigma$
+
+  B. $w_i$
+
+  C. $a_i$
+
+  D. $b$
+
+* Meanings
+
+ i. Activations from the previous layer
+ ii. Bias of this neuron, or threshold for firing
+
+ iii. Activations of the current layer
+
+ iv. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range
+
+ v. Weights from the previous layer to this neuron
+
+#### Question 3.
+
+In this tree diagram, we see how calculating the final cost function at the first training image 0 $C_0$ is dependent on
+the activation of the output layer $a^(L)$. In turn, $a^{(L)}$ is dependent on the weighted output (before the sigmoid function)
+$z^(L)$, which itself depends on the incoming weights $w^{(L)}$ and activations $a^{(L-1)}$ from the previous layer and the bias
+of the current layer $b^{L}$
+
+<img width="673" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a804c48a-295f-484b-842b-7dac2a7a2f7d">
+
+What is the relationship of this second, extended diagram to the first one?
+
+<img width="366" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1aabfe70-e8d2-4cd1-b812-8562fb532f3c">
+ 
+Choices (choose all that apply)
+
+A. There is no relationship
+B. The bottom half of the second diagram is the same as the first diagram
+C. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.
+D. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$
+E. The first diagram is an improved version of the second diagram with fewer dependencies
+F. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
+
+#### Question 4.
 
 ## Human Writing
 
