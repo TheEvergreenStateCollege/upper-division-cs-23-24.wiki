@@ -86,8 +86,7 @@ Connectionism in terms of this class is the study of how the neurons in a neural
 
 A factor that has led to recent progress in the ability of deep learning to mimic intelligent human tasks is the growth of neural networks. older neural networks were trained on smaller amounts of datasets. Now with faster computers with larger memories and the availability of larger datasets, larger networks are able to achieve higher accuracy on more complex tasks. This trend looks like it is set to continue for decades. Also the availability of GPUs and CPUs has helped make this models more powerful.  
 
- 
-
+The average human brain contains around 86 billion neurons.
 
 
 ### Human Writing 
