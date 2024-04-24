@@ -109,28 +109,27 @@ Answer the question again for this smaller neural network
 
 <img width="719" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df4f85be-6276-4323-920d-271d666b55f7">
 
-#### Question #3
-
-
-
 #### Question #2
 
 <img width="311" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/89b8692d-8036-4644-b299-54171b4bcdf8">
 
 * Symbols
 
-  A. $\sigma$
+  A. $a^{(L-1)}$
 
-  B. $w_i$
+  B. $\sigma$
 
-  C. $a_i$
+  C. $b^{L}$
 
-  D. $b$
+  D. $w^{L}$
+
+  E. $a^{(L)}$
 
 * Meanings
 
  i. Activations from the previous layer
- ii. Bias of this neuron, or threshold for firing
+
+ ii. Bias of the current layer
 
  iii. Activations of the current layer
 
@@ -153,14 +152,12 @@ What is the relationship of this second, extended diagram to the first one?
  
 Choices (choose all that apply)
 
-A. There is no relationship
-B. The bottom half of the second diagram is the same as the first diagram
-C. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.
-D. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$
-E. The first diagram is an improved version of the second diagram with fewer dependencies
-F. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
-
-#### Question 4.
+1. There is no relationship
+2. The bottom half of the second diagram is the same as the first diagram
+3. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.
+4. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$
+5. The first diagram is an improved version of the second diagram with fewer dependencies
+6. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
 
 ## Human Writing
 
@@ -174,11 +171,10 @@ Use any of the questions below to guide your thinking or react against them.
   * Are there specific examples of situations that have guided your choices for or against?
   * What is David Deutsch's apparent philosophy of AI use? How have his thoughts affected your policy if at all?
 * What is creativity?
-  * What is David Deutsch's apparent definition of creativity, or some anti-definitions? 
-  * Is it necessary for AIs to be creative in order to be considered intelligent? Why or why not?
+  * What is David Deutsch's apparent definition of creativity? Or, what does he think creativity is not? (anti-definitions)
+  * Is it necessary for AIs to be creative in order to be considered intelligent, or vice versa?
   * Is creativity important? Why or why not?
     * Expand your answer above to include both your own personal preferences and circumstances, as well as within human society as a whole.
   * Are there any negative effects of creativity or creative freedom? Why or why not?
-  * What is a specific example from your own life, or history, that exemplifies creativity to you?
 
 Write your response as a dev diary entry wiki page, [linked to from your personal dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
