@@ -97,10 +97,9 @@ pip3 install TTS
 ```
 
 Leave this install process and running and begin reading
-the TTS guide
+the TTS guide for synthesizing voices and inference.
 
-```
-```
+https://docs.coqui.ai/en/latest/inference.html
 
 and also the YourTTS zero-shot voice cloning software,
 which uses TTS models and finetunes them.
