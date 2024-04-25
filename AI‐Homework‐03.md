@@ -37,10 +37,10 @@ and $y$ is the correct label for $x$.
 For example `(p,q,r)` is a tensor of third rank, with `p` along the first dimension (which "2D layer"), `q` "rows" in each "2D layer", and `r` "columns" in each "row". 
 
 ```
-([[1,2,3,4],
+[[[1,2,3,4],
   [5,6,7,8],
   [9,10,11,12]]
-)
+]
 ```
 
 Assume your neural network in `network.py` is created with the following layers
