@@ -107,7 +107,7 @@ the TTS guide for synthesizing voices and inference.
 Additionally you will need to run these three command:
 ```
 sudo apt update
-sudo apt install libsnd1
+sudo apt install libsndfile1
 export PATH=$PATH:~/.local/bin
 ```
 
