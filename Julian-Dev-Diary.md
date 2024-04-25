@@ -45,3 +45,12 @@ Connections between neurons strengthen when they are activated simultaneously. W
 
 ### Question 5
 incremental updates are akin to mini batch gradient decent
+
+### Human Writing 
+Consider the Warren Buffett voice cloning demonstration.
+How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
+[$25million lost in AI-generated video call fraud](https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/)
+What safeguards if any should govern the right to voice clone actors or public figures from freely available recordings on the internet?
+
+The unjust enrichment lawsuit & the Warren Buffet voice cloning demonstration raise questions about the legality behind the use of a deceased persons voice/ likeness. Who owns the rights to a deceased persons voice. Can these rights be transferred and licensed? Morally/ Ethically using voice cloning is a gray area. Using videos/ recordings that fall under fair use policy to produce voice cloning software will likely be regulated in the near future. Until the government passes laws regarding the use of AI voice cloning everything is at the discretion of the users/ creators. 
+ https://www.copyright.gov/help/faq/faq-fairuse.html#:~:text=Under%20the%20fair%20use%20doctrine,news%20reporting%2C%20and%20scholarly%20reports 
