@@ -168,7 +168,7 @@ tts_models/en/ljspeech/tacotron2-DDC
 Try generating some text from the stock voice models that come included with TTS.
 
 ```
-tts --text "Interrupting your daily fear fest with some AI generated inspiration" --model_name tts_models/en/ljspeech/tacotron2-DDC --out_path output.wav
+tts --text "if it doesn't come bursting out of you in spite of everything, don't do it." --model_name tts_models/en/ljspeech/tacotron2-DDC --out_path output.wav
 ```
 
 ### Your Chosen Voice (Finetuned)
