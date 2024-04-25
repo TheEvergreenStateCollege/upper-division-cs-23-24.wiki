@@ -45,4 +45,6 @@ Stocastic Gradient Descent --
 
 4. a network takes time to learn. Its weights and biases will be unadjusted to begin with. Without training data to adjust it, the network has no idea how to categorize inputs.
 
-5. 
+5. (1, 3, 4)
+
+6. 
