@@ -125,11 +125,13 @@ which is a particular model for TTS that is designed to make finetuning effectiv
 https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004#human-writing
 ```
 
-## Start TTS Server
+## Test TTS Synthesis
 
-Try generating some text from the stock voice models
+### Stock Voice (Not Finetuned)
 
-Add the Python TTS binaries to your PATH
+Try generating some text from the stock voice models that come included with TTS.
+
+Add the Python TTS binaries to your PATH in GitPod
 
 ```
 export PATH=/home/gitpod/.local/bin:${PATH}
