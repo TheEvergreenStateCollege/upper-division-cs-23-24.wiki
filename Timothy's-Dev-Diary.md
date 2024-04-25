@@ -1,4 +1,5 @@
 This is the start of Timothy's Dev Diary
 
-# AI Homework #4
+# SC Homework #2
+# AI Homework #3
 # AI Homework #4
