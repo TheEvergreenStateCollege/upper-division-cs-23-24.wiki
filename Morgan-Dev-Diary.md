@@ -11,6 +11,6 @@ _-_ Homework _-_
 
 _-_ Labwork _-_
 * :sparkles:  [Dev Diary #3: AI Lab Report(Week 3) - Training MNIST Model](AI_LabReport_Week3) :sparkles:
-
+* :space_invader:  [Dev Diary #3: AI Lab Report(Week 4) - Training MNIST Model](AI_LabReport_Week4) :space_invader:
 ### Software Construction
 * :heart_on_fire:  [Dev Diary #2: SC Quiz Screenshot and Explanations (Rust Chapters 5-7)](SC_Homework2_QuizCheck) :heart_on_fire:
