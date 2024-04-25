@@ -57,8 +57,10 @@ I’m glad you asked this question because I always get confused by this...
 
    </details>
 
-    <details>
-     <summary>7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.</summary>
+<details>
+     <summary>
+7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.
+   </summary>
 Answer: B > A  > C > D
 B – No error-cost, because all outputs are marked correctly.
 A – Some error-cost because 4 in not marked. The rest of the outputs are marked correctly.
