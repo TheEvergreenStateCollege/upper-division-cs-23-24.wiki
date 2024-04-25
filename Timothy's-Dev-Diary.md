@@ -4,7 +4,7 @@ This is the start of Timothy's Dev Diary
 
 [AI Homework #3](#ai-hw-3)
 
-[AI Homework #4](#ai-hw-4)
+# [AI Homework 4](#ai-homework-4)
 
 [Homework](#three)
 
@@ -21,7 +21,4 @@ This is the start of Timothy's Dev Diary
 # AI Homework #3
 #two
 
-#ai-hw-4
-# AI Homework #4
-#three
-## [Section I Want] 
+## [ai-homework-4]
