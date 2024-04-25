@@ -8,6 +8,9 @@ This is the start of Timothy's Dev Diary
 
 [Homework](#three)
 
+# [Heading Link](#section-i-want)
+
+
 
 
 #sc-hw-2
@@ -21,3 +24,4 @@ This is the start of Timothy's Dev Diary
 #ai-hw-4
 # AI Homework #4
 #three
+## [Section I Want] 
