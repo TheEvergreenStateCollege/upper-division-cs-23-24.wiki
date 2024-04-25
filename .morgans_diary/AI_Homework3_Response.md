@@ -22,6 +22,7 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
     </details>
     
 
+CHAPTER 2 GRADIENT DESCENT RESPONSES
    <details>
     <summary>4. Let's say you are training your neural network on pairs of where is a training datapoint (an image in MNIST) and _ is the correct label for _. 
     Why does the neural network, before you've trained it on the first input, output "trash", or something that is very far from the corresponding _? 
@@ -29,6 +30,7 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
 An untrained neural network on the first run is initialized with randomized weight values. As more epochs or batches run through the network and the weights are updated according to their similarity to the output (label) the results of the input will more closely match the label.
     </details>
 
+### Google Colab Notebook Responses
    <details><summary>5. If you have a Numpy array that looks like the following, give its shape as a tuple of maximum dimensions along each axis. 
 For example (p,q,r) is a tensor of third rank, with p along the first dimension (which "2D layer"), q "rows" in each "2D layer", and r "columns" in each "row".
 ([[1,2,3,4],
@@ -52,7 +54,6 @@ I’m glad you asked this question because I always get confused by this...
 
    </details>
 
-CHAPTER 2 GRADIENT DESCENT RESPONSES
     <details>
      <summary>7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.</summary>
 Answer: B > A  > C > D
@@ -70,6 +71,7 @@ D – Lots of error cost. Dead wrong for every output marker.
  What about if the eta was smaller, and we took half-steps or quarter-steps? Now we imagine the mounds were bigger - it would take us a long time to reach the top of a single mound, and if we did we might not have time to explore another (possibly-taller!) mound before the epoch countdown ran out. 
 </details>
 <details>
+### Raschka's Hiker Analogy Reading
 <summary>
     9. Why is the word "stochastic" in the name "stochastic gradient descent", and how is it different than normal gradient descent?
 </summary>
