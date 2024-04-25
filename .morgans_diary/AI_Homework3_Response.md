@@ -69,7 +69,7 @@ D – Lots of error cost. Dead wrong for every output marker.
  How would we be affected by a large eta and took bigger steps? Imagine the mounds were much smaller - we might mistakenly step over our highest point. 
  What about if the eta was smaller, and we took half-steps or quarter-steps? Now we imagine the mounds were bigger - it would take us a long time to reach the top of a single mound, and if we did we might not have time to explore another (possibly-taller!) mound before the epoch countdown ran out. 
 </detail>
-<details>
+<detail>
 <summary>
     9. Why is the word "stochastic" in the name "stochastic gradient descent", and how is it different than normal gradient descent?
 </summary>
@@ -77,4 +77,4 @@ D – Lots of error cost. Dead wrong for every output marker.
  In the hiking activity on Thursday, students in groups of 3 represented training batches of that size. After the three students selected a direction, using the angles of their feet to sense a local maxima, another group of students would switch and calculate the next step. 
  Gradient descent describes the practice of finding minima to reduce error costs. The example above represents a particular type of gradient descent – stochastic gradient descent. Stochastic or iterative gradient descent is achieved by iterating through training batches. This method produces a less smooth path to determining local minima, because each group is different – they have different size feet, or different cooperation patterns producing different results. 
  In the hiking example, to produce the smooth results of standard gradient descent, the entire class would stand on the hill and try to work together to determine the direction of the next step. You can imagine the time it would take for us to coordinate would be longer, and this is similar to the additional computational resources a batch of this size would require. The average of our many conflicting viewpoints would produce a smooth line because the average of our viewpoints would result in a conservative view. This could be beneficial, but it also could inhibit exploration that may lead to producing an accurate answer more quickly, before the epoch limit was reached. 
-</details>
+</detail>
