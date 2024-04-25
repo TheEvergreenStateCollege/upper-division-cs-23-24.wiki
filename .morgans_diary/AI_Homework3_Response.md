@@ -29,6 +29,8 @@ CHAPTER 2 GRADIENT DESCENT RESPONSES
  </summary>
 An untrained neural network on the first run is initialized with randomized weight values. As more epochs or batches run through the network and the weights are updated according to their similarity to the output (label) the results of the input will more closely match the label.
     </details>
+
+
 GOOGLE COLAB NOTEBOOK RESPONSES
    <details><summary>5. If you have a Numpy array that looks like the following, give its shape as a tuple of maximum dimensions along each axis. 
 For example (p,q,r) is a tensor of third rank, with p along the first dimension (which "2D layer"), q "rows" in each "2D layer", and r "columns" in each "row".
@@ -69,6 +71,8 @@ D – Lots of error cost. Dead wrong for every output marker.
  How would we be affected by a large eta and took bigger steps? Imagine the mounds were much smaller - we might mistakenly step over our highest point. 
  What about if the eta was smaller, and we took half-steps or quarter-steps? Now we imagine the mounds were bigger - it would take us a long time to reach the top of a single mound, and if we did we might not have time to explore another (possibly-taller!) mound before the epoch countdown ran out. 
 </details>
+
+
 RASCHKA'S HIKER ANALOGY
 <details>
 <summary>
