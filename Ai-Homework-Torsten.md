@@ -92,9 +92,9 @@ The average human brain contains around 86 billion neurons.
 
 4 )the neural network outputs "trash" or something that is far from right is because our model is not trained, it was just using random weights and biases assigned. To fix the models performance, we need a cost function which calculates how bad our network is.  
 
-5 ) 
+5 ) (1, 3, 4)
 
-6 )
+6 ) [(,),(,)]
 
 7 ) D > C > A > B 
 
@@ -107,9 +107,7 @@ The average human brain contains around 86 billion neurons.
 # Ai Homework 04
 
 ### Human Writing
-```What standards or precedents will you use to judge your participation in this lab from an ethical point-of-view?```
-   
-Duck and I are doing this lab for educational purposes only, I believe posting someone else's voice on the internet without consent is unethical and can lead to misinformation and much more. This lab will stay between my partner and I and our class. 
+
 
 
 
