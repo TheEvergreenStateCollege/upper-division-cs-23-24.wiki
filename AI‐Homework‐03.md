@@ -49,8 +49,17 @@ Assume your neural network in `network.py` is created with the following layers
 net = Network([7,13,2])
 ```
 
-6. What is the shape of the `self.weights` and `self.biases` members in the constructor of `Network`?
-Use the same shape notation as in the previous question.
+6. What is the list of shapes of the `self.weights` and `self.biases` members in the constructor of `Network`?
+Because these are lists of Numpy matrices, the different elements can have different shapes, so your answer will have a slightly different form.
+
+Your answer should look like a list of tuples, such as
+
+```
+[ (1,2), (3,4), (5,6) ]
+```
+
+which means a list of three shapes, the first has 1 row of 2 columns each, the second has 3 rows of 4 columns each,
+and the last has 5 rows of 6 columns each.
 
 7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.
 
