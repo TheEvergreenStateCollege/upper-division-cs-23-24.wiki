@@ -20,3 +20,10 @@ I don't think it is ethical to synthesise someone else's voice without direct co
 When it comes to these digital tools, I honestly do not believe that it is ever ethical to over regulate what someone can do with technology, so obviously I believe that everyone should have the right to clone their own voice, and within a grey area, the right to clone any voice. 
 
 This idea is in a paradox for me, because I think there are controversial and unethical ideas on both sides. 
+
+
+**AI Voice Training Notes:**
+
+We (@faulkdf and @dawsonwhi) used a ~5 minute audio clip of me talking. I read the first few paragraphs of _Moby Dick_. The output audio was clear and understandable, but I was maybe somewhat relived to hear that it didn't quite sound like me. It certainly sounded like an adult male, about 20-30 years old with a Pacific Northwestern American accent, but it wasn't an exact copy of me. I was impressed that our clip sounded as good as it did, seeing that I only gave it about 5 minutes of data to work with. 
+This Lab didn't change my ethical ideas about this, I still have mixed feelings about synthesising voices, but I enjoyed trying to clone mine. 
+One thing I would like to better understand, is are there diminishing returns on how much data you fine-tune/train the model with? Does it get to a point where more data isn't helpful? Or is more data always better?
