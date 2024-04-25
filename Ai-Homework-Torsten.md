@@ -104,6 +104,12 @@ The average human brain contains around 86 billion neurons.
  
 ### Human Writing 
 
+# Ai Homework 04
+
+### Human Writing
+```What standards or precedents will you use to judge your participation in this lab from an ethical point-of-view?```
+   
+Duck and I are doing this lab for educational purposes only, I believe posting someone else's voice on the internet without consent is unethical and can lead to misinformation and much more. This lab will stay between my partner and I and our class. 
 
 
 

@@ -107,9 +107,16 @@ the TTS guide for synthesizing voices and inference.
 Additionally you will need to run these three command:
 ```
 sudo apt update
-sudo apt install libsndfile1
+sudo apt install libsndfile1 ffmpeg sox
 export PATH=$PATH:~/.local/bin
 ```
+
+`libsnd1` is a library for generating the output WAV file and synthesizing sound.
+
+`ffmpeg` is a tool for manipulating encoded media files, especially MP3 for compressed sound.
+
+`sox` is a command-line tool for automated sound editing. It includes `play`, a command-line sound player which is
+useful for playing the sound files you generated (mostly WAV).
 
 ### Docker Method
 
@@ -134,15 +141,38 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Ho
 
 ## Test TTS Synthesis
 
+You can list all models like this
+
+```
+tts --list_models
+```
+
+This will list all available models that are roughly named according to:
+
+```
+<category>/<language>/<phoneme_model>/<vocoder_model>
+```
+
+Where most of the models are in the `<category>` `tts_models`
+
+You'll see a long list of available models. The first time you use any of 
+them, it will be downloaded.
+
+To start, we recommend the Tacotron DDC as a good basic model to start with.
+```
+tts_models/en/ljspeech/tacotron2-DDC
+```
+
 ### Stock Voice (Not Finetuned)
 
 Try generating some text from the stock voice models that come included with TTS.
 
-Add the Python TTS binaries to your PATH in GitPod
+```
+tts --text "if it doesn't come bursting out of you in spite of everything, don't do it." --model_name tts_models/en/ljspeech/tacotron2-DDC --out_path output.wav
+```
 
-```
-export PATH=/home/gitpod/.local/bin:${PATH}
-```
+### Your Chosen Voice (Finetuned)
+
 
 ```
 tts  --text "This is an example!" --model_name tts_models/multilingual/multi-dataset/your_tts  --speaker_wav your.wav --language_idx "en"
