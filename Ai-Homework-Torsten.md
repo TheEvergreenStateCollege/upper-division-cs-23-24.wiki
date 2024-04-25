@@ -94,6 +94,14 @@ The average human brain contains around 86 billion neurons.
 
 5 ) 
 
+6 )
+
+7 ) D > C > A > B 
+
+8 ) When you change the learning rate such as to a larger rate, you will get bigger steps, you could find your minimum faster. However, with such bigger steps, you could also overshoot your minimum. 
+
+9 ) 
+ 
 ### Human Writing 
 
 
