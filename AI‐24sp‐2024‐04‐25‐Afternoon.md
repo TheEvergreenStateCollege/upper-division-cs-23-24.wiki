@@ -104,6 +104,13 @@ pip3 install TTS
 Leave this install process and running and begin reading
 the TTS guide for synthesizing voices and inference.
 
+Additionally you will need to run these three command:
+```
+sudo apt update
+sudo apt install libsnd1
+export PATH=$PATH:~/.local/bin
+```
+
 ### Docker Method
 
 If you both have your own laptop and an installed Docker available, you may choose the Docker
