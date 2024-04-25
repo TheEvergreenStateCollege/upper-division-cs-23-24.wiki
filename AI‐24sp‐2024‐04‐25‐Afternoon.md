@@ -2,12 +2,126 @@
 ## Goals
 
 Today you will have the choice of
-* [Continuing to improve your MNIST classifier]()
+* [Continuing to improve your MNIST classifier](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9017%E2%80%90Afternoon)
 * Training a synthetic voice to apply neural networks and back propagation to another domain
   * (audio instead of visual)
+  * We will call this voice-cloning, which is a form of just-in-time finetuning.
+
+If you wish to choose voice-cloning continue with the instructions below.
 
 In either case, you'll continue to understand
 * Tuning it through hyperparameters to increase the success rate from its initial value
 * Understanding the model as a file that you can transmit
 
-## Work-in-Progress
+## Ethics Preparation
+
+If you have not done so already.
+Attempt an answer to the ethics questions from [AI Homework 04]() in a dev diary entry,
+in particular:
+
+What standards or precedents will you use to judge your participation in this lab
+from an ethical point-of-view?
+
+## Divide Into Groups
+
+Installing and using the TTS voice synthesis software is very resource
+intensive and may cause GitPod to throttle your workspace
+(e.g. this happened to us when training our MNIST classifier).
+
+For example, installing the TTS python package may take more
+than 20 minutes on GitPod. For this reason, we ask you to
+work in pairs or triples to reduce our class's footprint
+on GitPod's cloud servers.
+
+Thanks for your cooperation.
+
+## Collect a Dataset
+
+You can choose to finetune the text-to-speech to your voice or a voice of anyone's publicly
+available recording that you consider it ethical to do so.
+
+(Be sure to justify your choice in your dev diary entries above).
+
+### Your Own Voice
+
+Record your voice with your smartphone. You can step outside of lab or go outside to get
+a more clean recording. You may need to download a third-party app that can export a
+WAV file.
+
+On iPhone, we've had good luck with an app called Voice Recorder, 
+but we are not affiliated with them and there may be better choices.
+
+A 5 minute recording is sufficient, but you may experiment with longer
+recordings after your initial attempt to see if it increases the quality.
+
+### A Publicy-Available Recorded Voice
+
+Use the `LiveRecorder` Firefox plugin to record from Youtube.
+
+Convert from webm to audio-only ogg.
+```
+ffmpeg -i your.webm -vn -acodec copy ./your.ogg
+```
+
+We discard the video portion because
+* it consumes more SSD space
+* TTS is an audio-training only algorithm
+
+Do video-training algorithms exist? They must, for deepfakes on Youtube to exist.
+* I'm not as familiar with open source software that exists if any
+* A survey paper for future reading (https://arxiv.org/ftp/arxiv/papers/2311/2311.06329.pdf)
+
+Split by silence. This automated splitting of files is the killer app for command-line audio tools, imo.
+
+```
+sox ./your.ogg your-.wav silence 1 0.2 0.5% 1 0.2 0.5% : newfile : restart
+```
+
+You can serve these WAV files with a Python server and use your web browser to
+download and preview these clips.
+
+```
+python3 -m http.server
+```
+
+## Install TTS
+
+We recommend using GitPod for this example to be able to spend more time on voice cloning
+and fine-tuning, rather than setting up a Python environment on your own laptop.
+
+At a GitPod command prompt, install the TTS python package.
+
+```
+pip3 install TTS
+```
+
+Leave this install process and running and begin reading
+the TTS guide
+
+```
+```
+
+and also the YourTTS zero-shot voice cloning software,
+which uses TTS models and finetunes them.
+
+
+
+## Start TTS Server
+
+Try generating some text from the stock voice models
+
+Add the Python TTS binaries to your PATH
+
+```
+export PATH=/home/gitpod/.local/bin:${PATH}
+```
+
+```
+tts  --text "This is an example!" --model_name tts_models/multilingual/multi-dataset/your_tts  --speaker_wav your.wav --language_idx "en"
+```
+
+Where `your.wav` is a WAV file from your chosen speaker collected above.
+
+## Goals
+
+Once 
