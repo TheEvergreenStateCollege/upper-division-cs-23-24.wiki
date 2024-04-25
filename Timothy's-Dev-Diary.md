@@ -1,24 +1,16 @@
 This is the start of Timothy's Dev Diary
 
-[SC Homework #2](#sc-hw-2)
+# [SC Homework #2](#sc-homework-2)
 
-[AI Homework #3](#ai-hw-3)
+# [AI Homework #3](#ai-homework-3)
 
 # [AI Homework 4](#ai-homework-4)
 
-[Homework](#three)
-
-# [Heading Link](#section-i-want)
 
 
 
+## [SC Homework #2]
 
-#sc-hw-2
-# SC HW 2
-#one
+## [AI Homework #3]
 
-#ai-hw-3
-# AI Homework #3
-#two
-
-## [ai-homework-4]
+## [AI Homework #4]
