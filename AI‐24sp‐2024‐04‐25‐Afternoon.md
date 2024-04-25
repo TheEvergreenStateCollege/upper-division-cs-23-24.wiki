@@ -78,6 +78,12 @@ Split by silence. This automated splitting of files is the killer app for comman
 sox ./your.ogg your-.wav silence 1 0.2 0.5% 1 0.2 0.5% : newfile : restart
 ```
 
+Having a bunch of short files is most useful for training a model from scratch, which we are not
+doing today for lack of time and GPU compute resources.
+
+However, splitting the sound into many small WAV files lets you re-concatenate some together to
+create a file of the right length (5 minutes, or whatever).
+
 You can serve these WAV files with a Python server and use your web browser to
 download and preview these clips.
 
@@ -180,3 +186,23 @@ tts  --text "This is an example!" --model_name tts_models/multilingual/multi-dat
 
 Where `your.wav` is a WAV file from your chosen speaker collected above.
 
+## Stretch Goals
+
+If you've been able to listen to synthesized outputs of your chosen voice, you've completed the main goal of this lab.
+
+Here are stretch goals to consider:
+
+* Provide a longer `speaker_wav` file to YourTTS. Does it increase the quality of the produced speech?
+  * Along what dimensions? (Human-ness, emotion, fidelity to the original speaker, legibility)
+* Can you train on a different sample from the same speaker, expressing a wildly different emotion, or at a different age?
+
+## Questions
+
+Document your work progress in your dev diary entry.
+Try to include enough steps for someone to reproduce your steps, including screenshots and code blocks if necessary.
+
+Attempt these questions in your dev diary.
+
+* Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable.
+* Has it changed your ethical considerations that you wrote about at the beginning of the lab?
+* What would you better like to understand about the voice cloning process?
