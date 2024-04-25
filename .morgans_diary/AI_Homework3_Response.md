@@ -41,7 +41,8 @@ For example (p,q,r) is a tensor of third rank, with p along the first dimension 
 Answer: (1, 3, 4)
     </details>
 
-  <details><summary>    6. Assume your neural network in network.py is created with the following layers
+  <details>
+<summary>    6. Assume your neural network in network.py is created with the following layers
 net = Network([7,13,2])
 What is the shape of the self.weights and self.biases members in the constructor of Network? Use the same shape notation as in the previous question.
 </summary>
