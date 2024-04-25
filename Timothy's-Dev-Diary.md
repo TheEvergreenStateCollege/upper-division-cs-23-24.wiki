@@ -1,26 +1,18 @@
 This is the start of Timothy's Dev Diary
 
-[Markdown - SC Homework #2](#SC-Homework-#2)
-[Markdown - AI Homework #3](#AI-Homework-#3)
+[SC Homework #2](#sc-hw-2)
 
- Content
+[AI Homework #3](#ai-hw-3)
 
-#SC-Homework-#2
-
+[AI Homework #4](#ai-hw-4)
 
 
-Content 
 
-
+#sc-hw-2
 # SC Homework #2
 
-#AI-Homework-#3
+#ai-hw-3
 # AI Homework #3
 
-Content 
-
-
+#ai-hw-4
 # AI Homework #4
-
-
-Content
