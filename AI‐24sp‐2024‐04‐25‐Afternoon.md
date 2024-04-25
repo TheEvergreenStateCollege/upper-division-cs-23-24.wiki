@@ -56,7 +56,8 @@ recordings after your initial attempt to see if it increases the quality.
 
 ### A Publicy-Available Recorded Voice
 
-Use the `LiveRecorder` Firefox plugin to record from Youtube.
+You may use the [LiveRecorder](https://addons.mozilla.org/en-US/firefox/addon/live-recorder/)
+Firefox plugin to record from Youtube.
 
 Convert from webm to audio-only ogg.
 ```
