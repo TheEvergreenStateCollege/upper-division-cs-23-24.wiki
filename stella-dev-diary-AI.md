@@ -17,8 +17,6 @@ HW3
    Largest AI supercomputer (Hala Point) has 1.15 billion artificial neurons.
    In 2024, DeepSouth aims to simulate human brain-scale networks.
 
-
-
 4. Numpy Array Shape:
    The given Numpy array has dimensions 3x4 (3 rows and 4 columns).
    Its shape is represented as a tuple: (3, 4).
@@ -48,6 +46,26 @@ HW3
    The term "stochastic" refers to using random samples (mini-batches) from the training data for weight updates.
    Unlike normal gradient descent (which uses the entire dataset), SGD processes smaller subsets, making it faster and more adaptable.
    SGD can escape local minima and handle large datasets efficiently.
+
+1.How do the essays hang together? Is 4’s essay an improvement on 3.5’s?
+   4's essay is a little more coherrant but it's still very stiff and robotic.
+
+2. What do you think of ChatGPT as a student writer?
+   ChatGPT can be a valuable tool but it has severely declined in quality in the past few months.
+
+3. Would you use ChatGPT for an assignment? How?
+   Yes and no. It reaaly depends on the project. If I'm learning a new language, I'll maybe ask ChatGPT to break the code down line by line for me so I can get a better understanding. Bing's GPT is better for explaing complicated math problems. But you cannot blindly trust either machines, you need to look at further resources to make sure it is giving you correct information.
+
+4. **How does framing relate to system prompts?**
+   Framing in journalism refers to how a story is presented. Similarly, system prompts guide AI responses. Both shape content by emphasizing specific angles or values.
+
+5. How does the "standard story" relate to AI chat systems?
+   The "Standard Story" (e.g., mass incarceration analysis) influences narratives. AI chat systems like ChatGPT can replicate conventional writing tasks but may struggle with deep analysis.
+
+6. Connecting research assistance to learning technical topics or programming languages:
+   AI chat tools can assist in summarizing content, and refining essays but they shoul not be used as much for finding credible sources. There are some instances, Chat GPT3.5 /4, will 'create' sources and anotations that do not acctually exist.
+
+
 HW 4
 Symbols
 
