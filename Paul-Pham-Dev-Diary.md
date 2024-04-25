@@ -1,5 +1,26 @@
 # Paul Pham Dev Diary
 
+## 2024-04-25 AI Afternoon Lab
+
+"Which voice will you choose for finetuning / synthesizing in the lab this afternoon? What ethical case can be made for this choice?"
+
+I will be using my own voice for this afternoon, but I will collect it from a publicly available recording
+from an Evergreen youtube video. My justification is that it is my voice and I give myself consent for this particular
+one-time use, and I'd like to exercise the toolchain of LiveRecorder plugin to webm to ogg to splitting it into short WAV files.
+
+My initial use of Warren Buffett's voice for reading Berkshire Hathaway annual letters I now find problematic,
+especially since the passing of his partner Charlie Munger. They both have had decades to consent to such recordings,
+and already have a wealth of their voice online saying exactly what they want to say and offer to the world.
+
+As a precedent, people play recordings of loved ones who have passed on to remember them without special consent.
+This is not considered compelling others to perform on-command.
+My standard would be: if this person were alive and present for this playing of a recording or voice synthesis, would
+they be pleased by it? If I'm playing a recording to remember someone I miss, I think that would be well received.
+If I'm doing a functional task, like driving on a long road trip and are choosing to have someone's voice read a book,
+that seems like a much more gray area, especially if they have not licensed their voice for this purpose, like audiobook authors
+have done.
+
+
 [2024-04-16 MNIST Training](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9016)
 [2024-04-06 GPU Installation](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9006)
 
