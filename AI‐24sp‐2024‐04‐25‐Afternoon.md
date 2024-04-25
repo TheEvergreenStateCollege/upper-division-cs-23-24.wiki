@@ -87,7 +87,12 @@ python3 -m http.server
 
 ## Install TTS
 
-We recommend using GitPod for this example to be able to spend more time on voice cloning
+Your team has the choice of either using GitPod or using the Coqui Docker image.
+
+### GitPod Method
+
+If you don't have your own laptop, or don't have Docker available,
+we recommend using GitPod for this example to be able to spend more time on voice cloning
 and fine-tuning, rather than setting up a Python environment on your own laptop.
 
 At a GitPod command prompt, install the TTS python package.
@@ -99,12 +104,26 @@ pip3 install TTS
 Leave this install process and running and begin reading
 the TTS guide for synthesizing voices and inference.
 
+### Docker Method
+
+If you both have your own laptop and an installed Docker available, you may choose the Docker
+method of installing TTS
+
+https://docs.coqui.ai/en/latest/docker_images.html#basic-inference
+
+### While You're Waiting
+
+While you're waiting for installing pip packages or Docker images.
+Read some usage tips to prepare for what you'll run after the installation is complete.
+
 https://docs.coqui.ai/en/latest/inference.html
 
 and also the YourTTS zero-shot voice cloning software,
-which uses TTS models and finetunes them.
+which is a particular model for TTS that is designed to make finetuning effective.
 
-
+```
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004#human-writing
+```
 
 ## Start TTS Server
 
@@ -122,6 +141,3 @@ tts  --text "This is an example!" --model_name tts_models/multilingual/multi-dat
 
 Where `your.wav` is a WAV file from your chosen speaker collected above.
 
-## Goals
-
-Once 
