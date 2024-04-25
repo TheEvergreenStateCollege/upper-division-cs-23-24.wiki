@@ -7,9 +7,10 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
 </details>
 
 
-    
-    <details><summary>
-    2. What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?</summary>
+<details>
+<summary>
+    2. What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
+</summary>
     
 	Deep learning has been around for a long time, and has appeared to steadily develop throughout its history. These advancements have assisted in aiding deep learning to reach its current level of popularity, however I’d speculate the recent AI boom has the most to do with the decreased cost and increased accessibility to more powerful CPUs and GPUs allowing for larger datasets, models and for shorter training periods.
     
