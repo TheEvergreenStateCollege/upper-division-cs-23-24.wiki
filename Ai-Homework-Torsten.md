@@ -88,6 +88,11 @@ A factor that has led to recent progress in the ability of deep learning to mimi
 
 The average human brain contains around 86 billion neurons.
 
+#### Chapter 2 Gradient Descent 3Blue1Brown
+
+4 )the neural network outputs "trash" or something that is far from right is because our model is not trained, it was just using random weights and biases assigned. To fix the models performance, we need a cost function which calculates how bad our network is.  
+
+5 ) 
 
 ### Human Writing 
 
