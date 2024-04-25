@@ -41,10 +41,20 @@ One way to increase a neurons probability of activation is increasing the bias. 
 Connections between neurons strengthen when they are activated simultaneously. With increased connections/ weights the network is able to recognize patterns and improve performance. Adjusting weights in proportion to how neurons in the previous layer are activated ensures the network learns to recognize important patterns by reinforcing connections between neurons that often work together.
 
 ### Question 4 
-
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/2c46f419-ec8f-4322-ae9e-63c35d3393b8)
+changes to the weights of all the neurons "requested" by each training data
+Backpropagation impacts on a neural network: Adjustments to the learning rate, Optimization of the activation function, Hyperparameter tuning: Number of layers, batch size etc. 
 
 ### Question 5
+making a small change to one law at a time chosen by random groups of people, until everyone in the country has been asked at least once
 incremental updates are akin to mini batch gradient decent
+
+### Question 6 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/72c63634-6d4e-47d7-abf6-131e46508310)
+The complete training set is 0-9. This indicates there are 10 mini-batches
+
+### Backpropagation Calculus
+
 
 ### Human Writing 
 **Consider the Warren Buffett voice cloning demonstration.**
