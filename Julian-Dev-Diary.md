@@ -47,26 +47,24 @@ Connections between neurons strengthen when they are activated simultaneously. W
 incremental updates are akin to mini batch gradient decent
 
 ### Human Writing 
-Consider the Warren Buffett voice cloning demonstration.
-How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
+**Consider the Warren Buffett voice cloning demonstration.**
+**How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading**](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
 [$25million lost in AI-generated video call fraud](https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/)
-What safeguards if any should govern the right to voice clone actors or public figures from freely available recordings on the internet?
+**What safeguards if any should govern the right to voice clone actors or public figures from freely available recordings on the internet?**
 
 The unjust enrichment lawsuit & the Warren Buffet voice cloning demonstration raise questions about the legality behind the use of a deceased persons voice/ likeness. Who owns the rights to a deceased persons voice. Can these rights be transferred and licensed? Morally/ Ethically using voice cloning is a gray area. Using videos/ recordings that fall under fair use policy to produce voice cloning software will likely be regulated in the near future. Until the government passes laws regarding the use of AI voice cloning everything is at the discretion of the users/ creators. 
  https://www.copyright.gov/help/faq/faq-fairuse.html#:~:text=Under%20the%20fair%20use%20doctrine,news%20reporting%2C%20and%20scholarly%20reports 
 
 
-What thoughts or feelings do you have right now, before hearing your synthesized voice?
+
+**Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?**
+I think everyone should have the right to synthesize there own voice. There are issues potentially regarding misuse, legality, and privacy. 
 
 
-Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?
-I think everyone should be able to sythesize there own voice.
-
-
-Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died.
-Should family members have the right to create AI simulated personalities of the deceased?
+**Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died.**
+**Should family members have the right to create AI simulated personalities of the deceased?**
 Baring the explicit refusal of the individual prior to their passing. I think family members should be able to create AI simulated personalities of the deceased. 
 
 
-If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
+**If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?**
 I think using generative AI to "interact" with people in the past has several parallels to historical movies/ re-enactments. While AI like any tool can be misused, it is also a learning opportunity. I think that generative AI in a purely educational context is acceptable would fall under fair use policy. Things become more complicated when you try to distinguish what is educational vs exploitative. 
