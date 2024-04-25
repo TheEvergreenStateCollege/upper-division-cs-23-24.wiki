@@ -16,7 +16,7 @@ In either case, you'll continue to understand
 ## Ethics Preparation
 
 If you have not done so already.
-Attempt an answer to the ethics questions from [AI Homework 04]() in a dev diary entry,
+Attempt an answer to the ethics questions from [AI Homework 04](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004#human-writing) in a dev diary entry,
 in particular:
 
 What standards or precedents will you use to judge your participation in this lab
