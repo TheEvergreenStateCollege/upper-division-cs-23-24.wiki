@@ -7,9 +7,18 @@ This is the start of Timothy's Dev Diary
 # [AI Homework 4](#ai-homework-4)
 
 
-<details><summary>Hi</a></summary>
+<details><summary>Directory</a></summary>
 
-Click Here For More
+<details><summary>Weeks</a></summary>
+
+<details><summary>Classes</a></summary>
+
+SC
+AI
+
+</details>
+
+</details>
 
 </details>
 
