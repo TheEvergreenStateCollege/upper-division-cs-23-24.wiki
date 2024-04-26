@@ -8,24 +8,29 @@ This is the start of Timothy's Dev Diary
 # [AI Homework 4](#ai-homework-4)
 
 
-<details><summary>Directory</a></summary>
-
-<details><summary>Weeks</a></summary>
-
 <details><summary>SC</a></summary>
 
-- Week 1
-- Week 2
+<details><summary>Week 1</a></summary>
+
+<details><summary>Tuesday</a></summary>
+
+- Tuesday Info
+
+</details>
+
+<details><summary>Thursday</a></summary>
+
+- Thursday Info
+
+</details>
+
+</details>
 
 </details>
 
 <details><summary>AI</a></summary>
 
 AI Content
-
-</details>
-
-</details>
 
 </details>
 
