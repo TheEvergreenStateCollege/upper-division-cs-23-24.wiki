@@ -14,6 +14,12 @@ This is the start of Timothy's Dev Diary
 - 2
 - 3
 
+<ul>
+<li># [SC Homework #2](#sc-homework-2)</li>
+<li># [SC Homework #2](#sc-homework-2)</li>
+<li># [SC Homework #2](#sc-homework-2)</li>
+</ul>
+
 </details>
 <details><summary>AI</a></summary>
 
