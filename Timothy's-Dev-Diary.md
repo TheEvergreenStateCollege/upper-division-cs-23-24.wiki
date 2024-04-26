@@ -2,10 +2,12 @@
 <details><summary>Directory</a></summary>
 <table>
 <tr>
-<th>[Software Construction](#sc)</th>
-<th>[AI Self-Hosting](#ai)</th>
+<th>Software Construction</th>
+<th>AI Self-Hosting</th>
 </tr>
 <tr><td>
+
+## [Software Construction](#sc)
 
 - #### [SC Homework #2](#sc-hw-2)
 - 
@@ -13,6 +15,8 @@
 
 </td>
 <td>
+
+## [AI Self-Hosting](#ai)
 
 - #### [AI Homework #3](#ai-hw-3)
 - #### [AI Homework $4](#ai-hw-4)
