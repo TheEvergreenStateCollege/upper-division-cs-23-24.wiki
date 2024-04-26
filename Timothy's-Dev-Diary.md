@@ -11,12 +11,24 @@ This is the start of Timothy's Dev Diary
 <table>
 <tr>
 <th>Software Construction</th>
-<th>AI</th>
+<th>AI Self-Hosting</th>
 </tr>
-<tr>
-- 1
+<tr><td>
+[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software%E2%80%90Construction%E2%80%9024sp)
+
+- #### [SC Homework #2](#sc-homework-2)
 - 2
 - 3
+
+</td>
+<td>
+[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)
+
+- #### [AI Homework #3](#ai-homework-3)
+- #### [AI Homework 4](#ai-homework-4)
+- 3
+
+</td>
 </tr>
 </table>
 </details>
@@ -57,10 +69,9 @@ This is the start of Timothy's Dev Diary
 
 </td><td>
 
-| - 1 |
-| - 2 |
-| - 3 |
-|--|
+- 1
+- 2
+- 3
 
 </td></tr> </table>
 
