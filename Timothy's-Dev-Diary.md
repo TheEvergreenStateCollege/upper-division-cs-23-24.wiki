@@ -4,8 +4,8 @@ This is the start of Timothy's Dev Diary
 <details><summary>Directory</a></summary>
 <table>
 <tr>
-<th>[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software%E2%80%90Construction%E2%80%9024sp)</th>
-<the>[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)</th>
+<th>[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software-Construction-24sp)</th>
+<the>[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Self-Hosting-24sp)</th>
 </tr>
 <tr><td>
 
