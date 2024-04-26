@@ -7,15 +7,15 @@
 </tr>
 <tr><td>
 
-- #### [SC Homework #2](#sc-homework-2)
-- [SC Homework #2](#sc-homework-2)
+- #### [SC Homework #2](#sc-hw-2)
+- 
 - 
 
 </td>
 <td>
 
-- #### [AI Homework #3](#ai-homework-3)
-- #### [AI Homework $4](#ai-homework-4)
+- #### [AI Homework #3](#ai-hw-3)
+- #### [AI Homework $4](#ai-hw-4)
 - 
 
 </td>
@@ -28,16 +28,20 @@
 ___
 
 ## SC Homework #2
-<a name="sc-hw-2"></a>
+<a id="sc-hw-2"></a>
+
+---
+***
+___
 
 ## [AI Homework #3]
 <a name="ai-hw-3"></a>
 
-## [SC Homework 2]
-
 ## [AI Homework #4]
 <a name="ai-hw-4"></a>
 
-## SC Homework 2
+---
+***
+___
 
 [:arrow_up:](#top) [Back to top](#top)
