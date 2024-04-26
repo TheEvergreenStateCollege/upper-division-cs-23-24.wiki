@@ -74,8 +74,11 @@ ___
 
 #### HW3
 
+</div>
 </details>
+</div>
 
+<div align = "center">
 <a name="ai-hw-4"></a>
 <details><summary>AI Homework #4</a></summary>
 <div align = "left">
