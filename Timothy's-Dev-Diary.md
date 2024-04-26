@@ -10,28 +10,16 @@ This is the start of Timothy's Dev Diary
 
 <details><summary>SC</a></summary>
 
-<details><summary>Week 1</a></summary>
-
-<details><summary>Tuesday</a></summary>
-
-- Tuesday Info
-
-<details><summary>Thursday</a></summary>
-
-- Thursday Info
+- # [SC Homework #2](#sc-homework-2)
+- 2
+- 3
 
 </details>
-
-</details>
-
-
-</details>
-
-</details>
-
 <details><summary>AI</a></summary>
 
-AI Content
+- # [AI Homework #3](#ai-homework-3)
+- # [AI Homework 4](#ai-homework-4)
+- 3
 
 </details>
 
