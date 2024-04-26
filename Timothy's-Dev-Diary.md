@@ -12,15 +12,16 @@ This is the start of Timothy's Dev Diary
 
 <details><summary>Weeks</a></summary>
 
-<details><summary>Classes</a></summary>
+<details><summary>SC</a></summary>
 
-SC
+- Week 1
+- Week 2
 
 </details>
 
-<details><summary>Classes</a></summary>
+<details><summary>AI</a></summary>
 
-AI
+AI Content
 
 </details>
 
