@@ -13,8 +13,35 @@ This is the start of Timothy's Dev Diary
 <th>Software Construction</th>
 <th>AI</th>
 </tr>
-<tr></table>
+<tr>
+- 1
+- 2
+- 3
+</tr>
+</table>
 </details>
+
+
+<table>
+<tr>
+<th>Heading 1</th>
+<th>Heading 2</th>
+</tr>
+<tr>
+
+<td>
+
+| A | B | C |
+|--|--|--|
+| 1 | 2 | 3 |
+
+</td><td>
+
+| A | B | C |
+|--|--|--|
+| 1 | 2 | 3 |
+
+</td></tr> </table>
 
 <details><summary>SC</a></summary>
 
