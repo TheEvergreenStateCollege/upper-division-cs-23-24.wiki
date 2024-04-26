@@ -4,8 +4,8 @@ This is the start of Timothy's Dev Diary
 <details><summary>Directory</a></summary>
 <table>
 <tr>
-<th>[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software-Construction-24sp)</th>
-<the>[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Self-Hosting-24sp)</th>
+<th>Software Construction</th>
+<th>AI Self-Hosting</th>
 </tr>
 <tr><td>
 
@@ -61,61 +61,20 @@ This is the start of Timothy's Dev Diary
 ***
 ___
 
-
+<!--
 <table>
 <tr>
 <td width="33%"">
-The quick brown fox jumps over the lazy dog.
+Cell 1
 </td>
 <td width="33%">
-The quick brown fox jumps over the lazy dog.
+Cell 2
 </td>
 <td width="33%">
-The quick brown fox jumps over the lazy dog.
+Cell 3
 </td>
 </tr>
 </table>
-
-
-
-<table>
-<tr>
-<th>Heading 1</th>
-<th>Heading 2</th>
-</tr>
-<tr>
-
-<td>
-
-| A | B | C |
-|--|--|--|
-| 1 | 2 | 3 |
-
-</td><td>
-
-| A | B | C |
-|--|--|--|
-| 1 | 2 | 3 |
-
-</td></tr> </table>
-
-
-
-1. First level
-    1. Second level
-        - Third level
-            - Fourth level
-
-
-<details>
-  <summary>Markdown</summary>
-
--  <kbd>[Markdown Editor](https://binarytree.dev/me)</kbd>
--  <kbd>[Table Of Content](https://binarytree.dev/toc)</kbd>
--  <kbd>[Markdown Table Generator](https://binarytree.dev/md_table_generator)</kbd>
-
-</details>
-
-
+-->
 
 [:arrow_up:](#top) [Back to top](#top)
