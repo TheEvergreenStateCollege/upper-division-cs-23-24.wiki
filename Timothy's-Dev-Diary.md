@@ -48,10 +48,19 @@ This is the start of Timothy's Dev Diary
 <th>Heading 2</th>
 </tr>
 <tr>
-- 1
-- 2 
-- 3
-</tr> </table>
+
+<td>
+
+| A | B | C |
+|--|--|--|
+| 1 | 2 | 3 |
+
+</td><td>
+
+| - 1 -2 -3 |
+|--|
+
+</td></tr> </table>
 
 <details><summary>SC</a></summary>
 
