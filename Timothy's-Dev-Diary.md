@@ -62,5 +62,4 @@ ___
 ***
 ___
 
-[:arrow_up:](#top) [Back to top](#top)
 [:arrow_up: Back to top](#top)
