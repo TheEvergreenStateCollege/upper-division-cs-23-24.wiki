@@ -7,6 +7,14 @@ This is the start of Timothy's Dev Diary
 
 # [AI Homework 4](#ai-homework-4)
 
+<details><summary>Directory</a></summary>
+<table>
+<tr>
+<th>Software Construction</th>
+<th>AI</th>
+</tr>
+<tr></table>
+</details>
 
 <details><summary>SC</a></summary>
 
@@ -20,24 +28,6 @@ This is the start of Timothy's Dev Diary
 <li># [SC Homework #2](#sc-homework-2)</li>
 </ul>
 
-<table>
-<tr>
-<th>Software Construction</th>
-<th>AI</th>
-</tr>
-<tr>
-
-<td>
-
-| 1 | 2 | 3 |
-|--|--|--|
-
-</td><td>
-
-| 1 | 2 | 3 |
-|--|--|--|
-
-</td></tr> </table>
 
 </details>
 <details><summary>AI</a></summary>
