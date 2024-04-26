@@ -51,13 +51,15 @@ This is the start of Timothy's Dev Diary
 
 <td>
 
-| A | B | C |
-|--|--|--|
-| 1 | 2 | 3 |
+- 1
+- 2
+- 3
 
 </td><td>
 
-| - 1 -2 -3 |
+| - 1 |
+| - 2 |
+| - 3 |
 |--|
 
 </td></tr> </table>
