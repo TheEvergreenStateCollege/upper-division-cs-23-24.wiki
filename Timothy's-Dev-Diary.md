@@ -27,21 +27,40 @@
 ***
 ___
 
-## SC Homework #2
-<a id="sc-hw-2"></a>
+<a name="sc-hw-2"></a>
+<details><summary>SC Homework #2</a></summary>
+
+#### Rust Book Chapters 5, 6, and 7.
+
+5. 
+
+6. 
+
+7.
+
+</details>
 
 ---
 ***
 ___
 
-## [AI Homework #3]
 <a name="ai-hw-3"></a>
+<details><summary>AI Homework #3</a></summary>
 
-## [AI Homework #4]
+#### HW3
+
+</details>
+
 <a name="ai-hw-4"></a>
+<details><summary>AI Homework #4</a></summary>
+
+#### HW4
+
+</details>
 
 ---
 ***
 ___
 
 [:arrow_up:](#top) [Back to top](#top)
+[:arrow_up: Back to top](#top)
