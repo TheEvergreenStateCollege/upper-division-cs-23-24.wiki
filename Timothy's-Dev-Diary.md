@@ -1,12 +1,6 @@
 This is the start of Timothy's Dev Diary
 <a name="top"></a>
 
-# [SC Homework #2](#sc-homework-2)
-
-# [AI Homework #3](#ai-homework-3)
-
-# [AI Homework 4](#ai-homework-4)
-
 <details><summary>Directory</a></summary>
 <table>
 <tr>
@@ -14,18 +8,16 @@ This is the start of Timothy's Dev Diary
 <th>AI Self-Hosting</th>
 </tr>
 <tr><td>
-[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Software%E2%80%90Construction%E2%80%9024sp)
 
 - #### [SC Homework #2](#sc-homework-2)
-- 2
+- [SC Homework #2](#sc-homework-2)
 - 3
 
 </td>
 <td>
-[AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)
 
 - #### [AI Homework #3](#ai-homework-3)
-- #### [AI Homework 4](#ai-homework-4)
+- #### [AI Homework $4](#ai-homework-4)
 - 3
 
 </td>
@@ -33,59 +25,16 @@ This is the start of Timothy's Dev Diary
 </table>
 </details>
 
-<table>
-<tr>
-<th>Heading 1</th>
-<th>Heading 2</th>
-</tr>
-<tr>
 
-<td>
 
-| A | B | C |
-|--|--|--|
-| 1 | 2 | 3 |
 
-</td><td>
 
-| A | B | C |
-|--|--|--|
-| 1 | 2 | 3 |
-
-</td></tr> </table>
-
-<table>
-<tr>
-<th>Heading 1</th>
-<th>Heading 2</th>
-</tr>
-<tr>
-
-<td>
-
-- 1
-- 2
-- 3
-
-</td><td>
-
-- 1
-- 2
-- 3
-
-</td></tr> </table>
-
+<!--
 <details><summary>SC</a></summary>
 
 - # [SC Homework #2](#sc-homework-2)
 - 2
 - 3
-
-<ul>
-<li># [SC Homework #2](#sc-homework-2)</li>
-<li># [SC Homework #2](#sc-homework-2)</li>
-<li># [SC Homework #2](#sc-homework-2)</li>
-</ul>
 
 
 </details>
@@ -96,12 +45,16 @@ This is the start of Timothy's Dev Diary
 - 3
 
 </details>
+-->
 
 ## SC Homework #2
+<a name="sc-hw-2"></a>
 
 ## [AI Homework #3]
+<a name="ai-hw-3"></a>
 
 ## [AI Homework #4]
+<a name="ai-hw-4"></a>
 
 
 ---
