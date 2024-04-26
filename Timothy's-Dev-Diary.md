@@ -1,5 +1,13 @@
 <a name="top"></a>
-<details><summary>Directory</a></summary>
+<div align = "center">
+<h3>Timothy's Dev Diary</h3>
+</div>
+<div align = "center">
+<h6>Spring 2024 | Student-Originated Software</h6>
+</div>
+
+<div align = "center">
+<details><summary>Directory :file_folder: </a></summary>
 <table>
 <tr>
 <th>Software Construction</th>
@@ -26,16 +34,19 @@
 </tr>
 </table>
 </details>
+</div>
 
 ---
 ***
 ___
 
+<div align = "center">
 <a name="sc"></a>
-# Software Construction
+<h1> Software Construction </h1>
 
 <a name="sc-hw-2"></a>
 <details><summary>SC Homework #2</a></summary>
+<div align = "left">
 
 #### Rust Book Chapters 5, 6, and 7.
 
@@ -45,17 +56,21 @@ ___
 
 7.
 
+</div>
 </details>
+</div>
 
 ---
 ***
 ___
 
+<div align = "center">
 <a name="ai"></a>
-# AI Self-Hosting
+<h1> AI Self-Hosting </h1>
 
 <a name="ai-hw-3"></a>
 <details><summary>AI Homework #3</a></summary>
+<div align = "left">
 
 #### HW3
 
@@ -63,18 +78,23 @@ ___
 
 <a name="ai-hw-4"></a>
 <details><summary>AI Homework #4</a></summary>
+<div align = "left">
 
 #### HW4
 
+</div>
 </details>
+</div>
 
 ---
 ***
 ___
 
-<a name="commands"></a>
+<div align = "center">
+<a name="extra"></a>
+<h1> Extras </h1>
 <details><summary>Commands</a></summary>
-
+<div align = "left">
     * Terminal *
 
 ```
@@ -99,8 +119,9 @@ ___
     git commit -m "<describe changes>"
     git push -u origin <name-<date>
 ```
-
+</div>
 </details>
+</div>
 
 ---
 ***
