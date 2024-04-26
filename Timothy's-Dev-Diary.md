@@ -16,13 +16,14 @@ This is the start of Timothy's Dev Diary
 
 - Tuesday Info
 
-</details>
-
 <details><summary>Thursday</a></summary>
 
 - Thursday Info
 
 </details>
+
+</details>
+
 
 </details>
 
