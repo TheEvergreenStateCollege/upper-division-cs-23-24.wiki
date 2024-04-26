@@ -21,7 +21,6 @@ This is the start of Timothy's Dev Diary
 </table>
 </details>
 
-
 <table>
 <tr>
 <th>Heading 1</th>
@@ -42,6 +41,17 @@ This is the start of Timothy's Dev Diary
 | 1 | 2 | 3 |
 
 </td></tr> </table>
+
+<table>
+<tr>
+<th>Heading 1</th>
+<th>Heading 2</th>
+</tr>
+<tr>
+- 1
+- 2 
+- 3
+</tr> </table>
 
 <details><summary>SC</a></summary>
 
