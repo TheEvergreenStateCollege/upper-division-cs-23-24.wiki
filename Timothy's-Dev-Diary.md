@@ -7,7 +7,7 @@ This is the start of Timothy's Dev Diary
 # [AI Homework 4](#ai-homework-4)
 
 
-<details><summary><a href="a">Hi</a></summary>
+<details><summary>Hi</a></summary>
 
 Click Here For More
 
