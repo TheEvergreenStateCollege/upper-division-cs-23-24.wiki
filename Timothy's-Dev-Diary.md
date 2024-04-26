@@ -65,7 +65,7 @@ ___
 <a name="commands"></a>
 <details><summary>Commands</a></summary>
 
-    ### * Terminal *
+    * Terminal *
 
 ```
     - cargo build
@@ -75,7 +75,7 @@ ___
     - sudo chown -R gitpod:gitpod /opt/.cargo/
 ```
 
-    ### * Git *
+    * Git *
 
 ```
     git status
