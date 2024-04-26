@@ -62,4 +62,38 @@ ___
 ***
 ___
 
+<a name="commands"></a>
+<details><summary>Commands</a></summary>
+
+    ### * Terminal *
+
+```
+    - cargo build
+    - cargo run
+```
+```
+    - sudo chown -R gitpod:gitpod /opt/.cargo/
+```
+
+    ### * Git *
+
+```
+    git status
+    git add .(or * for all files)
+    git commit -m "<description of your changes>"
+
+    # Checkout and create a new branch for your work
+    git checkout -b <name>-<date>
+    git status
+    git add <changed_or_new_files>
+    git commit -m "<describe changes>"
+    git push -u origin <name-<date>
+```
+
+</details>
+
+---
+***
+___
+
 [:arrow_up: Back to top](#top)
