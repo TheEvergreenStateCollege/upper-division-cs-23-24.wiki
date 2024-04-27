@@ -20,6 +20,7 @@
 
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
+- #### [SC Homework #3](#sc-hw-3)
 - 
 
 </td>
@@ -37,9 +38,9 @@
 
 ## [Operating Systems](#os)
 
-- #### [OS #1](#os-1)
--
--
+- #### [OS #1](#os-threads)
+- #### [OS #2](#os-sched)
+- #### [OS #3](#os-mem)
 - 
 
 </td>
@@ -61,7 +62,7 @@ ___
 <div align = "left">
 
 #### Completed Git-Tac-Toe with Morgan
-#### Read Rust Book Chapters 1, 2, 3, and 4.
+#### Rust Book Chapters 1, 2, 3, and 4.
 #### Complete Rustlings 00 to 06.
 
 ___
@@ -81,6 +82,8 @@ ___
 6. 
 
 7.
+
+#### Complete Rustlings 07 to 13, quizes 1 to 2.
 
 ___
 </div>
@@ -469,16 +472,16 @@ ___
 <a name="os"></a>
 <h1> Operating Systems </h1>
 
-<a name="sc-hw-1"></a>
+<a name="os-threads
+***
+"></a>
 <details><summary>OS Threads</a></summary>
 <div align = "left">
 
 #### [ostep Repo](https://github.com/remzi-arpacidusseau/ostep-code/tree/master)
 #### [ostep homework Repo](https://github.com/remzi-arpacidusseau/ostep-homework/tree/master)
 #### Ran p1.c, p2.c, p3.c, p4.c - Introduction to fork() and exec()
-#### Ran scheduler.py - Introduction to response time and turnaround time
-#### Ran mlfq.py - Introduction to MLFQ scheduler
-#### Ran free and pmap - Introduction to displaying memory information and memory usage
+#### Introduction to pipe()
 
 ___
 </div>
@@ -486,18 +489,24 @@ ___
 </div>
 
 <div align = "center">
-<a name="sc-hw-2"></a>
-<details><summary>SC Homework #2</a></summary>
+<a name="os-sched"></a>
+<details><summary>OS Schedules</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters 5, 6, and 7.
+#### Ran scheduler.py - Introduction to response time and turnaround time
+#### Ran mlfq.py - Introduction to MLFQ scheduler
+___
+</div>
+</details>
+</div>
 
-5. 
 
-6. 
+<div align = "center">
+<a name="os-mem"></a>
+<details><summary>OS Memory</a></summary>
+<div align = "left">
 
-7.
-
+#### Ran free and pmap commands - Introduction to displaying memory information and memory usage
 ___
 </div>
 </details>
@@ -539,6 +548,8 @@ ___
 </div>
 </details>
 </div>
+___
+
 
 ---
 ***
