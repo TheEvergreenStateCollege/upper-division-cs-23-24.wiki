@@ -1,5 +1,20 @@
 # Paul Pham Dev Diary
 
+## 2024-04-27 Discrete Math
+
+Today I'm finishing [some identities for use by Discrete Math students]()
+with some example problems, including what counts as allowable "moves" or
+algebraic manipulations. 
+
+I'd also like to demonstrate some proof bugs to better understand the proof process myself and
+generalize some lessons.
+
+I realized I was perhaps drilling down a bit too deep when I found [Andrew Alexander's site](http://www.andrusia.com/)
+with a good summary of exponent identities and example problems.
+
+I wrote a [brute force string edit-distance algorithm using recursion](https://github.com/TheEvergreenStateCollege/smarty-plants/commit/56941a8088cbe3d926f9dde95a0dc4c7a797f869) for Smarty Plants.
+The next step is to try and combine it was some kind of string finder, like a prefix or suffix tree.
+
 ## 2024-04-25 AI Afternoon Lab
 
 "Which voice will you choose for finetuning / synthesizing in the lab this afternoon? What ethical case can be made for this choice?"
@@ -20,6 +35,24 @@ If I'm doing a functional task, like driving on a long road trip and are choosin
 that seems like a much more gray area, especially if they have not licensed their voice for this purpose, like audiobook authors
 have done.
 
+Post Activity Reflection: What emotional reaction do I have from hearing several synthetic voices,
+including mine, Richard's, and Steve Jobs?
+
+I simulated all of them reading the novel Middlemarch by George Eliot, because it was famous as being
+this great piece of British literature with good characterization, it was written by a woman under a male pseudonym, and 
+I've always meant to read it.
+
+Hearing my own voice produced a mix of surprise and fascination at how believable I thought it was
+and embarrassment that it was self-indulgent. Hearing Richard's voice was humorous, because I didn't think it was
+very close but also reminiscent, and also irritated me to think I could find an optimization to improve the
+likeness. Hearing Steve Jobs's voice was the closest to the original of all, and I felt the same surprise and
+fascination at the technology but also anxiety that it somehow lessens original human readers, or
+the recordings that we do have of Steve Jobs where the words have a consciousness behind them.
+
+Hearing a synthetic voice read to us can entertain or inform us, but it seems close to digital servitude
+in a way that listening to recordings don't, because we choose the words as well as the occasion. Examining
+my goals, I seem to want the novelty of famous or other people helping me absorb a written work, which the
+author themselves probably intended to be enacted and imagined by the reader (in silence) or a live performance.
 
 [2024-04-16 MNIST Training](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9016)
 [2024-04-06 GPU Installation](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul%E2%80%90Pham%E2%80%90Dev%E2%80%90Diary%E2%80%902024%E2%80%9004%E2%80%9006)
