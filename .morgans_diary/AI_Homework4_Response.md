@@ -6,3 +6,4 @@ Earlier this year, the voices of elementary-school and high-school age children 
 
 :books: [return to diary...](Morgan-Dev-Diary) :book: 
 
+:books: [return to diary homepage...](Morgan-Dev-Diary) :book:
