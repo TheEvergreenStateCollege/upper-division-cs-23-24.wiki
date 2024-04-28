@@ -1,8 +1,8 @@
-_How do the essays hang together? Is 4’s essay, which responds to exactly the same prompt, an improvement on that of 3.5?_
+**_How do the essays hang together? Is 4’s essay, which responds to exactly the same prompt, an improvement on that of 3.5?_**
 
 Evidently, GPT-4's response isn't a substantial improvement to its predecessor's version. Both agree with the suggestions of the client and claim to check the source themselves.
  
-_What do you think of ChatGPT as a student writer? _
+**_What do you think of ChatGPT as a student writer? _**
 
 I think ChatGPT has a time and a place. Like business classes. 
 
