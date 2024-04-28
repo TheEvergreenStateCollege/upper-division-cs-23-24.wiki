@@ -1,4 +1,4 @@
-DEEP LEARNING HOMEWORK 3 RESPONSES
+**DEEP LEARNING HOMEWORK 3 RESPONSES**
 <details>
   <summary>1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?</summary>
 “Connectionism” is a term that was used for deep learning in the 80s and 90s. The term connecionism was popularized when it was used to describe a type of deep learning based around the distributed representation approach. According to this approach, the target becomes sets of features which indicate the output, instead of the output themselves.
@@ -22,7 +22,7 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
     </details>
     
 
-CHAPTER 2 GRADIENT DESCENT RESPONSES
+**CHAPTER 2 GRADIENT DESCENT RESPONSES**
    <details>
     <summary>4. Let's say you are training your neural network on pairs of where is a training datapoint (an image in MNIST) and _ is the correct label for _. 
     Why does the neural network, before you've trained it on the first input, output "trash", or something that is very far from the corresponding _? 
@@ -30,7 +30,7 @@ CHAPTER 2 GRADIENT DESCENT RESPONSES
 An untrained neural network on the first run is initialized with randomized weight values. As more epochs or batches run through the network and the weights are updated according to their similarity to the output (label) the results of the input will more closely match the label.
     </details>
 
-### Google Colab Notebook Responses
+**Google Colab Notebook Responses**
    <details><summary>5. If you have a Numpy array that looks like the following, give its shape as a tuple of maximum dimensions along each axis. 
 For example (p,q,r) is a tensor of third rank, with p along the first dimension (which "2D layer"), q "rows" in each "2D layer", and r "columns" in each "row".
 ([[1,2,3,4],
