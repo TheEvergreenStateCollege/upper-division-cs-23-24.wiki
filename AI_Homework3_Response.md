@@ -1,4 +1,4 @@
-**DEEP LEARNING HOMEWORK 3 RESPONSES**
+**"Deep Learning" Responses:**
 <details>
   <summary>1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?</summary>
 “Connectionism” is a term that was used for deep learning in the 80s and 90s. The term connecionism was popularized when it was used to describe a type of deep learning based around the distributed representation approach. According to this approach, the target becomes sets of features which indicate the output, instead of the output themselves.
@@ -22,7 +22,7 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
     </details>
     
 
-**CHAPTER 2 GRADIENT DESCENT RESPONSES**
+**"3Blue1Brown Chapter 2: Gradient Descent" Responses**
    <details>
     <summary>4. Let's say you are training your neural network on pairs of where is a training datapoint (an image in MNIST) and _ is the correct label for _. 
     Why does the neural network, before you've trained it on the first input, output "trash", or something that is very far from the corresponding _? 
@@ -79,3 +79,6 @@ D – Lots of error cost. Dead wrong for every output marker.
  In the hiking activity on Thursday, students in groups of 3 represented training batches of that size. After the three students selected a direction, using the angles of their feet to sense a local maxima, another group of students would switch and calculate the next step. 
  Gradient descent describes the practice of finding minima to reduce error costs. The example above represents a particular type of gradient descent – stochastic gradient descent. Stochastic or iterative gradient descent is achieved by iterating through training batches. This method produces a less smooth path to determining local minima, because each group is different – they have different size feet, or different cooperation patterns producing different results. 
  In the hiking example, to produce the smooth results of standard gradient descent, the entire class would stand on the hill and try to work together to determine the direction of the next step. You can imagine the time it would take for us to coordinate would be longer, and this is similar to the additional computational resources a batch of this size would require. The average of our many conflicting viewpoints would produce a smooth line because the average of our viewpoints would result in a conservative view. This could be beneficial, but it also could inhibit exploration that may lead to producing an accurate answer more quickly, before the epoch limit was reached. 
+
+**Human Response**
+[HumanPrompt(Week 3)](AI_Hmwk3_HumanPrompt)
