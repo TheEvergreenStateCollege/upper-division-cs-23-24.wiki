@@ -11,4 +11,6 @@ _What would you better like to understand about the voice cloning process?_
 How would I clean it up?
 What is the effect of having more than one voice in a file? Given a good result, how much "bad data" would it take to make a recognizable impression unrecognizable?
 How much does the grammar and spelling of the input text effect the output?
+
+
 :books: [return to diary homepage...](Morgan-Dev-Diary) :book:
