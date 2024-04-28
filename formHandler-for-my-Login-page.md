@@ -42,7 +42,9 @@ error: aborting due to 1 previous error
 This let me know that ```rustlings verify```'s path was set and the ```rustlings``` commands should work now.<br>
 
 
-
+## 04/28/2024
+Continuing to work through the Rustlings exercises. <br>
+![Screenshot (519)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/def6ac4f-9afd-42ea-8f2b-653e9057a63d)
 
 
 
