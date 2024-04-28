@@ -1,7 +1,7 @@
 3Blue1Brown Chapter 3: Backpropagation
 
 <details>
-  <summary> **# Question 0**   
+  <summary> <b>Question 0</b>.   
 In this equation, **match** the _symbols_ with their meaning:
 </summary>
   A. **$\sigma$ --> iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?**  
