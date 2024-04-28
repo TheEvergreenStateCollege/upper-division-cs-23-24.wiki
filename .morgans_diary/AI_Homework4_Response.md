@@ -67,6 +67,8 @@ If each row in this image is a mini-batch, what is the mini-batch size?
 
 <img width="568" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bf06c357-2529-4708-8e9c-1b1f37504c65">
 
+Answer: **12**
+
 Remember in our MNIST `train.py` in last week's lab, the mini-batch size was 10.
 
 ### Backpropagation Calculus
@@ -77,6 +79,9 @@ Remember in our MNIST `train.py` in last week's lab, the mini-batch size was 10.
 
 For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the $$\nabla C$$ (cost function changes)
 matrix below:
+(784*100) + (100*10) = 79400 weights
+(100) + (10) = 110 biases
+79400 + 110 = **79510 elements**
 
 <img width="254" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/9015c1d6-b8a4-4fdf-a1bf-7dca5b9ba637">
 
@@ -84,33 +89,28 @@ Answer the question again for this smaller neural network
 
 <img width="719" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df4f85be-6276-4323-920d-271d666b55f7">
 
+NN with layers: [1, 1, 1, 1]
+(1*1) + (1*1) + (1*1) = 3 weights
+(1) + (1) + (1) = 3 bias nodes
+3 + 3 = **6 elements**
+
+
 #### Question #2
 
 <img width="311" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/89b8692d-8036-4644-b299-54171b4bcdf8">
 
 * Symbols
 
-  A. $a^{(L-1)}$
+  A. $a^{(L-1)}$ = i. Activations from the previous layer
 
-  B. $\sigma$
+  B. $\sigma$ =  iv. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range
 
-  C. $b^{L}$
+  C. $b^{L}$ = ii. Bias of the current layer
 
-  D. $w^{L}$
+  D. $w^{L}$ =  v. Weights from the previous layer to this neuron
 
-  E. $a^{(L)}$
+  E. $a^{(L)}$ =  iii. Activations of the current layer
 
-* Meanings
-
- i. Activations from the previous layer
-
- ii. Bias of the current layer
-
- iii. Activations of the current layer
-
- iv. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range
-
- v. Weights from the previous layer to this neuron
 
 #### Question 3.
 
@@ -128,29 +128,11 @@ What is the relationship of this second, extended diagram to the first one?
 Choices (choose all that apply)
 
 1. There is no relationship
-2. The bottom half of the second diagram is the same as the first diagram
-3. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.
-4. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$
+2. **The bottom half of the second diagram is the same as the first diagram**
+3. **The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.**
+4. **The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$**
 5. The first diagram is an improved version of the second diagram with fewer dependencies
-6. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
+6. **Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$**
 
 ## Human Writing
-
-Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise.
-(You don't have to complete it first).
-
-Use the questions below to choose a topic about AI ethics.
-
-* Consider the Warren Buffett voice cloning demonstration.
-  * How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
-  * [$25million lost in AI-generated video call fraud](https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/)
-  * What safeguards if any should govern the right to voice clone actors or public figures from freely available recordings on the internet?
-* What thoughts or feelings do you have right now, before hearing your synthesized voice?
-  * Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?
-  * Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died.
-    * Should family members have the right to create AI simulated personalities of the deceased?
-    * If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
-
-Write your response as a dev diary entry wiki page, [linked to from your personal dev diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
-
 :books: [return to diary homepage...](Morgan-Dev-Diary) :book:
