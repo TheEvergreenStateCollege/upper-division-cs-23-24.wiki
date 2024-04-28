@@ -472,9 +472,7 @@ ___
 <a name="os"></a>
 <h1> Operating Systems </h1>
 
-<a name="os-threads
-***
-"></a>
+<a name="os-threads"></a>
 <details><summary>OS Threads</a></summary>
 <div align = "left">
 
@@ -545,11 +543,11 @@ ___
     git commit -m "<describe changes>"
     git push -u origin <name-<date>
 ```
+
+___
 </div>
 </details>
 </div>
-___
-
 
 ---
 ***
