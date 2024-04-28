@@ -81,4 +81,4 @@ D – Lots of error cost. Dead wrong for every output marker.
  In the hiking example, to produce the smooth results of standard gradient descent, the entire class would stand on the hill and try to work together to determine the direction of the next step. You can imagine the time it would take for us to coordinate would be longer, and this is similar to the additional computational resources a batch of this size would require. The average of our many conflicting viewpoints would produce a smooth line because the average of our viewpoints would result in a conservative view. This could be beneficial, but it also could inhibit exploration that may lead to producing an accurate answer more quickly, before the epoch limit was reached. 
 
 **Human Response**
-[HumanPrompt(Week 3)](AI_Hmwk3_HumanPrompt)
+:book: [HumanPrompt(Week 3)](AI_Hmwk3_HumanPrompt) :book:
