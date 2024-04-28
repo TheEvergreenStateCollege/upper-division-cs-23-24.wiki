@@ -1,7 +1,7 @@
 3Blue1Brown Chapter 3: Backpropagation
 
 <details>
-  <summary> Question 0. In this equation, match the symbols with their meaning:
+  <summary> **Question 0**. In this equation, match the symbols with their meaning:
 </summary>
   A. **$\sigma$ --> iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?**
   B. **$w_i$ --> iv. Weights from the previous layer to this neuron**
@@ -12,29 +12,26 @@
 
 
 <details>
-  <summary>Question 1.
-
-**Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"**
-*</summary>
+  <summary> **Question 1.unfin** Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"</summary>
 </details>
 
 
 <details>
-  <summary> Question 2. **Suppose we are feeding this image forward through our neural network and want to increase the classification of it as the digit "2"** Answer this question about decreasing the cost of the "output-2" node firing:
+  <summary> **Question 2.unfin** Suppose we are feeding this image forward through our neural network and want to increase the classification of it as the digit "2".Answer this question about decreasing the cost of the "output-2" node firing:
 </summary>
 
 **B: Increase the bias associate with the digit-2 neuron and decrease the bias associated with all the other neurons.**
 </details>
 
 <details>
-  <summary>**Question 3.** What does the phrase "neurons that fire together wire together" mean in the context
+  <summary> **Question 3.** What does the phrase "neurons that fire together wire together" mean in the context
 of increasing weights in layer $L$ in proportion to how they are activated in the previous layer $a_L$ ?
 </summary>
 
 During back-propagation, weight values are adjusted according to how significantly they correctly impacted the resulting nodes. All of the weight contributors to a node that matches the target will experience the most significant value increase
 </details>
 <details>
-  <summary>**Question 4.unfinished** The following image shows which of the following...:</summary>
+  <summary> **Question 4.unfinished** The following image shows which of the following...:</summary>
 
 * **changes to the weights of all the neurons "requested" by each training data**
 * changes to the biases of all the neurons "requested" by each training data
@@ -75,7 +72,7 @@ Answer: **12**
 ###Backpropagation Calculus
 
 <details>
-  <summary> **Question #1**For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the $$\nabla C$$ (cost function changes) matrix below:
+  <summary> **Question #1.** For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the $$\nabla C$$ (cost function changes) matrix below:
 </summary>
 
 (784*100) + (100*10) = 79400 weights
@@ -94,7 +91,7 @@ NN with layers: [1, 1, 1, 1]
 </details>
 
 <details>
- <summary>**Question #2**</summary>
+ <summary>**Question #2.** </summary>
 
   A. $a^{(L-1)}$ = **i. Activations from the previous layer**
   B. $\sigma$ =  **iv. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range**
