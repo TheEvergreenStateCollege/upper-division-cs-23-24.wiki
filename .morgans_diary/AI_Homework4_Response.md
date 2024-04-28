@@ -4,10 +4,10 @@
   <summary> **# Question 0** 
 In this equation, **match** the _symbols_ with their meaning:
 </summary>
-  A. **$\sigma$ --> iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?**
-  B. **$w_i$ --> iv. Weights from the previous layer to this neuron**
-  C. **$a_i$ --> i. Activations from previous layer**
-  D. **$b$ --> ii. Bias of this neuron, or threshold for firing**
+  A. **$\sigma$ --> iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?**  
+  B. **$w_i$ --> iv. Weights from the previous layer to this neuron**  
+  C. **$a_i$ --> i. Activations from previous layer**  
+  D. **$b$ --> ii. Bias of this neuron, or threshold for firing**  
 </details>
 
 
