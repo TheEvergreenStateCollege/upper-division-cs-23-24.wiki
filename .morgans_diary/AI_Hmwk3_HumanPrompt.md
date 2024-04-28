@@ -21,3 +21,7 @@ Because AI systems are probability machines, if a particular narrative has been 
 
 **_How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?_**
 You can ask an AI chat for information, design assistance, or any questions that don't require correct-ness. 
+
+:page_facing_up: [return to Homework 3 Response...](AI_Homework3_Response) :page_facing_up:  
+:books: [return to diary homepage...](Morgan-Dev-Diary) :book: 
+
