@@ -9,26 +9,28 @@
   C. $a_i$ --> i. Activations from previous layer
   D. $b$ --> ii. Bias of this neuron, or threshold for firing
 
-
 * Meanings
 
 #### Question 1.
 
-Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"
-<img width="739" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e5e36add-d601-4084-a24a-3101025975c6">
+**Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"**
+**<img width="739" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/e5e36add-d601-4084-a24a-3101025975c6">**
 
 #### Question 2.
 
-Suppose we are feeding this image forward through our neural network and want to increase the classification of it as the digit "2"
+**Suppose we are feeding this image forward through our neural network and want to increase the classification of it as the digit "2"**
 
 Answer this question about decreasing the cost of the "output-2" node firing:
 
 B: Increase the bias associate with the digit-2 neuron and decrease the bias associated with all the other neurons. 
 #### Question 3.
 
-What does the phrase "neurons that fire together wire together" mean in the context
-of increasing weights in layer $L$ in proportion to how they are activated in the previous layer $a_L$ ?
+**What does the phrase "neurons that fire together wire together" mean in the context**
+**of increasing weights in layer $L$ in proportion to how they are activated in the previous layer $a_L$ ?**
 
+During back-propagation, weight values are adjusted according to how significantly they correctly impacted the resulting nodes. All of the weight contributors to a node that matches the target will experience the most significant increase in value.   
+
+In some sense, the neurons that fire while seeing a 2 get more strongly linked to those firing while thinking about a 2.
 #### Question 4.
 
 The following image shows which of the following:
@@ -48,7 +50,7 @@ In the reading, calculating the cost function delta $\nabla C$ by mini-batches t
 a 
 
 * a cautious person calculating how to get down a hill
-* a drunk stumbling quickly down a hill
+*** a drunk stumbling quickly down a hill**
 * a cat leaping gracefully down a hill
 * a bunch of rocks tumbling down a hill
 
@@ -57,7 +59,7 @@ What is the closest analogy to calculating the best update changes $\nabla C$ by
 * passing laws by electing a new president and waiting for an entire election's paper ballots to be completely counted
 * asking a single pundit on a television show what laws should be changed
 * asking a random-sized group of people to make a small chance to any law in the country, repeated $n$ times, allowing a person the possibility to be chosen multiple times
-* making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once
+*** making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once**
 
 #### Question 6.
 
