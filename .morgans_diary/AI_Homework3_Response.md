@@ -83,3 +83,6 @@ D – Lots of error cost. Dead wrong for every output marker.
 
 **Human Response**
 :book: [HumanPrompt(Week 3)](AI_Hmwk3_HumanPrompt) :book:
+
+
+:books: [return to diary homepage...](Morgan-Dev-Diary) :book: 
