@@ -37,7 +37,7 @@ The following image shows which of the following:
 
 <img width="793" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/41f1c9ca-79cd-4275-be6e-e650c2569f9c">
 
-*** changes to the weights of all the neurons "requested" by each training data**
+* ** changes to the weights of all the neurons "requested" by each training data**
 * changes to the biases of all the neurons "requested" by each training data
 * changes to the activations of the previous layer 
 * changes to the activation of the output layer
@@ -50,7 +50,7 @@ In the reading, calculating the cost function delta $\nabla C$ by mini-batches t
 a 
 
 * a cautious person calculating how to get down a hill
-*** a drunk stumbling quickly down a hill**
+* ** a drunk stumbling quickly down a hill**
 * a cat leaping gracefully down a hill
 * a bunch of rocks tumbling down a hill
 
@@ -59,7 +59,7 @@ What is the closest analogy to calculating the best update changes $\nabla C$ by
 * passing laws by electing a new president and waiting for an entire election's paper ballots to be completely counted
 * asking a single pundit on a television show what laws should be changed
 * asking a random-sized group of people to make a small chance to any law in the country, repeated $n$ times, allowing a person the possibility to be chosen multiple times
-*** making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once**
+* ** making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once**
 
 #### Question 6.
 
