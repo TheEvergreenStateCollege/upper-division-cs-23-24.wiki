@@ -44,4 +44,4 @@
 
 </details>
 
-:books: [return to diary...](Morgan-Dev-Diary) :book: :books: [return to diary homepage...](Morgan-Dev-Diary) :book:
+:books: [return to diary homepage...](Morgan-Dev-Diary) :book:
