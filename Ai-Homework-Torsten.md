@@ -101,10 +101,7 @@ The average human brain contains around 86 billion neurons.
 8 ) When you change the learning rate such as to a larger rate, you will get bigger steps, you could find your minimum faster. However, with such bigger steps, you could also overshoot your minimum. 
 
 9 ) In stochastic gradient descent, the gradient is computed using only one randomly chosen example from the dataset at a time. "stochastic" means randomly determined which gives it the name stochastic gradient descent because it computes random examples from a data set. 
-
-
  
-### Human Writing 
 
 # Ai Homework 04
 
