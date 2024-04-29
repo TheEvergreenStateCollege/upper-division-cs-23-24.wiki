@@ -1,8 +1,76 @@
 # Paul Pham Dev Diary
 
+## 2024-04-28 Rust
+
+### Rustlings exercises
+
+#### `primitive_types4.rs`
+
+```rust
+    let nice_slice = &a[1..4];
+```
+I have to remember that the end index is not inclusive, like in Javascript and Python.
+I don't completely understand why the borrow `&` is necessary here, as does it even make sense to slice an array without borrowing?
+
+#### `primitive_types5.rs`
+
+```rust
+    let cat = ("Furry McFurson", 3.5);
+    let (name, age) = cat;
+
+    println!("{} is {} years old.", name, age);
+```
+A tuple will work here but not a list, as unlike Python lists, Rust lists apparently need to be all the same type.
+
+#### `primitive_types6.rs`
+
+```rust
+    let numbers = (1, 2, 3);
+    // Replace below ??? with the tuple indexing syntax.
+    let second = numbers.1;
+
+    assert_eq!(2, second,
+        "This is not the 2nd number in the tuple!")
+```
+The Rust tuple indexing seems a little goofy and inconsistent.
+Why shouldn't we index them with the same square brackets as Vecs?
+Presumably because they are fixed size.
+But then, how can you programmatically access a tuple element?
+
+[Hmm, it is the static type checking that is preventing dynamic tuple access.](https://stackoverflow.com/a/43177901/23554841)
+
+#### `move_semantics1.rs`
+
+```rust
+    let mut vec = vec;
+
+    vec.push(88);
+```
+### Software Construction 
+
+To make progress on a tic-tac-toe "engine" that lets two players play each other over the network,
+I copied the single-threaded TCP listener from the Rust Book web server example.
+
+I also used Gavin's tic-tac-toe board display formatter as a nicer ASCII representation and
+added a "Next " string at the end to indicate whose turn is next. This I think will be important
+as soon as you are passing boards back and forth between two solvers and need to validate that
+the right player is making the next move.
+```
+-------------
+| X | O | O |
+-------------
+|   | O | X |
+-------------
+| X | O | X |
+-------------
+Next O
+```
+
+I'm not completely settled on the name "engine" but it does tick the game state forward.
+
 ## 2024-04-27 Discrete Math
 
-Today I'm finishing [some identities for use by Discrete Math students]()
+Today I'm finishing [some identities for use by Discrete Math students](https://github.com/TheEvergreenStateCollege/lower-division-cs/wiki/Proof%E2%80%90Resources)
 with some example problems, including what counts as allowable "moves" or
 algebraic manipulations. 
 
