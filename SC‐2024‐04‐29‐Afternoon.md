@@ -9,9 +9,10 @@ at the planning stage.
 You can continue working on your `assignments/{username}/city-draw` directory from last time, or start a new
 one with a partner if you don't have one.
 
-You may copy over this starter example:
+You may copy over this starter example from this morning
+(committed and saved thanks to @MrTimmyJ)
 
-[Starter City Addresser](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/sc-24sp/assignments/wshine/city-addresses)
+[Starter City Addresser](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/sc-24sp/assignments/mrtimmyjdawson/city-addresses)
 
 ### Create a New Addresser Function
 
