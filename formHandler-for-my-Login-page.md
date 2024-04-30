@@ -1,5 +1,8 @@
 ## NMac Dev Diary
 
+
+## Rust soo..o far, <br>
+
 ## 4/9/2024 
 ```Cargo build``` has errors. Need to work through the errors. This version is missing local Vscode dependencies.<br>
 
