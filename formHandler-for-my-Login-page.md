@@ -8,7 +8,7 @@
 
 To create the file locally ```Cargo new tictactoe``` , then the additational rust dependencies will get generated within the file structure.<br> 
 
-## Rust soo..o far, <br>
+
 4/15/2024
 
 What I like about Rust is that when you start a new project with the following command in the WSL terminal: 
