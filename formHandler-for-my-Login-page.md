@@ -1,5 +1,10 @@
 ## NMac Dev Diary
 
+## 4/9/2024 
+```Cargo build``` has errors. Need to work through the errors. This version is missing local Vscode dependencies.<br>
+
+To create the file locally ```Cargo new tictactoe``` , then the additational rust dependencies will get generated within the file structure.<br> 
+
 ## Rust soo..o far, <br>
 4/15/2024
 
@@ -14,6 +19,13 @@ Rust builds a working directory based on the name you give it. The directory off
 src directory with the ```project-01.rs```<br> file. <br>
 
 ![Screenshot (502)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/76b489db-524c-4a2b-8c75-31c2ebc63308)
+
+
+
+## 4/15/2024
+### TicTacToe!
+Messed mine ups! Started fresh. Typed out a working copy form the class repo. Was able to build and run. 
+
 
 
 ## 04/23/2024
@@ -46,105 +58,15 @@ This let me know that ```rustlings verify```'s path was set and the ```rustlings
 Continuing to work through the Rustlings exercises. <br>
 ![Screenshot (519)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/def6ac4f-9afd-42ea-8f2b-653e9057a63d)
 
+## 4/29/2024
+
+Started modifying the game. I am trying to use the logic that the Ai uses to determine how to block me and provide an instance where the player can request assistance and the Ai will ```suggest``` a move. This, I think, I will be calling the ```find_best_moves``` and comparing with ```find_threating_moves```, also I will have to create some other logic...<br>
+
+## 4/30/2024
+
+Once the player moves, the Ai moves. On the player's next move, an option becomes available named ```suggest``` the player can enter for assitance. The ```suggest``` option will provide the player a move choice the player can enter.<br>
 
 
-_______________________________________________________________________<br>
-## formHandler.py
-The issue I was having in this Python login formHandler was coming up with how I was going to track a user login session. 
-
-```
-from flask import Blueprint, request, redirect, url_for, flash, render_template, session
-from werkzeug.security import generate_password_hash, check_password_hash
-import os
-import csv
-import bcrypt
-
-# Define the blueprint
-form_handler = Blueprint('form_handler', __name__, template_folder='templates')
-
-resources_dir = os.path.join(os.getcwd(), 'resources')
-csv_file_path = os.path.join(resources_dir, 'users.csv')
-
-def ensure_resources_dir_exists():
-    if not os.path.exists(resources_dir):
-        os.makedirs(resources_dir)
-
-def user_exists(email):
-    """Check if user already exists"""
-    with open(csv_file_path, 'r', newline='') as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-            if row['Email'] == email:
-                return True
-    return False
-
-@form_handler.route('/create-profile', methods=['POST'])
-def createprofile():
-    ensure_resources_dir_exists()
-    if not os.path.isfile(csv_file_path):
-        with open (csv_file_path, 'w', newline='') as file:
-            writer = csv.writer(file)
-            writer.writerow(['First Name', 'Last Name', 'Email', 'Password'])
-
-    email = request. form['email']
-    if user_exists(email):
-        flash('Email already exists. Please use a different email.', 'error')
-        return redirect(url_for('form_handler.login'))
-
-    password = request.form['password'].encode('utf-8')
-    hashed_password = bcrypt.hashpw(password, bcrypt.gensalt()).decode('utf-8')
-
-    with open(csv_file_path, 'a', newline='') as file:
-        writer = csv.writer(file)
-        writer.writerow([
-            request.form['firstName'],
-            request.form['lastName'],
-            email,
-            hashed_password
-        ])
-
-    flash('Profile created successfully!', 'success')
-    return redirect(url_for('main_menu'))
-
-@form_handler.route('/login', methods=['POST'])
-def login_post():
-    email = request.form['email']
-    password = request.form['password'].encode('utf-8')
-
-    authenticated = False  # Flag to track authentication status
-    with open(csv_file_path, 'r', newline='') as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-            if row['Email'] == email and bcrypt.checkpw(password, row['Password'].encode('utf-8')):
-                authenticated = True  # User is authenticated
-                break  # Exit loop since user is found and authenticated
-
-    if authenticated:
-        # Implement user sessions
-        session['user_email'] = email  # Store the user's email (or another identifier) in the session
-        flash('Login successful!', 'success')
-        return redirect(url_for('main_menu'))  # Ensure this is the correct endpoint, i think :| yay it worked
-    else:
-        flash('Invalid email or password', 'error')
-        return redirect(url_for('form_handler.login'))
-
-@form_handler.route('/login', methods=['GET'])
-def login():
-    return render_template('login.html')
-
-@form_handler.route('/logout', methods=['POST'])
-def logout():
-    session.pop('user_email', None)  # Remove the user Identifier from the session
-    return redirect(url_for('index.html'))
-```
-
-![Screenshot (479)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/f175a632-0b50-42bb-8044-46ef29d200d6)
 
 
-Using the Email address the user submitted, I my python script ``` login_post(): ``` function to use the email address to authenticate the user. <br>
-Next, as the user logs into the web-app the bcrypt checks the password via the stored csv data to validate and create a session token.<br>
-todo: implement a way that once the user clicks a logout button, they are correctly logged out and the session is closed.
-
-Currently once the user clicks the logout button they are logged out and returned to the my index page, but the end of the user's session is not logged. 
-![Screenshot (483)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/301998fa-eb41-42a3-8ef8-2c14384ee9b1)
 
