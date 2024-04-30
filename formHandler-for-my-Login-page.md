@@ -62,10 +62,12 @@ Continuing to work through the Rustlings exercises. <br>
 ![Screenshot (519)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/def6ac4f-9afd-42ea-8f2b-653e9057a63d)
 
 ## 4/29/2024
+### TicTacToe
 
 Started modifying the game. I am trying to use the logic that the Ai uses to determine how to block me and provide an instance where the player can request assistance and the Ai will ```suggest``` a move. This, I think, I will be calling the ```find_best_moves``` and comparing with ```find_threating_moves```, also I will have to create some other logic...<br>
 
 ## 4/30/2024
+### TicTacToe
 
 Once the player moves, the Ai moves. On the player's next move, an option becomes available named ```suggest``` the player can enter for assitance. The ```suggest``` option will provide the player a move choice the player can enter.<br>
 
