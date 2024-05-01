@@ -56,7 +56,7 @@ HW3
 3. Would you use ChatGPT for an assignment? How?
    Yes and no. It reaaly depends on the project. If I'm learning a new language, I'll maybe ask ChatGPT to break the code down line by line for me so I can get a better understanding. Bing's GPT is better for explaing complicated math problems. But you cannot blindly trust either machines, you need to look at further resources to make sure it is giving you correct information.
 
-4. **How does framing relate to system prompts?**
+4. How does framing relate to system prompts?
    Framing in journalism refers to how a story is presented. Similarly, system prompts guide AI responses. Both shape content by emphasizing specific angles or values.
 
 5. How does the "standard story" relate to AI chat systems?
@@ -65,8 +65,8 @@ HW3
 6. Connecting research assistance to learning technical topics or programming languages:
    AI chat tools can assist in summarizing content, and refining essays but they shoul not be used as much for finding credible sources. There are some instances, Chat GPT3.5 /4, will 'create' sources and anotations that do not acctually exist.
 
+HW4
 
-HW 4
 Symbols
 
 A. 
@@ -86,16 +86,24 @@ ii. Bias of this neuron, or threshold for firing D
 iii. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range? A
 
 iv. Weights from the previous layer to this neuron B
-1.
 
-2.
-3.
+1. MSE for outputs 0 - 9 3.3585
+
+2. Increase the bias associated with the digit-2 neuron and decrease the biases associated with all the other neurons.
+
+3. The phrase "neurons that fire together wire together" refers to the Hebbian learning principle, where connections between neurons that frequently activate together are strengthened. Increasing the weights of connections between highly activated neurons reinforces their influence on subsequent layers, enhancing the network's sensitivity to certain input features. This allows the network to better recognize and respond to patterns in the data that are predictive of successful outcomes. It's a learning optimization process that improves the model's performance by emphasizing relevant features through repeated activations.
+
 4. changes to the weights of all the neurons "requested" by each training data
-5. a cautious person calculating how to get down a hill
-making a small change to one law at a time chosen by random groups of 
- people, until everyone in the country has been asked at least once
-6. 12
-7. 
+
+5. 1) A cautious person calculating how to get down a hill.
+   
+   2)Making a small change to one law at a time chosen by random groups of n people, until everyone in the country has been asked at least once
+
+6. Each mini batch has a size of 12.
+
+Backpropagation Calculus
+
+AI LAB 04
 Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise. (You don't have to complete it first).
 
 Use the questions below to choose a topic about AI ethics.
