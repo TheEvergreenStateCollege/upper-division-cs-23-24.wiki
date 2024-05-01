@@ -475,13 +475,25 @@ Read Chapters 1 and 2 of _Build a Large Language Model (From Scratch)_, by Sebas
 
 ### Chapter 1 Questions
 
+```
+with open("file_name", "r", encoding="utf-8") as f:
+raw_text = f.read()
+
+print ("Total number of characters", len(raw_text))
+print(raw_text[:100])
+
+import re
+result = re.split(r'([,.]|\s)', text)
+print(result)
+```
+
 > 1. What is the difference between a GPT and an LLM? Are the terms synonymous?
 
- # The difference between a GPT and an LLM
+#### The difference between a GPT and an LLM is that a GPT is more focused on text generation based on the type of transformer. LLMs consist of a variety of designs and are made for various purposes. GPT is a type of LLM.
 
 > 2. Labeled training pairs of questions and answers, in the model of "InstructGPT" are most similar to which of the following?
 
-For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
+### The most similar to the labeled training pairs are E: The images of handwritten digits and a label of 0 through 9 in the MNIST classification task.
 
 A. Posts from Stackoverflow which have responses to them.
 B. Posts on Twitter/X and their replies
@@ -489,28 +501,47 @@ C. Posts on Reddit and their replies
 D. Posts on Quora and their replies
 E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
 
-3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
+For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
+
+### Yes, the posts from Stackoverflow, Twitter/X, Reddit, and Quora can be ranked by quality depending on the number of upvotes received. The last example of MNIST images and labels has one label per image and has no way to be ranked from the start by the model.
+
+> 3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
 
 A. Passing the Turing test
 B. Making up song lyrics
 C. Machine translation from one human language to another
 D. Writing a novel
 
-4. How many layers of neural networks is considered "deep learning" in the Rashka text?
+### The original transformer was originally designed for C: machine learning to translate English texts to German and French.
 
-5. Is our MNIST classifier a deep learning neural network by this definition?
+> 4. How many layers of neural networks is considered "deep learning" in the Rashka text?
+### The amount of layers to make a neural network considered "deep learning" would be three or more layers to model complex patterns.
 
-6. For each statement about how pre-training is related to fine-tuning for GPTs:
+> 5. Is our MNIST classifier a deep learning neural network by this definition?
+### No, based on the rule that three or more layers are considered "deep learning", our MNIST loader is not clarified as "deep learning" because it is only two layers.
 
+> 6. For each statement about how pre-training is related to fine-tuning for GPTs:
 * If the statement is true, write "True" and give an example.
 * If the statement is false, write "False" and give a counter-example.
 
 A. Pre-training is usually much more expensive and time-consuming than fine-tuning.
+###
+
 B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data.
+###
+
 C. A model can be fine-tuned by different people than the ones who originally pre-trained a model.
+### T
+
 D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks.
+### T
+
 E. Fine-tuning usually uses less data than pre-training.
+### ?
+
 F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+### T
+
 
 7. GPTs work by predicting the next word in a sequence, given which of the following as inputs or context?
 
