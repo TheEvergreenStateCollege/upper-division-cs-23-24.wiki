@@ -6,6 +6,7 @@
 * AI Training: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Training-Prototype-06
 * AI HW 03: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-Homework-03
 * Git Tac Toe: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Git-Tac-Toe
+*AI 04/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-04-24
 
 
 # Griffin's Dev Diary 01:
