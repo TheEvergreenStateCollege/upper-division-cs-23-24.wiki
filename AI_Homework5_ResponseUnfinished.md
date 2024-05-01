@@ -63,11 +63,13 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
 <details>
 <summary> 
     7. GPTs work by predicting the next word in a sequence, given which of the following as inputs or context? </summary>
+
 * A. The existing words in sentences it has already produced in the past. 
 * B. Prompts from the user 
 * C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner 
 * D. New labeled pairs that represent up-to-date information that was not present at the time of training 
 * E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
+
 </details>
 <details>
 <summary>    
