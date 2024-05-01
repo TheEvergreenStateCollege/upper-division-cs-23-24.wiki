@@ -1,4 +1,14 @@
 # **AI-24sp**
+## Homework 3 
+### AI technical reading 
+
+### Question 1 
+What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?
+
+Connectionism & the distributed representation approach are perspectives in deep learning that views the brain as a model for building intelligent systems. It utilizes artificial neural networks inspired by biological brains to perform tasks. This approach relates to MNIST classification by considering the idea that learning a circle, whether it's the top of the digit 9 or the top/bottom of the digit 8, can be represented and learned through distributed patterns of activation across neurons in the network. 
+
+
+
 ## Homework 4
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1ae2c95d-c75f-4903-81e3-7924cd3fda74)
 
