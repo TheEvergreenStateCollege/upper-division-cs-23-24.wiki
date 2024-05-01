@@ -47,9 +47,9 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
 </details>
 <details>
 <summary>    
-6. For each statement about how pre-training is related to fine-tuning for GPTs:
-    • If the statement is true, write "True" and give an example. 
-    • If the statement is false, write "False" and give a counter-example. </summary>
+6. For each statement about how pre-training is related to fine-tuning for GPTs:<ul>
+    <li>If the statement is true, write "True" and give an example. 
+    <li>If the statement is false, write "False" and give a counter-example. </ul></summary>
 
 
 * A. Pre-training is usually much more expensive and time-consuming than fine-tuning. 
