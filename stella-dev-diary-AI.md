@@ -1,7 +1,7 @@
-HW1
+**HW1**
 
 
-HW3
+**HW3**
 1. Connectionism and Distributed Representation Approach:
    Connectionism uses artificial neural networks to simulate brain-like information flow.
    Distributed representation encodes knowledge across many neurons.
@@ -65,7 +65,7 @@ HW3
 6. Connecting research assistance to learning technical topics or programming languages:
    AI chat tools can assist in summarizing content, and refining essays but they shoul not be used as much for finding credible sources. There are some instances, Chat GPT3.5 /4, will 'create' sources and anotations that do not acctually exist.
 
-HW4
+**HW4**
 
 Symbols
 
@@ -103,7 +103,7 @@ iv. Weights from the previous layer to this neuron B
 
 Backpropagation Calculus
 
-AI LAB 04
+**AI LAB 04**
 Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise. (You don't have to complete it first).
 
 Use the questions below to choose a topic about AI ethics.
@@ -137,3 +137,11 @@ Absolutely not, I would be appalled if someone made a replica of one of my dead 
 If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
 
 It's the same thing, you aren't interacting with the person, just the idea of the person and what little we know about them.
+
+**HW5**
+1. A GPT is a type of LLM, they may be synonymous based on the context.
+
+2. 
+3. C
+4. Two or more layers but there are no fixed amount of layers.
+5. Yes it is.
