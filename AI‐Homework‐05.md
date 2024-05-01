@@ -13,17 +13,18 @@ Add a [dev diary entry]() for this assignment and attempt the questions below.
 
 2. Labeled training pairs of questions and answers, in the model of "InstructGPT" are most similar to which of the following?
 
+   A. Posts from Stackoverflow which have responses to them.
+
+   B. Posts on Twitter/X and their replies
+
+   C. Posts on Reddit and their replies
+
+   D. Posts on Quora and their replies
+
+   E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
+
 For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
 
-A. Posts from Stackoverflow which have responses to them.
-
-B. Posts on Twitter/X and their replies
-
-C. Posts on Reddit and their replies
-
-D. Posts on Quora and their replies
-
-E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
 
 3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
 
