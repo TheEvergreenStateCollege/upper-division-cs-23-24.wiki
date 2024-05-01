@@ -88,3 +88,50 @@ Baring the explicit refusal of the individual prior to their passing. I think fa
 
 **If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?**
 I think using generative AI to "interact" with people in the past has several parallels to historical movies/ re-enactments. While AI like any tool can be misused, it is also a learning opportunity. I think that generative AI in a purely educational context is acceptable would fall under fair use policy. Things become more complicated when you try to distinguish what is educational vs exploitative. 
+
+
+## Homework 5
+### Chapter 1 Questions 
+What is the difference between a GPT and an LLM? Are the terms synonymous?
+
+Labeled training pairs of questions and answers, in the model of "InstructGPT" are most similar to which of the following?
+
+For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
+
+A. Posts from Stackoverflow which have responses to them. B. Posts on Twitter/X and their replies C. Posts on Reddit and their replies D. Posts on Quora and their replies E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
+
+The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
+A. Passing the Turing test B. Making up song lyrics C. Machine translation from one human language to another D. Writing a novel
+
+How many layers of neural networks is considered "deep learning" in the Rashka text?
+
+Is our MNIST classifier a deep learning neural network by this definition?
+
+For each statement about how pre-training is related to fine-tuning for GPTs:
+
+If the statement is true, write "True" and give an example.
+If the statement is false, write "False" and give a counter-example.
+A. Pre-training is usually much more expensive and time-consuming than fine-tuning. B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. C. A model can be fine-tuned by different people than the ones who originally pre-trained a model. D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks. E. Fine-tuning usually uses less data than pre-training. F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+
+GPTs work by predicting the next word in a sequence, given which of the following as inputs or context?
+A. The existing words in sentences it has already produced in the past. B. Prompts from the user C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner D. New labeled pairs that represent up-to-date information that was not present at the time of training E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
+
+The reading distinguishes between these three kinds of tasks that you might ask an AI to do:
+Predicting the next word in a sequence (for a natural language conversation)
+classifying items, such as a piece of mail as spam, or a passage of text as an example of Romantic vs. realist literature
+Answering questions on a subject after being trained with question-answer examples
+Open your favorite AI chat (these are probably all GPTs currently) such as OpenAI ChatGPT, Google's Gemini, Anthropic's Claude, etc.
+
+Have a conversation where you try to understand how these three tasks are the same or different. In particular, is one of these tasks general-purpose enough to implement the other two tasks?
+
+Copy and paste a link to your chat into your dev diary entry.
+
+Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer.
+A. Encoder, that translates words into a higher-dimensional vector space of features B. Tokenizer, that breaks up the incoming text into different textual parts C. Decoder, the translates from a higher-dimensional vector space of features back to words
+
+What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
+A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead. B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
+
+What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
+
+What is the number of model parameters quoted for GPT-3, a predecessor of the model used to power the first ChatGPT product?
