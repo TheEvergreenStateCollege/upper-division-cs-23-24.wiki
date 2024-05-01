@@ -27,7 +27,7 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
 </details>
 <details>
 <summary>
-3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task </summary>
+3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task? </summary>
 
 * A. Passing the Turing test 
 * B. Making up song lyrics 
