@@ -117,7 +117,13 @@ Question 0:
 Question 1:
    The cost of this "trash" output of a neural network and our desired label of the digit "3" is ```3.3585```
 
+Question 2:
 
+Since we want to increase the activation of the digit-2 output neuron we've been discussing, how should its associated bias be adjusted? What about the biases associated with all the other output neurons for this training example?
+
+```
+Increase the bias associated with the digit-2 neuron and decrease the biases associated with all the other neurons.
+```
 
 
 ### Human Writing
