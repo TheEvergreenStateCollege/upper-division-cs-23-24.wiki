@@ -8,6 +8,8 @@ _-_ Homework _-_
 
 * :tulip:  [AI Homework 4 Response IN PROGRESS (Week 4)](AI_Homework4_Response) :tulip:
 
+* :tulip:  [AI Homework 5 Response IN PROGRESS (Week 4)](AI_Homework5_Response) :tulip:
+
 
 _-_ Labwork _-_
 * :sparkles:  [AI Lab Report(Week 3) - Training MNIST Model](AI_LabReport_Week3) :sparkles:
