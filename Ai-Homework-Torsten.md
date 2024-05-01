@@ -114,6 +114,10 @@ Question 0:
    C. Activations from previous layer 
    D. Bias of this neuron, or threshold for firing
 
+Question 1:
+   The cost this "trash" output of a neural network and our desired label of the digit "3" is ```3.3585```
+
+
 
 
 ### Human Writing
