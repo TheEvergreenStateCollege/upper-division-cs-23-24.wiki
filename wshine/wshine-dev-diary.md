@@ -11,6 +11,8 @@
 
 [Ai Homework 3](wshine-ai-hw3)
 
+[Ai Homework 4](wshine-ai-hw4)
+
 ## Software Construction s24
 
 #### Homework
