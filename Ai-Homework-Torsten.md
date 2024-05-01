@@ -107,6 +107,15 @@ The average human brain contains around 86 billion neurons.
 
 ### Reading and Questions
 
+Question 0:
+ 
+   A. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range?
+   B. Weights from the previous layer to this neuron 
+   C. Activations from previous layer 
+   D. Bias of this neuron, or threshold for firing
+
+
+
 ### Human Writing
 
 
