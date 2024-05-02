@@ -16,6 +16,7 @@
 * The ML Model as a Compiled Training Set
 * What is a Neural Network
 
+* [AI Homework 01]()
 * [2024-04-03 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9003%E2%80%90Morning)
 * [2024-04-04 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9004%E2%80%90Afternoon)
 
@@ -28,18 +29,23 @@ MNIST Neural Networks, Week 2
 
 ### Week 3
 
+* [AI Homework 03](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003)
 * [2024-04-17 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9017%E2%80%90Morning)
 * [2024-04-18 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9017%E2%80%90Afternoon)
 
 ### Week 4
 
+* [AI Morning Discussion 04]()
+* [AI Lab 04]()
+* [AI Homework 04](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004)
 * [2024-04-24 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9024%E2%80%90Morning)
 * [2024-04-25 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9025%E2%80%90Afternoon)
 
 ### Week 5
 
-* [2024-05-01 Wednesday Morning]()
-* [2024-05-02 Thursday Afternoon]()
+* [AI Homework 05](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)
+* [2024-05-01 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9001%E2%80%90Morning)
+* [2024-05-02 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)
 
 ### Week 6
 
