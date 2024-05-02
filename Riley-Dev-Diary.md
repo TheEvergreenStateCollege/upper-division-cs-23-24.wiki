@@ -28,16 +28,16 @@ How deep the neural network goes, how the audio files compare to the handwriting
 ### 5 May 2024 - Thursday
 ```
 {
-# Output 1:
+# Output 1: Counting total words and printing the first hundred words
 # Total number of character: 120284
 # The Project Gutenberg eBook of Betty Crocker picture cooky book
     
 # This ebook is for the use of 
 
-# Output 2:
+# Output 2: Splitting on whitespace and punctuation marks
 # ['\ufeffThe', 'Project', 'Gutenberg', 'eBook', 'of', 'Betty', 'Crocker', 'picture', 'cooky', 'book', 'This', 'ebook', 'is', 'for', 'the', 'use', 'of', 'anyone', 'anywhere', 'in', 'the', 'United', 'States', 'and', 'most', 'other', 'parts', 'of', 'the', 'world']
 
-# Output 3:
+# Output 3: Assigning vocabulary words to token IDs
 # ('!', 0)
 # ('"', 1)
 # ('#72443]', 2)
@@ -90,13 +90,13 @@ How deep the neural network goes, how the audio files compare to the handwriting
 # ('2', 49)
 # ('20', 50)
 
-# Output 4:
+# Output 4: Encoding a sentence from the dataset
 # [1, 58, 2, 872, 1013, 615, 541, 763, 5, 1155, 608, 5, 1, 69, 7, 39, 873, 1136, 773, 812, 7]
 
-# Output 5:
+# Output 5: Round-trip decoding back to a sentence from token IDs
 # '" It\' s the last he painted, you know," Mrs. Gisburn said with pardonable pride.'
 
-# Output 6:
+# Output 6: Encoding a new test sentence not from the dataset
 # Traceback (most recent call last):
 #   File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 135, in <module>
 #     tokenizer.encode(text)
@@ -106,12 +106,12 @@ How deep the neural network goes, how the audio files compare to the handwriting
 #  ids = [self.str_to_int[s] for s in preprocessed]
 # KeyError: 'Hello'
 
-# Output 7:
+# Output 7: Adding meta-tokens to end of vocabulary
 # ('\ufeffThe', 3375)
 # ('<|endoftext|>', 3376)
 # ('<|unk|>', 3377)
 
-# Output 8:
+# Output 8: Encoding a sentence using both known and unknown tokens
 # Hello, do you like tea? <|endoftext|> In the sunlit terraces of the palace.
 }
 ```
