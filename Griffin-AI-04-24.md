@@ -43,7 +43,7 @@ Training a model on a public figure's voice is concerning because it could be us
 The case with Peter Cushing seems pretty tame compared to the many nefarious things that people can do with this technology. I actually am excited about the possibility of bringing back dead voices to create new things. For me I can see myself use this technology to create Skyrim mods. Obviously I don't have money to hire the original voice actors, so this technology allows me to create additional voice lines using the original voices.
 
 * What concerns does it bring up for you, if any?
-I'm concerned how technology like this could be used to imitate world leaders to create propaganda. 
+I'm concerned how technology like this could be used to imitate world leaders to create propaganda. I've heard stories that the president of Ukraine had their likeness used to spread lies in Russia.
 
 * How many epochs did this job run? (In MNIST, we started with 30 by default)
 1000
