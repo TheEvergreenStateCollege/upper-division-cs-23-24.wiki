@@ -518,17 +518,17 @@ D. Writing a novel
 ### The amount of layers to make a neural network considered "deep learning" would be three or more layers to model complex patterns.
 
 > 5. Is our MNIST classifier a deep learning neural network by this definition?
-### No, based on the rule that three or more layers are considered "deep learning", our MNIST loader is not clarified as "deep learning" because it is only two layers.
+### Yes, based on the rule that three or more layers are considered "deep learning", our MNIST loader is clarified as "deep learning".
 
 > 6. For each statement about how pre-training is related to fine-tuning for GPTs:
 * If the statement is true, write "True" and give an example.
 * If the statement is false, write "False" and give a counter-example.
 
 A. Pre-training is usually much more expensive and time-consuming than fine-tuning.
-###
+### T
 
-B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data.
-###
+B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. 
+### F. Finetuning is useful when you have large labeled data.
 
 C. A model can be fine-tuned by different people than the ones who originally pre-trained a model.
 ### T
@@ -537,7 +537,7 @@ D. Pre-training is to produce a more general-purpose model, and fine-tuning spec
 ### T
 
 E. Fine-tuning usually uses less data than pre-training.
-### ?
+### T
 
 F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
 ### T
@@ -551,55 +551,70 @@ C. A system prompt that frames the conversation or instructs the GPT to behave i
 D. New labeled pairs that represent up-to-date information that was not present at the time of training
 E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
 
-8. The reading distinguishes between these three kinds of tasks that you might ask an AI to do:
+A. Input
+B. Context
+C. Context
+D. Input
+E. Context
 
+> 8. The reading distinguishes between these three kinds of tasks that you might ask an AI to do:
 * Predicting the next word in a sequence (for a natural language conversation)
 * classifying items, such as a piece of mail as spam, or a passage of text as an example of Romantic vs. realist literature
 * Answering questions on a subject after being trained with question-answer examples
+- how these three tasks are the same or different.
+-is one of these tasks general-purpose enough to implement the other two tasks?
+<img width="1440" alt="Screenshot 2024-05-01 at 9 24 22 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/b8a05596-f325-4b66-aa73-0e477d6a9a9a">
+<img width="1440" alt="Screenshot 2024-05-01 at 9 24 32 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8b35038a-90e2-4069-8121-448af69a2adf">
+<img width="1440" alt="Screenshot 2024-05-01 at 9 24 50 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/eda9537e-4ef4-49d3-bc57-cc7752651279">
 
-Open your favorite AI chat (these are probably all GPTs currently) such as OpenAI ChatGPT, Google's Gemini, Anthropic's Claude, etc.
-
-Have a conversation where you try to understand how these three tasks are the same or different.
-In particular, is one of these tasks general-purpose enough to implement the other two tasks?
-
-Copy and paste a link to your chat into your dev diary entry.
-
-9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer.
+> 9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer.
 
 A. Encoder, that translates words into a higher-dimensional vector space of features
 B. Tokenizer, that breaks up the incoming text into different textual parts
 C. Decoder, the translates from a higher-dimensional vector space of features back to words
 
-10. What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
+### B is not a neural network as it only breaks up text while C is also not a neural network as one is not needed for a decoder. The encoder  translates words into a higher-dimensional vector space which makes it a neural network.
+
+> 10. What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
 
 A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead.
 B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before
 C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples
 D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
 
-11. What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
+B. Using the first time running the model without any fine-tuning does not go very well. The longer the recording of the voice input is the better the speech output is. This zero shot model definitely needs fine tuning in a professional setting, but 
 
-12. What is the number of model parameters quoted for GPT-3, a predecessor of the model used to power the
-first ChatGPT product?
+> 11. What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
+Zero-shot learning is the inference from attributes, text descriptions, and other data to recognize general categories. This is different from few-shot and many-shot as no labeled examples are provided during training.
+
+> 12. What is the number of model parameters quoted for GPT-3, a predecessor of the model used to power the first ChatGPT product?
+
+#### GPT-3 has 175 billion parameters
 
 ### Chapter 2 Questions (Part 1)
 
-1. Why can't LLMs operate on words directly? (Hint: think of how the MNIST neural network works, with
+> 1. Why can't LLMs operate on words directly? (Hint: think of how the MNIST neural network works, with
 nodes that have weighted inputs, that are converted with a sigmoid, and fire to the next layer. These
 are represented as matrices of numbers, which we practiced multiplying with Numpy arrays. The text-to-speech
 system TTS similarly does not operate directly on sound data.)
 
-2. What is an embedding? What does the dimension of an embedding mean?
+String have many issues like being variable sizes and computers usually need numbers to calculate. This means the model must convert the words to numbers adjusting the way the computer interprets the text.
 
-3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"?
+> 2. What is an embedding? What does the dimension of an embedding mean? An embedding is a tokenization of a word held in a higher dimension of space. The dimensions usually refer to the elements or features in the vector representation.
+
+> 3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"?
 What is it for GPT-3?
 
-4. Put the following steps in order for processing and preparing our dataset for LLM training
+### Chat GPT-3 has 768 elements.
+
+> 4. Put the following steps in order for processing and preparing our dataset for LLM training
 
 A. Adding position embeddings to the token word embeddings
 B. Giving unique token IDs (numbers) to each token.
 C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown"
 D. Converting token IDs to their embeddings, for example, using Word2Vec
+
+### The order of steps is C, B, A, D.
 
 ## Human Writing
 
