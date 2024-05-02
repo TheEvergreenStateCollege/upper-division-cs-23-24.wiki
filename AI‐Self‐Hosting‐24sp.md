@@ -35,6 +35,8 @@ MNIST Neural Networks, Week 2
 
 ### Week 4
 
+Text-To-Speech, Voice-Cloning, Zero-Shot
+
 * [AI Morning Discussion 04]()
 * [AI Lab 04]()
 * [AI Homework 04](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9004)
@@ -43,20 +45,22 @@ MNIST Neural Networks, Week 2
 
 ### Week 5
 
+GPT / LLM Week 1: History, Tokenizing. Raschka Chapters 1 and 2.
+
 * [AI Homework 05](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)
 * [2024-05-01 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9001%E2%80%90Morning)
 * [2024-05-02 Thursday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)
 
 ### Week 6
 
-GPT / LLM Week 1: History, Tokenizing
+GPT / LLM Week 2. Raschka Chapter 3.
 
 * [2024-05-08 Wednesday Morning]()
 * [2024-05-09 Thursday Afternoon]()
 
 ### Week 7
 
-GPT / LLM Week 2: 
+GPT / LLM Week 3: 
 * [2024-05-15 Wednesday Morning]()
 * [2024-05-16 Thursday Afternoon]()
 
