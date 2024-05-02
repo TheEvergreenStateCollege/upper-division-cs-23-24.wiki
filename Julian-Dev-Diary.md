@@ -1,4 +1,43 @@
 # **AI-24sp**
+## Lab 5-2
+### step 1
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/5f35a392-1eda-40ce-bc1d-1bb256c0ec78)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/126a43f5-e9fd-48cd-a20f-eb8baa6984a2)
+### step 2 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/3fbc7e14-8c3f-48e8-a7c3-03585ba5548a)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/276c1cfc-9c61-4123-9a79-f9d9835e2d11)
+### step 3 splitting on whitespaces
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/7f8dc28f-9622-4bd9-9867-611e23c648ea)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6e93b5cc-b7ae-4e27-8258-436f80ca2d9f)
+### step 4 splitting on commas 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/ff330c89-7cc4-44ab-b80c-06255d54baab)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/13fe6df6-d347-4dc8-a3b5-0e1642e2c450)
+### step 5 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/ec0dd617-cf3a-4df6-aa28-398187089702)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/7768d4a3-dd12-466a-8199-749ad7b574e5)
+### step 6 tokenizing the text
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/7974be58-4b96-47aa-a95b-85eae0a3856c)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/f3a7f725-3a50-4599-9f99-5b7786331367)
+### Step 7 calculating total number of tokens 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/a3622e6b-cb45-4240-8986-e01367f411e1)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6d7f57fb-eec2-46af-87e9-043ba02f5019)
+### Step 8 
+The book I selected has a vocab size of 12,428
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Homework 3 
 ### AI technical reading 
 
