@@ -202,7 +202,7 @@ try doing this on my own
 have html and css, working on script
 
 index.html
-```
+```javascript
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -302,7 +302,7 @@ get clicked button to show on display
 added onclick to numButton
 
 html
-```
+```javascript
 <body>
   <div class= "calculatorBox">
     
@@ -336,7 +336,7 @@ html
 and a function to show number on display
 
 js
-```
+```javascript
 function num(a){
    document.getElementById("display").innerHTML = a;
 }
@@ -356,7 +356,7 @@ css
 make hold number and allow multiple numbers
 
 js
-```
+```javascript
 let holdNum = 0;
 
 function num(a){
@@ -368,11 +368,11 @@ function num(a){
 added clear by zeroing the holdNum
 
 html
-```
+```javascript
 	<button class="funButton doubleRow" onclick="clearNums()">c</button>
 ```
 js
-```
+```javascript
 function clearNums(){
   holdNum = 0;
   document.getElementById("display").innerHTML = holdNum;
@@ -382,12 +382,12 @@ function clearNums(){
 added back space by /10 and rounding down (basically opposite of num)
 
 html
-```
+```javascript
 	<button class="funButton" onclick="back()">←</button>
 ```
 
 js
-```
+```javascript
 function back(){
   holdNum = Math.floor(holdNum/10);
   document.getElementById("display").innerHTML = holdNum;
@@ -403,7 +403,7 @@ solve checks if needs to do more math
 and if so sends it back to get mathed before displaying 
 
 html
-```
+```javascript
 	<button class="funButton" onclick="MathNum('add')">+</button>
     
 	<button class="numButton tripleRow" onclick="num(0)">0</button>
@@ -411,7 +411,7 @@ html
 ```
 
 js
-```
+```javascript
 function clearNums(){ 	//clears all numbers
   holdNum = 0;
   storedNum = 0;
@@ -447,12 +447,12 @@ fixed by setting stored number to null when empty and added a check for if store
 and equal checkers anyway for last type
 
 html
-```
+```javascript
  <button class="funButton" onclick="MathNum('sub')">-</button>
 ```
 
 js
-```
+```javascript
 let storedNum = null;
 
 function clearNums(){ 	//clears all numbers
@@ -496,7 +496,7 @@ function MathNum(type){
 multiply and divide where simple to add
 
 html
-```
+```javascript
 	<button class="funButton" onclick="back()">←</button>
 	<button class="funButton" onclick="MathNum('div')">÷</button>
     
@@ -507,7 +507,7 @@ html
 ```
 
 js
-```
+```javascript
   else if(type === "mut"){
 	console.log(holdNum, '* ', storedNum); //testing
 	storedNum = storedNum * holdNum;
