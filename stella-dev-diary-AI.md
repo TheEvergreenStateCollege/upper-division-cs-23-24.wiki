@@ -108,6 +108,25 @@ iv. Weights from the previous layer to this neuron B
 
 Backpropagation Calculus
 
+1. A.
+    Weights between Input and Hidden Layer: 784×100784×100 --each input neuron connects to each hidden neuron
+    Biases for Hidden Layer: 100 --one bias per hidden neuron
+    Weights between Hidden and Output Layer: 100×10100×10 --each hidden neuron connects to each output neuron
+    Biases for Output Layer: 10 --one bias per output neuron
+79,510 elements
+B.weights and biases significantly influence the cost function by controlling neuron activation levels and adjusting thresholds, which is quantified and optimized using their gradients during training
+
+2. Symbols
+
+A.i. Activations from the previous layer
+B. iv. Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range
+C. ii. Bias of the current layer
+D. v. Weights from the previous layer to this neuron
+E. iii. Activations of the current layer
+
+3.
+
+
 **AI LAB 04**
 Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise. (You don't have to complete it first).
 
