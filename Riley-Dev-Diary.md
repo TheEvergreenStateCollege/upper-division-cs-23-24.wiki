@@ -27,7 +27,6 @@ How deep the neural network goes, how the audio files compare to the handwriting
 
 ### 5 May 2024 - Thursday
 ```
-{
 # Output 1: Counting total words and printing the first hundred words
 # Total number of character: 120284
 # The Project Gutenberg eBook of Betty Crocker picture cooky book
@@ -113,5 +112,4 @@ How deep the neural network goes, how the audio files compare to the handwriting
 
 # Output 8: Encoding a sentence using both known and unknown tokens
 # Hello, do you like tea? <|endoftext|> In the sunlit terraces of the palace.
-}
 ```
