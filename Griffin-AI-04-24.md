@@ -28,3 +28,16 @@ in adaptive learning rate the rate is decreased over time. <br>
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/aa357fe0-45a6-4267-8918-989aa6d6e0b0)
 
+
+***
+
+## Ethics
+
+Training a model on a public figure's voice is concerning because it could be used to imitate that person. There are many reasons why this is problematic, but I'll just list a few:
+* someone could frame someone with a crime using their fake voice. I.e. create fake evidence.
+* additionally someone could use someone's voice to spread propaganda. I.e. this leader said this, this leader said that, etc.
+
+honestly the case with Peter Cushing seems pretty tame compared to the many nefarious things that people can do with this technology. I actually am excited about the possibility of bringing back dead voices to create new things. For me I can see myself use this technology to create Skyrim mods. Obviously I don't have money to hire the original voice actors, so this technology allows me to create additional voice lines using the original voices.
+
+
+
