@@ -5,7 +5,7 @@ What standards or precedents will you use to judge your participation in this la
 1. Make a recording
 2. upload it to github
 3. edit clip
-4.
+4. profit?
 
 using the taco tron model and a stock voice to create voice line: <br>
 
@@ -21,11 +21,11 @@ Now I want to do the same with a recording I make. Below I linked my personal pr
 https://github.com/Wizard0523/Practice-Repo
 
 ### Questions:
-* Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable.
+* Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable. <br>
 it was kind of uncomfortable but also pretty cool
 
-* Has it changed your ethical considerations that you wrote about at the beginning of the lab?
+* Has it changed your ethical considerations that you wrote about at the beginning of the lab? <br>
 No
 
-* What would you better like to understand about the voice cloning process?
+* What would you better like to understand about the voice cloning process? <br>
 what are the differences between the models?
