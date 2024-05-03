@@ -45,6 +45,16 @@ The case with Peter Cushing seems pretty tame compared to the many nefarious thi
 * What concerns does it bring up for you, if any?
 I'm concerned how technology like this could be used to imitate world leaders to create propaganda. I've heard stories that the president of Ukraine had their likeness used to spread lies in Russia.
 
+* You can try recording your voice for a few minutes and do zero-shot voice cloning in the lab. What thoughts or feelings do you have right now, before hearing your synthesized voice?
+It feels weird putting my voice out there. Not bad, but strange to think other people might hear my voice, and might even use it too
+
+* Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?
+Yeah totally, it's your voice. 
+
+* Photographs, video and audio recordings, and now possibly holograms are changing the way we remember loved ones who have died.
+If generative AI allows us another way to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
+Either way it's impossible to know if they actually said something. However I'm sure that people will be tricked because they aren't aware of this technology. Often TV and interviews are already edited in ways to manipulate the intent of the speakers. 
+
 * How many epochs did this job run? (In MNIST, we started with 30 by default)
 1000
 
