@@ -124,7 +124,10 @@ C. ii. Bias of the current layer
 D. v. Weights from the previous layer to this neuron
 E. iii. Activations of the current layer
 
-3.
+3.  The bottom half of the second diagram is the same as the first diagram.
+    The second diagram extends backward into the neural network, showing a previous layer whose outputs the layer depends on.
+    The second diagram can be extended further back to layer L−2L−2, all the way to the first layer.
+    Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating.
 
 
 **AI LAB 04**
@@ -164,8 +167,34 @@ It's the same thing, you aren't interacting with the person, just the idea of th
 
 **HW5**
 1. A GPT is a type of LLM, they may be synonymous based on the context.
-
-2. 
+2. D
 3. C
 4. Two or more layers but there are no fixed amount of layers.
 5. Yes it is.
+6. A. Pre-training is usually much more expensive and time-consuming than fine-tuning.
+   True - It can take a vast amount of resources and may require a supercomputer.
+   B. Pre-training is usually done with meticulously labeled data while fine-tuning is usually done on large amounts of unlabeled or self-labeling data.
+   False - Pre-training is usually done on large amounts of unlabelled data. Fine tuning uses smaller, labeled datasets.
+   C. A model can be fine-tuned by different people than the ones who originally pre-trained a model.
+   True - Once a model is pre-trained, it can be fine-tuned by other developers.
+   D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks.
+   True - We've been doing this in class
+   E. Fine-tuning usually uses less data than pre-training.
+   True. Pre-training requires an extensive dataset to cover a broad spectrum of general knowledge, fine-tuning typically uses much smaller, task-specific datasets that might only consist of thousands to tens of thousands of samples, like customer service interactions for a chatbot or medical journals for clinical information extraction.
+   F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+   True. Pre-training starts with a randomly initialized model and trains it on a large corpus of data to develop a base level of language   understanding and generation capabilities. Fine-tuning, on the other hand, adjusts the weights of an already trained model to adapt to more specific tasks or data types. 
+
+7. A, B & C
+8. https://www.bing.com/search?form=MOZLBR&pc=MOZI&q=ch&showconv=1
+   Bing's main focus is on:
+   Answering questions on a subject after being trained with question-answer examples
+   Predicting the next word in a sequence 
+9. A, B & C
+   We have been studying and implementing all three components in our homework and labs. 
+10. B & C
+11. Zero-shot learning refers to the ability of a model to correctly perform a task without having received any specific training examples for   that task. It relies on a general understanding or learned representations that can be applied to new tasks.
+Few-shot learning involves the model performing tasks given only a few training examples. 
+Many-shot learning refers to the traditional model training approach where the model sees many examples during training and learns to perform tasks specifically from large amounts of data.
+12.     GPT-3: 175B
+        GPT-3.5: 20B
+        GPT-4: 175 - 500B
