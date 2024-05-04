@@ -129,6 +129,9 @@ Question 3:
 
  The phrase "neurons that fire together wire together" means the connections between certain neurons gets stronger. 
 
+Question 4:
+
+Answer: ```changes to the weights of all the neurons "requested" by each training data```
 
 ### Human Writing
 
