@@ -130,6 +130,17 @@ Increase the bias associated with the digit-2 neuron and decrease the biases ass
 
 ### Human Writing
 
+```What thoughts or feelings do you have right now, before hearing your synthesized voice?```
+
+Years ago I would have never imagined I would be able to clone my voice and have it say whatever I would like. I think while it sounds cool from a broad perspective, it can used for bad things.  
+
+```Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?```
+
+I think a person should have the right to synthesize their voice if they have ethic considerations. Some advantages to using your voice could be to use it for presentations. I hate presentations, so using something that sounds like me to do my presentation sounds cool, but I know others will have different opinions on that matter. Some misuses of cloning peoples voices is that it can be used make someone say something they would not say. For example, it could lead to misinformation in politics such as a supporter for one candidate cloning the other candidates voice and making them say something horrific and post it on the internet hoping the other candidate loses supporters. So Ai voice cloning could lead to manipulation.   
+
+```Should family members have the right to create AI simulated personalities of the deceased?```
+
+personally, once I pass I would not like my voice to be played with or brought back. Nor would I want an AI simulated personality of someone I know or loved because it would not make me feel better in anyway because I know it's not really them. I think families should have the right to do what is ethical to them for deceased loved ones whether that is letting them rest or "bringing them back to life" to try and bring joy. 
 
 
 
