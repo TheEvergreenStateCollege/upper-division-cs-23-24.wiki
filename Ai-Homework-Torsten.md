@@ -133,6 +133,16 @@ Question 4:
 
 Answer: ```changes to the weights of all the neurons "requested" by each training data```
 
+Question 5:
+
+answer: ```a drunk stumbling quickly down a hill```
+
+Question 6:
+
+If each row in this image is a mini-batch, what is the mini-batch size?
+
+I would say 12 or 100, I counted 12 boxes in each row but this quote"a bunch of mini-batches, having, say, 100 training examples each." from the reading makes me think 100 too. I also don't get the question really either. 
+
 ### Human Writing
 
 ```What thoughts or feelings do you have right now, before hearing your synthesized voice?```
