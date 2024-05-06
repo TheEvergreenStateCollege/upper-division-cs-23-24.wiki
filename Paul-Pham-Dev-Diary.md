@@ -1,5 +1,102 @@
 # Paul Pham Dev Diary
 
+## 2024-05-06 SC Lab 06
+
+### Step 1
+
+In this generated city
+
+```
+Hello, city!
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 25
+Added Road 33
+Added Road 41
+Added Road 46
+Added Road 5
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 22
+Added Road 27
+Added Road 34
+Added Road 40
+Added Road 47
+The number of generated addresses is 1086
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+##################################################
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+```
+
+1,086 addresses for generated and populated into the hash map.
+
+As an overestimate:
+
+* City of size 50
+* For 7 avenues, with locations both east and west, `7 * (50 + 50)` = 700
+  * This is an overestimate because some avenues may be leftmost or rightmost
+* For 9 streets, with locations both north and south, `9 * (50 + 50)` = 900
+  * Some streets may northmost or southmost.
+* Overestimate total is 1,600
+
+* Three double-streets above (two streets directly adjacent)
+  * "two-lane" or "double-wide" means subtract `3 * 2 * 50`
+* 1,600 - 300 = 1,300
+
+* Every street and avenue intersect and overlap in 4 addresses.
+* `7 * 9` = 63 intersections, so subtract 4 * 63 addresses.
+* 1,300 - 252 = 1,048
+
+
 ## 2024-04-28 Rust
 
 ### Rustlings exercises
