@@ -29,7 +29,7 @@ rustlings hint <exercise_file_name>
 
 as needed.
 
-As shown in the screenshot below, complete the 25 Rustlings exercises and 2 quizzes by typing into the files
+As shown in the screenshot below, complete the 7 Rustlings exercises by typing into the files
 * `14_generics`
 * `15_traits`
 
@@ -39,7 +39,7 @@ In GitPod, your files are autosaved as you type, and the `rustlings watch` termi
 and let you know whether your current exercise file is complete, or the compile error in the next file if you remove the
 comment line `// I AM NOT DONE`
 
-Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d and you'll be [checked off in-person](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9001/_edit#checkoff).
+Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d.
 
 
 #### Checkoff
