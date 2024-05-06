@@ -63,6 +63,35 @@ ___
 
 #### Completed Git-Tac-Toe with Morgan
 #### Rust Book Chapters 1, 2, 3, and 4.
+
+1.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d8c909df-b5d9-45dc-89ec-52f9a6b0601a)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/fa104e5e-a211-4eb4-aba8-23f8fae20483)
+
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1287377c-64bd-4b5f-b913-3165f3b8e40d)
+
+####
+
+2.
+-
+
+3.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/da5dcf93-c8ff-4f35-b9f7-acdb777fcf36)
+
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/25832cc4-dc16-4f5c-a8c2-46970088ad23)
+
+####
+####
+4.
+
+
 #### Complete Rustlings 00 to 06.
 
 ___
