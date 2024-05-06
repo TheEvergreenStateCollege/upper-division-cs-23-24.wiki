@@ -88,9 +88,28 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/25832cc4-dc16-4f5c-a8c2-46970088ad23)
 
 ####
+
 ####
+
+####
+
+####
+
+####
+
+####
+
+####
+
 4.
 
+####
+
+####
+
+####
+
+####
 
 #### Complete Rustlings 00 to 06.
 
