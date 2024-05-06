@@ -102,7 +102,14 @@ The address at coordinates (0, 30) is 852 Street 31
 The address at coordinates (35, 30) is 436 Avenue 36 
 ```
 
-end of day 06 May
+Pushed code, my clunky one, plus the working class one: https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1488
+
+End of day 06 May
+
+Rustling status: 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/53277645/806a864f-42de-4869-88f4-443c8fb41b38)
+
 -------------------------
 ```
 use rand::Rng;
