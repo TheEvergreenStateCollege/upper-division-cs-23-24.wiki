@@ -4,10 +4,10 @@
 
 10 points per chapter.
 
-Read and do the exercises in The Rust Interaction Book for the first four chapters:
+Read and do the exercises in The Rust Interaction Book for these two chapters:
 
-    [Rust Book: Chapter 08 - Common Collections](https://rust-book.cs.brown.edu/ch08-00-common-collections.html)
-    [Rust Book: Chapter 09 - Error Handling](https://rust-book.cs.brown.edu/ch09-00-error-handling.html)
+* [Rust Book: Chapter 08 - Common Collections](https://rust-book.cs.brown.edu/ch08-00-common-collections.html)
+* [Rust Book: Chapter 09 - Error Handling](https://rust-book.cs.brown.edu/ch09-00-error-handling.html)
 
 ## Part 2. Rustlings 
 
