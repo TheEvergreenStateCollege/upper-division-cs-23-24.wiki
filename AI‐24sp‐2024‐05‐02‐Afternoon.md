@@ -221,7 +221,7 @@ any large files to the class monorepo.
 
 ```
 cd <repo_dir>/ai-24sp/assignments/<your_username>
-find . -size +100K | cat >> .gitignore
+find . -size +100k | cat >> .gitignore
 git add .gitignore
 ```
 
