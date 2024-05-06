@@ -78,10 +78,60 @@ ___
 #### Rust Book Chapters 5, 6, and 7.
 
 5. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4b1aaab6-888a-42fe-a0de-59d7119751a3)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/264e60eb-4fe5-4ce1-ba35-0a2398f16894)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32373d99-dfce-44fe-a385-ad35128fa86d)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/7768bd1e-d8a5-46d9-907d-151a5fb8fa8d)
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd2fd350-81a4-4628-a7f1-5f92c8ecc879)
+####
+
 
 6. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6eab6e73-7128-44ca-ae13-d3267c2c3a2b)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/b5a3b5be-2807-4c63-ad65-c3b89c978977)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/7bee037d-7e00-4bc1-849a-845afe159381)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e27f1990-fb72-4a6c-a1e8-e15c4269791c)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/99d04f4b-f991-4185-9cdb-869cdfbc6e9a)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/82ca8beb-9a43-4d5a-9cb1-34676d46e2e7)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e31c5918-1b71-4eaf-8def-9ad00297c85e)
+####
+
 
 7.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/39228268-78d6-400d-bcb6-95c21d7621dc)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/c6bb960e-e78a-4fda-96b7-d3966e62812e)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/baba18f0-4b5f-4902-a916-52c736353626)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/63044b69-c749-4802-8467-70e18842b921)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3ef6b9df-5272-40af-b4f0-f198e3156238)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/92a4edc9-5ba7-4ae8-918d-be199576cce0)
+####
 
 #### Complete Rustlings 07 to 13, quizes 1 to 2.
 
@@ -110,7 +160,9 @@ Read the following article.
 > Write a 100 to 200 word response, describing the points of view on both sides of this legal case as you understand it.
 Drawing comparisons and contrasts to at least one other, similar news event.
 
-##### Here is the start
+##### In the legal case regarding Peter Cushing's performers' rights, two very different perspectives emerge. One-half of the argument says that any use of someone's identity should be held accountable for monetary compensation. No matter how much time and effort is put into a project the actors should get paid for each job especially if their voice is being used to create the content.
+
+On the other side of things, this copyrighted material will continue to hinder creative freedom for others in the future. By extending copyright terms, all companies who own animated characters(or other forms of art) will always own the rights to those characters, even if the business is no longer around. This complicated things because after a certain period, society as a whole benefits from unrestricted access to creative works, which can foster innovation and creativity in new generations of artists and creators.
 
 ___
 </div>
@@ -640,9 +692,12 @@ ___
 </details>
 </div>
 
+
+<div align = "center">
 <a name="ai-lab-1"></a>
-<details><summary>AI LAb 1</a></summary>
+<details><summary>AI Lab #1</a></summary>
 <div align = "left">
+
 ### 1
 ```
 Total number of character: 842147
@@ -749,6 +804,7 @@ ___
 </div>
 </details>
 </div>
+
 ---
 ***
 ___
@@ -781,6 +837,7 @@ ___
 ___
 </div>
 </details>
+</div>
 </div>
 
 
