@@ -1,4 +1,4 @@
-# Software Construction, Homework 05
+# Software Construction, Homework 06
 
 ## Part 1. Reading and Quizzes (30 points)
 
@@ -6,8 +6,8 @@
 
 Read and do the exercises in The Rust Interaction Book for the first four chapters:
 
-    [Rust Book: Chapter 08 - Using Structs to Structure Related Data](https://rust-book.cs.brown.edu/ch05-00-structs.html#using-structs-to-structure-related-data)
-    [Rust Book: Chapter 09 - Enums and Pattern Matching](https://rust-book.cs.brown.edu/ch06-00-enums.html#enums-and-pattern-matching)
+    [Rust Book: Chapter 08 - Common Collections](https://rust-book.cs.brown.edu/ch08-00-common-collections.html)
+    [Rust Book: Chapter 09 - Error Handling](https://rust-book.cs.brown.edu/ch09-00-error-handling.html)
 
 ## Part 2. Rustlings 
 
@@ -45,5 +45,4 @@ Do not add or commit your `rustlings` work. The `rustlings` directory is `gitign
 #### Checkoff
 
 [Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first.
-Add a dev diary entry with screenshots of your quizzes from the Rust Book after you pass them, and add markdown text explaining your answer to each question.
-
+Add a dev diary entry with screenshots of your quizzes from the Rust Book after you pass them, and add markdown text explaining your answer to each quiz question.
