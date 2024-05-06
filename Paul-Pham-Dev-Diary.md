@@ -96,6 +96,13 @@ As an overestimate:
 * `7 * 9` = 63 intersections, so subtract 4 * 63 addresses.
 * 1,300 - 252 = 1,048
 
+Three generated addresses (from a separate random city) showing that the code from this morning works.
+
+```
+The address at coordinates (47, 9) is 667 Avenue 48 
+The address at coordinates (4, 3) is 6 Avenue 5 
+The address at coordinates (14, 16) is 129 Avenue 13 
+```
 
 ## 2024-04-28 Rust
 
