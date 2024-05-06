@@ -21,7 +21,8 @@
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
 - #### [SC Homework #3](#sc-hw-3)
-- 
+- ####
+- ####
 
 </td>
 <td>
@@ -32,16 +33,18 @@
 - #### [AI Homework #3](#ai-hw-3)
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
+- #### [AI Lab #1](#ai-lab-1)
 
 </td>
 <td>
 
 ## [Operating Systems](#os)
 
-- #### [OS #1](#os-threads)
-- #### [OS #2](#os-sched)
-- #### [OS #3](#os-mem)
-- 
+- #### [Threads](#os-threads)
+- #### [Schedules](#os-sched)
+- #### [Memory](#os-mem)
+- ####
+- ####
 
 </td>
 </tr>
@@ -1012,7 +1015,7 @@ ___
 <h1> Operating Systems </h1>
 
 <a name="os-threads"></a>
-<details><summary>OS Threads</a></summary>
+<details><summary>Threads</a></summary>
 <div align = "left">
 
 #### [ostep Repo](https://github.com/remzi-arpacidusseau/ostep-code/tree/master)
@@ -1027,7 +1030,7 @@ ___
 
 <div align = "center">
 <a name="os-sched"></a>
-<details><summary>OS Schedules</a></summary>
+<details><summary>Schedules</a></summary>
 <div align = "left">
 
 #### Ran scheduler.py - Introduction to response time and turnaround time
@@ -1041,7 +1044,7 @@ ___
 
 <div align = "center">
 <a name="os-mem"></a>
-<details><summary>OS Memory</a></summary>
+<details><summary>Memory</a></summary>
 <div align = "left">
 
 #### Ran free and pmap commands - Introduction to displaying memory information and memory usage
