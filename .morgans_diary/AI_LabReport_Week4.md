@@ -1,16 +1,35 @@
-_Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable._
-
-Mostly disappointment - I was hoping that with the long recording of Richard's voice available, the result would sound more like him. 
-
-_Has it changed your ethical considerations that you wrote about at the beginning of the lab?_
-    
-Only a little bit - Richard seemed a little hesitant to let me use his voice, but the result couldn't be confused for him. Of course, this doesn't mean it isn't possible to have an AI-generated audio file that does accurately resemble you. I thought Dante's example in which he used himself as a dataset had a more recognizable output, but it still sounded robotic. As Dominic pointed out in a previous discussion, the AI lacks the ability to carry out appropriate cadence in its speech, so it doesn't quite feel authentic enough to feel like a dangerous impersonation. 
-
-_What would you better like to understand about the voice cloning process?_
-
-How would I clean it up?
-What is the effect of having more than one voice in a file? Given a good result, how much "bad data" would it take to make a recognizable impression unrecognizable?
-How much does the grammar and spelling of the input text effect the output?
+### Output 1: Counting total words and printing the first hundred words
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/aa3f2cd0-f974-45a7-bf7b-7c64c16c6fe6" width="600"  />
 
 
-:books: [return to diary homepage...](Morgan-Dev-Diary) :book:
+### Output 2: Splitting on whitespace and punctuation marks
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/4febc84c-af2e-44b1-8594-471119e4c38f" width="600" />
+
+
+
+### Output 3: Assigning vocabulary words to token IDs
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/647f2d2f-446d-48c2-bb3d-47e94005f716" width="600" />
+
+
+
+
+### Output 4: Encoding a sentence from the dataset
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/efdff99b-7235-41b6-aa86-2de1f3b0954b" width="600" />
+
+
+
+
+
+### Output 5: Round-trip decoding back to a sentence from token IDs
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/8610e640-888c-414b-9587-99a07db25c4f" width="600" />
+
+
+
+### Output 6: Encoding a new test sentence not from the dataset
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/b52a1b7e-5e6d-48aa-adfb-d40f7e09aa7d" width="600" />
+
+
+
+### Output 7: Adding meta-tokens to end of vocabulary/Output 8: Encoding a sentence using both known and unknown tokens
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/98eb7fe4-0b66-4d7c-b36e-c8240d74c4b1" width="600" />
+
