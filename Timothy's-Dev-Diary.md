@@ -70,11 +70,9 @@ ___
 ####
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/fa104e5e-a211-4eb4-aba8-23f8fae20483)
-
 ####
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1287377c-64bd-4b5f-b913-3165f3b8e40d)
-
 ####
 
 2.
@@ -82,33 +80,82 @@ ___
 
 3.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/da5dcf93-c8ff-4f35-b9f7-acdb777fcf36)
-
 ####
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/25832cc4-dc16-4f5c-a8c2-46970088ad23)
-
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/108fddb2-e37c-4d1c-97c1-a0d508d4d251)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3c174ca3-25a3-4c3f-baca-5ca503e5d545)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/16ec8fed-2903-4a0e-a0b6-c8715d1d5c96)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3a3a3ec9-cf50-4a02-a360-7f0e2d1c74e7)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4a5b0977-7417-4bad-be50-89137d76d5e2)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/159424be-5adb-4e3c-971d-0fad6482fb72)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/f69aebd5-ac3b-4a1a-9aeb-d330b68a935f)
 ####
 
 4.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8fc2c533-91f4-4a2d-b0e4-590003e0e0ae)
 
 ####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/90ce0b25-8f80-4d7d-bf09-db9df9c73136)
 
 ####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/48def3a7-3e50-4538-b22c-0214d511e39a)
 
 ####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/82f63962-3194-4968-93b8-ddba010505be)
 
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/9ea8a0b5-b0ef-431b-bae5-18ab0a03974f)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3118d1f1-6cce-42e2-b2ab-62090d62fd7a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ea851d88-4c5f-4890-90bd-2d64d7832b9a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dac39109-8bf1-4e53-8bfd-3aada784ac26)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a08f3075-db3e-48ae-b05a-3deab81fe1a2)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/81969bb4-1bbf-4abb-9a00-c4aa503b9453)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32f3dfba-3e69-4f3a-9c32-f10194bcc94a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/f5bebc5a-c8e2-4926-b3c9-4ad993529faa)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/5d01f5b6-c845-4c91-a762-da9fc648106a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6738e02a-7620-4770-86c2-0e917ee29432)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/30848f1e-8b60-4a30-bbed-9d65cea8ad12)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/88319b2c-d1cd-4c43-a6e3-8ca0402c48ef)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ef641ccb-87cf-4794-802b-877512aa3783)
 ####
 
 #### Complete Rustlings 00 to 06.
