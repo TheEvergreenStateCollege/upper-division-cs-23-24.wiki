@@ -21,7 +21,8 @@
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
 - #### [SC Homework #3](#sc-hw-3)
-- 
+- #### [SC Lab #1](#sc-lab-1)
+- ####
 
 </td>
 <td>
@@ -32,16 +33,18 @@
 - #### [AI Homework #3](#ai-hw-3)
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
+- #### [AI Lab #1](#ai-lab-1)
 
 </td>
 <td>
 
 ## [Operating Systems](#os)
 
-- #### [OS #1](#os-threads)
-- #### [OS #2](#os-sched)
-- #### [OS #3](#os-mem)
-- 
+- #### [Threads](#os-threads)
+- #### [Schedules](#os-sched)
+- #### [Memory](#os-mem)
+- ####
+- ####
 
 </td>
 </tr>
@@ -63,6 +66,101 @@ ___
 
 #### Completed Git-Tac-Toe with Morgan
 #### Rust Book Chapters 1, 2, 3, and 4.
+
+1.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d8c909df-b5d9-45dc-89ec-52f9a6b0601a)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/fa104e5e-a211-4eb4-aba8-23f8fae20483)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1287377c-64bd-4b5f-b913-3165f3b8e40d)
+####
+
+2.
+-
+
+3.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/da5dcf93-c8ff-4f35-b9f7-acdb777fcf36)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/25832cc4-dc16-4f5c-a8c2-46970088ad23)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/108fddb2-e37c-4d1c-97c1-a0d508d4d251)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3c174ca3-25a3-4c3f-baca-5ca503e5d545)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/16ec8fed-2903-4a0e-a0b6-c8715d1d5c96)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3a3a3ec9-cf50-4a02-a360-7f0e2d1c74e7)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4a5b0977-7417-4bad-be50-89137d76d5e2)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/159424be-5adb-4e3c-971d-0fad6482fb72)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/f69aebd5-ac3b-4a1a-9aeb-d330b68a935f)
+####
+
+4.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8fc2c533-91f4-4a2d-b0e4-590003e0e0ae)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/90ce0b25-8f80-4d7d-bf09-db9df9c73136)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/48def3a7-3e50-4538-b22c-0214d511e39a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/82f63962-3194-4968-93b8-ddba010505be)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/9ea8a0b5-b0ef-431b-bae5-18ab0a03974f)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3118d1f1-6cce-42e2-b2ab-62090d62fd7a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ea851d88-4c5f-4890-90bd-2d64d7832b9a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dac39109-8bf1-4e53-8bfd-3aada784ac26)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a08f3075-db3e-48ae-b05a-3deab81fe1a2)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/81969bb4-1bbf-4abb-9a00-c4aa503b9453)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32f3dfba-3e69-4f3a-9c32-f10194bcc94a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/f5bebc5a-c8e2-4926-b3c9-4ad993529faa)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/5d01f5b6-c845-4c91-a762-da9fc648106a)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6738e02a-7620-4770-86c2-0e917ee29432)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/30848f1e-8b60-4a30-bbed-9d65cea8ad12)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/88319b2c-d1cd-4c43-a6e3-8ca0402c48ef)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ef641ccb-87cf-4794-802b-877512aa3783)
+####
+
 #### Complete Rustlings 00 to 06.
 
 ___
@@ -78,10 +176,63 @@ ___
 #### Rust Book Chapters 5, 6, and 7.
 
 5. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4b1aaab6-888a-42fe-a0de-59d7119751a3)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/264e60eb-4fe5-4ce1-ba35-0a2398f16894)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32373d99-dfce-44fe-a385-ad35128fa86d)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/7768bd1e-d8a5-46d9-907d-151a5fb8fa8d)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd2fd350-81a4-4628-a7f1-5f92c8ecc879)
+####
+
 
 6. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6eab6e73-7128-44ca-ae13-d3267c2c3a2b)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/b5a3b5be-2807-4c63-ad65-c3b89c978977)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/7bee037d-7e00-4bc1-849a-845afe159381)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e27f1990-fb72-4a6c-a1e8-e15c4269791c)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/99d04f4b-f991-4185-9cdb-869cdfbc6e9a)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/82ca8beb-9a43-4d5a-9cb1-34676d46e2e7)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e31c5918-1b71-4eaf-8def-9ad00297c85e)
+####
+
 
 7.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/39228268-78d6-400d-bcb6-95c21d7621dc)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/c6bb960e-e78a-4fda-96b7-d3966e62812e)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/baba18f0-4b5f-4902-a916-52c736353626)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/63044b69-c749-4802-8467-70e18842b921)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3ef6b9df-5272-40af-b4f0-f198e3156238)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/92a4edc9-5ba7-4ae8-918d-be199576cce0)
+####
 
 #### Complete Rustlings 07 to 13, quizes 1 to 2.
 
@@ -89,6 +240,220 @@ ___
 </div>
 </details>
 </div>
+
+<div align = "center">
+<a name="sc-hw-3"></a>
+<details><summary>SC Homework #3</a></summary>
+<div align = "left">
+
+#### Rust Book Chapters 8 and 9.
+
+8. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/040e7174-9b0b-4946-a3a7-a6f32cbb7051)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e1975980-3088-4b46-8e77-6fa29e66e616)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d437b71d-3492-4974-ac9c-90564304f582)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d27ed2c4-8a1d-442e-b68b-6a30e46e107f)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8b7c07a2-f145-4415-83b5-ab4aab8dc19c)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/75722f26-7d48-4176-9e47-6414137775e5)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4e4704dc-203a-4659-8b64-c61a7d6d07ab)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3375d982-739b-458c-ba04-7971a17e0a12)
+####
+
+
+9. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ecf2c9aa-cb91-4a8a-afc9-6764c0439b1b)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e33b5022-0f49-4bf1-bfd6-e9b601bca5c2)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/605aa4ae-a869-46df-81fb-a7fd6113910d)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6ee9da2d-78b7-4462-a0c1-5f223a20f68e)
+####
+
+#### Complete Rustlings 14 to 15, quiz 3.
+
+___
+</div>
+</details>
+</div>
+
+<div align = "center">
+<a name="sc-lab-1"></a>
+<details><summary>SC Lab #1</a></summary>
+<div align = "left">
+
+#### Complete City Builder
+
+### Step 1
+
+In this generated city
+
+```
+Hello, city!
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 25
+Added Road 33
+Added Road 41
+Added Road 46
+Added Road 5
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 22
+Added Road 27
+Added Road 34
+Added Road 40
+Added Road 47
+The number of generated addresses is 1086
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+##################################################
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+```
+
+1,086 addresses for generated and populated into the hash map.
+
+As an overestimate:
+
+* City of size 50
+* For 7 avenues, with locations both east and west, `7 * (50 + 50)` = 700
+  * This is an overestimate because some avenues may be leftmost or rightmost
+* For 9 streets, with locations both north and south, `9 * (50 + 50)` = 900
+  * Some streets may northmost or southmost.
+* Overestimate total is 1,600
+
+* Three double-streets above (two streets directly adjacent)
+  * "two-lane" or "double-wide" means subtract `3 * 2 * 50`
+* 1,600 - 300 = 1,300
+
+* Every street and avenue intersect and overlap in 4 addresses.
+* `7 * 9` = 63 intersections, so subtract 4 * 63 addresses.
+* 1,300 - 252 = 1,048
+
+Three generated addresses (from a separate random city) showing that the code from this morning works.
+
+```
+The address at coordinates (47, 9) is 667 Avenue 48 
+The address at coordinates (4, 3) is 6 Avenue 5 
+The address at coordinates (14, 16) is 129 Avenue 13 
+```
+
+___
+</div>
+</details>
+</div>
+
+<!--div align = "center">
+<a name="sc-hw-3"></a>
+<details><summary>SC Homework #3</a></summary>
+<div align = "left">
+
+#### Rust Book Chapters 10.
+
+
+10. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a7a8351f-85b1-446a-a559-e1b4290a6448)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/829ca6f8-18eb-4027-b78f-b8539096bcec)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/97beaa17-8ce0-4a19-aa69-ca50bc0044d6)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/24ae1cb5-b230-4fea-9113-41f3f933b725)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/90b3342a-c182-4fc1-8450-3ab87e4df19b)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/715e1f9d-8fda-4ef7-87fd-d9778e41817a)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d0f71f9b-7d2c-43f3-be7b-790145127d70)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd3cab8e-ec73-4af9-b3fb-94e90a249c24)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e298fa41-c412-4920-b8b6-59a3e819b7d7)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32ae7d5b-4305-4b60-85c5-87715c7afc8c)
+####
+
+#### Complete Rustlings 
+
+___
+</div>
+</details>
+</div-->
+
 
 ---
 ***
@@ -110,7 +475,9 @@ Read the following article.
 > Write a 100 to 200 word response, describing the points of view on both sides of this legal case as you understand it.
 Drawing comparisons and contrasts to at least one other, similar news event.
 
-##### Here is the start
+##### In the legal case regarding Peter Cushing's performers' rights, two very different perspectives emerge. One-half of the argument says that any use of someone's identity should be held accountable for monetary compensation. No matter how much time and effort is put into a project the actors should get paid for each job especially if their voice is being used to create the content.
+
+On the other side of things, this copyrighted material will continue to hinder creative freedom for others in the future. By extending copyright terms, all companies who own animated characters(or other forms of art) will always own the rights to those characters, even if the business is no longer around. This complicated things because after a certain period, society as a whole benefits from unrestricted access to creative works, which can foster innovation and creativity in new generations of artists and creators.
 
 ___
 </div>
@@ -640,9 +1007,12 @@ ___
 </details>
 </div>
 
+
+<div align = "center">
 <a name="ai-lab-1"></a>
-<details><summary>AI LAb 1</a></summary>
+<details><summary>AI Lab #1</a></summary>
 <div align = "left">
+
 ### 1
 ```
 Total number of character: 842147
@@ -749,6 +1119,7 @@ ___
 </div>
 </details>
 </div>
+
 ---
 ***
 ___
@@ -758,7 +1129,7 @@ ___
 <h1> Operating Systems </h1>
 
 <a name="os-threads"></a>
-<details><summary>OS Threads</a></summary>
+<details><summary>Threads</a></summary>
 <div align = "left">
 
 #### [ostep Repo](https://github.com/remzi-arpacidusseau/ostep-code/tree/master)
@@ -773,7 +1144,7 @@ ___
 
 <div align = "center">
 <a name="os-sched"></a>
-<details><summary>OS Schedules</a></summary>
+<details><summary>Schedules</a></summary>
 <div align = "left">
 
 #### Ran scheduler.py - Introduction to response time and turnaround time
@@ -782,11 +1153,12 @@ ___
 </div>
 </details>
 </div>
+</div>
 
 
 <div align = "center">
 <a name="os-mem"></a>
-<details><summary>OS Memory</a></summary>
+<details><summary>Memory</a></summary>
 <div align = "left">
 
 #### Ran free and pmap commands - Introduction to displaying memory information and memory usage

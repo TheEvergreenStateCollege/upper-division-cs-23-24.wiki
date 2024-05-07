@@ -1,5 +1,139 @@
 # Paul Pham Dev Diary
 
+## 2024-05-06 SC Lab 06
+
+### Step 1
+
+In this generated city
+
+```
+Hello, city!
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 25
+Added Road 33
+Added Road 41
+Added Road 46
+Added Road 5
+Added Road 8
+Added Road 14
+Added Road 17
+Added Road 22
+Added Road 27
+Added Road 34
+Added Road 40
+Added Road 47
+The number of generated addresses is 1086
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+##################################################
+##################################################
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+##################################################
+##################################################
+oooooooo#ooooo#oo#ooooooo#ooooooo#ooooooo#oooo#ooo
+.......o#o...o#oo#o.....o#o.....o#o.....o#o..o#o..
+```
+
+1,086 addresses for generated and populated into the hash map.
+
+As an overestimate:
+
+* City of size 50
+* For 7 avenues, with locations both east and west, `7 * (50 + 50)` = 700
+  * This is an overestimate because some avenues may be leftmost or rightmost
+* For 9 streets, with locations both north and south, `9 * (50 + 50)` = 900
+  * Some streets may northmost or southmost.
+* Overestimate total is 1,600
+
+* Three double-streets above (two streets directly adjacent)
+  * "two-lane" or "double-wide" means subtract `3 * 2 * 50`
+* 1,600 - 300 = 1,300
+
+* Every street and avenue intersect and overlap in 4 addresses.
+* `7 * 9` = 63 intersections, so subtract 4 * 63 addresses.
+* 1,300 - 252 = 1,048
+
+Three generated addresses (from a separate random city) showing that the code from this morning works.
+
+```
+The address at coordinates (47, 9) is 667 Avenue 48 
+The address at coordinates (4, 3) is 6 Avenue 5 
+The address at coordinates (14, 16) is 129 Avenue 13 
+```
+
+Morgan found the bug for addresses around East-west streets.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/119072e3-3e56-412d-a848-18c061436d26)
+
+
+After moving the code where we initialize `address_counter` to reset after every road
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/0a3b0007-9953-4fe9-a153-a960c83458e2)
+
+we print out all the addresses at 16 to
+show that it's being re-used.
+```
+Reused address number 16 Avenue 6
+Reused address number 16 Avenue 13
+Reused address number 16 Avenue 17
+Reused address number 16 Avenue 24
+Reused address number 16 Avenue 33
+Reused address number 16 Avenue 38
+Reused address number 16 Avenue 44
+Reused address number 16 Avenue 49
+Reused address number 16 Street 3
+Reused address number 16 Street 6
+Reused address number 16 Street 12
+Reused address number 16 Street 15
+Reused address number 16 Street 20
+Reused address number 16 Street 29
+Reused address number 16 Street 36
+Reused address number 16 Street 45
+Reused address number 16 Street 49
+```
+
 ## 2024-04-28 Rust
 
 ### Rustlings exercises

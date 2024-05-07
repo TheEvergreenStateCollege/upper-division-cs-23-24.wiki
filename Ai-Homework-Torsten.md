@@ -143,6 +143,26 @@ If each row in this image is a mini-batch, what is the mini-batch size?
 
 I would say 12 or 100, I counted 12 boxes in each row but this quote"a bunch of mini-batches, having, say, 100 training examples each." from the reading makes me think 100 too. I also don't get the question really either. 
 
+##### Backpropagation Calculus
+
+ Question #2
+
+  a) Activations from the previous layer
+  b)  Sigmoid, or squishing function, to smooth outputs to the 0.0 to 1.0 range
+  c) Bias of the current layer
+  d) Weights from the previous layer to this neuron
+  e) Activations of the current layer
+
+Question #3
+
+  2) The bottom half of the second diagram is the same as the first diagram
+  
+  3) The second diagram extends backward into the neural network, showing a previous layer L-2
+  whose outputs the layer L-1depends on
+
+  6) Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating gradient c 
+
+
 ### Human Writing
 
 ```What thoughts or feelings do you have right now, before hearing your synthesized voice?```
