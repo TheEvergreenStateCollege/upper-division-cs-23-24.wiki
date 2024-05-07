@@ -1,4 +1,3 @@
-# Lab 6
 ## Step 0: <br>
 Copy city-addresses into Wizard0523: <br>
 
@@ -6,4 +5,8 @@ Copy city-addresses into Wizard0523: <br>
 
 ## Step 1: <br>
 iterate over addresses hash map and print them out. <br>
-Q. How do I iterate over hash map?
+Q. How do I iterate over hash map? <br>
+A. I can use a for look like the following example: <br>
+
+![Screenshot 2024-05-06 at 6 58 34 PM](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/dcad3277-ae5b-469e-ae90-4f61a0943bac)
+
