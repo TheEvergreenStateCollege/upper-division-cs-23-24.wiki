@@ -151,4 +151,21 @@ What is it for GPT-3?
 
 #### Human Writing
 
+I dont believe generative AI content creation is creative, It's systematic and 
+calculated. When I think of creativity I think of something more spontaneous or imaginative.
+I'm not sure AI can do that. I found it interesting that David Duetsch's definition of Creativity was
+that Creativity is impossible to define. I get the point he is making, and I think I agree with it 
+given the context of AI, but I honestly didn't follow most of his example. Creativity is important for two main reasons,
+one being that an AI being able to truely display Creativity would probably be a huge milestone achievement and would lead to unkown
+use cases of AI (atleast unkown to me). The other being that creativity is something a lot of people take pride in
+and if AI could truely do the same I believe that could negatively impact us, almost like it would devalue human creativity.
+It was mentioned in the reading that AI could _free people up to be creative_. I agree with this,
+AI can take repetative, unintersting or uninspiring tasks allowing a person to spend more time finding
+creative solutions to more intereseting problems.
 
+The two uses of AI I am currently interested in is decision-making for computer controlled characters in games,
+and the creation or enhancement of developer tools using AI. I don't know a whole bunch 
+about how AI is currently used in developer tools but I find things like linters, language servers,
+and complilers very interesting and want to explore more how and if AI are currently used by these tools.
+As well as how could AI be used to improve a developers workflow in a positive way? Whether they are experienced
+or new to the field, and do so in a way that does not take away from their experience or learning.
