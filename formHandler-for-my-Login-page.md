@@ -89,4 +89,9 @@ In your main function, print out the size of the addresses, the number of Street
 
 ![Screenshot (539)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/307ad7d8-e735-4efc-a7cb-3499da9a29b5)
 
+## 05/07/2024
+### Rustlings progress
+![Screenshot (540)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/501666a2-7531-4895-accc-765b9a1c53d1)
+
+
 
