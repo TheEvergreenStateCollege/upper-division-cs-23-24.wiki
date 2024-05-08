@@ -177,6 +177,5 @@ I think a person should have the right to synthesize their voice if they have et
 
 personally, once I pass I would not like my voice to be played with or brought back. Nor would I want an AI simulated personality of someone I know or loved because it would not make me feel better in anyway because I know it's not really them. I think families should have the right to do what is ethical to them for deceased loved ones whether that is letting them rest or "bringing them back to life" to try and bring joy. 
 
-
-
+# Ai Homework #5
 
