@@ -55,6 +55,7 @@ GPT / LLM Week 1: History, Tokenizing. Raschka Chapters 1 and 2.
 
 GPT / LLM Week 2. Raschka Chapter 3.
 
+* [AI Homework 06](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9006)
 * [2024-05-08 Wednesday Morning]()
 * [2024-05-09 Thursday Afternoon]()
 
