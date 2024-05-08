@@ -21,7 +21,7 @@
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
 - #### [SC Homework #3](#sc-hw-3)
-- #### [SC Lab #1](#sc-lab-1)
+- #### [SC Lab #6](#sc-lab-6)
 - ####
 
 </td>
@@ -299,6 +299,8 @@ ___
 <details><summary>SC Lab #1</a></summary>
 <div align = "left">
 
+
+## 2024-05-06 SC Lab 06
 #### Complete City Builder
 
 ### Step 1
@@ -401,6 +403,36 @@ Three generated addresses (from a separate random city) showing that the code fr
 The address at coordinates (47, 9) is 667 Avenue 48 
 The address at coordinates (4, 3) is 6 Avenue 5 
 The address at coordinates (14, 16) is 129 Avenue 13 
+```
+
+Morgan found the bug for addresses around East-west streets.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/119072e3-3e56-412d-a848-18c061436d26)
+
+
+After moving the code where we initialize `address_counter` to reset after every road
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/0a3b0007-9953-4fe9-a153-a960c83458e2)
+
+we print out all the addresses at 16 to
+show that it's being re-used.
+```
+Reused address number 16 Avenue 6
+Reused address number 16 Avenue 13
+Reused address number 16 Avenue 17
+Reused address number 16 Avenue 24
+Reused address number 16 Avenue 33
+Reused address number 16 Avenue 38
+Reused address number 16 Avenue 44
+Reused address number 16 Avenue 49
+Reused address number 16 Street 3
+Reused address number 16 Street 6
+Reused address number 16 Street 12
+Reused address number 16 Street 15
+Reused address number 16 Street 20
+Reused address number 16 Street 29
+Reused address number 16 Street 36
+Reused address number 16 Street 45
+Reused address number 16 Street 49
 ```
 
 ___
