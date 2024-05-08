@@ -27,7 +27,10 @@ Thesis: Text-to-speech is a technology that can benefit humans.
 Affirmative Team: what are these benefits?
 Negative Team: what are the misuses or abuses?
 
-## Byte-Pair Encoding
+## AI Homework 06
 
-## Embedding
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9006
+
+* Byte-Pair Encoding
+* Embedding
 
