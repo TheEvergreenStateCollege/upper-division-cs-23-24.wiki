@@ -198,3 +198,27 @@ Many-shot learning refers to the traditional model training approach where the m
 12.     GPT-3: 175B
         GPT-3.5: 20B
         GPT-4: 175 - 500B
+**w5 small essay goes here**
+
+HW6
+
+1.
+    Red -Encoding text from words to token IDs (integers).
+    Blue -Decoding from token IDs (integers) to words.
+
+2. <lunkl> 783 <|endoftext|> 784
+
+3. At the end/in between each concatenated document there is <|endoftext|>. You can tell by how many times <|endoftext|> appears. 
+
+4. For each choice below, explain why it is an advantage of disadvantage of this approach.
+
+    It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano".
+    This approach can work in any language, not just English.
+     It could probably work in other non-Germanic/Latin based languages but will probably make more mistakes for tonal languages with many different meanings for the same word/prefix/suffix/character depending on the context.
+
+    All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
+
+    The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
+
+    It is easier than looking up the word in a hashtable, not finding it, and using a single <|unk|> unknown special token.
+
