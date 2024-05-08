@@ -43,7 +43,7 @@
 - #### [Threads](#os-threads)
 - #### [Schedules](#os-sched)
 - #### [Memory](#os-mem)
-- ####
+- #### [Concurrency](#os-con)
 - ####
 
 </td>
@@ -1199,6 +1199,57 @@ ___
 ___
 </div>
 </details>
+</div>
+
+<div align = "center">
+<a name="os-con"></a>
+<details><summary>Concurrency</a></summary>
+<div align = "left">
+
+#### Locks VS mutex VS semifor?
+
+
+- Test and Set 
+Checks register: 
+If 0 then unlock and set to 1 
+If current is 1 then it is already locked 
+Thread knows its locked so it proceeds. 
+
+- Compare and Swap 
+Compares value to 0 if its 0 it swaps with its value which is 1. 
+Load link store conditional 
+Can be use for lock or other things 
+lock(mem) 
+It does a load load lock to r1 
+Set to 1 or if not then wait 
+If 0 store 1, else dont do anything its locked just sleep 
+If 0 store conditional 1 
+Load is linked to stored mem address, if something else tries to write there it fails 
+
+Locks can be expensive (time) 
+Big data structure and lots of threads are reading or updating from it 
+You could have a lot of locks 
+
+- Fetch and add: 
+Get value from memory add value to it like 1 
+store result back  
+
+- Ticket lock: avoid starvation 
+If you have a lot of threads trying to modify or enter this lock it is random hit or miss, any thread will be given access to do task, ticket system is round robin, when you release the lock the next thread in line gets the lock 
+
+- Yield:  
+give up cpu or wait? 
+cpu will yield if there is lock on memory 
+
+- Transactional memory: 
+Memory manager is doing the work – make something a transition and it completes or undoes what it has done if fails. 
+
+Sleep vs spin 
+Waiting vs retrying over and over in a loop 
+___
+</div>
+</details>
+</div>
 </div>
 
 ---
