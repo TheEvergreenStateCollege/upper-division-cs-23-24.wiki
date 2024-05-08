@@ -13,7 +13,10 @@ https://github.com/rasbt/LLMs-from-scratch/blob/main/ch02/01_main-chapter-code/c
 ## Tokenizing Text
 --splitting data into smaller parts. I.e. dividing a sentence into the separate words. <br>
 
-Output 1: <br>
+Output 1: Count Characters <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/5bd8e2b6-8a6c-4d5a-938d-d11d35709ccb) <br>
 
-Output 2: <br>
+Output 2: Split by Whitespace <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1422c6ef-e883-4bfe-82be-a43210f08f77)
+
+Output 3: Converting Tokens into token IDs <br>
