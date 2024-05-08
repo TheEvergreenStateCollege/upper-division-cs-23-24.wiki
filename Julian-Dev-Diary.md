@@ -42,10 +42,21 @@ The book I selected has a vocab size of 12,428
 ### AI technical reading 
 
 ### Question 1 
-What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?
+What is connectionism and the distributed representation approach?  How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?
 
-Connectionism & the distributed representation approach are perspectives in deep learning that views the brain as a model for building intelligent systems. It utilizes artificial neural networks inspired by biological brains to perform tasks. This approach relates to MNIST classification by considering the idea that learning a circle, whether it's the top of the digit 9 or the top/bottom of the digit 8, can be represented and learned through distributed patterns of activation across neurons in the network. 
+Connectionism: A large number of single computational units can achieve intelligent behavior when networked together. Connectionism & the distributed representation approach are perspectives in deep learning that views the brain as a model for building intelligent systems. It utilizes artificial neural networks inspired by biological brains to perform tasks. This approach relates to MNIST classification by considering the idea that learning a circle, whether it's the top of the digit 9 or the top/bottom of the digit 8, can be represented and learned through distributed patterns of activation across neurons in the network. 
 
+
+###Q4
+the model starts out with random weights. Until weights and bias are adjusted the models performance will vary. 
+
+### Question 5
+the first dimension has one 2d element 
+each layer has 3 rows. Four columns 
+1,3,4 
+
+###q6
+[(13,7)(2,13)]
 
 
 ## Homework 4
@@ -240,3 +251,10 @@ B. Giving unique token IDs (numbers) to each token.
 C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" 
 D. Converting token IDs to their embeddings, for example, using Word2Vec
 C--> B --> A --> D
+
+
+## Homework 6
+###Question 5 
+What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?
+
+The tokens that have smaller integers might be words that are more frequently used. Larger token ID's correspond with more rare words. 
