@@ -4,7 +4,14 @@
 
 ## AI Reading
 
-Read the second half of Chapter 2 in the [Raschka LLM book]().
+Read the second half of Chapter 2 in the Raschka LLM book,
+from Section 2.6 until the end.
+
+Read Appendix A in the same book, up to and including Section A.5,
+on PyTorch and tensors.
+
+Attempt the following questions in a [dev diary entry](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
+
 ### Questions
 
 1. Match each of the red or the blue diagram below with one
@@ -52,3 +59,24 @@ words based on common parts, like "pneumonia", "microscope", or "volcano".
 * All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
 * The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
 * It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.
+
+5. A BPE tokenized encoding is shown below.
+
+What kind of words (tokens) do you think tend to have smaller integers for
+token IDs, and what kind of words (tokens) tend to have larger integers?
+
+```
+[818] In
+[818, 262] In the
+[818, 262, 4252] In the sun
+[818, 262, 4252, 18250] In the sunlit
+[818, 262, 4252, 18250, 8812] In the sunlit terr
+[818, 262, 4252, 18250, 8812, 2114] In the sunlit terraces
+[818, 262, 4252, 18250, 8812, 2114, 286] In the sunlit terraces of
+[818, 262, 4252, 18250, 8812, 2114, 286, 617] In the sunlit terraces of some
+[818, 262, 4252, 18250, 8812, 2114, 286, 617, 34680] In the sunlit terraces of someunknown
+[818, 262, 4252, 18250, 8812, 2114, 286, 617, 34680, 27271] In the sunlit terraces of someunknownPlace
+```
+
+## Human Writing
+
