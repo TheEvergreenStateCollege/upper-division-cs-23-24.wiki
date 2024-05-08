@@ -94,7 +94,7 @@ The average human brain contains around 86 billion neurons.
 
 5 ) (1, 3, 4)
 
-6 ) [(,),(,)]
+6 ) [(13,7),(13,2)]
 
 7 ) D > C > A > B 
 
