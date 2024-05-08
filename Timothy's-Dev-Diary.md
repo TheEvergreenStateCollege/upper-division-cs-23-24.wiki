@@ -295,8 +295,8 @@ ___
 </div>
 
 <div align = "center">
-<a name="sc-lab-1"></a>
-<details><summary>SC Lab #1</a></summary>
+<a name="sc-lab-6"></a>
+<details><summary>SC Lab #6</a></summary>
 <div align = "left">
 
 
