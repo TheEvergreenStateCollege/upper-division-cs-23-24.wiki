@@ -26,8 +26,9 @@ and you can paste screenshots directly into markdown.
 
 ### Guiding Principle
 
-* It should be useful and interesting to your classmates facing similar problems
-* or, if you were to time-travel back and give this dev diary to your past self
+Your dev diary entries should be useful and interesting to
+* your classmates facing similar problems and answering similar questions
+* your past self, if you were to time-travel back and give this dev diary to help aid understanding
 
 ### Add and Update Yours Here
 * [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
