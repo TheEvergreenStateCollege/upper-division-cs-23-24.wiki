@@ -8,6 +8,7 @@
 * Git Tac Toe: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Git-Tac-Toe
 * AI 04/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-04-24
 * SC 05/6 afternoon: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-05-6-afternoon
+* https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-5-8-2024
 
 
 # Griffin's Dev Diary 01:
