@@ -1,7 +1,14 @@
 # Processing Text for LLM:
 
+## Setup
 https://github.com/rasbt/LLMs-from-scratch/blob/main/ch02/01_main-chapter-code/ch02.ipynb
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/5e54715b-dcf5-47fe-b18b-b48640226c96)
 
 ## Tokenizing Text
+--splitting data into smaller parts. I.e. dividing a sentence into the separate words. <br>
+
+Output 1: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/5bd8e2b6-8a6c-4d5a-938d-d11d35709ccb) <br>
+
+Output 2: <br>
