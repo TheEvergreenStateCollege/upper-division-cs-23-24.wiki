@@ -33,7 +33,7 @@
 - #### [AI Homework #3](#ai-hw-3)
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
-- #### [AI Lab #1](#ai-lab-1)
+- #### [AI Lab](#ai-lab)
 
 </td>
 <td>
@@ -1041,8 +1041,8 @@ ___
 
 
 <div align = "center">
-<a name="ai-lab-1"></a>
-<details><summary>AI Lab #1</a></summary>
+<a name="ai-lab"></a>
+<details><summary>AI Lab</a></summary>
 <div align = "left">
 
 ### 1
