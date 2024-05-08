@@ -1,6 +1,8 @@
 # Processing Text for LLM:
 
 ## Setup
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9002%E2%80%90Afternoon
+
 https://github.com/rasbt/LLMs-from-scratch/blob/main/ch02/01_main-chapter-code/ch02.ipynb
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/5e54715b-dcf5-47fe-b18b-b48640226c96)
