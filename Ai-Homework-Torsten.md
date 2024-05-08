@@ -179,3 +179,6 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 # Ai Homework 05
 
+### Chapter 1 Questions
+
+
