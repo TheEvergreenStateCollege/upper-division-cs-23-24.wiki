@@ -2,27 +2,30 @@
 
 [AI Self-Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Self%E2%80%90Hosting%E2%80%9024sp)
 
+## AI Homework 03
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003
+
 ## AI Ethics Debate
 
 Divide into two debate teams and a jury team.
 The two debates teams argue both sides of two issues.
 
-[Following roughly Lincoln-Douglas debate format.](https://www.speechanddebate.org/wp-content/uploads/Intro_to_LD.J.Roberts.7.5.27.pdf)
-
-* 7 minutes: pick a spokesperson and prepare arguments and evidence
-* 2 minutes: 1st affirmative, case
-* 2 minutes: 1st negative rebuttal
-* 2 minutes: 2nd affirmative rebuttal
-* 2 minutes: 2nd negative rebuttal
-
 ### Peter Cushing's Estate and Unjust Enrichment
+
+Thesis: When an actor sell's the rights to use their image / recordings in a character, they also sell the
+rights to train future AIs for synthetic performances as that character.
 
 Read your classmates' responses to this reading.
 
+### Text-to-Speech
 
-### Voice Cloning
+* [Jamie Dimon's voice reading his own annual letter](https://youtu.be/JtXe8sGdGFU?si=_0_ArahI_ahQ5X8Y&t=75)
 
-https://www.eff.org/cases/hachette-v-internet-archive
+Thesis: Text-to-speech is a technology that can benefit humans.
+
+Affirmative Team: what are these benefits?
+Negative Team: what are the misuses or abuses?
 
 ## Byte-Pair Encoding
 
