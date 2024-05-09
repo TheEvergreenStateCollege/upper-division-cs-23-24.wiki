@@ -70,7 +70,7 @@ Started modifying the game. I am trying to use the logic that the Ai uses to det
 ### TicTacToe
 
 Once the player makes their first move, the Ai moves. On the player's next turn, an option becomes available named ```suggest```, the player can enter for assitance. The ```suggest``` option will provide the player a move choice the player can choose.<br>
-
+my video got deleted...uhh! 👎 
 [![asciicast](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V.svg)](https://asciinema.org/a/g9RbKBlzT4GLnxvwZky7gRW7V)
 
 
