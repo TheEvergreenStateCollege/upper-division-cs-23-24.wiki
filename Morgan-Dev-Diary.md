@@ -8,7 +8,7 @@ _-_ Homework _-_
 
 * :tulip:  [AI Homework 4 Response IN PROGRESS (Week 4)](AI_Homework4_Response) :tulip:
 
-* :tulip:  [AI Homework 5 Response IN PROGRESS (Week 4)](AI_Homework5_Response) :tulip:
+* :green_apple:  [AI Homework 5 Response IN PROGRESS (Week 4)](AI_Homework5_Response) :green_apple:
 
 
 _-_ Labwork _-_
