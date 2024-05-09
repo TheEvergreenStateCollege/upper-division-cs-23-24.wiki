@@ -37,6 +37,11 @@ Output 6: <br>
 I get a KeyError because the word 'delete' is not a key in the vocabulary. 
 
 Output 7: add meta-tokens <br> 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/350fbbc3-a13f-4ca2-8ca4-cef9472acc21)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/350fbbc3-a13f-4ca2-8ca4-cef9472acc21) <br>
 -<|endoftext|> is a token that marks the start of a new text <br>
--<|unk|> marks unknown words
+-<|unk|> marks unknown words <br>
+
+Output 8: encoding a sentence with known and unknown tokens <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/ff8027a4-6623-43e8-a8dc-ae47d392eb4f)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8ddaccc8-ee56-4455-bc46-758088bcff93)
