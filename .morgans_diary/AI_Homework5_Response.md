@@ -31,7 +31,7 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
 
 * A. Passing the Turing test 
 * B. Making up song lyrics 
-* C. Machine translation from one human language to another 
+* C. <b>Machine translation from one human language to another</b>
 * D. Writing a novel
 
 </details>
@@ -39,11 +39,12 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
 <details>
 <summary>
     4. How many layers of neural networks is considered "deep learning" in the Rashka text?</summary>
-
+Rashka defines a deep learning neural net as a network composed 3 or more layers.
 </details>
 <details>
 <summary>   
  5. Is our MNIST classifier a deep learning neural network by this definition?</summary>
+Yes; our MNIST classifier had 3 layers - although 3Blue1Brown's model had 4. 
 </details>
 <details>
 <summary>    
