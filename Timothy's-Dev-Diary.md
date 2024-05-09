@@ -33,6 +33,7 @@
 - #### [AI Homework #3](#ai-hw-3)
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
+- #### [AI Homework #6](#ai-hw-6)
 - #### [AI Lab](#ai-lab)
 
 </td>
@@ -1039,6 +1040,151 @@ ___
 </details>
 </div>
 
+<div align = "center">
+<a name="ai-hw-6"></a>
+<details><summary>AI Homework #6</a></summary>
+<div align = "left">
+
+## AI Reading
+
+Read the second half of Chapter 2 in the Raschka LLM book,
+from Section 2.6 until the end.
+
+Read Appendix A in the same book, up to and including Section A.5,
+on PyTorch and tensors.
+
+### Questions
+
+> 1. Match each of the red or the blue diagram below with one
+of the following processes:
+
+* Encoding text from words to token IDs (integers).
+* Decoding from token IDs (integers) to words.
+
+<img width="500" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df9a3bb3-cf44-41d8-84b4-cce55554d474">
+
+<img width="497" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7b116282-c1ad-475e-b554-8d260207bd85">
+
+* Encoding text from words to token IDs (integers) matches with the blue diagram.
+* Decoding from token IDs (integers) to words matches with the red diagram.
+
+> 2. What are the two special tokens added to the end of the vocabulary shown in the tokenizer below? What are their token IDs?
+
+<img width="499" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8103b081-484b-4a0a-8b20-f1a0b772b3cf">
+
+#### The <|unk|> token is a list of unknown words.
+#### The <|endoftest|> token identifies the end of the text and to stop scanning for more text.
+
+> 3. The following diagram shows multiple documents being
+combined (concatenated) into a single large document to
+provide a high-quality training dataset for a GPT.
+
+What is the special token that separates the original
+documents in the final combined dataset? How can you tell
+how many original documents were combined into this dataset?
+
+<img width="500" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8bb174be-220f-4b86-89ac-d2edc3548e81">
+
+#### The <|endoftest|> token is a special token that tells the file where the end of the text is located so that it stops at the end. You can tell how many original documents were combined by checking how many special <|endoftext|> tokens there are. If there is a token after some text, that would indicate the document ended and a new one is being shown.
+
+> 4. Using the byte-pair-encoding tokenizer, unknown words
+are broken down into single and double-letter pairs.
+
+<img width="594" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/0ebf9b2a-45f7-42d1-b318-f1d01315c80e">
+
+What are some of the advantages of this approach?
+Let's use the example of a long, but unusual word,
+"Pneumonoultramicroscopicsilicovolcanoconiosis" which
+might be broken down into smaller word parts 
+like "Pn-eu-mono-ul-tra-micro-scopic-silico-volcano-conio-sis". 
+
+#### The advantage of breaking down large unknown words has many advantages as it can identify known words within the large unknown word and break it down to something more known. If there was a large word that was unknown and that was all we knew about it, then there would be no wayto find out what that word is. By locating known string sequences, then we can associate known words within large unknown words to get hints on what the word actually is.
+
+For each choice
+below, explain why it is an advantage of disadvantage of this
+approach.
+
+* It lets the GPT learn connections between the long word and shorter
+words based on common parts, like "pneumonia", "microscope", or "volcano".
+* This approach can work in any language, not just English.
+* All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
+* The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
+* It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.
+
+5. A BPE tokenized encoding is shown below with successively longer lists of token IDs.
+
+The code that produced it is
+
+```
+text = "In the sunlit terraces of someunknownPlace."
+split_text = split(text)
+integers = tokenizer.encode(text, allowed_special={"<|endoftext|>"})
+
+for i in range(10):
+    decoded = tokenizer.decode(integers[:i+1])
+    print(f"{integers[:i+1]} {decoded}")
+```
+
+This is the output
+```
+[818] In
+[818, 262] In the
+[818, 262, 4252] In the sun
+[818, 262, 4252, 18250] In the sunlit
+[818, 262, 4252, 18250, 8812] In the sunlit terr
+[818, 262, 4252, 18250, 8812, 2114] In the sunlit terraces
+[818, 262, 4252, 18250, 8812, 2114, 286] In the sunlit terraces of
+[818, 262, 4252, 18250, 8812, 2114, 286, 617] In the sunlit terraces of some
+[818, 262, 4252, 18250, 8812, 2114, 286, 617, 34680] In the sunlit terraces of someunknown
+[818, 262, 4252, 18250, 8812, 2114, 286, 617, 34680, 27271] In the sunlit terraces of someunknownPlace
+```
+
+What kind of words (tokens) do you think tend to have smaller integers for
+token IDs, and what kind of words (tokens) tend to have larger integers?
+
+#### More frequent words will be smaller integers compared to rare words which would be larger numbers.
+
+What tokens smaller than words receive their own IDs? Are they always
+separated with a space from the token before them? If you were the
+Python programmer writing the `tokenizer.decode` method that produced
+the English string below from a list of integers, how would you
+implement the feature of letting these "sub-word" tokens join the
+sentence with or without a space?
+
+#### Tokens smaller than words that receive their own ID would be:
+
+## Human Writing
+
+[Read the following case description of Hachette v. Internet Archive](https://www.eff.org/cases/hachette-v-internet-archive)
+
+In the same dev diary entry as above, write a response of at least 500 words addressing the
+following questions:
+
+* How does this case relate to selecting training datasets for GPTs, such as our final project in this class?
+* Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged).
+* Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side of this case (the party defending against claims that they have done anything wrong).
+* What other news event or legal case is similar to this case that is interesting to you?
+  * Compare and contrast the two cases. How are they similar and how are they different?
+* Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion?
+* Suppose you wanted to train a GPT based on the code and written work of you and your classmates.
+  * What ethical questions and considerations would come up for you in this process?
+
+If you use an AI chat to help develop your response, include a link to your chat and
+attempt to make it a 50%-50% chat: write prompts, questions, or your own summaries that are
+at least as long as the responses the AI gives you, or ask the AI to deliberately shorten
+its answers.
+
+Note: Come up with your own thesis statement after reading the article before talking to anyone
+else, either a classmate or an AI. Do not ask another entity
+to develop ideas from scratch or come to a conclusion for you. 
+You may wish to use other sources only to check your own understanding, knowing that you should independently verify and do additional
+work outside of this conversation to make sure the contributions are usable, true, and support your
+main point.
+___
+</div>
+</details>
+</div>
+
 
 <div align = "center">
 <a name="ai-lab"></a>
@@ -1063,7 +1209,7 @@ _3 May. Bistritz._--Left Mun
 
 ### 2
 ```
-'sight', '.', 'I', 'shall', 'be', 'glad', 'as', 'long', 'as', 'I', 'live', 'that', 'even', 'in', 'that', 'moment', 'of', 'final', 'dissolution', ',', 'there', 'was', 'in', 'the', 'face', 'a', 'look', 'of', 'peace', ',', 'such', 'as', 'I', 'never', 'could', 'have', 'imagined', 'might', 'have', 'rested', 'there', '.', 'The', 'Castle', 'of', 'Dracula', 'now', 'stood', 'out', 'against', 'the', 'red', 'sky', ',', 'and', 'every', 'stone', 'of', 'its', 'broken', 'battlements', 'was', 'articulated', 'against', 'the', 'light', 'of', 'the', 'setting', 'sun', '.', 'The', 'gypsies', ',', 'taking', 'us', 'as', 'in', 'some', 'way', 'the', 'cause', 'of', 'the', 'extraordinary', 'disappearance', 'of', 'the', 'dead', 'man', ',', 'turned', ',', 'without', 'a', 'word', ',', 'and', 'rode', 'away', 'as', 'if', 'for', 'their', 'lives', '.', 'Those', 'who', 'were', 'unmounted', 'jumped', 'upon', 'the', 'leiter-wagon', 'and', 'shouted', 'to', 'the', 'horsemen', 'not', 'to', 'desert', 'them', '.', 'The', 'wolves', ',', 'which', 'had', 'withdrawn', 'to', 'a', 'safe', 'distance', ',', 'followed', 'in', 'their', 'wake', ',', 'leaving', 'us', 'alone', '.', 'Mr', '.', 'Morris', ',', 'who', 'had', 'sunk', 'to', 'the', 'ground', ',', 'leaned', 'on', 'his', 'elbow', ',', 'holding', 'his', 'hand', 'pressed', 'to', 'his', 'side', ';', 'the', 'blood', 'still', 'gushed', 'through', 'his', 'fingers', '.', 'I', 'flew', 'to', 'him', ',', 'for', 'the', 'Holy', 'circle', 'did', 'not', 'now', 'keep', 'me', 'back', ';', 'so', 'did', 'the', 'two', 'doctors', '.', 'Jonathan', 'knelt', 'behind', 'him', 'and', 'the', 'wounded', 'man', 'laid', 'back', 'his', 'head', 'on', 'his', 'shoulder', '.', 'With', 'a', 'sigh', 'he', 'took', ',', 'with', 'a', 'feeble', 'effort', ',', 'my', 'hand', 'in', 'that', 'of', 'his', 'own', 'which', 'was', 'unstained', '.', 'He', 'must', 'have', 'seen', 'the', 'anguish', 'of', 'my', 'heart', 'in', 'my', 'face', ',', 'for', 'he', 'smiled', 'at', 'me', 'and', 'said', ':', '--', '“I', 'am', 'only', 'too', 'happy', 'to', 'have', 'been', 'of', 'any', 'service', '!', 'Oh', ',', 'God', '!', '”', 'he', 'cried', 'suddenly', ',', 'struggling', 'up', 'to', 'a', 'sitting', 'posture', 'and', 'pointing', 'to', 'me', ',', '“It', 'was', 'worth', 'for', 'this', 'to', 'die', '!', 'Look', '!', 'look', '!', '”', 'The', 'sun', 'was', 'now', 'right', 'down', 'upon', 'the', 'mountain', 'top', ',', 'and', 'the', 'red', 'gleams', 'fell', 'upon', 'my', 'face', ',', 'so', 'that', 'it', 'was', 'bathed', 'in', 'rosy', 'light', '.', 'With', 'one', 'impulse', 'the', 'men', 'sank', 'on', 'their', 'knees', 'and', 'a', 'deep', 'and', 'earnest', '“Amen”', 'broke', 'from', 'all', 'as', 'their', 'eyes', 'followed', 'the', 'pointing', 'of', 'his', 'finger', '.', 'The', 'dying', 'man', 'spoke', ':', '--', '“Now', 'God', 'be', 'thanked', 'that', 'all', 'has', 'not', 'been', 'in', 'vain', '!', 'See', '!', 'the', 'snow', 'is', 'not', 'more', 'stainless', 'than', 'her', 'forehead', '!', 'The', 'curse', 'has', 'passed', 'away', '!', '”', 'And', ',', 'to', 'our', 'bitter', 'grief', ',', 'with', 'a', 'smile', 'and', 'in', 'silence', ',', 'he', 'died', ',', 'a', 'gallant', 'gentleman', '.', 'NOTE', 'Seven', 'years', 'ago', 'we', 'all', 'went', 'through', 'the', 'flames', ';', 'and', 'the', 'happiness', 'of', 'some', 'of', 'us', 'since', 'then', 'is', ',', 'we', 'think', ',', 'well', 'worth', 'the', 'pain', 'we', 'endured', '.', 'It', 'is', 'an', 'added', 'joy', 'to', 'Mina', 'and', 'to', 'me', 'that', 'our', 'boy’s', 'birthday', 'is', 'the', 'same', 'day', 'as', 'that', 'on', 'which', 'Quincey', 'Morris', 'died', '.', 'His', 'mother', 'holds', ',', 'I', 'know', ',', 'the', 'secret', 'belief', 'that', 'some', 'of', 'our', 'brave', 'friend’s', 'spirit', 'has', 'passed', 'into', 'him', '.', 'His', 'bundle', 'of', 'names', 'links', 'all', 'our', 'little', 'band', 'of', 'men', 'together', ';', 'but', 'we', 'call', 'him', 'Quincey', '.', 'In', 'the', 'summer', 'of', 'this', 'year', 'we', 'made', 'a', 'journey', 'to', 'Transylvania', ',', 'and', 'went', 'over', 'the', 'old', 'ground', 'which', 'was', ',', 'and', 'is', ',', 'to', 'us', 'so', 'full', 'of', 'vivid', 'and', 'terrible', 'memories', '.', 'It', 'was', 'almost', 'impossible', 'to', 'believe', 'that', 'the', 'things', 'which', 'we', 'had', 'seen', 'with', 'our', 'own', 'eyes', 'and', 'heard', 'with', 'our', 'own', 'ears', 'were', 'living', 'truths', '.', 'Every', 'trace', 'of', 'all', 'that', 'had', 'been', 'was', 'blotted', 'out', '.', 'The', 'castle', 'stood', 'as', 'before', ',', 'reared', 'high', 'above', 'a', 'waste', 'of', 'desolation', '.', 'When', 'we', 'got', 'home', 'we', 'were', 'talking', 'of', 'the', 'old', 'time', '--', 'which', 'we', 'could', 'all', 'look', 'back', 'on', 'without', 'despair', ',', 'for', 'Godalming', 'and', 'Seward', 'are', 'both', 'happily', 'married', '.', 'I', 'took', 'the', 'papers', 'from', 'the', 'safe', 'where', 'they', 'had', 'been', 'ever', 'since', 'our', 'return', 'so', 'long', 'ago', '.', 'We', 'were', 'struck', 'with', 'the', 'fact', ',', 'that', 'in', 'all', 'the', 'mass', 'of', 'material', 'of', 'which', 'the', 'record', 'is', 'composed', ',', 'there', 'is', 'hardly', 'one', 'authentic', 'document', ';', 'nothing', 'but', 'a', 'mass', 'of', 'typewriting', ',', 'except', 'the', 'later', 'note-books', 'of', 'Mina', 'and', 'Seward', 'and', 'myself', ',', 'and', 'Van', 'Helsing’s', 'memorandum', '.', 'We', 'could', 'hardly', 'ask', 'any', 'one', ',', 'even', 'did', 'we', 'wish', 'to', ',', 'to', 'accept', 'these', 'as', 'proofs', 'of', 'so', 'wild', 'a', 'story', '.', 'Van', 'Helsing', 'summed', 'it', 'all', 'up', 'as', 'he', 'said', ',', 'with', 'our', 'boy', 'on', 'his', 'knee', ':', '--', '“We', 'want', 'no', 'proofs', ';', 'we', 'ask', 'none', 'to', 'believe', 'us', '!', 'This', 'boy', 'will', 'some', 'day', 'know', 'what', 'a', 'brave', 'and', 'gallant', 'woman', 'his', 'mother', 'is', '.', 'Already', 'he', 'knows', 'her', 'sweetness', 'and', 'loving', 'care', ';', 'later', 'on', 'he', 'will', 'understand', 'how', 'some', 'men', 'so', 'loved', 'her', ',', 'that', 'they', 'did', 'dare', 'much', 'for', 'her', 'sake', '.', '”', 'JONATHAN', 'HARKER', '.', 'THE', 'END']
+['sight', '.', 'I', 'shall', 'be', 'glad', 'as', 'long', 'as', 'I', 'live', 'that', 'even', 'in', 'that', 'moment', 'of', 'final', 'dissolution', ',', 'there', 'was', 'in', 'the', 'face', 'a', 'look', 'of', 'peace', ',', 'such', 'as', 'I', 'never', 'could', 'have', 'imagined', 'might', 'have', 'rested', 'there', '.', 'The', 'Castle', 'of', 'Dracula', 'now', 'stood', 'out', 'against', 'the', 'red', 'sky', ',', 'and', 'every', 'stone', 'of', 'its', 'broken', 'battlements', 'was', 'articulated', 'against', 'the', 'light', 'of', 'the', 'setting', 'sun', '.', 'The', 'gypsies', ',', 'taking', 'us', 'as', 'in', 'some', 'way', 'the', 'cause', 'of', 'the', 'extraordinary', 'disappearance', 'of', 'the', 'dead', 'man', ',', 'turned', ',', 'without', 'a', 'word', ',', 'and', 'rode', 'away', 'as', 'if', 'for', 'their', 'lives', '.', 'Those', 'who', 'were', 'unmounted', 'jumped', 'upon', 'the', 'leiter-wagon', 'and', 'shouted', 'to', 'the', 'horsemen', 'not', 'to', 'desert', 'them', '.', 'The', 'wolves', ',', 'which', 'had', 'withdrawn', 'to', 'a', 'safe', 'distance', ',', 'followed', 'in', 'their', 'wake', ',', 'leaving', 'us', 'alone', '.', 'Mr', '.', 'Morris', ',', 'who', 'had', 'sunk', 'to', 'the', 'ground', ',', 'leaned', 'on', 'his', 'elbow', ',', 'holding', 'his', 'hand', 'pressed', 'to', 'his', 'side', ';', 'the', 'blood', 'still', 'gushed', 'through', 'his', 'fingers', '.', 'I', 'flew', 'to', 'him', ',', 'for', 'the', 'Holy', 'circle', 'did', 'not', 'now', 'keep', 'me', 'back', ';', 'so', 'did', 'the', 'two', 'doctors', '.', 'Jonathan', 'knelt', 'behind', 'him', 'and', 'the', 'wounded', 'man', 'laid', 'back', 'his', 'head', 'on', 'his', 'shoulder', '.', 'With', 'a', 'sigh', 'he', 'took', ',', 'with', 'a', 'feeble', 'effort', ',', 'my', 'hand', 'in', 'that', 'of', 'his', 'own', 'which', 'was', 'unstained', '.', 'He', 'must', 'have', 'seen', 'the', 'anguish', 'of', 'my', 'heart', 'in', 'my', 'face', ',', 'for', 'he', 'smiled', 'at', 'me', 'and', 'said', ':', '--', '“I', 'am', 'only', 'too', 'happy', 'to', 'have', 'been', 'of', 'any', 'service', '!', 'Oh', ',', 'God', '!', '”', 'he', 'cried', 'suddenly', ',', 'struggling', 'up', 'to', 'a', 'sitting', 'posture', 'and', 'pointing', 'to', 'me', ',', '“It', 'was', 'worth', 'for', 'this', 'to', 'die', '!', 'Look', '!', 'look', '!', '”', 'The', 'sun', 'was', 'now', 'right', 'down', 'upon', 'the', 'mountain', 'top', ',', 'and', 'the', 'red', 'gleams', 'fell', 'upon', 'my', 'face', ',', 'so', 'that', 'it', 'was', 'bathed', 'in', 'rosy', 'light', '.', 'With', 'one', 'impulse', 'the', 'men', 'sank', 'on', 'their', 'knees', 'and', 'a', 'deep', 'and', 'earnest', '“Amen”', 'broke', 'from', 'all', 'as', 'their', 'eyes', 'followed', 'the', 'pointing', 'of', 'his', 'finger', '.', 'The', 'dying', 'man', 'spoke', ':', '--', '“Now', 'God', 'be', 'thanked', 'that', 'all', 'has', 'not', 'been', 'in', 'vain', '!', 'See', '!', 'the', 'snow', 'is', 'not', 'more', 'stainless', 'than', 'her', 'forehead', '!', 'The', 'curse', 'has', 'passed', 'away', '!', '”', 'And', ',', 'to', 'our', 'bitter', 'grief', ',', 'with', 'a', 'smile', 'and', 'in', 'silence', ',', 'he', 'died', ',', 'a', 'gallant', 'gentleman', '.', 'NOTE', 'Seven', 'years', 'ago', 'we', 'all', 'went', 'through', 'the', 'flames', ';', 'and', 'the', 'happiness', 'of', 'some', 'of', 'us', 'since', 'then', 'is', ',', 'we', 'think', ',', 'well', 'worth', 'the', 'pain', 'we', 'endured', '.', 'It', 'is', 'an', 'added', 'joy', 'to', 'Mina', 'and', 'to', 'me', 'that', 'our', 'boy’s', 'birthday', 'is', 'the', 'same', 'day', 'as', 'that', 'on', 'which', 'Quincey', 'Morris', 'died', '.', 'His', 'mother', 'holds', ',', 'I', 'know', ',', 'the', 'secret', 'belief', 'that', 'some', 'of', 'our', 'brave', 'friend’s', 'spirit', 'has', 'passed', 'into', 'him', '.', 'His', 'bundle', 'of', 'names', 'links', 'all', 'our', 'little', 'band', 'of', 'men', 'together', ';', 'but', 'we', 'call', 'him', 'Quincey', '.', 'In', 'the', 'summer', 'of', 'this', 'year', 'we', 'made', 'a', 'journey', 'to', 'Transylvania', ',', 'and', 'went', 'over', 'the', 'old', 'ground', 'which', 'was', ',', 'and', 'is', ',', 'to', 'us', 'so', 'full', 'of', 'vivid', 'and', 'terrible', 'memories', '.', 'It', 'was', 'almost', 'impossible', 'to', 'believe', 'that', 'the', 'things', 'which', 'we', 'had', 'seen', 'with', 'our', 'own', 'eyes', 'and', 'heard', 'with', 'our', 'own', 'ears', 'were', 'living', 'truths', '.', 'Every', 'trace', 'of', 'all', 'that', 'had', 'been', 'was', 'blotted', 'out', '.', 'The', 'castle', 'stood', 'as', 'before', ',', 'reared', 'high', 'above', 'a', 'waste', 'of', 'desolation', '.', 'When', 'we', 'got', 'home', 'we', 'were', 'talking', 'of', 'the', 'old', 'time', '--', 'which', 'we', 'could', 'all', 'look', 'back', 'on', 'without', 'despair', ',', 'for', 'Godalming', 'and', 'Seward', 'are', 'both', 'happily', 'married', '.', 'I', 'took', 'the', 'papers', 'from', 'the', 'safe', 'where', 'they', 'had', 'been', 'ever', 'since', 'our', 'return', 'so', 'long', 'ago', '.', 'We', 'were', 'struck', 'with', 'the', 'fact', ',', 'that', 'in', 'all', 'the', 'mass', 'of', 'material', 'of', 'which', 'the', 'record', 'is', 'composed', ',', 'there', 'is', 'hardly', 'one', 'authentic', 'document', ';', 'nothing', 'but', 'a', 'mass', 'of', 'typewriting', ',', 'except', 'the', 'later', 'note-books', 'of', 'Mina', 'and', 'Seward', 'and', 'myself', ',', 'and', 'Van', 'Helsing’s', 'memorandum', '.', 'We', 'could', 'hardly', 'ask', 'any', 'one', ',', 'even', 'did', 'we', 'wish', 'to', ',', 'to', 'accept', 'these', 'as', 'proofs', 'of', 'so', 'wild', 'a', 'story', '.', 'Van', 'Helsing', 'summed', 'it', 'all', 'up', 'as', 'he', 'said', ',', 'with', 'our', 'boy', 'on', 'his', 'knee', ':', '--', '“We', 'want', 'no', 'proofs', ';', 'we', 'ask', 'none', 'to', 'believe', 'us', '!', 'This', 'boy', 'will', 'some', 'day', 'know', 'what', 'a', 'brave', 'and', 'gallant', 'woman', 'his', 'mother', 'is', '.', 'Already', 'he', 'knows', 'her', 'sweetness', 'and', 'loving', 'care', ';', 'later', 'on', 'he', 'will', 'understand', 'how', 'some', 'men', 'so', 'loved', 'her', ',', 'that', 'they', 'did', 'dare', 'much', 'for', 'her', 'sake', '.', '”', 'JONATHAN', 'HARKER', '.', 'THE', 'END']
 ```
 
 ### 3
@@ -1126,27 +1272,50 @@ _3 May. Bistritz._--Left Mun
 
 ### 4
 ```
-
+[1, 58, 2, 872, 1013, 615, 541, 763, 5, 1155, 608, 5, 1, 69, 7, 39, 873, 1136, 773, 812, 7]
 ```
 
 ### 5
 ```
-
+'" It\' s the last he painted, you know," Mrs. Gisburn said with pardonable pride.'
 ```
 
 ### 6
 ```
+---------------------------------------------------------------------------
+KeyError                                  Traceback (most recent call last)
+Cell In[16], line 5
+      1 tokenizer = SimpleTokenizerV1(vocab)
+      3 text = "Hello, do you like tea. Is this-- a test?"
+----> 5 tokenizer.encode(text)
 
+Cell In[12], line 9, in SimpleTokenizerV1.encode(self, text)
+      7 preprocessed = re.split(r'([,.?_!"()\']|--|\s)', text)
+      8 preprocessed = [item.strip() for item in preprocessed if item.strip()]
+----> 9 ids = [self.str_to_int[s] for s in preprocessed]
+     10 return ids
+
+Cell In[12], line 9, in <listcomp>(.0)
+      7 preprocessed = re.split(r'([,.?_!"()\']|--|\s)', text)
+      8 preprocessed = [item.strip() for item in preprocessed if item.strip()]
+----> 9 ids = [self.str_to_int[s] for s in preprocessed]
+     10 return ids
+
+KeyError: 'Hello'
 ```
 
 ### 7
 ```
-
+('”', 11924)
+('”;', 11925)
+('”’', 11926)
+('<|endoftext|>', 11927)
+('<|unk|>', 11928)
 ```
 
 ### 8
 ```
-
+'<|unk|>, do you like tea? <|endoftext|> In the sunlit terraces of the <|unk|>.'
 ```
 
 ___
