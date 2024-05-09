@@ -1,5 +1,75 @@
 # Paul Pham Dev Diary
 
+## 2024-05-09 AI Lab 06
+
+### Show Overlapping (x,y) Pairs
+
+This code encodes text with `tiktoken`
+and prints out a sample (x,y) pair, shifted by one token
+so that `y` contains the predicted next token.
+
+```
+enc_sample = integers[50:]
+
+context_size = 4
+
+x = enc_sample[:context_size]
+y = enc_sample[1:context_size+1]
+
+print(f"x: {x}")
+print(f"y:        {y}")
+
+from dataloader import create_dataloader_v1
+
+dataloader = create_dataloader_v1(raw_text, batch_size=1, max_length=4, stride=1, shuffle=False)
+
+data_iter = iter(dataloader)
+first_batch = next(data_iter)
+print(first_batch)
+```
+
+```
+x: [220, 220, 2048, 645]
+y:        [220, 2048, 645, 8733]
+```
+
+### Batches with stride and max_length 
+
+This code creates a new dataloader by combining our
+custom dataset training example creator with PyTorch's
+built-in dataloader.
+
+```
+from dataloader import create_dataloader_v1
+
+dataloader = create_dataloader_v1(raw_text, batch_size=1, max_length=4, stride=1, shuffle=False)
+
+data_iter = iter(dataloader)
+first_batch = next(data_iter)
+print(first_batch)
+
+second_batch = next(data_iter)
+print(second_batch)
+```
+
+This produces the following output
+
+```
+[tensor([[47044,    46,  3483, 49656]]), tensor([[   46,  3483, 49656, 31300]])]
+[tensor([[   46,  3483, 49656, 31300]]), tensor([[ 3483, 49656, 31300,    56]])]
+```
+
+We set a max_length (chunk size) of 4, so we see each
+training example to have 4 tokens. The stride is 1,
+so we see successive (x,y) pairs have an overlap,
+and the `x` of the second batch just advances
+one new token (the sliding window) from the `y`
+of the first batch.
+
+We all see each call to `next` of the Python `iter`
+contains a batch of size one, which means just
+one (x,y) pair.
+
 ## 2024-05-06 SC Lab 06
 
 ### Step 1
