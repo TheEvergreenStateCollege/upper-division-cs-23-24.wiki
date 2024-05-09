@@ -23,6 +23,57 @@
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6d7f57fb-eec2-46af-87e9-043ba02f5019)
 ### Step 8 
 The book I selected has a vocab size of 12,428
+###output 3 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/d9f3e30d-3cae-441e-bc9a-62e4b211c5d1)
+### output 4 
+[1, 58, 2, 872, 1013, 615, 541, 763, 5, 1155, 608, 5, 1, 69, 7, 39, 873, 1136, 773, 812, 7]
+### output 5 
+text = """"It's the last he painted, you know," Mrs. Gisburn said with pardonable pride."""
+### output 6 
+KeyError                                  Traceback (most recent call last)
+Cell In[16], line 5
+      1 tokenizer = SimpleTokenizerV1(vocab)
+      3 text = "Hello, do you like tea. Is this-- a test?"
+----> 5 tokenizer.encode(text)
+
+Cell In[12], line 9, in SimpleTokenizerV1.encode(self, text)
+      7 preprocessed = re.split(r'([,.?_!"()\']|--|\s)', text)
+      8 preprocessed = [item.strip() for item in preprocessed if item.strip()]
+----> 9 ids = [self.str_to_int[s] for s in preprocessed]
+     10 return ids
+
+Cell In[12], line 9, in <listcomp>(.0)
+      7 preprocessed = re.split(r'([,.?_!"()\']|--|\s)', text)
+      8 preprocessed = [item.strip() for item in preprocessed if item.strip()]
+----> 9 ids = [self.str_to_int[s] for s in preprocessed]
+     10 return ids
+
+KeyError: 'Hello'
+### output 7 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/2545f8f9-a75d-446f-942f-24b7faf10107)
+
+### output 8 
+[1160,
+ 5,
+ 362,
+ 1155,
+ 642,
+ 1000,
+ 10,
+ 1159,
+ 57,
+ 1013,
+ 981,
+ 1009,
+ 738,
+ 1013,
+ 1160,
+ 7]
+
+
+<|unk|>, do you like tea? <|endoftext|> In the sunlit terraces of the <|unk|>.'
+
+
 
 
 
