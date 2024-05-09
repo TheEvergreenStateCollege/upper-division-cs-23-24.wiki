@@ -90,10 +90,10 @@ How deep the neural network goes, how the audio files compare to the handwriting
 # ('20', 50)
 
 # Output 4: Encoding a sentence from the dataset
-# [1, 58, 2, 872, 1013, 615, 541, 763, 5, 1155, 608, 5, 1, 69, 7, 39, 873, 1136, 773, 812, 7]
+# [3375, 1025, 654, 1854, 2462, 301, 437, 2583, 1662, ... 16]
 
 # Output 5: Round-trip decoding back to a sentence from token IDs
-# '" It\' s the last he painted, you know," Mrs. Gisburn said with pardonable pride.'
+# "The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
 
 # Output 6: Encoding a new test sentence not from the dataset
 # Traceback (most recent call last):
@@ -111,5 +111,5 @@ How deep the neural network goes, how the audio files compare to the handwriting
 # ('<|unk|>', 3377)
 
 # Output 8: Encoding a sentence using both known and unknown tokens
-# Hello, do you like tea? <|endoftext|> In the sunlit terraces of the palace.
+# "The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
 ```
