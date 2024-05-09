@@ -1,4 +1,20 @@
 ### Chapter 1 Questions
+- [X] 1
+- [ ] 2a
+- [ ] 2b
+- [X] 3
+- [X] 4
+- [x] 5
+- [ ] 6
+- [ ] 7
+- [ ] 8
+- [ ] 9
+- [ ] 10
+- [ ] 11
+- [ ] 12
+
+
+
 <details>
     <summary>1. What is the difference between a GPT and an LLM? Are the terms synonymous?</summary>
 
