@@ -181,4 +181,4 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 ### Chapter 1 Questions
 
-
+1) A GPT and an LLM are both types of large language models but have different architectures and training methods, and applications. GPTs are trained using unsupervised learning on large amounts of text data. They learn to predict the next word in a sequence given the previous words.
