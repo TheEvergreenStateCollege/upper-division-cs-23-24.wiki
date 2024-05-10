@@ -186,4 +186,5 @@ personally, once I pass I would not like my voice to be played with or brought b
 2) d,Posts on Quora and their replies
 
 3) The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
+                        
    answer: C, Machine translation from one human language to another
