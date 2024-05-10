@@ -222,3 +222,5 @@ HW6
 
     It is easier than looking up the word in a hashtable, not finding it, and using a single <|unk|> unknown special token.
 
+5. Monosyllabic words have a smaller token id while more complex words have a larger token id. When a word could be pronounced in a simmilar but mean different things depending on the context 
+
