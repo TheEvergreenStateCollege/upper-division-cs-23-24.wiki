@@ -73,3 +73,75 @@ ChatGPT is, a useful tool, that can be adapted to many uses. But in the end it i
 4: If I understand the question correctly, the “standard story” is so prevalent in our media, that this is going to be the primary thing an AI is trained on. LLMs can only be a reflection of the information we give them. So naturally when you might ask one to give you a story, it will print out something with the “standard story” sort of arc. 
 
 5: Research assistance powered by an AI assistant can be useful in interpreting a human command, and finding sources and explaining concepts. I feel like it can be used as a tool to boost productivity, but it can also be relied on too heavily and cause the writing quality to suffer. If used correctly it can be a very useful tool. 
+
+## 10-MAY-2024
+
+### AI HW 5
+
+**Chapter 1:**
+
+1: GPT and LLM are terms that are often used interchangeably. GPT is Generative Pre-trained Transformer and LLM is Large Language Model. The terms are synonymous. 
+
+2: A, C, D for sure, because the nature of forums is that they are usually question and answer based. I could see this working for B (Twitter) but typically that is not how the platform is used. 
+
+3: Attention is All You Need was originally designed to translate human languages. 
+
+4: 3 or more layers is considered deep learning. 
+
+5: yes
+
+6: True and False Questions:
+
+A. True: Pre-training GPTs on a large corpus of text data can take weeks or even months, whereas fine-tuning for a specific task might take much less time.
+
+B. False: Pre-training for GPT models is typically done on large amounts of unlabelled text data, while fine-tuning often requires labeled data for specific tasks such as sentiment analysis or text generation.
+
+C. True: A research team might pre-train a GPT model, and then another team in a different organisation can fine-tune the model for a particular application or domain.
+
+D. True: Pre-training aims to impart broad knowledge to the model, making it suitable for various tasks, while fine-tuning adapts the model's parameters to a specific task, making it more specialised.
+
+E. True: The fine tuning dataset, while large, is often smaller than the enormous amount of data used for training. 
+
+F. True. Pre-training involves training the model from scratch on a large corpus of data, while fine-tuning involves adjusting the parameters of a pre-trained model to fit a specific task or domain.
+
+7: All of these are true except for E. A-D can all frame how a GPT predicts the next word in the sentence. 
+
+8: Here’s my chat with OpenAIs chatGPT: https://chat.openai.com/share/7a43c6fa-71c2-40cb-9ab4-2f8db71b819d 
+
+9: The Encoder and Decoder are both present in neural networks. They are essential for computing data in a higher level, and bringing it back down to be human readable. Tokenising is not present in neural networks, however it is essential in the training process. 
+
+10: chatGPT and our TTS model are examples that have zero-shot. 
+MNIST and Outlook filters both have very specific training data that it is working off of. Neither anticipates seeing something its never seen, whereas GPT and our TTS both get fed new information all the time. 
+
+11: In zero-shot learning, the model is trained to recognise classes or perform tasks for which it has not seen any labeled examples during training. It pulls from its vast “knowledge” and generalises a response.  In few-shot learning, the model is trained on a very small amount of labeled data for each class or task. The model learns to generalise from this limited labeled data to perform tasks on new, unseen examples. 
+Many-shot learning is the traditional learning paradigm where the model is trained on a large amount of labeled data for each class or task. Many-shot learning is commonly used in scenarios where abundant labeled data is available for training, like MNIST. 
+
+12: GPT-3 and GPT-3.5 have been trained on 175 Billion Parameters. According to this (https://www.zdnet.com/article/chatgpt-vs-chatgpt-plus-is-it-worth-the-subscription-fee/) article, OpenAI hasn’t revealed how may parameters GPT-4 has, but Andrew Feldman, CEO of AI company Cerebras, says that GPT-4 has perhaps 100 trillion parameters. 
+
+
+**Chapter 2:**
+
+1: Large Language Models (LLMs), such as GPT, can't operate on words directly because they require a numerical representation of the input text to perform computations. Just like in MNIST, where input data (images of handwritten digits) were converted into numerical representations before being processed by the neural network, text data must also be converted into numerical form for LLMs to work with. Im not sure if this is exactly right, but computers tend to prefer math, and words aren’t intrinsically numeric. 
+
+2: An embedding is a representation of an object or entity, such as a word, in a lower-dimensional vector space. The dimension of an embedding refers to the length of the vector representing the word in the vector space.
+
+3: I believe the short story is within a 256 dimension of embedding. GPT-3 is 1,024.
+
+4: The correct order for processing and preparing the dataset for LLM training is:
+C. Breaking up natural human text into tokens.
+B. Giving unique token IDs to each token.
+A. Adding position embeddings to the token word embeddings.
+D. Converting token IDs to their embeddings.
+
+**Human Writing:**
+
+The question about creativity I find very interesting. “What is creativity” is such a good question, because it is such a broad definition. I think creativity is something that is inherently human/intelligent, and until we have a true artificial intelligence that is capable, all of the “AI” that we have isn't properly sentient or intelligent. 
+
+Art that is produced through generative AI rides a very fine line on whether I consider it creative or not. (Remember this is purely my opinion.) I think there are use cases, where using generative AI is creative. I saw one piece that an artist made where they asked an LLM for a description of a cat, without using words that typically describe a cat (like feline, animal etc). They took the words the LLM generated, and used it as a prompt for a text-to-image generative AI. The images it produced, barely looked cat-like, yet there was something that did perfectly match the prompt. I thought this idea was creative, and it created these abstract pieces that tell a unique story, on how AI scripts interact with each other. 
+
+However There are ways that generative AI use is not creative, and it is purely lazy and profit driven. Such as creating massive amounts of designs for marketing, using LLMs to write articles for a publication, or flooding a social media algorithm with content faster than a human could produce it. Uses of generative AI in these spaces, take over areas that have always had a human on the other side. 
+I am a musician, creativity is very important to me. I want my music to be made by a person. I want it to be an expression of their artistic talent, no matter the genre. If the music is AI generated, its just a predictive amalgam of everything that it was trained on. While technologically impressive, it lacks the very thing that makes music enjoyable: a feeling. A feeling that someone, with a life, and emotions and with thoughts and memories can only make. 
+
+I don’t think that generative AI should be banned in any way. I am very against regulation of things of this nature (plus what would the logistics of this even be). I still however am not a fan of art being made by software, and only by software. Once an AI is properly intelligent, and sentient, it might be a different story. As of now, however, every AI script is basically a glorified autocomplete: “completing” data from a prompt a user entered. While it may look like new content, be it written, sonic, or visual, it technically isn't. It is filling in the gaps from its vast array of data to generate something that seems new, but its really just everything it has been trained on regurgitated in a seemingly organised fashion. 
+
+Overall, I think creativity is a trait that is exclusively sentient. By the time AI is able to catch up to  us, and be sentient. There won’t be a need for humans on this planet anymore. 
