@@ -34,7 +34,7 @@
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
 - #### [AI Homework #6](#ai-hw-6)
-- #### [AI Lab](#ai-lab)
+- #### [AI Pre Lab 5](#ai-pre-lab-5)
 
 </td>
 <td>
@@ -508,10 +508,11 @@ Read the following article.
 > Write a 100 to 200 word response, describing the points of view on both sides of this legal case as you understand it.
 Drawing comparisons and contrasts to at least one other, similar news event.
 
-##### In the legal case regarding Peter Cushing's performers' rights, two very different perspectives emerge. One-half of the argument says that any use of someone's identity should be held accountable for monetary compensation. No matter how much time and effort is put into a project the actors should get paid for each job especially if their voice is being used to create the content.
+In the legal case regarding Peter Cushing's performers' rights, two very different perspectives emerge. One-half of the argument says that any use of someone's identity should be held accountable for monetary compensation. No matter how much time and effort is put into a project the actors should get paid for each job especially if their voice is being used to create the content. On the other side of things, this copyrighted material will continue to hinder creative freedom for others in the future. By extending copyright terms, all companies who own animated characters(or other forms of art) will always own the rights to those characters, even if the business is no longer around.
 
-On the other side of things, this copyrighted material will continue to hinder creative freedom for others in the future. By extending copyright terms, all companies who own animated characters(or other forms of art) will always own the rights to those characters, even if the business is no longer around. This complicated things because after a certain period, society as a whole benefits from unrestricted access to creative works, which can foster innovation and creativity in new generations of artists and creators.
+This complicated things because after a certain period, society as a whole benefits from unrestricted access to creative works, which can foster innovation and creativity in new generations of artists and creators. This brings light to another similar story where the writer's guild has gone on strike. This has been happening for a while, but with the increased use of AI, the strikes have moved in front of Netflix's headquarters. From writers to software developers and even business managers, everyone is wondering how AI will affect their futures. Does the benefit of having AI help humanity outweigh the potential misuse or will AI reduce opportunities?
 
+[Source](https://aibusiness.com/responsible-ai/the-human-consequences-of-ai-in-hollywood)
 ___
 </div>
 </details>
@@ -525,7 +526,7 @@ ___
 > 1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification
 of learning the idea of a circle, regardless of whether it is the top of the digit `9` or the top / bottom of the digit `8`?
 
-### My answer is:
+### Connectionism and the distributed representation apprach
 
 ___
 > 2. What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
@@ -671,6 +672,8 @@ ___
 ___
 #### Here is my paragraph response.
 
+#### Epoch Testing
+[Prototype-06](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/ai-24sp/prototypes/prototype-06)
 ___
 </div>
 </details>
@@ -1187,11 +1190,11 @@ ___
 
 
 <div align = "center">
-<a name="ai-lab"></a>
-<details><summary>AI Lab</a></summary>
+<a name="ai-pre-lab-5"></a>
+<details><summary>AI Pre Lab 5</a></summary>
 <div align = "left">
 
-## 2024-05-02 AI Lab
+## 2024-05-02 AI Pre Lab 5
 
 ### 1
 ```
