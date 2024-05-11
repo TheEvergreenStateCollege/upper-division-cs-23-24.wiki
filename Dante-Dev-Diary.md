@@ -116,7 +116,7 @@ MNIST and Outlook filters both have very specific training data that it is worki
 11: In zero-shot learning, the model is trained to recognise classes or perform tasks for which it has not seen any labeled examples during training. It pulls from its vast “knowledge” and generalises a response.  In few-shot learning, the model is trained on a very small amount of labeled data for each class or task. The model learns to generalise from this limited labeled data to perform tasks on new, unseen examples. 
 Many-shot learning is the traditional learning paradigm where the model is trained on a large amount of labeled data for each class or task. Many-shot learning is commonly used in scenarios where abundant labeled data is available for training, like MNIST. 
 
-12: GPT-3 and GPT-3.5 have been trained on 175 Billion Parameters. According to this (https://www.zdnet.com/article/chatgpt-vs-chatgpt-plus-is-it-worth-the-subscription-fee/) article, OpenAI hasn’t revealed how may parameters GPT-4 has, but Andrew Feldman, CEO of AI company Cerebras, says that GPT-4 has perhaps 100 trillion parameters. 
+12: GPT-3 and GPT-3.5 have been trained on 175 Billion Parameters. According to [this](https://www.zdnet.com/article/chatgpt-vs-chatgpt-plus-is-it-worth-the-subscription-fee/) article, OpenAI hasn’t revealed how may parameters GPT-4 has, but Andrew Feldman, CEO of AI company Cerebras, says that GPT-4 has perhaps 100 trillion parameters. 
 
 
 **Chapter 2:**
