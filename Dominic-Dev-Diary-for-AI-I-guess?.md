@@ -1,4 +1,4 @@
-AI HW 4 (I guess?) 
+##AI HW 4 (I guess?) 
 
 #### Question 0. In this equation, match the symbols with their meaning:
 
@@ -44,6 +44,8 @@ of increasing weights in layer $L$ in proportion to how they are activated in th
 
 Its my understanding that the whole way this works in biology is that its the familiar pathings that get reinforced over time. Same deal. Were reinforcing the paths. That's how we identify things.  
 
+
+## AI HW 05
 OK questions for stuff. 
 
 1, What is the difference between a GPT and an LLM? Are the terms synonymous?
