@@ -233,7 +233,7 @@ Did I accidentally answer 11 enough?
 
 12, both 3.5 and 3 are 175 billion. and Open AI wont say how many 4.0 has. probably more then 4. (this is a joke)
 
-####questions but the other ones, Chapter 2. 
+#### questions but the other ones, Chapter 2. 
 
 
 
