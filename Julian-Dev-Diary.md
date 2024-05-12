@@ -73,6 +73,9 @@ KeyError: 'Hello'
 
 <|unk|>, do you like tea? <|endoftext|> In the sunlit terraces of the <|unk|>.'
 
+##lab week 6
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/71045c56-1e0a-4155-b194-e7b14de19c8e)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6f8961a7-01c2-4442-bb76-ae2dc684bec5)
 
 
 
@@ -84,7 +87,15 @@ KeyError: 'Hello'
 
 
 
+## Homework 2 
+### Human Writing
 
+Case Overview: Unjust enrichment lawsuit regarding the movie rouge one "resurrecting" Peter Cushing 
+Plaintiffs claim: Tyburn Film Productions argues it has the right to block or restrict others from resurrecting Cushing likeness due to a 1993 agreement.
+Defendants argument: They have the right to resurrect Cushing under a 1976 agreement with his production company and/or that they acquired that right under an agreement in 2016.
+Legal Complexity: This suit delved into performers/ ownership of rights, impact of CGI technology and how historic rights are protected through changes in legislation. The judge noted the law is not entirely settled in some areas
+
+Rosie Burbridge's story on using the likeness of a deceased actor through AI/ CGI is similar to the New York Times & Open Ai lawsuit. These cases are both intellectual property rights disputes. In the OpenAI vs. The New York Times, the dispute was over access to GPT2, while in the Peter Cushing case, it concerns the rights to resurrect the actor's likeness through CGI. In both instances, the laws surrounding the cases are still developing. These cases both have broader implications in their respective industries. (Entertainment ---- Journalism/ Research)
 
 
 
@@ -97,18 +108,49 @@ What is connectionism and the distributed representation approach?  How does it 
 
 Connectionism: A large number of single computational units can achieve intelligent behavior when networked together. Connectionism & the distributed representation approach are perspectives in deep learning that views the brain as a model for building intelligent systems. It utilizes artificial neural networks inspired by biological brains to perform tasks. This approach relates to MNIST classification by considering the idea that learning a circle, whether it's the top of the digit 9 or the top/bottom of the digit 8, can be represented and learned through distributed patterns of activation across neurons in the network. 
 
+### Question 2 What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
+AI's ability to mimic intelligent tasks is a result of a number of factors: Availability of large data and diverse datasets, more powerful hardware, Better optimization algorithms (SGD)
 
-###Q4
+###Q3 How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate? 
+
+average human brain contains about 86 billion neurons
+AI supercomputer described in the book chapter simulated around 1.7 billion neurons.
+
+###Q4 Why does the neural network, before you've trained it on the first input 
+,x output "trash", or something that is very far from the corresponding y ?
+
 the model starts out with random weights. Until weights and bias are adjusted the models performance will vary. 
 
-### Question 5
+### Question 5 If you have a Numpy array that looks like the following, give its shape as a tuple of maximum dimensions along each axis.
 the first dimension has one 2d element 
 each layer has 3 rows. Four columns 
 1,3,4 
 
 ###q6
-[(13,7)(2,13)]
+For the weights between the first hidden layer (13 neurons) and the output layer (2 neurons), the shape is (2, 13).
 
+### Q8 What is the effect of changing the learning rate (the Greek letter 
+ "eta") in training with SGD
+Changing the learning rate will adjust how quickly or slowly the model updates it parameters. Exploitation vs exploration balance
+
+### Q9 Why is the word "stochastic" in the name "stochastic gradient descent", and how is it different than normal gradient descent?
+the stochastic means that the algorithm uses randomness. In normal gradient descent the cost function is calculated using the entire dataset. While SGD uses a random point or small portion of the data at each step. 
+
+## Human writing 
+### Q1 What is framing and the "standard story" in terms of journalism?
+Framing refers to the how a story is portrayed. The "standard story" :lead, supporting details, background information, and quotes from relevant sources. The standard story aims to give a clear, concise and objective depiction of an event/ story. 
+
+###Q2 How does journalistic framing relate to system prompts?
+Journalistic framing and system prompts go hand in hand as they both relate to how information is conveyed. Journalists may highlight information while other details are downplayed or ignored. This influences the perception of their audience. System prompts on the other hand guide text generation of AI models. Tone and diction impact the models output shaping how information is presented to the user. System prompts and journalistic framing both invoke a degree of control over a narrative. 
+
+###Q3 How does the "standard story" relate to the kinds of information that is likely to be expressed by AI chat systems like ChatGPT?
+
+The format of the standard story aims to provide unbiased information to the reader. Similarly, GPT's objective is to take an input and prove a relevant & concise response.
+
+###Q4 How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?
+How could AI assist in learning a programming language & research assistance:
+Quickly access information. The things you can learn are infinite. Using AI which can improve and learn throughout the process means that it will adapt as your research/ programming needs evolve.
+ 
 
 ## Homework 4
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1ae2c95d-c75f-4903-81e3-7924cd3fda74)
