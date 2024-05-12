@@ -2,12 +2,27 @@
 
 These instructions seem to just say, make this directory in the repo. Ok? done. Maybe the link is broken?
 
-The reading: 
+The reading: Warning, this is pretty lengthy and not well organized but hopefully its interesting.
 
 Ok, so, where do I even start. I don't think this quandary is one of AI or ML but one of death and its importance in life. Which makes this a pretty fun conversation to have. Life as we know it is finite. While we get closer and closer to making that less true it's foundational to the evolution of life and is consequentially influential on how society acts. This starts to demonstrate how technology is developing faster then society can handle. This is true for much of human history. Id like to point out the ever loved example of how primitive firearms influenced japan. There is also a good star trek episode that has a similar idea of introducing imbalance in the societal churning of a primitive planet with tech they are not ready for. But on an even smaller scale, the refining of bronze and the influence it had on tools. Those things all took time to propagate. But nothing can spread faster then something digital thanks to the internet. So with that in mind. How is that related to Death? For something to propagate it needs something to propagate through. Like how waves propagate through water. Or how a virus might transfers from person to person. Ideas do a similar thing and that kinda what leads to change. There is a bit of a catch though. Because life is intentionally volatile, people are not great at changing. A human who lives forever cannot over time sprout wings. I guess as I am not a biologist I don't technically know that but I feel like its a safe enough assumption. But just as we cannot sprout wings its hard to make room for new actors, new ideas, new technology, ideology, etc, if the current thing is left unchanged. So in that sense, death is necessary. phoenix from the ashes or whatever cliche thing you would prefer. Now, what does that mean for star wars? There is probably some, minimal threshold where it starts to matter. The issue we probably care to avoid is just using the same actors over and over again to make the rest of all films thus killing the need for actors and it would be a shame to kill off any form of art. Maybe it would make new avenues instead. Who am I to say. But there is only so much time. Hopefully that makes enough sense. 
 
 ## AI HW 3 (no 2?)
 
+So, Connectionism is this sorta idea of how to math the way the human brain seems to think. Sorta the basis for this whole ML thing. If I'm understanding things correctly this thought of distributed representation is that this ability to identify things isn't determined by a soul component. This must be what makes the human brain so flexible. There are a handful of cases where people lose like, 40% of there brain matter but function perfectly fine because there brains capacity is malleable enough possibly because of this idea of distributed representation. But that just me speculating. I can see that's whats going on from 3blue1browns visualized mnist. Each node (I want to say cluster? in bio world) Is just holding some sorta blended bit of the puzzle of what this thing is. So, you can't point to one node for identifying one bit. I guess if you think of how, the absentee of something is still data then even nodes that don't correlate still correlate and identify the thing. So that information is still there through all nodes. I guess? That is pretty neat if I'm getting that right. 
+
+Factors for the explosion. Well we have talked to death about the magic of hidden layers. That's probably the biggest technical thing. But like, that's the entire premise. So surely, the correct answer to this is for me to talk about things like the insane data we now have assess to. Or the computation power we have. More efficient designs. Maybe the question isn't what I think it is. 
+
+Well the amount of neurons in the human brain isn't just like, one number. But around the 86 billion mark. Which is quite a lot. But its also mega flexible and can be rearrange. Chat has some 175ish billion params, but again, lacks that human flexibility. Kinda reminds me of the lord of the rings thing where humans are special because they control there fate. 
+
+OK well those unicode characters are not rendering correctly so uh. that makes this a difficult question. This first one kinda feels strange as "thing that knows nothing knows nothing" is a weird thing to need to confirm.
+
+I don't think I understand the question here. What is the question here? Network([7,13,2]) is the shape and the bits are defined above. so.. what is it asking? I am not sure on these next three questions to be honest. Seems vague. Maybe I just don't get it yet. 
+
+eta describes the step size. how radical of a change any one instance makes to the network. 
+
+So far I think Stochastic just means the behavior of the thing is a bit fuzzy in the sense of its not predictable. Its chaotic. We should call it Chaotic Gradient Decent. Id listen to that band. 
+
+that is not organized ideally. Maybe Ill fix that later. 
 
 
 ## AI HW 4 (I guess?) 
