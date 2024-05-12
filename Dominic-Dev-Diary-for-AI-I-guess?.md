@@ -1,4 +1,4 @@
-##AI HW 4 (I guess?) 
+## AI HW 4 (I guess?) 
 
 #### Question 0. In this equation, match the symbols with their meaning:
 
