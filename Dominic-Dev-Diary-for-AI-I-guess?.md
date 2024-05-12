@@ -69,8 +69,115 @@ of increasing weights in layer $L$ in proportion to how they are activated in th
 
 <img width="765" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b86e050e-de59-4825-bba4-b050a9054f28">
 
-Its my understanding that the whole way this works in biology is that its the familiar pathings that get reinforced over time. Same deal. Were reinforcing the paths. That's how we identify things.  
+Its my understanding that the whole way this works in biology is that its the familiar pathings that get reinforced over time. Same deal. Were reinforcing the paths. That's how we identify things.
 
+#### Question 4.
+
+The following image shows which of the following:
+
+<img width="793" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/41f1c9ca-79cd-4275-be6e-e650c2569f9c">
+
+* changes to the weights of all the neurons "requested" by each training data
+* changes to the biases of all the neurons "requested" by each training data
+* changes to the activations of the previous layer 
+* changes to the activation of the output layer
+
+In addition to the answer you chose above, what other choices are changes that backpropagation can actually make to the neural network?
+
+OK, so, I think this is just changing the weights as the training data seems to imply. As for the other part, the biases also get shifted somehow, if not here, when?
+
+#### Question 5.
+
+In the reading, calculating the cost function delta $\nabla C$ by mini-batches to find the direction of steepest descent is compared to
+a 
+
+* a cautious person calculating how to get down a hill
+* a drunk stumbling quickly down a hill
+* a cat leaping gracefully down a hill
+* a bunch of rocks tumbling down a hill
+
+A cautious person as the steps are precise just maybe ill informed. 
+
+What is the closest analogy to calculating the best update changes $\nabla C$ by mini-batches?
+
+* passing laws by electing a new president and waiting for an entire election's paper ballots to be completely counted
+* asking a single pundit on a television show what laws should be changed
+* asking a random-sized group of people to make a small chance to any law in the country, repeated $n$ times, allowing a person the possibility to be chosen multiple times
+* making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once
+
+Making small changes until we all have been asked. Man, can you imagine the process that would be like. I wonder if that would work for human law.
+
+#### Question 6.
+
+If each row in this image is a mini-batch, what is the mini-batch size?
+
+<img width="568" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bf06c357-2529-4708-8e9c-1b1f37504c65">
+
+Remember in our MNIST `train.py` in last week's lab, the mini-batch size was 10.
+
+Well if my eyes do not deceive me that is groups of 12. Why is this a question?
+
+### Backpropagation Calculus
+
+[3Blue1Brown Chapter 4: Backpropagation Calculus](https://www.3blue1brown.com/lessons/backpropagation-calculus)
+
+#### Question #1
+
+For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the $$\nabla C$$ (cost function changes)
+matrix below:
+
+<img width="254" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/9015c1d6-b8a4-4fdf-a1bf-7dca5b9ba637">
+
+ok so,  the input layers don't have bias, and the output doesn't have weight. so 784 * 100 * 2 + 10... 156810? The syntax of math is weird, L makes me think this is looking at the over all change layer by layer not neuron per neuron. And this abstraction could be made. But, I don't think that what the question is assuming. 
+
+Answer the question again for this smaller neural network
+
+<img width="719" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df4f85be-6276-4323-920d-271d666b55f7">
+
+I mean.. 6? Man this doesn't even feel like comp sci anymore. 
+
+#### Question #2
+
+<img width="311" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/89b8692d-8036-4644-b299-54171b4bcdf8">
+
+* Symbols
+
+  A. $a^{(L-1)}$ I believe this is our "output" for L-1. 
+
+  B. $\sigma$ our flattening function. sigmoid
+
+  C. $b^{L}$ bias of all nodes in the layer L 
+
+  D. $w^{L}$ weight of all nodes in layer L. I mean 
+
+  E. $a^{(L)}$ The current layer output.
+
+
+#### Question 3.
+
+In this tree diagram, we see how calculating the final cost function at the first training image 0 $C_0$ is dependent on
+the activation of the output layer $a^(L)$. In turn, $a^{(L)}$ is dependent on the weighted output (before the sigmoid function)
+$z^(L)$, which itself depends on the incoming weights $w^{(L)}$ and activations $a^{(L-1)}$ from the previous layer and the bias
+of the current layer $b^{L}$
+
+<img width="673" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a804c48a-295f-484b-842b-7dac2a7a2f7d">
+
+What is the relationship of this second, extended diagram to the first one?
+
+<img width="366" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1aabfe70-e8d2-4cd1-b812-8562fb532f3c">
+ 
+Choices (choose all that apply)
+
+1. ~~There is no relationship~~
+2. The bottom half of the second diagram is the same as the first diagram
+3. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.
+4. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$
+5. ~~The first diagram is an improved version of the second diagram with fewer dependencies~~ if only it were that simple. 
+6. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
+
+Human stuff. 
+
+So, I want to go back to this idea of death. I know, so fun. But once more I think this whole weirdness stems from the idea that things end. It happens. Grief is an important thing to process, and I think having the voice of a loved one now past is going to just.. cause more trouble then its worth. But I am not going to dictate that, that should be up to them. Voice actor stuff? now that's dangerous. Ill cut the lengthy bit and just say the difference between them is money. But at the end of the day I think it just can't be done convincingly. You can't capture the human element. Even if you did it would change because that is what humans do. Perhaps the problem is around what it means to be human and the identify of self. I think we collectively as humanity struggle to understand the extend we ourselves exist as in the context of the world around us. I can't imagine a machine can capture that without us understanding ourselves better. 
 
 ## AI HW 05
 OK questions for stuff. 
@@ -106,8 +213,29 @@ It might be worth looking into Grices maxims for speech to explain that more.
   * F), Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
     * cant fine tune nothing. pre-training would mean, before training. I hope. 
 7, GPTs work by predicting the next word in a sequence, given which of the following as inputs or context?
-  * A),
-  * B),
-  * C),
-  * D),
-  * E),
+  * A), The existing words in sentences it has already produced in the past. No, its isolated.. Avoid the oroborus problem.
+  * B), Prompts from the user. Yep
+  * C), A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner, Be weird if it meant nothing. 
+  * D), New labeled pairs that represent up-to-date information that was not present at the time of training, How could it?
+  * E), The trained model which includes the encoder, decoder, and the attention mechanism weights and biases. That is the idea. 
+
+I no longer have the energy or time to format that verbose. 
+
+8 Funnily enough I have already had this metal dual with chat. it was so unwavering in this idea that Questions and information recalling is separate. I think this is silly. Like its the difference between "what is" and "is". its the same process. The other just has the smallest bit of extra context behind where 'is' is to be used. Any question could lack the question mark and still be a question. The difference between saying "calculus" and "what is calculus" isnt miles different because the subject is the same. So silly. 
+
+all just pattern recognition anyways. 
+
+9 encoding is the network bit. That's the, what do words mean. Decoding probably is too for similar reasons.
+ 
+10, zero shot learning is that idea of expanding knowledge based on information. I think IBM Watson was all interesting because of a similar concept. B might, who knows. its all just pitches and vibrations anyways. C Though, if you ask it, it says it doesn't So, maybe it doesn't. So Im going to say it doesn't. But id like it to. The example I keep getting is for image analysis. so in a similar sense I guess email filters could be? It seems to me its more of a choice based on input not output. Like, if your training something with little info you few shot, if your training with Something that is definable ridged and finite, you want many shot. If you want that sweet flexibility and have the data to boot, you want zero shot. Perhaps it should be called infinite shot just to put many shot and itself sorted in nomenclature as well as data size requirements. 
+
+Did I accidentally answer 11 enough? 
+
+12, both 3.5 and 3 are 175 billion. and Open AI wont say how many 4.0 has. probably more then 4. (this is a joke)
+
+####questions but the other ones, Chapter 2. 
+
+
+
+
+
