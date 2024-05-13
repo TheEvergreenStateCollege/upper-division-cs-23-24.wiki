@@ -1,5 +1,7 @@
 # Software Construction, Homework 07
 
+(Total 101 points)
+
 ## Part 1. Reading and Quizzes (20 points)
 
 10 points per chapter.
@@ -9,7 +11,7 @@ Read and do the exercises in The Rust Interaction Book for these two chapters:
 * [Rust Book: Chapter 10 - Generic Types, Traits, and Lifetimes](https://rust-book.cs.brown.edu/ch10-00-generics.html#generic-types-traits-and-lifetimes)
 * [Rust Book: Chapter 11 - Writing Automated Tests](https://rust-book.cs.brown.edu/ch11-00-testing.html#writing-automated-tests)
 
-## Part 2. Rustlings 
+## Part 2. Rustlings (21 points)
 
 3 points per exercise.
 
@@ -39,9 +41,39 @@ comment line `// I AM NOT DONE`
 
 Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d.
 
+## Part 3. Rustwasm Game of Life (30 points)
 
-#### Checkoff
+Our main project for the remainder of the quarter will be implementing Conway's Game of Life, 
+a cellular automata simulation and pixel art experience.
+
+For this homework, read through [the Rustwasm Book's tutorial]() including Chapters 1, 2, 3, and 4, up to Section 4.4,
+as shown in the screenshot below.
+
+<img width="256" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2a206717-8704-4227-9d33-eafd288e19bb">
+
+In your local copy of the class monorepo `upper-division-cs`, create a personal assignments directory
+
+```
+cd <repo_dir>/sc-24sp/assignments/<your_github_usernames>
+```
+
+Follow the instructions in the Rustwasm Book's setup, including running `cargo generate`.
+
+This part of the homework is complete when you can take a screenshot like the following,
+at the end of Section 4.4.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/106fe54a-c027-449d-a187-7f44e68eeeb4)
+
+At the end of each work session, and for your homework submission, commit and push using our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow).
+
+* 10 points for committing any code that makes progress towards Section 4.4 in the book listings
+* 10 points for committing code that compiles
+* 10 points for code that produces the web visualization above
+
+## Part 4. Dev Diary (40 points)
 
 [Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first.
+
 Add a dev diary entry with screenshots of your quizzes from the Rust Book after you pass them, and add markdown text explaining your answer to each quiz question.
 
+Document any challenges or successes you experience as you complete the Rustwasm Game of Life above.
