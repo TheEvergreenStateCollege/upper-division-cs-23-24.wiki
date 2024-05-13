@@ -11,8 +11,6 @@ Read and do the exercises in The Rust Interaction Book for these two chapters:
 
 ## Part 2. Rustlings 
 
-### Part 2. Rustlings (21 points)
-
 3 points per exercise.
 
 In your GitPod workspace, change into the `sc-24sp/rustlings` directory and run the command
