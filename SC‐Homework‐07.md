@@ -46,7 +46,7 @@ Do not add or commit your `rustlings` work. The `rustlings` directory is `gitign
 Our main project for the remainder of the quarter will be implementing Conway's Game of Life, 
 a cellular automata simulation and pixel art experience.
 
-For this homework, read through [the Rustwasm Book's tutorial]() including Chapters 1, 2, 3, and 4, up to Section 4.4,
+For this homework, read through [the Rustwasm Book's tutorial](https://rustwasm.github.io/docs/book/game-of-life/introduction.html) including Chapters 1, 2, 3, and 4, up to Section 4.4,
 as shown in the screenshot below.
 
 <img width="256" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2a206717-8704-4227-9d33-eafd288e19bb">
