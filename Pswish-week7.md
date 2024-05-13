@@ -53,6 +53,7 @@ For Round 2, here is where the build step missed the package
 ubuntu in upper-division-cs/sc-24sp/assignments/pswish-sc/game-of-life2/wasm-game-of-life at ip-172-31-1-136 on  pswish-week6 [$!?] is 📦 0.1.0 via 🦀 1.78.0 …
 ➜ tree
 .
+```
 ├── Cargo.lock
 ├── Cargo.toml
 ├── LICENSE_APACHE
@@ -162,7 +163,7 @@ ubuntu in upper-division-cs/sc-24sp/assignments/pswish-sc/game-of-life2/wasm-gam
 │           └── wasm_game_of_life.wasm
 └── tests
     └── web.rs
-
+```
 24 directories, 85 files
 
 > Next up, i ran through the setup steps in this wiki: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9007
