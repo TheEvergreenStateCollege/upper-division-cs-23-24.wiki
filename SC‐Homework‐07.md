@@ -57,6 +57,27 @@ In your local copy of the class monorepo `upper-division-cs`, create a personal 
 cd <repo_dir>/sc-24sp/assignments/<your_github_usernames>
 ```
 
+### Additional Setup
+
+The following manual configuration steps are needed to do this lab in this GitPod environment,
+following the steps in [wshine's dev diary]().
+
+You may need it on your local laptop as well. Note that the Rustwasm software relies on a
+very old version of Node (Node v14) which in turn relies on an older version of Python (3.10).
+You may choose to use GitPod for this lab for this reason.
+
+1. Source and install Node Version Manager as the `gitpod` user (it's important not to run this as root, as it's designed to be a single-user installation and not system-wide)
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+```
+2. Install Node v14
+```
+  . ${HOME}/.nvm/nvm.sh; nvm install v14
+```
+3. Install `cargo-generate` as in the Rustwasm book
+```
+```
+
 Follow the instructions in the Rustwasm Book's setup, including running `cargo generate`.
 
 This part of the homework is complete when you can take a screenshot like the following,
