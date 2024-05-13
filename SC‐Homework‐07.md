@@ -76,6 +76,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 3. Install `cargo-generate` as in the Rustwasm book
 ```
+cargo install cargo-generate
 ```
 
 Follow the instructions in the Rustwasm Book's setup, including running `cargo generate`.
