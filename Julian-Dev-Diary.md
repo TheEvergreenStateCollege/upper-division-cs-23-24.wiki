@@ -1,5 +1,20 @@
 # **AI-24sp**
+---
+## Lab Work
+[5](#LW5) <br>[6](#LW6)
 
+
+
+---
+## Homework 
+[1](#HW1)<br>
+[3](#HW3)<br>
+[4](#HW4)<br>
+[5](#HW5)<br>
+[6](#HW6)<br>
+---
+
+<a id="LW5"></a>
 
 ## Lab 5-2
 ### step 1
@@ -75,21 +90,18 @@ KeyError: 'Hello'
 
 <|unk|>, do you like tea? <|endoftext|> In the sunlit terraces of the <|unk|>.'
 
-##lab week 6
+---
+
+<a id="LW6"></a>
+## lab week 6
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/71045c56-1e0a-4155-b194-e7b14de19c8e)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6f8961a7-01c2-4442-bb76-ae2dc684bec5)
 
+---
 
+<a id="HW1"></a>
 
-
-
-
-
-
-
-
-
-## Homework 2 
+## Homework 1
 ### Human Writing
 
 Case Overview: Unjust enrichment lawsuit regarding the movie rouge one "resurrecting" Peter Cushing  Plaintiffs claim: Tyburn Film Productions argues it has the right to block or restrict others from resurrecting Cushing likeness due to a 1993 agreement. 
@@ -98,7 +110,8 @@ Case Overview: Unjust enrichment lawsuit regarding the movie rouge one "resurrec
 Rosie Burbridge's story on using the likeness of a deceased actor through AI/ CGI is similar to the New York Times & Open Ai lawsuit. These cases are both intellectual property rights disputes. In the OpenAI vs. The New York Times, the dispute was over access to GPT2, while the Peter Cushing case concerns the rights to resurrect an actor's likeness through CGI. In both instances, the laws surrounding the cases are still developing. These cases both have broader implications in their respective industries. (Entertainment ---- Journalism/ Research)
 
 
-
+---
+<a id="HW3"></a>
 
 ## Homework 3 
 ### AI technical reading 
@@ -151,6 +164,8 @@ The format of the standard story aims to provide unbiased information to the rea
 How could AI assist in learning a programming language & research assistance:
 Quickly access information. The things you can learn are infinite. Using AI which can improve and learn throughout the process means that it will adapt as your research/ programming needs evolve.
  
+---
+<a id="HW4"></a>
 
 ## Homework 4
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1ae2c95d-c75f-4903-81e3-7924cd3fda74)
@@ -206,7 +221,25 @@ incremental updates are akin to mini batch gradient decent
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/72c63634-6d4e-47d7-abf6-131e46508310)
 The complete training set is 0-9. This indicates there are 10 mini-batches
 
-### Backpropagation Calculus
+## Backpropagation Calculus
+
+### Question 1 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/9ca93d8b-17a5-4190-8dd0-03cca385ef0d)
+#### For our neural network with layers of [784, 100, 10], what is the size (number of elements) of the
+(cost function changes) matrix below <br>
+Step 1: calculate the total # of parameters (weights and biases) since they both contribute to the gradient <br>
+layers with sizes [784, 100, 10] <br>
+784 * 100 <br>
+100 neurons indicates 100 biases <br>
+Step 2: calculate weights between the first hidden layer and the output layer = 100 * 10. The Output layer has 10 neurons so there are 10 biases. <br>
+(784×100)+100+(100×10)+10=78,400+100+1,000+10=79,510. Gradient Vector C contains 79,510 elements
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/560bf743-2781-4b48-9aee-9b53f856c8d8)
+#### How Strongly do the 6 weights and bias's affect the value of the cost function <br>
+The biases will adjust the threshold that each neuron will activate. The weights determine how much influence the output of a neuron will have on the subsequent neurons activation. The weights and biases control the strength of neurons connections which controls the behavior of the network. To improve the models accuracy and minimize the cost function, components of the gradient vector are adjusted. 
+
+ 
+
+
 
 
 ### Human Writing 
@@ -232,7 +265,8 @@ Baring the explicit refusal of the individual prior to their passing. I think fa
 **If generative AI allows us another ay to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?**
 I think using generative AI to "interact" with people in the past has several parallels to historical movies/ re-enactments. While AI like any tool can be misused, it is also a learning opportunity. I think that generative AI in a purely educational context is acceptable would fall under fair use policy. Things become more complicated when you try to distinguish what is educational vs exploitative. 
 
-
+---
+<a id="HW5"></a>
 ## Homework 5
 ### Chapter 1 Questions 
 ### Q1 What is the difference between a GPT and an LLM? Are the terms synonymous?
@@ -345,7 +379,8 @@ C. Breaking up natural human text into tokens, which could include punctuation, 
 D. Converting token IDs to their embeddings, for example, using Word2Vec
 C--> B --> A --> D
 
-
+---
+<a id="HW6"></a>
 ## Homework 6
 ###Question 5 
 What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?
