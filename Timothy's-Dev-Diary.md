@@ -34,7 +34,7 @@
 - #### [AI Homework #4](#ai-hw-4)
 - #### [AI Homework #5](#ai-hw-5)
 - #### [AI Homework #6](#ai-hw-6)
-- #### [AI Pre Lab 5](#ai-pre-lab-5)
+- #### [AI Pre Lab #5](#ai-pre-lab-5)
 
 </td>
 <td>
@@ -526,32 +526,32 @@ ___
 > 1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification
 of learning the idea of a circle, regardless of whether it is the top of the digit `9` or the top / bottom of the digit `8`?
 
-### Connectionism and the distributed representation apprach
+### My answer is: Connectionism is another term for interconnected nodes or a neueal network. It represents the relationship between many nodes that are connected and work together. The distributed representation approach is where information is distributed between multiple elements.
 
 ___
 > 2. What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
 
-### My answer is:
+### My answer is: With recent advancements to computational power, the overall cpu power has been significantly increased allowing for larger models with even more parameters to be trained. As deep learning has been around for a while now, there has been an increase in the amount of data available for testing. At the start there wasnt much data to test which means we wernt able to learn much about neural networks right away. Now with better algorithms and training models, the ability for deep learning to mimic intelligent human tasks is many steps closer.
 
 ___
 > 3. How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer
 described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate?
 (You may use a search engine or an AI chat itself to speculate).
 
+### My answer is: 86 Billion neurons are in the average human brain, but this depends on age, genetics, and other factors. The is a very big scale difference between the human brain and the simulated neurons in this chapter. The largest supercomputers are capable of simulating neural networks with billions of neurons and trillions of synapses, but they were still far from being able to match the scale of the human brain in terms of neuron count.
+
+___
 [Read Chapter 2: Gradient Descent from 3Blue1Brown](https://www.3blue1brown.com/lessons/gradient-descent)
 and respond to the questions below in your dev diary entry.
 
 Let's say you are training your neural network on pairs of $(x,y)$, where $x$ is a training datapoint (an image in MNIST)
 and $y$ is the correct label for $x$.
 
-### My answer is:
-
-___
 > 4. Why does the neural network, before you've trained it on the first input $x$, output "trash", or something that is very far from the corresponding $y$?
 
-[Review this shared Google Colab notebook.](https://colab.research.google.com/drive/1E4MfdKbZ8r_fhRewM3Zv5cXLP3iAR0sW)
+### My answer is: When training data for a neural network, the first trained output is usually trash because there has been random weights and biases applied to the training data. Because of this, the first output is not very useful information and is seen as trash. As soon as the next data training output is computed, the first helpful piece of data is created towards training a successful model.
 
-### My answer is:
+[Review this shared Google Colab notebook.](https://colab.research.google.com/drive/1E4MfdKbZ8r_fhRewM3Zv5cXLP3iAR0sW)
 
 ___
 > 5. If you have a Numpy array that looks like the following, give its shape as a tuple of maximum dimensions along each axis.
@@ -571,41 +571,31 @@ Assume your neural network in `network.py` is created with the following layers
 net = Network([7,13,2])
 ```
 
-### My answer is:
+### My answer is: Given the shape of the array, (1, 3, 4) is the tensor shape.
 
 ___
-> 6. What is the list of shapes of the `self.weights` and `self.biases` members in the constructor of `Network`?
-Because these are lists of Numpy matrices, the different elements can have different shapes, so your answer will have a slightly different form.
+> 6. What is the list of shapes of the self.weights and self.biases members in the constructor of Network? Because these are lists of Numpy matrices, the different elements can have different shapes, so your answer will have a slightly different form.
 
-Your answer should look like a list of tuples, such as
-
-```
-[ (1,2), (3,4), (5,6) ]
-```
-
-which means a list of three shapes, the first has 1 row of 2 columns each, the second has 3 rows of 4 columns each,
-and the last has 5 rows of 6 columns each.
-
-### My answer is:
+### The shapes would be: weights = [(7, 13) (2, 13)] and biases = [(1,13), (1, 2)]
 
 ___
 > 7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.
 
 <img width="775" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b7a7562f-e910-4184-b58b-18678094a8cb">
 
-### My answer is:
+### My answer is D: D > C > A > B
 
 ___
 > 8. What is the effect of changing the learning rate (the Greek letter $\eta$ "eta") in training with SGD?
 
 [Read the hiker analogy by Sebastian Raschka, related to our outdoor hill-climbing activity](https://sebastianraschka.com/faq/docs/gradient-optimization.html)
 
-### My answer is:
+### My answer is: By chaning the learning rate, you are changing the amount of data learned per training run. By increasing this variable you have a chance of reaching the maximum too quickly and over shooting the desired result. The learning rate needs to be a good average number so that you can gradually find the maximum data over time.
 
 ___
 > 9. Why is the word "stochastic" in the name "stochastic gradient descent", and how is it different than normal gradient descent?
 
-### My answer is:
+### My answer is: Stochastic means a random event or probability. This means that stochastic gradient descent is when a random point is selected and tested. This can be better for deep learning to compute large datasets effeciently.
 
 ___
 ## Programming MNIST Classifier in Python
@@ -1194,11 +1184,11 @@ ___
 <details><summary>AI Pre Lab 5</a></summary>
 <div align = "left">
 
-## 2024-05-02 AI Pre Lab 5
+## 2024-05-02 AI Pre Lab #5
 
 ### 1
 ```
-Total number of character: 842147
+Total number of characters: 842147
 DRACULA
 
 CHAPTER I
