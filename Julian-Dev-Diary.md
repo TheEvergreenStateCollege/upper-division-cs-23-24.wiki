@@ -92,10 +92,8 @@ KeyError: 'Hello'
 ## Homework 2 
 ### Human Writing
 
-Case Overview: Unjust enrichment lawsuit regarding the movie rouge one "resurrecting" Peter Cushing 
-Plaintiffs claim: Tyburn Film Productions argues it has the right to block or restrict others from resurrecting Cushing likeness due to a 1993 agreement.
-Defendants argument: They have the right to resurrect Cushing under a 1976 agreement with his production company and/or that they acquired that right under an agreement in 2016.
-Legal Complexity: This suit delved into performers/ ownership of rights, impact of CGI technology and how historic rights are protected through changes in legislation. The judge noted the law is not entirely settled in some areas
+Case Overview: Unjust enrichment lawsuit regarding the movie rouge one "resurrecting" Peter Cushing  Plaintiffs claim: Tyburn Film Productions argues it has the right to block or restrict others from resurrecting Cushing likeness due to a 1993 agreement. 
+ Defendants argument: They have the right to resurrect Cushing under a 1976 agreement with his production company and/or that they acquired that right under an agreement in 2016.  Legal Complexity: This suit delved into performers/ ownership of rights, impact of CGI technology and how historic rights are protected through changes in legislation. The judge noted the law is not entirely settled in some areas
 
 Rosie Burbridge's story on using the likeness of a deceased actor through AI/ CGI is similar to the New York Times & Open Ai lawsuit. These cases are both intellectual property rights disputes. In the OpenAI vs. The New York Times, the dispute was over access to GPT2, while the Peter Cushing case concerns the rights to resurrect an actor's likeness through CGI. In both instances, the laws surrounding the cases are still developing. These cases both have broader implications in their respective industries. (Entertainment ---- Journalism/ Research)
 
