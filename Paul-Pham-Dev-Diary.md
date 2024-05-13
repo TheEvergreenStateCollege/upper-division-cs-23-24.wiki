@@ -1,5 +1,16 @@
 # Paul Pham Dev Diary
 
+## 2024-05-13 SC Lab 07
+
+Committed beginning Rustwasm Game of Life in [PR](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1511)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/999ace0c-bb7b-44ca-9664-43842b2634de)
+
+Stuck on customizing the `greet` method to include my name in the string.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7ec6ec7d-d87f-4dcc-89bb-7c1de9031b32)
+
+
 ## 2024-05-09 AI Lab 06
 
 ### Show Overlapping (x,y) Pairs
