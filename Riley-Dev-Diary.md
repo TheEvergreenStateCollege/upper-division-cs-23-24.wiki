@@ -1,5 +1,5 @@
 # SOS Winter
-## Front-End
+### Front-End
 <details>
 <summary>3/12/24 Tuesday</summary>
 I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.<br />
@@ -111,7 +111,7 @@ Image
 </br />
 </details>
 
-## Infrastructure
+### Infrastructure
 <details>
 <summary>HW 3</summary>
 Description </br />
@@ -134,7 +134,7 @@ Image
 </details>
 
 # SOS Spring
-## AI Self Hosting
+### AI Self Hosting
 <details>
 <summary>4/25/24 Thursday</summary>
 So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that. </br />
@@ -244,7 +244,7 @@ Output 8: Encoding a sentence using both known and unknown tokens
 ```
 </details>
 
-## Software Construction
+### Software Construction
 <details>
 <summary>HW 1</summary>
 Description </br />
