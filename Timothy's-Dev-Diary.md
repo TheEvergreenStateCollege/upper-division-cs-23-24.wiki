@@ -21,6 +21,7 @@
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
 - #### [SC Homework #3](#sc-hw-3)
+- #### [SC Homework #4](#sc-hw-4)
 - #### [SC Lab #6](#sc-lab-6)
 - ####
 
@@ -289,6 +290,32 @@ ___
 ####
 
 #### Complete Rustlings 14 to 15, quiz 3.
+
+___
+</div>
+</details>
+</div>
+
+<div align = "center">
+<a name="sc-hw-7"></a>
+<details><summary>SC Homework #7</a></summary>
+<div align = "left">
+
+#### Rust Book Chapters 10 and 11.
+
+10. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/040e7174-9b0b-4946-a3a7-a6f32cbb7051)
+####
+
+11. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ecf2c9aa-cb91-4a8a-afc9-6764c0439b1b)
+####
+
+#### Complete Rustlings 14 to 15.
+
+#### WASM end result
+<img width="1440" alt="Screenshot 2024-05-13 at 2 24 34 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/574fdfdf-e79b-43f7-ba01-91e092a64906">
+
 
 ___
 </div>
@@ -576,7 +603,7 @@ net = Network([7,13,2])
 ___
 > 6. What is the list of shapes of the self.weights and self.biases members in the constructor of Network? Because these are lists of Numpy matrices, the different elements can have different shapes, so your answer will have a slightly different form.
 
-### The shapes would be: weights = [(7, 13) (2, 13)] and biases = [(1,13), (1, 2)]
+### The shapes would be: weights = [(13, 7) (2, 13)] and biases = [(1,13), (1, 2)]
 
 ___
 > 7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.
