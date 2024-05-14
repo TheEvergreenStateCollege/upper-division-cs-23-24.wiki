@@ -1,0 +1,43 @@
+# WASM Game of Life
+
+* Oh glorious NPM. I ran `npm install` inside `www/` and everything installed correctly, but `npm run start` needs to install `webpack-cli/serve` and that fails spectacularly:
+
+```
+npm ERR! code ERESOLVE
+npm ERR! ERESOLVE unable to resolve dependency tree
+npm ERR!
+npm ERR! While resolving: create-wasm-app@0.1.0
+npm ERR! Found: webpack@4.47.0
+npm ERR! node_modules/webpack
+npm ERR!   dev webpack@"^4.29.3" from the root project
+npm ERR!
+npm ERR! Could not resolve dependency:
+npm ERR! peer webpack@"5.x.x" from @webpack-cli/serve@2.0.5
+npm ERR! node_modules/@webpack-cli/serve
+npm ERR!   dev @webpack-cli/serve@"*" from the root project
+npm ERR!
+npm ERR! Fix the upstream dependency conflict, or retry
+npm ERR! this command with --force or --legacy-peer-deps
+npm ERR! to accept an incorrect (and potentially broken) dependency resolution.
+npm ERR!
+npm ERR!
+npm ERR! For a full report see:
+npm ERR! /home/cassidy/.npm/_logs/2024-05-14T20_14_31_672Z-eresolve-report.txt
+```
+
+I seem to have fixed it by faffing about with dependencies, but then another problem arose...
+
+* Running `npm run start` in `www/` gave me this error:
+
+```
+> create-wasm-app@0.1.0 start
+> webpack-dev-server
+
+[webpack-cli] Invalid options object. Dev Server has been initialized using an options object that does not match the API schema.
+ - options has an unknown property '_assetEmittingPreviousFiles'. These properties are valid:
+   object { allowedHosts?, bonjour?, client?, compress?, devMiddleware?, headers?, historyApiFallback?, host?, hot?, ipc?, liveReload?, onListening?, open?, port?, proxy?, server?, setupExitSignals?, setupMiddlewares?, static?, watchFiles?, webSocketServer? }
+```
+
+Joy.
+
+I literally did nothing and it broke.
