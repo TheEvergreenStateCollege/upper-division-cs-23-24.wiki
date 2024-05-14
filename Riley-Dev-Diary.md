@@ -16,7 +16,12 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 
 <details>
 <summary>HW 2</summary>
-So it is spring and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project last quarter, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I found the work I had committed for HW 2 and opened it in codespaces, problem solved. So I was able to get everything running on the website besides getting the individual pet pages to work once they are clicked. I tried many things to get this to work: changing the API calls from HTTP to HTTPS worked in some cases but in this case I would just indefinitely load until an error was thrown. Months later and I finally found the answer, I had the link in the API call wrong, I fixed it and everything started working!
+So it is spring and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project last quarter, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I found the work I had committed for HW 2 and opened it in codespaces, problem solved. So I was able to get everything running on the website besides getting the individual pet pages to work once they are clicked. I tried many things to get this to work: changing the API calls from HTTP to HTTPS worked in some cases but in this case I would just indefinitely load until an error was thrown. Months later and I finally found the answer, I had the link in the API call wrong, I fixed it and everything started working! I am still getting an error regarding Details with the pets constant:
+</br />
+
+```
+const pet = results.data.pets[0];
+```
 </br />
 
 ```
@@ -83,7 +88,7 @@ export default function useBreedList(animal) {
 
 </br />
 
-<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2ef74219-817b-4263-b2e0-be39703df3c1")>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/63cfd4fe-07a6-41f5-a0f2-0f121082f8a2)
 
 </br />
 </details>
