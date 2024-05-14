@@ -12,6 +12,7 @@ collections of data is to iterate over a collection such as this code which crea
 
 https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/assignments/ddnsc/frontend/week03/AdoptMe/src/Carousel.jsx#L28
 </details>
+
 ## Infrastructure
 
 # SOS Spring Quarter
