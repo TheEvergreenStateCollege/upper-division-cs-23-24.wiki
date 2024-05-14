@@ -1,4 +1,5 @@
 # Riley Dev Diary
+## Front-End - SOS Winter
 ### 12 March 2024 - Tuesday
 I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/02301dab-df4c-4f93-91e3-b6f0ec7e36f5)
@@ -10,7 +11,9 @@ collections of data is to iterate over a collection such as this code which crea
 
 https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/assignments/ddnsc/frontend/week03/AdoptMe/src/Carousel.jsx#L28
 
-## AI Self Hosting
+## Infrastructure - SOS Winter
+
+## AI Self Hosting - SOS Spring
 ### 25 April 2024 - Thursday
 So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b)
