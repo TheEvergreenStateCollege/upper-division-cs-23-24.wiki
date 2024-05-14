@@ -15,28 +15,28 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 </details>
 
 <details>
-<summary>Dev Diary HW 2</summary>
+<summary>HW 2</summary>
 Description </br />
 Image
 </br />
 </details>
 
 <details>
-<summary>Dev Diary HW 3</summary>
+<summary>HW 3</summary>
 Description </br />
 Image
 </br />
 </details>
 
 <details>
-<summary>Dev Diary HW 6</summary>
+<summary>HW 6</summary>
 Description </br />
 Image
 </br />
 </details>
 
 <details>
-<summary>Dev Diary HW 8</summary>
+<summary>HW 8</summary>
 Description </br />
 Image
 </br />
@@ -44,21 +44,21 @@ Image
 
 ## Infrastructure
 <details>
-<summary>Dev Diary HW 3</summary>
+<summary>HW 3</summary>
 Description </br />
 Image
 </br />
 </details>
 
 <details>
-<summary>Dev Diary HW 6</summary>
+<summary>HW 6</summary>
 Description </br />
 Image
 </br />
 </details>
 
 <details>
-<summary>Dev Diary HW 8</summary>
+<summary>HW 8</summary>
 Description </br />
 Image
 </br />
@@ -177,7 +177,7 @@ Output 8: Encoding a sentence using both known and unknown tokens
 
 ## Software Construction
 <details>
-<summary>Dev Diary</summary>
+<summary>HW 1</summary>
 Description </br />
 Image
 </br />
