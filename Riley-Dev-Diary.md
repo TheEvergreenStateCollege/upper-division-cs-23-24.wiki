@@ -2,7 +2,7 @@
 ## Front-End
 <details>
 <summary>3/12/24 - Tuesday</summary>
-I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.
+I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project. /n
 ![image alt text](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/02301dab-df4c-4f93-91e3-b6f0ec7e36f5)
 
 ### Response from ppham
