@@ -3,7 +3,7 @@
 <details>
 <summary>3/12/24 Tuesday</summary>
 I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.<br />
-<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/02301dab-df4c-4f93-91e3-b6f0ec7e36f5")
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/02301dab-df4c-4f93-91e3-b6f0ec7e36f5")>
 <br />
 
 ### Response from ppham
@@ -16,9 +16,75 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 
 <details>
 <summary>HW 2</summary>
-So as of now it is 5/14 and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I will be using that feature to show the code I had committed for HW 2.
+So it is spring and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project last quarter, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I found the work I had committed for HW 2 and opened it in codespaces, problem solved. So I was able to get everything running on the website besides getting the individual pet pages to work once they are clicked. I tried many things to get this to work: changing the API calls from HTTP to HTTPS worked in some cases but in this case I would just indefinitely load until an error was thrown. Months later and I finally found the answer, I had the link in the API call wrong, I fixed it and everything started working!
 </br />
-Image
+
+```
+const fetchPet = async ({queryKey}) => {
+    const id = queryKey[1];
+
+    const apiRes = await fetch(`https://pets-v2.dev-apis.com/pets?id=${id}`);
+
+    if (!apiRes.ok) {
+        throw new Error(`details/${id} fetch no work :(`);
+    }
+
+    return apiRes.json();
+};
+
+export default fetchPet;
+```
+
+```
+import { useParams } from "react-router-dom";
+import { useQuery } from "@tanstack/react-query";
+import fetchPet from "./fetchPet";
+import Carousel from "./Carousel";
+
+const Details = () => {
+  const { id } = useParams();
+  const results = useQuery(["details", id], fetchPet);
+
+  if (results.isLoading) {
+    return (
+      <div className="loading-pane">
+        <h2 className="loader">🌀</h2>
+      </div>
+    );
+  }
+
+  const pet = results.data.pets[0];
+
+  return (
+    <div className="details">
+      <Carousel images={pet.images} />
+      <div>
+        <h1>{pet.name}</h1>
+        <h2>{`${pet.animal} — ${pet.breed} — ${pet.city}, ${pet.state}`}</h2>
+        <button>Adopt {pet.name}</button>
+        <p>{pet.description}</p>
+      </div>
+    </div>
+  );
+};
+
+export default Details;
+```
+
+```
+import { useQuery } from '@tanstack/react-query';
+import fetchBreedList from './fetchBreedList';
+
+export default function useBreedList(animal) {
+    const results = useQuery(["breeds", animal], fetchBreedList);
+    return [results?.data?.breeds?? [], results.status];
+}
+```
+
+</br />
+
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2ef74219-817b-4263-b2e0-be39703df3c1")>
+
 </br />
 </details>
 
@@ -70,9 +136,9 @@ Image
 <details>
 <summary>4/25/24 Thursday</summary>
 So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that. </br />
-<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b")
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b")>
 </br />
-<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/23ee53ec-3893-4df2-a482-cbaf90d51cc4")
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/23ee53ec-3893-4df2-a482-cbaf90d51cc4")>
 </br />
 
 ### Questions:
