@@ -171,8 +171,9 @@ ubuntu in upper-division-cs/sc-24sp/assignments/pswish-sc/game-of-life2/wasm-gam
 
 > Next up, i ran through the setup steps in this wiki: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9007
 
-I switched to node version 14 and tired proceeding.
-I went through the tutorial again and made it back to `npm start`. I ran into a mission package.json again so i went to the /pkg/ directory and ran npm init. this time it worked since i didn't have npm setup properly before.
+I switched to node version 14 and tried proceeding.
+I went through the tutorial again and made it back to `npm start`. I ran into a missing the package.json again so i went to the /pkg/ directory and ran `npm init`. I ran `npm install` again and this time, that command worked since i didn't have npm setup properly before in the previous attempts.
+
 I changed back to the www directory and ran:
 ```
 ubuntu in www at ip-172-31-1-136 on  master via ⬢ v14.21.3 …
