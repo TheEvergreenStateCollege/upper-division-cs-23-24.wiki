@@ -3,25 +3,28 @@ Today, 13 May 2024. I embarked on building the [wasm-game-of-life](https://rustw
 before starting, i had to troubleshoot why `apt update` wasn't working locally on ubuntu.
 
 I added these to my /etc/apt/source.list
-* deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc) main restricted
- * deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc)-updates main restricted 
-* deb http://security.ubuntu.com/ubuntu $(lsb_release -sc)-security main restricted
- 
+```
+deb http://archive.ubuntu.com/ubuntu $(lsb_release -* * sc) main restricted 
+ deb http://archive.ubuntu.com/ubuntu $(lsb_release -sc)-updates main restricted 
+deb http://security.ubuntu.com/ubuntu $(lsb_release -sc)-security main restricted
+
 Run : sudo apt update
 Run : sudo apt install build-essential  
 Run : sudo apt install pkg-config 
 Run : cargo install cargo-generate
 Run : cargo generate --git https://github.com/rustwasm/wasm-pack-template
 Project Name: pswish-game_of_life
+```
 
 I didn't make it all the way through hello wold successfully.
 I had issues getting the package.json to appear during the build step: `wasm-pack build`. I manually created the package.json and moved on. 
+
 I progressed all the way to: npm run start but the error i received was missing node-packages so I knew some of the npm install stuff didn't work correctly so I figure this is related to the common errors encountered in class.
 
 I figured it was time to track down bugs as well, as I noticed some disconnect with my custom naming convention so I decided to start fresh and restore the default normal naming convention which meant starting the guide over. With only 20 minutes left in class, i was able to reproduce my missing package.json error. so more checking is needed. I also noticed that when i run the `wasm-pack build`, it removes the package.json from the pkg/ directory.
 
 Here is my node version:
- 
+ ```
 ➜ node -v
 v20.11.0
 Rust: 1.78.0
@@ -46,7 +49,7 @@ Error: failed to download from https://github.com/WebAssembly/binaryen/releases/
 To disable `wasm-opt`, add `wasm-opt = false` to your package metadata in your `Cargo.toml`.
 Caused by: failed to download from https://github.com/WebAssembly/binaryen/releases/download/version_111/binaryen-version_111-x86_64-linux.tar.gz
 To disable `wasm-opt`, add `wasm-opt = false` to your package metadata in your `Cargo.toml`.
-
+```
 they didn't look important enough for the current state to track down.
 
 For Round 2, here is where the build step missed the package
