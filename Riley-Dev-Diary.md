@@ -16,7 +16,8 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 
 <details>
 <summary>HW 2</summary>
-Description </br />
+So as of now it is 5/14 and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I will be using that feature to show the code I had committed for HW 2.
+</br />
 Image
 </br />
 </details>
