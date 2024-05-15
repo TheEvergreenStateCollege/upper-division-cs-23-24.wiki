@@ -14,25 +14,33 @@ Attempt a response to the following questions in a [dev diary entry](https://git
 
 ### Questions
 
-0. What is an `(x,y)` training example (in English)?
+#### Question 1. Which of the following vectors is a one-hot encoding?
+
+<img width="228" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/cd1303ae-7fd1-4f95-b950-8ec1889ba4b7">
+
+#### Question 1. What is an `(x,y)` training example (in English)?
 
 Hint: In MNIST, `x` is a 784-pixel image, and `y` is a single character label
 from `0` to `9`.
 
-1. We call large texts for training a GPT "self-labeling" because we can sample from the
+#### Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
 text in a sliding window (or batches of words).
 
-Match the following terms with the definitions below:
+Match the following terms (A,B,C) with its definition below (1,2,3):
 
   A. `max_length` in 
+
   B. stride
+
   C. batch size
 
   i. the number of token IDs to "slide" forward from one `(x,y)` training example to the next `(x,y)` training example
+
   ii. chunk size, or number of token IDs to group together into one `x` or `y` of a training example `(x,y)`
+
   iii. the number of `(x,y)` training examples returned in each call to `next` of our dataloader's iterator.
 
-2. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored
+#### Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored
 in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer
 neural network.
 
@@ -49,20 +57,31 @@ this weights matrix?
 $$
 \left[
 \begin{matrix}
-a \\
-b \\
-c \\
-d \\
+a\\
+b\\
+c\\
+d
 \end{matrix}
 \right]
-
 $$
 
-3. In the above problem, we can treat the input to this `[4,3]` neural network as a single
+$$\Rightarrow$$
+
+$$
+\left[
+\begin{matrix}
+e\\
+f\\
+g
+\end{matrix}
+\right]
+$$
+
+#### Question 4. In the above problem, we can treat the input to this `[4,3]` neural network as a single
 token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional
 feature space).
 
-4. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
+#### Question 5. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
 
 <img width="552" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/852dcefe-2abd-4a2c-a217-eef97b3dd85d">
 
