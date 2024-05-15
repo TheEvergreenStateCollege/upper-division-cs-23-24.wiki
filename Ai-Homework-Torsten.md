@@ -209,4 +209,6 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 8) Chat with ChatGPT: https://chat.openai.com/share/2b8f32fa-6ab0-4fc2-be80-c91143120e25
 
-9) 
+9) C. Decoder, the translates from a higher-dimensional vector space of features back to words. The GPT is a decoder and used for generative and predictive purposes which is what Our MNIST classifier did by predicting a number 0-9 given an input of a hand written digit. 
+
+10) 
