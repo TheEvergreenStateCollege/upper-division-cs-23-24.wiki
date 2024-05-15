@@ -1221,10 +1221,14 @@ How would you describe a one-hot encoding in English?
 
 <img width="228" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/cd1303ae-7fd1-4f95-b950-8ec1889ba4b7">
 
+#### The 1 bit in the outlined vector is the one-hot encoding. When you multiply each value by 0s and 1s you get a specific output from the row of values. This will pick out specific elements of the matrix or rows in the matrix by categorizing them. 
+
 > Question 1. What is an `(x,y)` training example (in English)?
 
 Hint: In MNIST, `x` is a 784-pixel image, and `y` is a single character label
 from `0` to `9`.
+
+#### An (x, y) training example is a pair of data designed to train a model. When x is the image and y is the label for MNIST you get a pair of information that can help train the model to understand what it is looking for. One piece of the example is the data it is sorting through, or input, while the other piece of data is the answer to what it is sorting, the expected output.
 
 > Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
 text in a sliding window (or batches of words).
@@ -1242,6 +1246,8 @@ Match the following terms (A,B,C) with its definition below (1,2,3):
   ii. chunk size, or number of token IDs to group together into one `x` or `y` of a training example `(x,y)`
 
   iii. the number of `(x,y)` training examples returned in each call to `next` of our dataloader's iterator.
+
+#### [A-2][B-1][C-3]
 
 > Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored
 in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer
@@ -1280,11 +1286,13 @@ g
 \right]
 $$
 
+#### If the embedding matrix took you from a vocabulary size of 7 to an output dimension of 128, then the shape of that matrix would be 7x128. 
+
 > Question 4. In the above problem, we can treat the input to this `[4,3]` neural network as a single
 token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional
 feature space).
 
-####
+#### Not in this hw
 
 > Question 5. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
 
@@ -1305,6 +1313,8 @@ tensor([[ 1.8960, -0.1750,  1.3689, -1.6033]], grad_fn=<EmbeddingBackward0>)
      ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4
      iii) Both
      iv) Neither 
+
+#### Not in this hw
 
 ## Human Writing
 
@@ -1346,6 +1356,8 @@ to develop ideas from scratch or come to a conclusion for you.
 You may wish to use other sources only to check your own understanding, knowing that you should independently verify and do additional
 work outside of this conversation to make sure the contributions are usable, true, and support your
 main point.
+
+#### Not in this hw
 
 ___
 </div>
