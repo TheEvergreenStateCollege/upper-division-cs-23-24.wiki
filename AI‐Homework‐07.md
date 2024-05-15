@@ -14,7 +14,9 @@ Attempt a response to the following questions in a [dev diary entry](https://git
 
 ### Questions
 
-#### Question 1. Which of the following vectors is a one-hot encoding?
+#### Question 0. Which of the following vectors is a one-hot encoding?
+
+How would you describe a one-hot encoding in English?
 
 <img width="228" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/cd1303ae-7fd1-4f95-b950-8ec1889ba4b7">
 
