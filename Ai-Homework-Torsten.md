@@ -207,4 +207,6 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 7) A,The existing words in sentences it has already produced in the past. B,Prompts from the user. So A and B. 
 
-8) 
+8) Chat with ChatGPT: https://chat.openai.com/share/2b8f32fa-6ab0-4fc2-be80-c91143120e25
+
+9) 
