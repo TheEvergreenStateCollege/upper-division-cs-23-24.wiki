@@ -195,7 +195,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 6) a) True, Pre-training LLMs requires access to significant resources and is very expensive. Not only is it expensive, it takes time from weeks to months where as fine-tuning for a specific task will take less time. 
 
-   b) 
+   b) False, Pre-training is typically done on large amounts of unlabeled text data, while fine-tuning often involves using meticulously labeled data for specific tasks. 
 
    c) 
 
