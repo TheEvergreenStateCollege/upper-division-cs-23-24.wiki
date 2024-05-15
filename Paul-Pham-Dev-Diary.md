@@ -1,5 +1,17 @@
 # Paul Pham Dev Diary
 
+## 2024-05-15 AI Week 07
+
+Questions that came up during morning discussion.
+
+### Are Embedding Matrices multiplied with a single chunk vector, or a batch matrix, on the right or left?
+
+### Is a scalar a zero-dimensional tensor?
+
+### Why is adding the positional embedding to the token embedding the right thing to do?
+
+Can we just keep the two embedding outputs separate?
+
 ## 2024-05-13 SC Lab 07
 
 Committed beginning Rustwasm Game of Life in [PR](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1511)
