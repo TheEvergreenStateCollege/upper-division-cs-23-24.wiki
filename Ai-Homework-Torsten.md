@@ -188,3 +188,19 @@ personally, once I pass I would not like my voice to be played with or brought b
 3) The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
                         
    answer: C, Machine translation from one human language to another
+
+4) In the Rashka text, three or more layers in a neural network is considered deep learning (3)
+
+5) Our MNIST classifier is a deep learning neural network by this definition above because it has 4 layers. An input layer, two hidden layers, and then an output layer. 
+
+6) a) 
+
+   b) 
+
+   c) 
+
+   d) 
+
+   e) 
+
+   f) 
