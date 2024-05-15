@@ -93,7 +93,6 @@ export default function useBreedList(animal) {
 <summary>HW 3</summary>
 So it turns out that a codespace repo gets automatically deleted after a certain length of inactivity, so the repo I did this assignment with is gone (karma for procrastination). I believe I completed up to the end of the Complete Intro to React, and will now carry on with the first three sections of Intermediate React, despite me knowing what Tailwind CSS is and having already implemented it into my final project. I actually really enjoy using Tailwind because it feels more implemented into React, like CSS is just a part of React. Also, I feel like you can write style in almost shorthand, a lot of abbreviations are used which makes it quicker. But also, it may not be as intuitive as fully writing it like in a CSS file.
 ```
-{
 import { Link } from "react-router-dom";
 const Pet = (props) => {
   const { name, animal, breed, images, location, id } = props;
@@ -114,7 +113,6 @@ const Pet = (props) => {
   );
 };
 export default Pet;
-}
 ```
 
 ```
