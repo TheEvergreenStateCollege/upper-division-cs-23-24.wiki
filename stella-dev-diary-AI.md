@@ -237,4 +237,31 @@ HW6
 6.
 The legal battle between the Internet Archive and major publishers over the Controlled Digital Lending (CDL) program highlights important issues about digital rights and the ethical use of digital resources, crucial for selecting training datasets for AI models like GPT. Hachette, HarperCollins, Wiley, and Penguin Random House argue that the Internet Archive’s CDL program infringes on their copyrights by digitizing and lending books without permission. They claim this practice undermines sales, causes financial losses, and disincentivizes the production of new works by violating their exclusive rights to reproduce and distribute content. The Internet Archive, led by founder Brewster Kahle and supported by the Electronic Frontier Foundation (EFF), argues that CDL is an extension of traditional library lending. They contend that CDL, which allows digital lending only as many times as physical copies are owned, benefits public access to knowledge and preserves texts, operating under fair use principles without significant financial harm to publishers. The Google Books Project faced similar lawsuits for scanning millions of books and providing searchable snippets. Courts ruled this as fair use due to its transformative nature and public benefit, contrasting with the ruling against the Internet Archive's CDL. The Internet Archive’s argument that CDL is an extension of traditional library practices is compelling, emphasizing fair use and public benefit. If I were the judge, I would consider the educational and non-commercial intent, alongside the controlled nature of digital lending, as strong factors in favor of fair use. Training a GPT model based on classmates' work would involve similar ethical considerations, obtaining explicit permissions and transparency would be ideal in a perfect world.
 
-##HW 7##
+**HW7**
+
+Question 0. Which of the following vectors is a one-hot encoding?
+How would you describe a one-hot encoding in English?
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/116223316/15c3741f-7cf4-47bd-b526-8a26f319d526)
+The one hot encoding  vector is the 1, represents categorical variables as numerical values in a machine learning model.
+
+Question 1. What is an (x,y) training example (in English)?
+
+
+
+Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
+
+text in a sliding window (or batches of words).
+
+Match the following terms (A,B,C) with its definition below (1,2,3):
+
+A. max_length in
+
+B. stride
+
+C. batch size
+
+i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
+
+ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
+
+iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
