@@ -92,19 +92,15 @@ export default function useBreedList(animal) {
 <details>
 <summary>HW 3</summary>
 So it turns out that a codespace repo gets automatically deleted after a certain length of inactivity, so the repo I did this assignment with is gone (karma for procrastination). I believe I completed up to the end of the Complete Intro to React, and will now carry on with the first three sections of Intermediate React, despite me knowing what Tailwind CSS is and having already implemented it into my final project. I actually really enjoy using Tailwind because it feels more implemented into React, like CSS is just a part of React. Also, I feel like you can write style in almost shorthand, a lot of abbreviations are used which makes it quicker. But also, it may not be as intuitive as fully writing it like in a CSS file.
-</br />
 ```
-
+{
 import { Link } from "react-router-dom";
-
 const Pet = (props) => {
   const { name, animal, breed, images, location, id } = props;
-
   let hero = "http://pets-images.dev-apis.com/pets/none.jpg";
   if (images.length) {
     hero = images[0];
   }
-
   return (
     <Link to={`/details/${id}`} className="relative block">
       <div className="image-container">
@@ -117,12 +113,11 @@ const Pet = (props) => {
     </Link>
   );
 };
-
 export default Pet;
+}
+```
 
 ```
-```
-
 import { useState, useContext } from "react";
 import { useQuery } from "@tanstack/react-query";
 import AdoptedPetContext from "./AdoptedPetContext";
@@ -130,7 +125,6 @@ import Results from "./Results";
 import useBreedList from "./useBreedList";
 import fetchSearch from "./fetchSearch";
 const ANIMALS = ["bird", "cat", "dog", "rabbit", "reptile"];
-
 const SearchParams = () => {
   const [requestParams, setRequestParams] = useState({
     location: "",
@@ -140,10 +134,8 @@ const SearchParams = () => {
   const [animal, setAnimal] = useState("");
   const [breeds] = useBreedList(animal);
   const [adoptedPet] = useContext(AdoptedPetContext);
-
   const results = useQuery(["search", requestParams], fetchSearch);
   const pets = results?.data?.pets ?? [];
-
   return (
     <div className="my-0 mx-auto w-11/12">
        <form className="p-10 mb-10 rounded-lg bg-gray-200 shadow-lg flex flex-col justify-center items-center"
@@ -191,7 +183,6 @@ const SearchParams = () => {
             ))}
           </select>
         </label>
-
         <label htmlFor="breed">
           Breed
           <select disabled={!breeds.length} id="breed" name="breed" className="search-input greyed-out-disabled">
@@ -203,21 +194,17 @@ const SearchParams = () => {
             ))}
           </select>
         </label>
-
         <button className="rounded px-6 py-2 color text-white hover:opacity-50 border-none bg-orange-500">Submit</button>
       </form>
       <Results pets={pets} />
     </div>
   );
 };
-
 export default SearchParams;
-
-```
 ```
 
+```
 import Pet from "./Pet";
-
 const Results = ({ pets }) => {
   return (
     <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -241,9 +228,7 @@ const Results = ({ pets }) => {
     </div>
   );
 };
-
 export default Results;
-
 ```
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0c04434b-4040-4aa0-bb18-d87bfc6d5492)
 
