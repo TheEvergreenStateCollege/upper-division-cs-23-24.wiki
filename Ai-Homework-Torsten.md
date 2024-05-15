@@ -197,7 +197,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
    b) False, Pre-training is typically done on large amounts of unlabeled text data, while fine-tuning often involves using meticulously labeled data for specific tasks. 
 
-   c) 
+   c) True, A model can be fine-tuned by different people than the ones who originally pre-trained a model. There are many pretrained LLMs, available as open-source models, can be used as general purpose tools to write, extract, and edit texts that were not part of the training data. Also, LLMs can be finetuned on specific tasks with relatively smaller datasets, reducing the computational resources needed and improving performance on the specific task(13).
 
    d) 
 
