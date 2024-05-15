@@ -379,6 +379,50 @@ Output 8: Encoding a sentence using both known and unknown tokens
 ```
 </details>
 
+<details>
+<summary>AI Morning Exercises 07</summary>
+Question 0. Which of the following vectors is a one-hot encoding? </br />
+The vector to the right is a one-hot encoding.
+How would you describe a one-hot encoding in English?
+Converting categorical information into a format that can be used in a learning algorithm.
+Question 1. What is an (x,y) training example (in English)?
+Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.  </br />
+An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.
+
+Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
+text in a sliding window (or batches of words).
+
+Match the following terms (A,B,C) with its definition below (1,2,3):
+
+A. max_length in = ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y) /n
+
+B. stride = i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example /n
+
+C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator. /n
+
+Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored
+in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.
+
+For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
+
+We ignore biases for now, or assume they are biases of all zeros.
+
+The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. Using the rules of matrix multiplication, what is the size of this weights matrix?  /n
+
+
+Question 4. In the above problem, we can treat the input to this [4,3] neural network as a single
+token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional feature space).
+
+Question 5. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
+image
+If you select and print out the embedding for a particular token ID, you get
+
+tensor([[ 1.8960, -0.1750,  1.3689, -1.6033]], grad_fn=<EmbeddingBackward0>)
+(Ignored the requires_grad and grad_fn parameters for now).
+
+A) Which token ID did you get an embedding for? (Remember it is 0-based indexing) B) Which of the following is true? i) Your vocabulary has 4 token IDs in it, and the embedding output dimension is 7 ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4 iii) Both iv) Neither
+</details>
+
 ### Software Construction
 <details>
 <summary>HW 1</summary>
