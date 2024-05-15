@@ -1,6 +1,12 @@
 ## My Secret Diary Entries :sparkles:  :sparkling_heart: :star2: 
 
 ### AI in the Springtime
+|header|
+|-----|
+|foot|
+- [ ] hello
+- [ ] goodbye
+
 _-_ Homework _-_
 * :star2:  [AI Homework 1 Response (Legal Conundrum)](AI_Homework1_Response):star2:  
 
