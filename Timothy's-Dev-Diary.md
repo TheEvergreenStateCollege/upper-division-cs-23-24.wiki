@@ -635,59 +635,42 @@ ___
 ### Human Prompt:
 
 AI chat models are primarily trained from web crawls (automated mass retrievals of data) from websites that may include Wikipedia, social media platforms that don't require logins like X (formerly known as Twitter), and paywall protected sites like the New York Times and academic journals. Correlations that appear between words, including emotional tone as interpreted by humans, from these training sources is more likely to be included in the chat model and to appear in generated text.
-
 This chat model is similar to the weights and biases (the parameters) that we are training in our MNIST handwritten digit classifier. In fact, GPTs like ChatGPT include multiple neural networks in their architecture that work very similar in principle.
 
-In a Dev Diary entry, write a response addressing the following questions and tying them together with thoughts on how you currently view AI chat alongside other tools for learning.
-
-(These are related but different from the discussion questions brought up during the guest seminar).
-
-1. Respond to the prompt in the slides.
-
-```
-How do the essays hang together? Is
+> How do the essays hang together? Is
 4’s essay, which responds to exactly the
 same prompt, an improvement on that
-of 3.5? What do you think of ChatGPT
-as a student writer? Would you want
-to use ChatGPT (or other AI) for an
-assignment like this? If you did, how
-would you use it? For a first draft? To
-help edit a first draft you wrote
-yourself? Would you just submit
-ChatGPT’s version as is, maybe ‘making
-it your own’ a bit by changing a few
-words or adding a few things of your
-own? If you would use ChatGPT in any
-way, would you do that merely for
-convenience, or do you think it would
-contribute to your development as a
-thinker and academic writer?”
-```
+of 3.5?
 
-> 1. What is framing and the "standard story" in terms of journalism?
+#### ChatGPT 4's essay was not much better than ChatGPT 3's essay. They both had good points and used outside sources. 4's essay wasn't too much better than 3's and they both claimed their sources were correct and double-checked.
 
-[System prompts are a technical feature that allow you to steer or pre-condition your interaction with an AI chat.](https://github.com/mustvlad/ChatGPT-System-Prompts?tab=readme-ov-file)
+> What do you think of ChatGPT as a student writer?
 
-### My answer is:
+#### I think ChatGPT can be a useful tool for brainstorming or finding new ideas to write about, but I do not agree with using its output as your own work. There is a time to use it to help learn and grow, and then there are other times when you abuse it which should be avoided. 
 
-___
-> 2. How does journalistic framing relate to system prompts?
+> Would you want to use ChatGPT (or other AI) for an assignment like this?
 
-### My answer is:
+#### I would not use ChatGPT for a school assignment as my ethical decisions decide the type of person I choose to be. If another form of AI was better at teaching the user about topics and guiding them towards answers they seek, with the improvements of being able to cite its sources, then I might use it to learn.
 
-___
-> 3. How does the "standard story" relate to the kinds of information that is likely to be expressed by AI chat systems like ChatGPT?
+> If you did, how would you use it? For a first draft? To help edit a first draft you wrote yourself? Would you just submit ChatGPT’s version as is, maybe ‘making it your own’ a bit by changing a few words or adding a few things of your own? If you would use ChatGPT in any way, would you do that merely for convenience, or do you think it would contribute to your development as a thinker and academic writer?
 
-### My answer is:
+#### I would use self-hosted LLM to learn and advance my studies. Being able to use something I created from my own design would be very useful in the future. Having different models focused on specialized tasks could help people finish general tasks quickly.
 
-___
-> 4. How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?
+> What is framing and the "standard story" in terms of journalism?
 
-### My answer is:
+#### Framing is when information is given to the reader showing a specific point of view. The stand story is a term used to identify the most prevalent story and can consist of biases or popular opinions in society.
 
-___
-#### Here is my paragraph response.
+> How does journalistic framing relate to system prompts?
+
+#### Both journalistic framing and system prompts have a specific way of presenting information to the user. By giving the user specific details you can position the perspective however you want. Biases from outside sources can generate biased data which is important to be aware of.
+
+> How does the "standard story" relate to the kinds of information that are likely to be expressed by AI chat systems like ChatGPT?
+
+#### The more prominent the story is, the more often the model will be trained more strongly towards that bias. The standard story can also reflect people's opinions in different geographical locations. This can help represent people and their thoughts or beliefs. It is important to either focus on the standard story or use it to get a better output.
+
+> How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?
+
+#### Using ChatGPT to assist in research for a critical essay is a very practical use. ChatGPT will help retrieve information, validate it to ensure it is correct, and give feedback on the output received. Giving all of this a personalized touch as you work with the model adds to the user experience as well as the quality of responses.
 
 #### Epoch Testing
 [Prototype-06](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/ai-24sp/prototypes/prototype-06)
