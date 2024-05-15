@@ -1286,7 +1286,7 @@ g
 \right]
 $$
 
-#### If the embedding matrix took you from a vocabulary size of 7 to an output dimension of 128, then the shape of that matrix would be 7x128. 
+#### If the embedding matrix took you from a vocabulary size of 7 to an output dimension of 128, then the shape of that matrix would be 128x7. 
 
 > Question 4. In the above problem, we can treat the input to this `[4,3]` neural network as a single
 token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional
