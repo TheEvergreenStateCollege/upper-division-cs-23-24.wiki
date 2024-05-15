@@ -47,6 +47,7 @@
 - #### [Schedules](#os-sched)
 - #### [Memory](#os-mem)
 - #### [Concurrency](#os-con)
+- #### [Condition Variables](#os-con-var)
 - ####
 
 </td>
@@ -1593,6 +1594,22 @@ The memory manager is doing the work – make something a transition and it comp
 
 Sleep vs spin 
 Waiting vs retrying over and over in a loop 
+___
+</div>
+</details>
+</div>
+</div>
+
+<div align = "center">
+<a name="os-con-var"></a>
+<details><summary>Condition Variables</a></summary>
+<div align = "left">
+
+#### Condition or Barrier – parents wait on children for threads to complete processes or become true 
+
+Local counter var vs global counter 
+When the local counter gets to a certain point copy the value to the global counter 
+
 ___
 </div>
 </details>
