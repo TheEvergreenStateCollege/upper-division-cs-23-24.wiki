@@ -193,7 +193,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 5) Our MNIST classifier is a deep learning neural network by this definition above because it has 4 layers. An input layer, two hidden layers, and then an output layer. 
 
-6) a) 
+6) a) True, Pre-training LLMs requires access to significant resources and is very expensive. Not only is it expensive, it takes time from weeks to months where as fine-tuning for a specific task will take less time. 
 
    b) 
 
