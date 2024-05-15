@@ -551,21 +551,21 @@ ___
 <div align = "left">
 
 > 1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification
-of learning the idea of a circle, regardless of whether it is the top of the digit `9` or the top / bottom of the digit `8`?
+of learning the idea of a circle, regardless of whether it is the top of the digit `9` or the top/bottom of the digit `8`?
 
-### My answer is: Connectionism is another term for interconnected nodes or a neueal network. It represents the relationship between many nodes that are connected and work together. The distributed representation approach is where information is distributed between multiple elements.
+### My answer is: Connectionism is another term for interconnected nodes or a neural network. It represents the relationship between many nodes that are connected and work together. The distributed representation approach is where information is distributed between multiple elements.
 
 ___
-> 2. What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
+> 2. What are some factors that have led to recent progress in the ability of deep learning to mimic intelligent human tasks?
 
-### My answer is: With recent advancements to computational power, the overall cpu power has been significantly increased allowing for larger models with even more parameters to be trained. As deep learning has been around for a while now, there has been an increase in the amount of data available for testing. At the start there wasnt much data to test which means we wernt able to learn much about neural networks right away. Now with better algorithms and training models, the ability for deep learning to mimic intelligent human tasks is many steps closer.
+### My answer is: With recent advancements to computational power, the overall CPU power has been significantly increased allowing for larger models with even more parameters to be trained. As deep learning has been around for a while now, there has been an increase in the amount of data available for testing. At the start, there wasn't much data to test which means we weren't able to learn much about neural networks right away. Now with better algorithms and training models, the ability for deep learning to mimic intelligent human tasks is many steps closer.
 
 ___
 > 3. How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer
 described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate?
 (You may use a search engine or an AI chat itself to speculate).
 
-### My answer is: 86 Billion neurons are in the average human brain, but this depends on age, genetics, and other factors. The is a very big scale difference between the human brain and the simulated neurons in this chapter. The largest supercomputers are capable of simulating neural networks with billions of neurons and trillions of synapses, but they were still far from being able to match the scale of the human brain in terms of neuron count.
+### My answer is: 86 Billion neurons are in the average human brain, but this depends on age, genetics, and other factors. The is a very big scale difference between the human brain and the simulated neurons in this chapter. The largest supercomputers are capable of simulating neural networks with billions of neurons and trillions of synapses, but they are still far from being able to match the scale of the human brain in terms of neuron count.
 
 ___
 [Read Chapter 2: Gradient Descent from 3Blue1Brown](https://www.3blue1brown.com/lessons/gradient-descent)
@@ -576,7 +576,7 @@ and $y$ is the correct label for $x$.
 
 > 4. Why does the neural network, before you've trained it on the first input $x$, output "trash", or something that is very far from the corresponding $y$?
 
-### My answer is: When training data for a neural network, the first trained output is usually trash because there has been random weights and biases applied to the training data. Because of this, the first output is not very useful information and is seen as trash. As soon as the next data training output is computed, the first helpful piece of data is created towards training a successful model.
+### My answer is: When training data for a neural network, the first trained output is usually trash because there have been random weights and biases applied to the training data. Because of this, the first output is not very useful information and is seen as trash. As soon as the next data training output is computed, the first helpful piece of data is created to train a successful model.
 
 [Review this shared Google Colab notebook.](https://colab.research.google.com/drive/1E4MfdKbZ8r_fhRewM3Zv5cXLP3iAR0sW)
 
@@ -606,7 +606,7 @@ ___
 ### The shapes would be: weights = [(13, 7) (2, 13)] and biases = [(1,13), (1, 2)]
 
 ___
-> 7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.
+> 7. From the notes, answer this question by ordering the given outputs in terms of the cost function they give out.
 
 <img width="775" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b7a7562f-e910-4184-b58b-18678094a8cb">
 
@@ -617,12 +617,12 @@ ___
 
 [Read the hiker analogy by Sebastian Raschka, related to our outdoor hill-climbing activity](https://sebastianraschka.com/faq/docs/gradient-optimization.html)
 
-### My answer is: By chaning the learning rate, you are changing the amount of data learned per training run. By increasing this variable you have a chance of reaching the maximum too quickly and over shooting the desired result. The learning rate needs to be a good average number so that you can gradually find the maximum data over time.
+### My answer is: By changing the learning rate, you are changing the amount of data learned per training run. By increasing this variable you have a chance of reaching the maximum too quickly and overshooting the desired result. The learning rate needs to be a good average number so that you can gradually find the maximum data over time.
 
 ___
 > 9. Why is the word "stochastic" in the name "stochastic gradient descent", and how is it different than normal gradient descent?
 
-### My answer is: Stochastic means a random event or probability. This means that stochastic gradient descent is when a random point is selected and tested. This can be better for deep learning to compute large datasets effeciently.
+### My answer is: Stochastic means a random event or probability. This means that stochastic gradient descent is when a random point is selected and tested. This can be better for deep learning to compute large datasets efficiently.
 
 ___
 ## Programming MNIST Classifier in Python
@@ -634,8 +634,8 @@ ___
 
 ### Human Prompt:
 
-AI chat models are primarily trained from web crawls (automated mass retrievals of data) from websites that may include Wikipedia, social media platforms that don't require logins like X (formerly known as Twitter), and paywall protected sites like the New York Times and academic journals. Correlations that appear between words, including emotional tone as interpreted by humans, from these training sources is more likely to be included in the chat model and to appear in generated text.
-This chat model is similar to the weights and biases (the parameters) that we are training in our MNIST handwritten digit classifier. In fact, GPTs like ChatGPT include multiple neural networks in their architecture that work very similar in principle.
+AI chat models are primarily trained from web crawls (automated mass retrievals of data) from websites that may include Wikipedia, social media platforms that don't require logins like X (formerly known as Twitter), and paywall-protected sites like the New York Times and academic journals. Correlations that appear between words, including emotional tone as interpreted by humans, from these training sources are more likely to be included in the chat model and to appear in the generated text.
+This chat model is similar to the weights and biases (the parameters) that we are training in our MNIST handwritten digit classifier. GPTs like ChatGPT include multiple neural networks in their architecture that work very similarly in principle.
 
 > How do the essays hang together? Is
 4’s essay, which responds to exactly the
@@ -700,7 +700,7 @@ ___
 
 * Meanings
 
- i. Activations from previous layer
+ i. Activations from the previous layer
 
  ii. Bias of this neuron, or threshold for firing
 
@@ -729,7 +729,7 @@ Answer this question about decreasing the cost of the "output-2" node firing
 ### My answer is:  Increase the bias associated with the digit-2 neuron and decrease the biases associated with all the other neurons.
 
 ___
-> Question 3. What does the phrase "neurons that fire together wire together" mean in the context of increasing weights in layer in proportion to how they are activated in the previous layer?
+> Question 3. What does the phrase "neurons that fire together wire together" mean in the context of increasing weights in layers in proportion to how they are activated in the previous layer?
 
 <img width="765" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/b86e050e-de59-4825-bba4-b050a9054f28">
 
@@ -750,7 +750,7 @@ In addition to the answer you chose above, what other choices are changes that b
 ### My answer is: The image shows changes to the weights of all the neurons "requested" by each training data. Other choices that are changes to the neural network would include changes to the bias and activations as well as the amount of layers.
 
 ___
-> Question 5. In the reading, calculating the cost function delta by mini-batches to find the direction of steepest descent is compared to a
+> Question 5. In the reading, calculating the cost function delta by mini-batches to find the direction of the steepest descent is compared to a
 
 * a cautious person calculating how to get down a hill
 * a drunk stumbling quickly down a hill
@@ -819,7 +819,7 @@ ___
 
  v. Weights from the previous layer to this neuron
 
-### My answer is:
+### My answer is: [A-1][B-4][C-2][D-5][E3]
 
 ___
 > Question 3. In this tree diagram, we see how calculating the final cost function at the first training image 0 $C_0$ is dependent on
@@ -842,7 +842,7 @@ Choices (choose all that apply)
 5. The first diagram is an improved version of the second diagram with fewer dependencies
 6. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating $\nabla C$
 
-### My answer is:
+### My answer is: 2-The bottom half of the second diagram is the same as the first diagram. This is because z(L) extends to z(L-1) and a(L-1) extends to a(L-2) to continue the pattern. 3- The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on. This is also true because the diagram continues to extend layers and will show outputs depending on what layer it is currently on.
 
 ___
 ## Human Writing
@@ -898,13 +898,13 @@ print(result)
 
 ### The most similar to the labeled training pairs are E: The images of handwritten digits and a label of 0 through 9 in the MNIST classification task.
 
-A. Posts from Stackoverflow which have responses to them.
+A. Posts from Stackoverflow that have responses to them.
 B. Posts on Twitter/X and their replies
 C. Posts on Reddit and their replies
 D. Posts on Quora and their replies
 E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
 
-For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
+For each one, are there multiple labels for a training data point, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training data point?
 
 ### Yes, the posts from Stackoverflow, Twitter/X, Reddit, and Quora can be ranked by quality depending on the number of upvotes received. The last example of MNIST images and labels has one label per image and has no way to be ranked from the start by the model.
 
@@ -918,9 +918,9 @@ D. Writing a novel
 ### The original transformer was originally designed for C: machine learning to translate English texts to German and French.
 
 > 4. How many layers of neural networks is considered "deep learning" in the Rashka text?
-### The amount of layers to make a neural network considered "deep learning" would be three or more layers to model complex patterns.
+### The number of layers to make a neural network considered "deep learning" would be three or more layers to model complex patterns.
 
-> 5. Is our MNIST classifier a deep learning neural network by this definition?
+> 5. Is our MNIST classifier a deep-learning neural network by this definition?
 ### Yes, based on the rule that three or more layers are considered "deep learning", our MNIST loader is clarified as "deep learning".
 
 > 6. For each statement about how pre-training is related to fine-tuning for GPTs:
@@ -952,7 +952,7 @@ A. The existing words in sentences it has already produced in the past.
 B. Prompts from the user
 C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner
 D. New labeled pairs that represent up-to-date information that was not present at the time of training
-E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
+E. The trained model while includes the encoder, decoder, and attention mechanism weights and biases
 
 A. Input
 B. Context
@@ -970,13 +970,15 @@ E. Context
 <img width="1440" alt="Screenshot 2024-05-01 at 9 24 32 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8b35038a-90e2-4069-8121-448af69a2adf">
 <img width="1440" alt="Screenshot 2024-05-01 at 9 24 50 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/eda9537e-4ef4-49d3-bc57-cc7752651279">
 
+#### These three tasks are similar because each task is a list of objects that require an input to be analyzed. You could also say that each gives an output as the first example that predicts words would return the full string of text. When you classify mail as a specific type or specify answers to questions then you are grouping by type. This can be said about the string, it can predict the next word to create a list of strings which are all of the same type. By classifying items and giving them types, like strings and question-answer pairs, we can group the variables and get an expected output.
+
 > 9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer.
 
-A. Encoder, that translates words into a higher-dimensional vector space of features
-B. Tokenizer, that breaks up the incoming text into different textual parts
+A. Encoder, which translates words into a higher-dimensional vector space of features
+B. Tokenizer, which breaks up the incoming text into different textual parts
 C. Decoder, the translates from a higher-dimensional vector space of features back to words
 
-### B is not a neural network as it only breaks up text while C is also not a neural network as one is not needed for a decoder. The encoder  translates words into a higher-dimensional vector space which makes it a neural network.
+### B is not a neural network as it only breaks up text while C is also not a neural network as one is not needed for a decoder. The encoder translates words into a higher-dimensional vector space which makes it a neural network.
 
 > 10. What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
 
@@ -985,10 +987,11 @@ B. Using the YourTTS model for text-to-speech to clone a voice the model has nev
 C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples
 D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
 
-B. Using the first time running the model without any fine-tuning does not go very well. The longer the recording of the voice input is the better the speech output is. This zero shot model definitely needs fine tuning in a professional setting, but 
+#### B. Using the first time running the model without any fine-tuning does not go very well. The longer the recording of the voice input is the better the speech output is. This zero-shot model definitely needs fine-tuning in a professional setting but can be trained very quickly.
 
 > 11. What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
-Zero-shot learning is the inference from attributes, text descriptions, and other data to recognize general categories. This is different from few-shot and many-shot as no labeled examples are provided during training.
+
+#### Zero-shot learning is the inference from attributes, text descriptions, and other data to recognize general categories. This is different from few-shot and many-shot as no labeled examples are provided during training.
 
 > 12. What is the number of model parameters quoted for GPT-3, a predecessor of the model used to power the first ChatGPT product?
 
@@ -1001,23 +1004,25 @@ nodes that have weighted inputs, that are converted with a sigmoid, and fire to 
 are represented as matrices of numbers, which we practiced multiplying with Numpy arrays. The text-to-speech
 system TTS similarly does not operate directly on sound data.)
 
-String have many issues like being variable sizes and computers usually need numbers to calculate. This means the model must convert the words to numbers adjusting the way the computer interprets the text.
+#### String have many issues like being variable sizes and computers usually need numbers to calculate. This means the model must convert the words to numbers adjusting the way the computer interprets the text.
 
-> 2. What is an embedding? What does the dimension of an embedding mean? An embedding is a tokenization of a word held in a higher dimension of space. The dimensions usually refer to the elements or features in the vector representation.
+> 2. What is an embedding? What does the dimension of an embedding mean? 
+
+An embedding is a tokenization of a word held in a higher dimension of space. The dimensions usually refer to the elements or features in the vector representation.
 
 > 3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"?
 What is it for GPT-3?
 
 ### Chat GPT-3 has 768 elements.
 
-> 4. Put the following steps in order for processing and preparing our dataset for LLM training
+> 4. Put the following steps in order to process and prepare our dataset for LLM training
 
 A. Adding position embeddings to the token word embeddings
 B. Giving unique token IDs (numbers) to each token.
 C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown"
 D. Converting token IDs to their embeddings, for example, using Word2Vec
 
-### The order of steps is C, B, A, D.
+### The order of steps is C, B, A, and D.
 
 ## Human Writing
 
@@ -1068,15 +1073,15 @@ of the following processes:
 
 <img width="497" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7b116282-c1ad-475e-b554-8d260207bd85">
 
-* Encoding text from words to token IDs (integers) matches with the blue diagram.
-* Decoding from token IDs (integers) to words matches with the red diagram.
+#### Encoding text from words to token IDs (integers) matches with the blue diagram.
+#### Decoding from token IDs (integers) to words matches with the red diagram.
 
 > 2. What are the two special tokens added to the end of the vocabulary shown in the tokenizer below? What are their token IDs?
 
 <img width="499" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8103b081-484b-4a0a-8b20-f1a0b772b3cf">
 
 #### The <|unk|> token is a list of unknown words.
-#### The <|endoftest|> token identifies the end of the text and to stop scanning for more text.
+#### The <|endoftest|> token identifies the end of the text and stops scanning for more text.
 
 > 3. The following diagram shows multiple documents being
 combined (concatenated) into a single large document to
@@ -1101,10 +1106,10 @@ Let's use the example of a long, but unusual word,
 might be broken down into smaller word parts 
 like "Pn-eu-mono-ul-tra-micro-scopic-silico-volcano-conio-sis". 
 
-#### The advantage of breaking down large unknown words has many advantages as it can identify known words within the large unknown word and break it down to something more known. If there was a large word that was unknown and that was all we knew about it, then there would be no wayto find out what that word is. By locating known string sequences, then we can associate known words within large unknown words to get hints on what the word actually is.
+#### The advantage of breaking down large unknown words has many advantages as it can identify known words within the large unknown word and break it down to something more known. If there was a large word that was unknown and that was all we knew about it, then there would be no way to find out what that word is. By locating known string sequences, then we can associate known words with large unknown words to get hints on what the word actually is.
 
 For each choice
-below, explain why it is an advantage of disadvantage of this
+below, explain why it is an advantage or disadvantage of this
 approach.
 
 * It lets the GPT learn connections between the long word and shorter
@@ -1383,18 +1388,18 @@ ___
 
 - Test and Set 
 Checks register: 
-If 0 then unlock and set to 1 
-If current is 1 then it is already locked 
-Thread knows its locked so it proceeds. 
+If 0 then unlock and set it to 1 
+If the current is 1 then it is already locked 
+Thread knows it's locked so it proceeds. 
 
 - Compare and Swap 
-Compares value to 0 if its 0 it swaps with its value which is 1. 
+Compares value to 0 if it's 0 it swaps with its value which is 1. 
 Load link store conditional 
-Can be use for lock or other things 
+Can be used for locking or other things 
 lock(mem) 
 It does a load load lock to r1 
-Set to 1 or if not then wait 
-If 0 store 1, else dont do anything its locked just sleep 
+Set it to 1 or if not then wait 
+If 0 store 1, else don't do anything it's locked just sleep 
 If 0 store conditional 1 
 Load is linked to stored mem address, if something else tries to write there it fails 
 
@@ -1403,18 +1408,18 @@ Big data structure and lots of threads are reading or updating from it
 You could have a lot of locks 
 
 - Fetch and add: 
-Get value from memory add value to it like 1 
+Get value from memory and add value to it like 1 
 store result back  
 
 - Ticket lock: avoid starvation 
-If you have a lot of threads trying to modify or enter this lock it is random hit or miss, any thread will be given access to do task, ticket system is round robin, when you release the lock the next thread in line gets the lock 
+If you have a lot of threads trying to modify or enter this lock it is a random hit or miss, any thread will be given access to do the task, The ticket system is round-robin, and when you release the lock the next thread in line gets the lock 
 
 - Yield:  
-give up cpu or wait? 
-cpu will yield if there is lock on memory 
+give up CPU or wait? 
+CPU will yield if there is a lock on the memory 
 
 - Transactional memory: 
-Memory manager is doing the work – make something a transition and it completes or undoes what it has done if fails. 
+The memory manager is doing the work – make something a transition and it completes or undoes what it has done if fails. 
 
 Sleep vs spin 
 Waiting vs retrying over and over in a loop 
