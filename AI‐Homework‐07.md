@@ -53,8 +53,7 @@ For example, this neural network has layers of `[4,3]` meaning 4 nodes in the fi
 We ignore biases for now, or assume they are biases of all zeros.
 
 The weights for the above neural network are a matrix that takes column vectors of size 4
-to column vectors of size 3. Using the rules of matrix multiplication, what is the size of
-this weights matrix?
+to column vectors of size 3. The size of this matrix is `4x3`, or 4 rows by 3 columns.
 
 $$
 \left[
@@ -79,9 +78,18 @@ g
 \right]
 $$
 
+What if the embeddings matrix took you from a vocabulary size of 7 to an output dimension of 128.
+What is the shape of that matrix?
+
 #### Question 4. In the above problem, we can treat the input to this `[4,3]` neural network as a single
 token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional
 feature space).
+
+To embed a batch of 8 chunks, we form a matrix from the column vectors of each chunk, and multiply that by
+the embeddings matrix.
+
+If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12,
+what is the shape of the output matrix when we embed a batch of 8 chunks?
 
 #### Question 5. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
 
