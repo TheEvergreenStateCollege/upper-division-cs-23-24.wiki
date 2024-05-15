@@ -211,4 +211,4 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 9) C. Decoder, the translates from a higher-dimensional vector space of features back to words. The GPT is a decoder and used for generative and predictive purposes which is what Our MNIST classifier did by predicting a number 0-9 given an input of a hand written digit. 
 
-10) 
+10) C, an example of zero-shot learning that we have encountered in this class is Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples. I can just ask gpt anything without giving it examples but providing examples would provide a better answer from GPT. 
