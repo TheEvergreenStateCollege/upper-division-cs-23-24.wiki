@@ -382,8 +382,8 @@ Output 8: Encoding a sentence using both known and unknown tokens
 <details>
 <summary>AI Morning Exercises 07</summary>
 **Question 0. Which of the following vectors is a one-hot encoding?**  </br />
-The vector to the right is a one-hot encoding.
-How would you describe a one-hot encoding in English?
+The vector to the right is a one-hot encoding.  </br />
+How would you describe a one-hot encoding in English?  </br />
 Converting categorical information into a format that can be used in a learning algorithm.  </br />
 **Question 1. What is an (x,y) training example (in English)?**  </br />
 Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.  </br />
