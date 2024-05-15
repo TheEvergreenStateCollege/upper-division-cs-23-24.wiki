@@ -205,4 +205,6 @@ personally, once I pass I would not like my voice to be played with or brought b
 
    f) True, Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
 
-7) 
+7) A,The existing words in sentences it has already produced in the past. B,Prompts from the user. So A and B. 
+
+8) 
