@@ -141,3 +141,97 @@ The weights for the above neural network are a matrix that takes column vectors 
 
 7 x 128
 </details>
+
+<details>
+<summary>5/16/24 Thursday Lab</summary>
+2.6 Sampling
+```
+PyTorch version: 2.2.2+cu121
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+torch.Size([8, 4, 256])
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+tiktoken version: 0.6.0
+39158
+x: [198, 10919, 15485, 13]
+y:      [10919, 15485, 13, 921]
+[198] ----> 10919
+[198, 10919] ----> 15485
+[198, 10919, 15485] ----> 13
+[198, 10919, 15485, 13] ----> 921
+
+ ----> what
+
+what ----> soever
+
+whatsoever ----> .
+
+whatsoever. ---->  You
+[tensor([[171, 119, 123, 464]]), tensor([[ 119,  123,  464, 4935]])]
+[tensor([[ 119,  123,  464, 4935]]), tensor([[  123,   464,  4935, 20336]])]
+Inputs:
+ tensor([[  171,   119,   123,   464],
+        [ 4935, 20336, 46566,   286],
+        [29504,  9325, 15280,  4286],
+        [ 4255,    88,  1492,   198],
+        [  220,   220,   220,   220],
+        [  198,  1212, 47179,   318],
+        [  329,   262,   779,   286],
+        [ 2687,  6609,   287,   262]])
+
+Targets:
+ tensor([[  119,   123,   464,  4935],
+        [20336, 46566,   286, 29504],
+        [ 9325, 15280,  4286,  4255],
+        [   88,  1492,   198,   220],
+        [  220,   220,   220,   198],
+        [ 1212, 47179,   318,   329],
+        [  262,   779,   286,  2687],
+        [ 6609,   287,   262,  1578]])
+```
+2.7 Embedding
+```
+Parameter containing:
+tensor([[ 0.3374, -0.1778, -0.1690],
+        [ 0.9178,  1.5810,  1.3010],
+        [ 1.2753, -0.2010, -0.1606],
+        [-0.4015,  0.9666, -1.1481],
+        [-1.1589,  0.3255, -0.6315],
+        [-2.8400, -0.7849, -1.4096]], requires_grad=True)
+tensor([[ 1.2753, -0.2010, -0.1606],
+        [-0.4015,  0.9666, -1.1481],
+        [-2.8400, -0.7849, -1.4096],
+        [ 0.9178,  1.5810,  1.3010]], grad_fn=<EmbeddingBackward0>)
+```
+2.8 Positional
+```
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+torch.Size([8, 4, 256])
+Token IDs:
+ tensor([[  171,   119,   123,   464],
+        [ 4935, 20336, 46566,   286],
+        [29504,  9325, 15280,  4286],
+        [ 4255,    88,  1492,   198],
+        [  220,   220,   220,   220],
+        [  198,  1212, 47179,   318],
+        [  329,   262,   779,   286],
+        [ 2687,  6609,   287,   262]])
+
+Inputs shape:
+ torch.Size([8, 4])
+torch.Size([8, 4, 256])
+torch.Size([4, 256])
+torch.Size([8, 4, 256])
+```
