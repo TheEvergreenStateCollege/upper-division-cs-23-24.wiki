@@ -216,3 +216,13 @@ personally, once I pass I would not like my voice to be played with or brought b
 11) Zero-shot learning is the ability for the model to generalize to completely unseen tasks without any prior specific examples. With few shot leanring, the model is provided a few examples. 
 
 12) gpt 3 has 175 billion parameters
+
+### chapter 2 Questions
+
+1)
+
+2)
+
+3)
+
+4)
