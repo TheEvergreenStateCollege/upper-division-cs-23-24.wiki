@@ -1,3 +1,4 @@
+[Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Front-End
 <details>
 <summary>3/12/24 Tuesday</summary>
