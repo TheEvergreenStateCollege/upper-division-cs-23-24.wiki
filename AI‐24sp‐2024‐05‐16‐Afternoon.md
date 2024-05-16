@@ -74,6 +74,8 @@ but with your own dataset in the `data` directory.
     ├── 2_6_sampling.py
     ├── 2_7_embeddings.py
     ├── 2_8_positional.py
+    |---3_3_1_untrainable.py
+    |---3_3_2_trainable.py
     └── dataloader.py
     `-- requirements.txt
 
