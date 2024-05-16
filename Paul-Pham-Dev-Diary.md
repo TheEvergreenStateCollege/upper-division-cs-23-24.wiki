@@ -1,5 +1,62 @@
 # Paul Pham Dev Diary
 
+## 2024-05-16 AI Week 07 Lab
+
+Starting Chapter 3, to train simple attention weights.
+
+### Section 3.3.1 untrainable weights first
+
+```
+["Your", "journey", "starts", "with", "one", "step"]
+```
+
+It looks like we compute them first for a single query token
+(the second token $x^2$), and the weights represent how much
+that query token should pay attention to the other tokens
+in the chunk.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/492447ae-67cf-4933-a2a6-1cb42836c4cb)
+
+```
+$ python3 3_3_1_untrainable.py 
+tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
+```
+
+Because the 3-dimensional embedding for the above chunks
+was copied and pasted, the dot-product between the query
+token and each of the other tokens in the chunk is the
+overlap or similarity.
+
+Rolling our own dot product should give us the same result
+(and it does)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/20517106-46e7-41d2-84d3-7223cd910835)
+
+```
+Overlap should be 0.9544: 0.9544000625610352
+```
+
+and summing the attention weights / overlaps, gives us a sum for
+normalizing.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/52dddff8-421e-4062-b786-ae0739e3a293)
+
+```
+Attention weights: tensor([0.1455, 0.2278, 0.2249, 0.1285, 0.1077, 0.1656])
+Sum:  tensor(1.0000)
+```
+
+We smooth / normalize with softmax, which I suspect is like
+the sigmoid function we used for clamping / smoothing neural network
+inputs.
+
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+```
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+```
+
 ## 2024-05-15 AI Week 07
 
 Questions that came up during morning discussion.
