@@ -1,0 +1,142 @@
+### AI Self Hosting
+<details>
+<summary>4/25/24 Thursday</summary>
+So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that. </br />
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b")>
+</br />
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/23ee53ec-3893-4df2-a482-cbaf90d51cc4")>
+</br />
+
+Questions:
+
+**Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable.**\
+    Not really, I imagine it would be more emotional had I done my own voice/someone I know.\
+**Has it changed your ethical considerations that you wrote about at the beginning of the lab?**\
+    I already had reservations about how ethical voice synthesis was, and this kind of reinforced my feeling that it can be really dangerous depending on who's voice you are synthesizing.\
+**What would you better like to understand about the voice cloning process?**\
+How deep the neural network goes, how the audio files compare to the handwriting png's
+</details>
+<details>
+<summary>5/5/24 Thursday</summary>
+
+```
+Output 1: Counting total words and printing the first hundred words
+Total number of character: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of 
+
+Output 2: Splitting on whitespace and punctuation marks
+['\ufeffThe', 'Project', 'Gutenberg', 'eBook', 'of', 'Betty', 'Crocker', 'picture', 'cooky', 'book', 'This', 'ebook', 'is', 'for', 'the', 'use', 'of', 'anyone', 'anywhere', 'in', 'the', 'United', 'States', 'and', 'most', 'other', 'parts', 'of', 'the', 'world']
+
+Output 3: Assigning vocabulary words to token IDs
+('!', 0)
+('"', 1)
+('#72443]', 2)
+('$1', 3)
+('$5', 4)
+('(', 5)
+(')', 6)
+('***', 7)
+('*2', 8)
+('*4', 9)
+('*In', 10)
+('*Or', 11)
+('*⅓', 12)
+(',', 13)
+('-', 14)
+('--', 15)
+('.', 16)
+('000', 17)
+('1', 18)
+('1-cup', 19)
+('10', 20)
+('11', 21)
+('12', 22)
+('128', 23)
+('12″', 24)
+('13', 25)
+('14', 26)
+('14-15', 27)
+('15', 28)
+('15-oz', 29)
+('1500', 30)
+('16', 31)
+('16-21', 32)
+('17', 33)
+('175', 34)
+('18', 35)
+('19', 36)
+('1939', 37)
+('1948', 38)
+('1¼', 39)
+('1¼″', 40)
+('1½', 41)
+('1½″', 42)
+('1¾', 43)
+('1″', 44)
+('1⅓', 45)
+('1⅔', 46)
+('1⅛', 47)
+('1⅜', 48)
+('2', 49)
+('20', 50)
+
+Output 4: Encoding a sentence from the dataset
+[3375, 1025, 654, 1854, 2462, 301, 437, 2583, 1662, ... 16]
+
+Output 5: Round-trip decoding back to a sentence from token IDs
+"The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
+
+Output 6: Encoding a new test sentence not from the dataset
+Traceback (most recent call last):
+File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 135, in <module>
+     tokenizer.encode(text)
+   File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 14, in encode
+    ids = [self.str_to_int[s] for s in preprocessed]
+ File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 14, in <listcomp>
+  ids = [self.str_to_int[s] for s in preprocessed]
+ KeyError: 'Hello'
+
+Output 7: Adding meta-tokens to end of vocabulary
+('\ufeffThe', 3375)
+('<|endoftext|>', 3376)
+('<|unk|>', 3377)
+
+Output 8: Encoding a sentence using both known and unknown tokens
+"The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
+```
+</details>
+
+<details>
+<summary>AI Morning Exercises 07</summary>
+**Question 0. Which of the following vectors is a one-hot encoding?**  </br />
+The vector to the right is a one-hot encoding.  </br />
+How would you describe a one-hot encoding in English?  </br />
+Converting categorical information into a format that can be used in a learning algorithm.  </br />
+**Question 1. What is an (x,y) training example (in English)?**  </br />
+Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.  </br />
+An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.  <br />
+
+**Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the**
+**text in a sliding window (or batches of words).**  <br />
+
+Match the following terms (A,B,C) with its definition below (1,2,3):  <br />
+
+A. max_length in = ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)  <br />
+
+B. stride = i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example  <br />
+
+C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.  <br />
+
+**Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored**
+**in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.**  <br />
+
+For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
+
+We ignore biases for now, or assume they are biases of all zeros.
+
+The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. **Using the rules of matrix multiplication, what is the size of this weights matrix?**  <br />
+
+7 x 128
+</details>
