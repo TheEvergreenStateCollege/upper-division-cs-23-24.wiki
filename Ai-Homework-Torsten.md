@@ -221,7 +221,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 1) LLMs cannot operate on words directly is because raw text is categorical, so it isn't compatible with the mathematical operations used to implement and train neural networks (19). We need a way to trun text into numbers for the computer to understand which is embedding. 
 
-2)
+2) Embedding is the process of turning data such as raw text into a vector format. In other words, into numbers that the computer understands better than raw text. 
 
 3)
 
