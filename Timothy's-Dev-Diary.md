@@ -308,11 +308,46 @@ ___
 #### Rust Book Chapters 10 and 11.
 
 10. 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/040e7174-9b0b-4946-a3a7-a6f32cbb7051)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ce58ee1d-8d9b-4c80-ab05-2ed259a5e704)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4da18635-cdd5-4dfd-b742-a88f26db7794)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/93c8a9d1-c6d0-49fd-ae20-fda46b66a42c)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/560d9a56-bb3b-4e7c-bed0-c44785c3f2c2)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/2d483672-809c-4a00-9d4f-f0729385c28d)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/5b87ffac-94d3-4086-91bb-c086e086f92f)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/c5b67df6-bbb7-41e4-9428-be87ea8b1f61)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ac9eb73e-0510-435e-8858-1356c9c8876e)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/3c3e56e6-5517-4ab8-a43c-c5208ce73090)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/f9fd0e36-c167-4afc-a319-d2a850b7d0a9)
+####
+
+
+
 11. 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ecf2c9aa-cb91-4a8a-afc9-6764c0439b1b)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/19dd226d-a4ef-4ee9-9f99-6d936986f9b1)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/eed0de1f-4f95-45a1-ba7f-7439e4fde5a9)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1bee1a64-b176-478b-9bef-36f8a7098259)
 ####
 
 #### Complete Rustlings 14 to 15.
