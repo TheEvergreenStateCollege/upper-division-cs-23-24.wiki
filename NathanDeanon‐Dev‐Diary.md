@@ -7,4 +7,4 @@
 
 
 ## AI Hosting Homework
-[AI Homework 06](NDeanon_AI_Homework_06)
+[AI Homework 07](NDeanon_AI_Homework_06)
