@@ -1,3 +1,4 @@
+[Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### AI Self Hosting
 <details>
 <summary>4/25/24 Thursday</summary>
