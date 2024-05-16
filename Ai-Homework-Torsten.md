@@ -223,7 +223,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 2) Embedding is the process of turning data such as raw text into a vector format. In other words, into numbers that the computer understands better than raw text. 
 
-3)
+3) GPT-3 uses uses an embedding size of 12,288 dimensions.
 
 4) Put the following steps in order for processing and preparing our dataset for LLM training
 
