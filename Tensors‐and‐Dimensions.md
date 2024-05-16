@@ -10,7 +10,7 @@ necessarily brief to cover enough for doing most programming for machine learnin
 research.
 
 For more details and high-quality examples, we recommend consulting a linear algebra textbook
-such as [Gilbert Strang's, 6th edition]().
+such as [Gilbert Strang's, 6th edition](https://math.mit.edu/~gs/linearalgebra/ila6/indexila6.html).
 
 ## Vectors and Linear Combinations
 
