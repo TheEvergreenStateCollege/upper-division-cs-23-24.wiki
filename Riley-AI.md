@@ -111,15 +111,23 @@ Output 8: Encoding a sentence using both known and unknown tokens
 
 <details>
 <summary>AI Morning Exercises 07</summary>
+
 **Question 0. Which of the following vectors is a one-hot encoding?**  </br />
+
 The vector to the right is a one-hot encoding.  </br />
+
 How would you describe a one-hot encoding in English?  </br />
+
 Converting categorical information into a format that can be used in a learning algorithm.  </br />
+
 **Question 1. What is an (x,y) training example (in English)?**  </br />
+
 Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.  </br />
+
 An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.  <br />
 
 **Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the**
+
 **text in a sliding window (or batches of words).**  <br />
 
 Match the following terms (A,B,C) with its definition below (1,2,3):  <br />
@@ -131,6 +139,7 @@ B. stride = i. the number of token IDs to "slide" forward from one (x,y) trainin
 C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.  <br />
 
 **Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored**
+
 **in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.**  <br />
 
 For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
