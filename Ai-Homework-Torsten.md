@@ -225,4 +225,8 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 3)
 
-4)
+4) Put the following steps in order for processing and preparing our dataset for LLM training
+
+A. Adding position embeddings to the token word embeddings B. Giving unique token IDs (numbers) to each token. C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" D. Converting token IDs to their embeddings, for example, using Word2Vec
+
+    A: A-> C -> B -> D
