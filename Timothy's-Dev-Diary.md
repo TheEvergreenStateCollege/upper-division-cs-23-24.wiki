@@ -23,7 +23,8 @@
 - #### [SC Homework #3](#sc-hw-3)
 - #### [SC Homework #4](#sc-hw-4)
 - #### [SC Lab #6](#sc-lab-6)
-- ####
+- #### [Place Holder](#place-holder)
+- #### [Place Holder](#place-holder)
 
 </td>
 <td>
@@ -48,7 +49,8 @@
 - #### [Memory](#os-mem)
 - #### [Concurrency](#os-con)
 - #### [Condition Variables](#os-con-var)
-- ####
+- #### [Place Holder](#place-holder)
+- #### [Place Holder](#place-holder)
 
 </td>
 </tr>
