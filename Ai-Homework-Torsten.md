@@ -219,7 +219,7 @@ personally, once I pass I would not like my voice to be played with or brought b
 
 ### chapter 2 Questions
 
-1)
+1) LLMs cannot operate on words directly is because raw text is categorical, so it isn't compatible with the mathematical operations used to implement and train neural networks (19). We need a way to trun text into numbers for the computer to understand which is embedding. 
 
 2)
 
