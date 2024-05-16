@@ -20,8 +20,8 @@
 
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
-- #### [SC Homework #3](#sc-hw-3)
-- #### [SC Homework #4](#sc-hw-4)
+- #### [SC Homework #6](#sc-hw-6)
+- #### [SC Homework #7](#sc-hw-7)
 - #### [SC Lab #6](#sc-lab-6)
 - #### [Place Holder](#place-holder)
 - #### [Place Holder](#place-holder)
@@ -248,8 +248,8 @@ ___
 </div>
 
 <div align = "center">
-<a name="sc-hw-3"></a>
-<details><summary>SC Homework #3</a></summary>
+<a name="sc-hw-6"></a>
+<details><summary>SC Homework #6</a></summary>
 <div align = "left">
 
 #### Rust Book Chapters 8 and 9.
@@ -293,7 +293,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6ee9da2d-78b7-4462-a0c1-5f223a20f68e)
 ####
 
-#### Complete Rustlings 14 to 15, quiz 3.
+#### Complete Rustlings 14, 15, and quiz 3.
 
 ___
 </div>
@@ -339,7 +339,6 @@ ___
 ####
 
 
-
 11. 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/19dd226d-a4ef-4ee9-9f99-6d936986f9b1)
 ####
@@ -350,7 +349,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1bee1a64-b176-478b-9bef-36f8a7098259)
 ####
 
-#### Complete Rustlings 14 to 15.
+#### Complete Rustlings 14 and 15.
 
 #### WASM end result
 <img width="1440" alt="Screenshot 2024-05-13 at 2 24 34 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/574fdfdf-e79b-43f7-ba01-91e092a64906">
@@ -508,8 +507,8 @@ ___
 </div>
 
 <!--div align = "center">
-<a name="sc-hw-3"></a>
-<details><summary>SC Homework #3</a></summary>
+<a name="sc-hw-6"></a>
+<details><summary>SC Homework #6</a></summary>
 <div align = "left">
 
 #### Rust Book Chapters 10.
@@ -537,6 +536,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d0f71f9b-7d2c-43f3-be7b-790145127d70)
 ####
 
+11.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd3cab8e-ec73-4af9-b3fb-94e90a249c24)
 ####
 
