@@ -17,7 +17,6 @@ https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi
 <details>
 <summary>HW 2</summary>
 So it is spring and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project last quarter, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I found the work I had committed for HW 2 and opened it in codespaces, problem solved. So I was able to get everything running on the website besides getting the individual pet pages to work once they are clicked. I tried many things to get this to work: changing the API calls from HTTP to HTTPS worked in some cases but in this case I would just indefinitely load until an error was thrown. Months later and I finally found the answer, I had the link in the API call wrong, I fixed it and everything started working! I am still getting an error regarding Details with the pets constant, since it is a reference to a reference to a reference. It doesn't seem to be causing issues with the pet page being loaded, so I will leave it.
-</br />
 
 ```
 const pet = results.data.pets[0];
@@ -92,6 +91,7 @@ export default function useBreedList(animal) {
 <details>
 <summary>HW 3</summary>
 So it turns out that a codespace repo gets automatically deleted after a certain length of inactivity, so the repo I did this assignment with is gone (karma for procrastination). I believe I completed up to the end of the Complete Intro to React, and will now carry on with the first three sections of Intermediate React, despite me knowing what Tailwind CSS is and having already implemented it into my final project. I actually really enjoy using Tailwind because it feels more implemented into React, like CSS is just a part of React. Also, I feel like you can write style in almost shorthand, a lot of abbreviations are used which makes it quicker. But also, it may not be as intuitive as fully writing it like in a CSS file.
+
 ```
 import { Link } from "react-router-dom";
 const Pet = (props) => {
@@ -228,6 +228,7 @@ const Results = ({ pets }) => {
 };
 export default Results;
 ```
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0c04434b-4040-4aa0-bb18-d87bfc6d5492)
 
 </details>
