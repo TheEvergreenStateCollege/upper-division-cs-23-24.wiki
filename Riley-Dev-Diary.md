@@ -1,33 +1,7 @@
 # SOS Winter
-
-### Infrastructure
-<details>
-<summary>HW 3</summary>
-Description </br />
-Image
-</br />
-</details>
-
-<details>
-<summary>HW 6</summary>
-Description </br />
-Image
-</br />
-</details>
-
-<details>
-<summary>HW 8</summary>
-Description </br />
-Image
-</br />
-</details>
-
+[Front-End](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Front%E2%80%90End)
+[Infrastructure](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Infrastructure)
 # SOS Spring
+[AI Self Hosting](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-AI)
+[Software Construction](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Software-Construction)
 
-### Software Construction
-<details>
-<summary>HW 1</summary>
-Description </br />
-Image
-</br />
-</details>
