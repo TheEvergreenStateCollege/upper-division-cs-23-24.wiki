@@ -1,7 +1,3 @@
-### AI Homework Week 5
-_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)_
-
-***
 # AI Self-Hosting, Spring 2024
 Homework 05
 
