@@ -2,7 +2,7 @@
 My Name is Nathan Deanon and I like coding, most of the time. 
 
 ## My Winter Quarter Project
-[Data Mystery - My Winter Quarter Final Project](NDeanon_Winter_Quarter_Project_Updates)
+[Data Mystery - My Winter Quarter Final Project **Working in Progress](NDeanon_Winter_Quarter_Project_Updates)
 
 
 ## Software Construction Homework
