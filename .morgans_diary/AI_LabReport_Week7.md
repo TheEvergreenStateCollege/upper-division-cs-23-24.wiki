@@ -1,7 +1,10 @@
 <details>
 <summary>
+
 ## 2.6 Sampling
-</summary><code>
+</summary>
+
+<code>
 Encoded text length: 101048
 x: [3285, 546, 340, 11]
 y:       [546, 340, 11, 262]
@@ -76,10 +79,11 @@ Second Batch :
 
 [tensor([[1492,  373,  717, 3199]]), tensor([[ 373,  717, 3199,  287]])]
 
-</code></details>
+</code>
+</details>
+
 <details>
 <summary>
-
 
 ## 2.7 Embeddings
 </summary>
