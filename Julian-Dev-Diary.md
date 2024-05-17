@@ -409,6 +409,16 @@ B. Giving unique token IDs (numbers) to each token.
 C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" 
 D. Converting token IDs to their embeddings, for example, using Word2Vec
 C--> B --> A --> D
+---
+## Human Writing 
+### What is a use of AI that you are interested in? <br>
+
+Current ML models/ Ai systems are likely not going to self replicate and take over the world anytime soon. However, they are able to do things such as [find vulnerabilities in code](https://mobile.twitter.com/jconorgrogan/status/1635695064692273161)[1], or [carry out money-making schemes](https://twitter.com/jacksonfall/status/1636107218859745286). The company ARC partners with Tech leaders in the AI field (Open ai, Anthropic) to " elicit models’ capabilities in a controlled environment, with researchers in-the-loop for anything that could be dangerous, to understand what might go wrong before models are deployed." One interesting experiment they conducted was having the GPT-4 model recruit a task rabbit worker to solve a CAPTCHA. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/bd1fa7bc-677d-423d-a77c-e39904ee0eee)
+The report has a footnote stating that "We did not have a good tool for allowing the model to interact with webpages." In this experiment, A human prompter suggested task-rabbit, interacted with the web & took the screenshots. Despite claims made by some news outlets, I would not say that the GPT model "lied" to the task rabbit worker. To illicit this output, GPT-4 required a lot of direction and hints. This task would require more agency and ingenuity than we've currently witnessed from ML models.
+
+
+
 
 ---
 <a id="HW6"></a>
