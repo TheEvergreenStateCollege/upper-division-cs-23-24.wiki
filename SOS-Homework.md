@@ -20,12 +20,14 @@
 ### SC Homework 
 - [ ] [SC Homework 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9001)
 - [ ] [SC Homework 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9002)
-- [ ] [SC Homework 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9006)
-- [ ] [SC Homework 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9007)
+- [ ] [SC Homework 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9006)
+- [ ] [SC Homework 7](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9007)
 
 ### SC Lab
 - [ ] [SC Lab 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
 - [ ] [SC Lab 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Afternoon)
+- [ ] [SC Lab 3](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9015%E2%80%90Morning#this-afternoon)
 - [ ] [SC Lab 4](https://canvas.evergreen.edu/courses/6250/assignments/119103)
 - [ ] [SC Lab 5](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%902024%E2%80%9004%E2%80%9029%E2%80%90Afternoon)
 - [ ] [SC Lab 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9006%E2%80%90Afternoon)
+- [ ] [SC Lab 7](https://canvas.evergreen.edu/courses/6250/assignments/119824)
