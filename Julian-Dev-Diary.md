@@ -250,11 +250,32 @@ Step 2: calculate weights between the first hidden layer and the output layer = 
 The biases will adjust the threshold that each neuron will activate. The weights determine how much influence the output of a neuron will have on the subsequent neurons activation. The weights and biases control the strength of neurons connections which controls the behavior of the network. To improve the models accuracy and minimize the cost function, components of the gradient vector are adjusted. 
 
  
+### Question 2
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1ec4014f-5b55-4a19-b2b6-843c29043fcf)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/409b2e92-4794-4d58-a8f6-711c469dbd04)
+<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/5275df34-cf30-4645-a6ce-c547d6e680e4)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/e993f088-e362-49cc-b8ba-936c4afa84d9)
+<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/0d5478f9-a86a-4636-a0fa-96391b220a98)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/fb69eaab-3726-423a-b4ca-fc649568e875)
+<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/11981761-2485-4fb5-aaea-721bc6221026)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/91e1dd8a-af0f-4323-a92f-9acd806b0116)
+<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1cf4ba6e-75d0-42a7-bc9b-0e9a9a8de4e6)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/c5f53b11-d4be-49aa-8232-71875964b214)
+
+### Question 3 What is the relationship of this second, extended diagram to the first one?
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/9b63a552-e6a6-46ee-88b8-e88a6e65c47a)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/0dc651f9-5c07-4b60-b6e1-b23e31521c2e)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/39b3d70b-d7a8-4cd6-9cac-f3472add486d)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/8f8a93fa-2262-4fcf-b7fa-4c3700e869d5)
 
 
 
 
-### Human Writing 
+## Human Writing 
 **Consider the Warren Buffett voice cloning demonstration.**
 **How does this compare to the [unjust enrichment lawsuit against the estate of the actor Peter Cushing in the Week 01 reading**](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001#human-writing)?
 [$25million lost in AI-generated video call fraud](https://arstechnica.com/information-technology/2024/02/deepfake-scammer-walks-off-with-25-million-in-first-of-its-kind-ai-heist/)
@@ -295,48 +316,41 @@ A. Posts from Stackoverflow which have responses to them. B. Posts on Twitter/X 
 Option D. Posts on Quora and their replies are the most similar to instruct GPT as it requires pairs of questions and answers for training. Twitter, Reddit and stack-overflow may have numerous replies to a post. The only discerning factor in ranking these posts would be the number of upvotes. For the MNIST classification task there would be little to no ambiguity amongst the label of each image. 
 
 ### Q3
-The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
-A. Passing the Turing test B. Making up song lyrics C. Machine translation from one human language to another D. Writing a novel
+The GPT architecture in the paper "Attention is All You Need" was originally designed for: <br>
+Machine translation from one human language to another 
 
 ### Q4 How many layers of neural networks is considered "deep learning" in the Rashka text?
-3
+More than one layer is considered deep learning 
 
- ### Q5 Is our MNIST classifier a deep learning neural network by this definition?
-yes four total layers including input and output 
+ ### Q5 Is our MNIST classifier a deep learning neural network by this definition? 
+Yes, the MNIST classifier has four total layers including input and output 
 
 ### Q6 For each statement about how pre-training is related to fine-tuning for GPTs:
 
 If the statement is true, write "True" and give an example.
 If the statement is false, write "False" and give a counter-example.
-A. Pre-training is usually much more expensive and time-consuming than fine-tuning.
-True
-
+A. Pre-training is usually much more expensive and time-consuming than fine-tuning.<br>
+True. Fine tuning for a GPT involves tailoring it to improve a at specific task. While pre training requires a large amount of data
+<br>
  B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data.
-False, pre training would usually be done with large amounts of data
-
+False. Pre-training is usually done with meticulously labeled data (such as in supervised learning tasks like language modeling.) Fine tuning can be done  with labeled  data (classification tasks) or unlabeled/ self labeling data. 
+<br>
  C. A model can be fine-tuned by different people than the ones who originally pre-trained a model.
-True
-
- D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks.
-True
-
+True. Example: The MNIST classifier was converted to a pbjson and can be fine tuned by different people. 
+<br>
+ D.  Fine tuning for a GPT involves tailoring it to improve a at specific task.
+True. Pre training for a gpt would be teaching the basics of a language. While fine tuning involves tailoring it to improve a at specific task.
+<br>
  E. Fine-tuning usually uses less data than pre-training. 
-True
-
+True. Example: A gpt in a natural langauge processing task might involve training on dataset consisting of hundreds of gigabytes/ terabytes of data. Fine tuning this pre trained model might only require a smaller labeled dataset (sentiment analysis)
+<br>
 F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
-Fine tuning can effectivly create a new model by making large changes to paraemeters/ structure
-
+Fine tuning can effectively create a new model by making large modifications to parameters and architecture. 
+<br>
 ### Q7 GPTs work by predicting the next word in a sequence, given which of the following as inputs or context?
+<br>
 A. The existing words in sentences it has already produced in the past.
-Input
- B. Prompts from the user 
-context
-C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner
-context
- D. New labeled pairs that represent up-to-date information that was not present at the time of training 
-input 
-E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
-context
+
 
 ### Q8The reading distinguishes between these three kinds of tasks that you might ask an AI to do:
 Predicting the next word in a sequence (for a natural language conversation)
@@ -362,11 +376,15 @@ decoder doesn't always require a separate neural network as it generates text ba
 
 
 ### Q10 What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
-A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead.
+A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead. 
+Classifying alphabetic letters would be an example of Zero shot learning. Letters would constitute a type of data the model has not seen during training. 
+<br>
  B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before 
+Not Zero Shot learning. Training a TTS model for a different voices would fall under the same task. <br>
 C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples
+Asking a model to answer a question it has not encountered during training would be classified as Zero shot learning. In this example, Chat-gpt relies on general knowledge and understanding of language in its response generation. 
  D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
-
+Marking a message as spam would be used to update the models parameters or retrain the model. Zero shot learning requires making a prediction on an entirely new task/ class
 ### Q11 What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
 Zero-shot learning involves training a model to recognize classes it hasn't seen during training. Few-shot learning trains with a small amount of data per class, while many-shot learning uses abundant data.
 
@@ -379,8 +397,9 @@ They work on the token level rather than the word level. Neural networks require
 
 ### Q2 What is an embedding? What does the dimension of an embedding mean?
 
-An embedding is a vector representation of a word or concept in a high-dimensional space, where each dimension captures different aspects of meaning. The dimension of an embedding refers to the length of the vector representing the word or concept, indicating the number of features used to encode its meaning.
-
+An embedding is a way to represent data. In natural langauge processing words are represented as higher dimensional vectors which can be computationally expensive to work with.  Embeddings solve this issue by preserving important information about the data and mapping it to a lower dimensional space. <br>
+The dimension of an embedding refers to the length of the vector representing the word or concept. In essence, the representations level of detail. Lower 
+dimensional embeddings are more computationally efficient but may sacrifice some level of detail. While higher dimensional embeddings capture more nuanced information but require more resources to train and work with.
 ### Q3 What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"? What is it for GPT-3?
 768
 
