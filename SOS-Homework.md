@@ -25,3 +25,7 @@
 
 
 ### SC Lab
+[Lab 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
+[Lab 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9008%E2%80%90Afternoon)
+[Lab 5](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%902024%E2%80%9004%E2%80%9029%E2%80%90Afternoon)
+[Lab 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9006%E2%80%90Afternoon)
