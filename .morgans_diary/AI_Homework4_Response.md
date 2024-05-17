@@ -118,15 +118,18 @@ NN with layers: [1, 1, 1, 1]
  <summary> <b>Question #3</b> In this tree diagram, we see how calculating the final cost function at the first training image 0 $C_0$ is dependent on the activation of the output layer $a^(L)$. In turn, $a^{(L)}$ is dependent on the weighted output (before the sigmoid function) $z^(L)$, which itself depends on the incoming weights $w^{(L)}$ and activations $a^{(L-1)}$ from the previous layer and the bias of the current layer $b^{L}$. What is the relationship of this second, extended diagram to the first one? Choices: (choose all that apply)
 </summary>
 <br>
-Answers marker in <b>bold</b>
+Answers marked in <b>bold</b>
 <ul>
-1.<li>There is no relationship   </li>
-2.<li><b>The bottom half of the second diagram is the same as the first diagram</b>   </li>
-3.<li><b>The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.</b> </li>   
-4.<li><b>The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$</b>    </li>
-5.<li>The first diagram is an improved version of the second diagram with fewer dependencies </li>   
-6.<li><b>Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating c</b>   </li>
+<li>1. There is no relationship   </li>
+<li><b>2. The bottom half of the second diagram is the same as the first diagram</b>   </li>
+<li><b>3. The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.</b> </li>   
+<li><b>4. The second diagram can be extended further back to layer $L-3$, all the way to the first layer $L$</b>    </li>
+<li>5. The first diagram is an improved version of the second diagram with fewer dependencies </li>   
+<li><b>6. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating c</b>   </li>
 </ul>
 </details>
-## Human Writing
+
+### Human Writing 
+...
+
 :books: [return to diary homepage...](Morgan-Dev-Diary) :book:
