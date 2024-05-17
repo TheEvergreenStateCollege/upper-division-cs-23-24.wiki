@@ -328,8 +328,14 @@ Context Vector:
 
 ## 3.3.2 Trainable
 </summary>
-<code>
 
+Experienced the following error:
+<code>
+<class 'torch.Tensor'>
+Traceback (most recent call last):
+  File "/home/cl/SOS/upper-division-cs/ai-24sp/assignments/emoleary/week7/3_3_2_trainable.py", line 19, in <module>
+    attn_weights = torch.softmax(attn_scores, dim=1)
+RuntimeError: "softmax_lastdim_kernel_impl" not implemented for 'Long'
 </code>
 </details>
 
