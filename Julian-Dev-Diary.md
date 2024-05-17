@@ -1,7 +1,8 @@
 # **AI-24sp**
 ---
 ## Lab Work
-[5](#LW5) <br>[6](#LW6)
+[5](#LW5) <br>[6](#LW6) <br>
+[7](#LW7)
 
 
 
@@ -96,6 +97,17 @@ KeyError: 'Hello'
 ## lab week 6
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/71045c56-1e0a-4155-b194-e7b14de19c8e)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/6f8961a7-01c2-4442-bb76-ae2dc684bec5)
+
+---
+## lab week 7
+<a id="LW7"></a>
+### Section 2.6 sampling.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/8c42a6f6-ed86-4e55-9246-b573e5065db1)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/0313a3bd-2248-4b80-a0ef-01d794351e78)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/564643b2-27c8-4651-92e6-e67b5683530a)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1204569e-695c-4ea8-aed2-c90d2e70aa81)
+### Section 2.7 embeddings.py
+
 
 ---
 
