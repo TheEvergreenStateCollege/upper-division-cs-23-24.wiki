@@ -1,3 +1,6 @@
+### SC Lab Report Week 6
+_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9006%E2%80%90Afternoon)_
+***
 Step 1: Iterate over the addresses HashMap and print them out.
 
 Hello, city!
