@@ -1,3 +1,6 @@
+AI Lab 4: Cloning Richard Weiss
+_Lab Directions found [here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9025%E2%80%90Afternoon)_
+
 _Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable._
 
 Mostly disappointment - I was hoping that with the long recording of Richard's voice available, the result would sound more like him. 
