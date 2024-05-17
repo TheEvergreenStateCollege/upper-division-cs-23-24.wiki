@@ -1,7 +1,10 @@
+## AI Lab Week 7: Mannings Text -- Chapter 3
+
+Lab Instructions:[Found Here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9016%E2%80%90Afternoon)
 <details>
 <summary>
 
-## 2.6 Sampling
+### 2.6 Sampling
 </summary>
 
 <code>
@@ -81,11 +84,10 @@ Second Batch :
 
 </code>
 </details>
-
 <details>
 <summary>
 
-## 2.7 Embeddings
+### 2.7 Embeddings
 </summary>
 <code>
 
@@ -117,7 +119,7 @@ tensor([[ 1.2753, -0.2010, -0.1606],
 <details>
 <summary>
 
-## 2.8 Positional
+### 2.8 Positional
 </summary>
 <code>
 
@@ -211,7 +213,7 @@ Input Embeddings:
 <details>
 <summary>
 
-## 3.3.1 Untrainable
+### 3.3.1 Untrainable
 </summary>
 <code>
 
@@ -326,7 +328,7 @@ Context Vector:
 <details>
 <summary>
 
-## 3.3.2 Trainable
+### 3.3.2 Trainable
 </summary>
 
 Experienced the following error:
