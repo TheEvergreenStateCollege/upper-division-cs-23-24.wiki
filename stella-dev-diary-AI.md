@@ -251,6 +251,7 @@ Question 2. We call large texts for training a GPT "self-labeling" because we ca
 text in a sliding window (or batches of words).
 
 Match the following terms (A,B,C) with its definition below (1,2,3):
+
     A. max_length
         ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
 
@@ -259,6 +260,7 @@ Match the following terms (A,B,C) with its definition below (1,2,3):
 
     C. batch size
         iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+
 Question 3: Weights Matrix Size
 The size of the weights matrix is 3x4
 
