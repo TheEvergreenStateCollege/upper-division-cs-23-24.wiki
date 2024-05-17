@@ -1,4 +1,4 @@
-### AI Homework Week 1
+### AI Homework Week 3
 _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003)_
 ***
 
