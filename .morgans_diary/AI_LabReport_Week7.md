@@ -1,6 +1,6 @@
 ## AI Lab Week 7: Mannings Text -- Chapter 3
 
-Lab Instructions:[Found Here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9016%E2%80%90Afternoon)
+Lab instructions detailed [here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9016%E2%80%90Afternoon)
 <details>
 <summary>
 
