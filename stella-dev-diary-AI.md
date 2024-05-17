@@ -241,33 +241,31 @@ The legal battle between the Internet Archive and major publishers over the Cont
 
 Question 0. Which of the following vectors is a one-hot encoding?
 How would you describe a one-hot encoding in English?
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/116223316/15c3741f-7cf4-47bd-b526-8a26f319d526)
 The one hot encoding  vector is the 1, represents categorical variables as numerical values in a machine learning model.
 
 Question 1. What is an (x,y) training example (in English)?
 
-
+An (x, y) training example consists of an input feature vector x and its corresponding target label y. In the context of MNIST, x is a 784-dimensional vector representing the pixel values of an image, and y is a single digit from 0 to 9 representing the label of the image
 
 Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
-
 text in a sliding window (or batches of words).
 
 Match the following terms (A,B,C) with its definition below (1,2,3):
+    A. max_length
+        ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
 
-A. max_length in
+    B. stride
+        i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
 
-B. stride
-
-C. batch size
-
-i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
-
-ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
-
-iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+    C. batch size
+        iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+Question 3: Weights Matrix Size
+The size of the weights matrix is 3x4
 
 
-**Lav 05/16/24**
+
+
+**Lab 05/16/24**
 tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
 tensor(0.9544)
 tensor(0.9544)
