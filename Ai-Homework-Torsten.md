@@ -232,3 +232,6 @@ A. Adding position embeddings to the token word embeddings B. Giving unique toke
     A: A-> C -> B -> D
 
 ### Human Writing
+
+Q: What is a use of AI that you are interested in, either that you've seen publicly or that you've considered as a thought experiment?
+A: Originally, I wanted to do game development as a carrier more particularly programming. But with the growth of ai, I got inspired and impressed by chatbots such as ChatGPT and other cool things Ai can do from watching some documentaries. A documentary I enjoyed watching was the show NOVA on PBS. I don't watch this show but they recently launched an episode about artificial intelligence which I got excited about right away. After watching the show, a use of ai I am interested in doing is using ai to combat diseases and illnesses. In the documentary, they had a model that could detect early signs of cancer. I also like chat bots as well. So I would like something under those lines like my own chatbot or using ai to do something good for the world.   
