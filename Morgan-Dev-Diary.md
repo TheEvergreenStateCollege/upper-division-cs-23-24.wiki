@@ -6,7 +6,7 @@ _-_ Homework _-_
 - [X] :star2:  [AI Homework 1 Response](AI_Homework1_Response):star2:  
 - [X] :star:  [AI Homework 3 Response](AI_Homework3_Response) :star:
 - [X] :tulip:  [AI Homework 4 Response](AI_Homework4_Response) :tulip:
-- [ ] :rose:  [AI Homework 4 Human Prompt](AI_Homework4_Response) :rose:
+- [ ] :rose:  [AI Homework 4 Human Prompt](AI_Hmwk4_HumanPrompt) :rose:
 - [ ] :green_apple:  [AI Homework 5 Response](AI_Homework5_Response) :green_apple:
 - [ ] :red_circle:  [AI Homework 6 Response](AI_Homework6_Response) :red_circle:
 - [ ] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
