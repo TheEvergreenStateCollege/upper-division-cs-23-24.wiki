@@ -1,3 +1,6 @@
+### AI Homework Week 5
+_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)_
+***
 ### Chapter 1 Questions
 - [X] 1
 - [ ] 2a
