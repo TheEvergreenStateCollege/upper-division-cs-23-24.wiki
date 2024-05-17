@@ -1,3 +1,7 @@
+### AI Homework Week 1
+_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003)_
+***
+
 **"Deep Learning" Responses:**
 <details>
   <summary>1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?</summary>
