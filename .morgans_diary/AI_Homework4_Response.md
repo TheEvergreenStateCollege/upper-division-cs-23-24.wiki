@@ -20,7 +20,9 @@ In this equation,<b>match</b> the _symbols_ with their meaning:
 
 
 <details>
-  <summary><b>Question 1.unfin</b> Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"</summary>
+  <summary><b>Question 1</b> Calculate the cost of this "trash" output of a neural network and our desired label of the digit "3"</summary>
+
+<b>Answer:</b> 3.3585
 </details>
 
 
@@ -41,7 +43,7 @@ During back-propagation, weight values are adjusted according to how significant
 <details>
   <summary><b>Question 4.unfinished</b> The following image shows which of the following...:</summary>
 
-*<b>changes to the weights of all the neurons "requested" by each training data</b>
+* <b>changes to the weights of all the neurons "requested" by each training data</b>
 * changes to the biases of all the neurons "requested" by each training data
 * changes to the activations of the previous layer 
 * changes to the activation of the output layer
@@ -54,6 +56,7 @@ In addition to the answer you chose above, what other choices are changes that b
 <details>
   <summary><b>Question 5A.</b> In the reading, calculating the cost function delta $\nabla C$ by mini-batches to find the direction of steepest descent is compared to a...</summary>
 
+Selected answer in <b>bold</b>.
 * a cautious person calculating how to get down a hill
 *<b>a drunk stumbling quickly down a hill</b>
 * a cat leaping gracefully down a hill
@@ -67,7 +70,7 @@ In addition to the answer you chose above, what other choices are changes that b
 * passing laws by electing a new president and waiting for an entire election's paper ballots to be completely counted
 * asking a single pundit on a television show what laws should be changed
 * asking a random-sized group of people to make a small chance to any law in the country, repeated $n$ times, allowing a person the possibility to be chosen multiple times
-*<b>making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once</b>
+* <b>making a small change to one law at a time chosen by random groups of $n$ people, until everyone in the country has been asked at least once</b>
   
 </details>
 <details>
@@ -86,7 +89,7 @@ Answer:<b>12</b>
 (100) + (10) = 110 biases
 79400 + 110 =<b>79510 elements</b>
 
-Answer the question again for this smaller neural network:
+_Answer the question again for this smaller neural network:_
 
 (   )-w1-> (    ) -w2-> (    ) -w3-> (    ) 
 
@@ -97,7 +100,7 @@ NN with layers: [1, 1, 1, 1]
 
 </details>
 <details>
- <summary> <b>Question #2.</b> </summary>
+ <summary> <b>Question #2.</b> Match the following symbols to their definitions. </summary>
 
  
   A. $a^{(L-1)}$ =<b>i. Activations from the previous layer</b>
@@ -111,7 +114,7 @@ NN with layers: [1, 1, 1, 1]
  <summary> <b>Question #3</b> In this tree diagram, we see how calculating the final cost function at the first training image 0 $C_0$ is dependent on the activation of the output layer $a^(L)$. In turn, $a^{(L)}$ is dependent on the weighted output (before the sigmoid function) $z^(L)$, which itself depends on the incoming weights $w^{(L)}$ and activations $a^{(L-1)}$ from the previous layer and the bias of the current layer $b^{L}$. What is the relationship of this second, extended diagram to the first one? Choices: (choose all that apply)
 </summary>
 
-
+Answers marker in <b>bold</b>
 1. There is no relationship   
 2.<b>The bottom half of the second diagram is the same as the first diagram</b>   
 3.<b>The second diagram extends backward into the neural network, showing a previous layer $L-2$ whose outputs the layer $L-1$ depends on.</b>    
