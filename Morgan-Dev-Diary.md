@@ -9,12 +9,11 @@
 
 _-_ Homework _-_
 * :star2:  [AI Homework 1 Response (Legal Conundrum)](AI_Homework1_Response):star2:  
-
 * :star:  [AI Homework 3 Response(Week 3)](AI_Homework3_Response) :star:
-
 * :tulip:  [AI Homework 4 Response IN PROGRESS (Week 4)](AI_Homework4_Response) :tulip:
-
-* :green_apple:  [AI Homework 5 Response IN PROGRESS (Week 4)](AI_Homework5_Response) :green_apple:
+* :green_apple:  [AI Homework 5 Response IN PROGRESS (Week 5)](AI_Homework5_Response) :green_apple:
+* :red_circle:  [AI Homework 6 Response IN PROGRESS (Week 6)](AI_Homework6_Response) :red_circle:
+* :envelope_with_arrow:  [AI Homework 7 Response IN PROGRESS (Week 7)](AI_Homework7_Response) :envelope_with_arrow:
 
 
 _-_ Labwork _-_
