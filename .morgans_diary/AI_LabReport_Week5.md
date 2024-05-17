@@ -1,3 +1,8 @@
+##Building a Large-Language Model From Scratch: Chapter 1 and 2
+
+
+_Lab Directions found [here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9002%E2%80%90Afternoon)_
+
 ### Output 1: Counting total words and printing the first hundred words
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/aa3f2cd0-f974-45a7-bf7b-7c64c16c6fe6" width="600"  />
 
