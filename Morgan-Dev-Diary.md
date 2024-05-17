@@ -18,11 +18,11 @@ _-_ Homework _-_
 
 
 _-_ Labwork _-_
-* :sparkles:  [AI Lab Report(Week 3) - Training MNIST Model](AI_LabReport_Week3) :sparkles:
-* :space_invader:  [AI Lab Report(Week 4) - Training MNIST Model](AI_LabReport_Week4) :space_invader:
-* :droplet:  [AI Lab Report(Week 5) - Training MNIST Model](AI_LabReport_Week5) :droplet:
-* :space_invader:  [AI Lab Report(Week 6) - Training MNIST Model](AI_LabReport_Week6) :space_invader:
-* :space_invader:  [AI Lab Report(Week 7) - Training MNIST Model](AI_LabReport_Week7) :space_invader:
+* :sparkles:  [AI Lab Report(Week 3) - Training MNIST Model Part 3](AI_LabReport_Week3) :sparkles:
+* :space_invader:  [AI Lab Report(Week 4) - Cloning Richard Weiss](AI_LabReport_Week4) :space_invader:
+* :droplet:  [AI Lab Report(Week 5) - Building a Large-Language Model From Scratch: Chapter 1](AI_LabReport_Week5) :droplet:
+* :1234:   [AI Lab Report(Week 6) - Building a Large-Language Model From Scratch: Chapter 2](AI_LabReport_Week6) :1234:
+* :tropical_fish:  [AI Lab Report(Week 7) - Building a Large-Language Model From Scratch: Chapter 3](AI_LabReport_Week7) :tropical_fish:
 
 
 ### Software Construction
