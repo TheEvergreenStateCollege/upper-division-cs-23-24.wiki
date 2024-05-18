@@ -8,7 +8,7 @@ _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper
 - [X] 3
 - [X] 4
 - [x] 5
-- [ ] 6
+- [X] 6
 - [ ] 7
 - [ ] 8
 - [ ] 9
@@ -73,12 +73,17 @@ Yes; our MNIST classifier had 3 layers - although 3Blue1Brown's model had 4.
 
 
 * A. Pre-training is usually much more expensive and time-consuming than fine-tuning. 
-* B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. 
+<b>True - ChatGPT cost approximately $4.8 million dollars to pretrain, but anyone with API access is allowed to fine-tune it for comparatively minimal cost.</b>
+* B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. LLMs are finetuned a labeled target datasets. 
+<b>False - GPT models use next-word prediction, a form a self-labeling.</b>
 * C. A model can be fine-tuned by different people than the ones who originally pre-trained a model. 
+<b>True - once a model has been pre-trained, it is ready for finetuning. The embedding vector to finetune a model can be produced by someone else to achieve their more task-specific need.</b>
 * D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks. 
+<b>True - ChatGPT is more general purpose, but other models might be fine-tuned for code generation, or for understanding a PDF or company's financial data.</b>
 * E. Fine-tuning usually uses less data than pre-training. 
+<b>True - finetuning requires labelled database and is intended to produce a model more suitable for specific work.</b>
 * F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
-
+<b>True - these are the two main steps of training LLMs: pre-training, and finetuning.</b>
 </details>
 <details>
 <summary> 
