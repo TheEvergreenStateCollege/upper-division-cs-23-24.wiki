@@ -1,3 +1,4 @@
+[here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI‐Homework‐07)
 <details><summary>
 Question 0. Which of the following vectors is a one-hot encoding? How would you describe a one-hot encoding in English?</summary><br>
 
