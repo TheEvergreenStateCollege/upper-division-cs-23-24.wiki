@@ -8,6 +8,7 @@ _-_ Homework _-_
 - [X] :tulip:  [AI Homework 4 Response](AI_Homework4_Response) :tulip:
 - [ ] :rose:  [AI Homework 4 Human Prompt](AI_Hmwk4_HumanPrompt) :rose:
 - [ ] :green_apple:  [AI Homework 5 Response](AI_Homework5_Response) :green_apple:
+- [ ] :rose:  [AI Homework 5 Human Prompt](AI_Hmwk5_HumanPrompt) :rose:
 - [X] Question About #2..T/F? :red_circle:  [AI Homework 6 Response](AI_Homework6_Response) :red_circle:
 - [ ] :yarn: [AI Homework 6 Human Prompt](AI_Hmwk6_HumanPrompt)
 - [X] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
