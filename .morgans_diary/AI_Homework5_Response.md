@@ -2,20 +2,14 @@
 _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)_
 ***
 ### Chapter 1 Questions
-- [X] 1
-- [ ] 2a
-- [ ] 2b
-- [X] 3
-- [X] 4
-- [x] 5
-- [X] 6
-- [X] 7
-- [ ] 8
-- [ ] 9
-- [ ] 10
-- [ ] 11
-- [ ] 12
 
+- [ ] 8
+
+Chapter 2:
+- [ ] 1
+- [ ] 2
+- [ ] 3
+- [ ] 4
 
 
 <details>
@@ -28,21 +22,21 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
    <summary> 2a. Labeled training pairs of questions and answers, in the model of "InstructGPT" are most similar to which of the following?
 </summary>
 
-* A. Posts from Stackoverflow which have responses to them. 
+* A. <b>Posts from Stackoverflow which have responses to them. </b>
 * B. Posts on Twitter/X and their replies 
 * C. Posts on Reddit and their replies 
-* D. Posts on Quora and their replies 
+* D. <b>Posts on Quora and their replies </b>
 * E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
 </details>
 
 <details>
    <summary> 2b. For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?</summary>
 
-* A. Posts from Stackoverflow which have responses to them. 
-* B. Posts on Twitter/X and their replies 
-* C. Posts on Reddit and their replies 
-* D. Posts on Quora and their replies 
-* E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
+* A. Posts from Stackoverflow which have responses to them. <b>Each response is a label, whose verity can be determined my a metric like upvoting.</b>
+* B. Posts on Twitter/X and their replies <b>Each reply is a label, whose verity can be asserted by a tweets popularity.</b>
+* C. Posts on Reddit and their replies <b>Similarly to Stack Overflow, each response is a label, whose verity can be determined my a metric like upvoting.</b>
+* D. Posts on Quora and their replies <b>Similarly to Reddit and Stack Overflow response is a label, whose verity can be determined my a metric like upvoting.</b>
+* E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task <b>The MNIST dataset is pre-labeled, so we can assume it's verified.</b>
 </details>
 <details>
 <summary>
@@ -109,9 +103,12 @@ Copy and paste a link to your chat into your dev diary entry.</summary>
 <summary>    
  9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer. </summary>
 Answer selected in <b>bold</b>
-A. Encoder, that translates words into a higher-dimensional vector space of features 
-B. <b>Tokenizer, that breaks up the incoming text into different textual parts</b> 
-C. Decoder, the translates from a higher-dimensional vector space of features back to words
+<br>
+<ul>
+<li>A. Encoder, that translates words into a higher-dimensional vector space of features 
+<li>B. <b>Tokenizer, that breaks up the incoming text into different textual parts</b> 
+<li>C. Decoder, the translates from a higher-dimensional vector space of features back to words
+</ul>
 
 <b>The encoder and decoder seem to work more similarly to a dictionary (with the added complexity of moving between dimensions). The tokenizer must determine which features of the words are the most important for next-word prediction, a task well suited for neural networks.</b>
 
@@ -125,7 +122,7 @@ C. Decoder, the translates from a higher-dimensional vector space of features ba
 <li>B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before</li> 
 <li><b>C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples</b></li>
 <li>D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits</li>
-
+<br>
 <b>Reasoning: C is the only example of zero-shot learning - because a prompt is being posed without explanation provided. Example A include a labelled dataset as context, B is an instance of fine tuning, and D is an example that is likely using an algorithm with previous data (other mail) to classify what is and isn't spam.</b>
 </ul>
 </details>
