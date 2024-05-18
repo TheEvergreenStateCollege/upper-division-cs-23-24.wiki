@@ -9,7 +9,7 @@ _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper
 - [X] 4
 - [x] 5
 - [X] 6
-- [ ] 7
+- [X] 7
 - [ ] 8
 - [ ] 9
 - [ ] 10
@@ -89,11 +89,11 @@ Yes; our MNIST classifier had 3 layers - although 3Blue1Brown's model had 4.
 <summary> 
     7. GPTs work by predicting the next word in a sequence, given which of the following as inputs or context? </summary>
 
-* A. The existing words in sentences it has already produced in the past. 
-* B. Prompts from the user 
-* C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner 
-* D. New labeled pairs that represent up-to-date information that was not present at the time of training 
-* E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
+* <b>Input</b>A. The existing words in sentences it has already produced in the past.
+* <b>Context</b>B. Prompts from the user 
+* <b>Context</b>C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner 
+* <b>Context</b>D. New labeled pairs that represent up-to-date information that was not present at the time of training 
+* <b>Context</b>E. The trained model while includes the encoder, decoder, and the attention mechanism weights and biases
 
 </details>
 <details>
@@ -108,9 +108,13 @@ Copy and paste a link to your chat into your dev diary entry.</summary>
 <details>
 <summary>    
  9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer. </summary>
+Answer selected in <b>bold</b>
 A. Encoder, that translates words into a higher-dimensional vector space of features 
-B. Tokenizer, that breaks up the incoming text into different textual parts 
+B. <b>Tokenizer, that breaks up the incoming text into different textual parts</b> 
 C. Decoder, the translates from a higher-dimensional vector space of features back to words
+
+<b>The encoder and decoder seem to work more similarly to a dictionary (with the added complexity of moving between dimensions). The tokenizer must determine which features of the words are the most important for next-word prediction, a task well suited for neural networks.</b>
+
 </details>
 <details>
 <summary>     
