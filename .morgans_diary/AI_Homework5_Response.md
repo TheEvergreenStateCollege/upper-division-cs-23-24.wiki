@@ -119,10 +119,15 @@ C. Decoder, the translates from a higher-dimensional vector space of features ba
 <details>
 <summary>     
 10. What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain. </summary>
-A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead. 
-B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before 
-C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples 
-D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
+<br>
+<ul>
+<li>A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead.</li> 
+<li>B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before</li> 
+<li><b>C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples</b></li>
+<li>D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits</li>
+
+<b>Reasoning: C is the only example of zero-shot learning - because a prompt is being posed without explanation provided. Example A include a labelled dataset as context, B is an instance of fine tuning, and D is an example that is likely using an algorithm with previous data (other mail) to classify what is and isn't spam.</b>
+</ul>
 </details>
 <details>
 <summary>     
