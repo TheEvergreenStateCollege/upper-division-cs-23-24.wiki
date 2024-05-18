@@ -127,10 +127,12 @@ D. Using spam filters in Outlook by marking a message as spam to improve Microso
 <details>
 <summary>     
 11. What is zero-shot learning, and how does it differ from few-shot or many-shot learning?</summary>
+<br><b>Zero-shot learning is the practice of giving a LLM a prompt without prior established context. In contrast, few-shot or many-shot learning tasks provide examples, within their prompt.</b>
 </details>
 <details>
 <summary>     
 12. What is the number of model parameters quoted for GPT-3, a predecessor of the model used to power the first ChatGPT product?</summary>
+<br><b>Answer: 175 Billion Parameters</b>
 </details>
 
 ### Chapter 2 Questions (Part 1)
