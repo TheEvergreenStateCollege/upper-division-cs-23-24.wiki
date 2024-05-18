@@ -20,3 +20,5 @@ Should you have the right to synthesize your own voice? What are possible advant
 Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died. Should family members have the right to create AI simulated personalities of the deceased?
 
 If generative AI allows us another way to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
+
+
