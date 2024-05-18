@@ -41,3 +41,35 @@ I seem to have fixed it by faffing about with dependencies, but then another pro
 Joy.
 
 I literally did nothing and it broke.
+
+* After a bunch of tinkering I finally managed to make it work by making this my `webpack.config.js`:
+
+```javascript
+const CopyPlugin = require("copy-webpack-plugin");
+const path = require('path');
+
+module.exports = {
+    entry: "./bootstrap.js",
+    output: {
+        path: path.resolve(__dirname, "dist"),
+        filename: "bootstrap.js",
+    },
+    mode: "development",
+    experiments: {
+        syncWebAssembly: true // Enable WebAssembly experiments
+    },
+    plugins: [
+        new CopyPlugin({
+            patterns: [
+                { from: "index.html", to: "index.html" }
+            ]
+        })
+    ],
+};
+```
+
+And I made modified the import in my `index.js`:
+
+```javascript
+import { memory } from "wasm-game-of-life/wasm_game_of_life_bg.wasm";
+```
