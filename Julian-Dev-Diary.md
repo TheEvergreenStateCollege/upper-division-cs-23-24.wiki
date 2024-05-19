@@ -477,9 +477,13 @@ The tokens that have smaller integers are associated with frequently used words.
 ## Human Writing 
 ### How does this case relate to selecting training datasets for GPTs, such as our final project in this class? <br>
 Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged). <br>
-Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side of this case (the party defending against claims that they have done anything wrong).  <br>
-What other news event or legal case is similar to this case that is interesting to you? <br>
-Compare and contrast the two cases. How are they similar and how are they different? <br>
+From the perspective of Hachette and the publishers the CDL lending program is costing them "millions of dollars in revenue." Readers who would otherwise purchase the book full price are instead renting the title for free. The publishers argue that issuing temporary digital licenses is not equivalent to standard library lending. <br>
+Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side.  <br>
+The Internet Archive is a non-profit digital library. They allow people to check out digital copies of books not exceeding the number of physical copies that they own. They claim that this service is no different from conventional libraries, which do not require additional licenses to lend books.
+<br>
+What other legal case is similar? Compare and contrast the two cases <br>
+One similar legal case is Authors guild vs Google. This case involved Googles library project, where books were digitized to be made available online. The Authors guild sued and claimed Google was scanning and displaying parts of copywritten books without permission. In 2013 the court ruled in favor of Google, stating the library project constituted fair use. They highlighted the public benefit, where out of print books were made accessible to a wider audience. Both of these case delve into implications of digital tech on traditional copyright law & the balance between copyright  public access to knowledge. 
 Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion? <br>
+If I was the judge in Hachette v Electronic Frontier Foundation, I would rule in favor of the Internet Archive. One convincing argument in favor of EFF is that they help to foster research and learning by allowing patrons access books and "keep books in circulation when their publishers have lost interest." The rule that Internet Archive only lends digital copies equal to the number the book they physically own make this practice no different to traditional libraries. <br>
 Suppose you wanted to train a GPT based on the code and written work of you and your classmates.
 What ethical questions and considerations would come up for you in this process?
