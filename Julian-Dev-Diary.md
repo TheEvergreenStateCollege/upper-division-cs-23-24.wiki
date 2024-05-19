@@ -475,3 +475,11 @@ The tokens that have smaller integers are associated with frequently used words.
 ```
 ---
 ## Human Writing 
+### How does this case relate to selecting training datasets for GPTs, such as our final project in this class? <br>
+Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged). <br>
+Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side of this case (the party defending against claims that they have done anything wrong).  <br>
+What other news event or legal case is similar to this case that is interesting to you? <br>
+Compare and contrast the two cases. How are they similar and how are they different? <br>
+Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion? <br>
+Suppose you wanted to train a GPT based on the code and written work of you and your classmates.
+What ethical questions and considerations would come up for you in this process?
