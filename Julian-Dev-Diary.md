@@ -461,7 +461,7 @@ Looking up an unrecognized word in a hash table and providing an '<unk>' token p
 What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?  <br>
 
 The tokens that have smaller integers are associated with frequently used words. Larger token ID's correspond with more rare words. Suffixes  (like "lit" in "sunlit") do not have a space before them when decoded.
-Function decode(token_ids):
+```Function decode(token_ids):
     Initialize an empty string 'sentence'
     Loop through each 'id' in 'token_ids':
         Convert 'id' to its corresponding token
@@ -472,5 +472,6 @@ Function decode(token_ids):
                 Append the token to 'sentence' without a space
             Else:
                 Append a space followed by the token to 'sentence'
+```
 ---
 ## Human Writing 
