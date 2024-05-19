@@ -425,7 +425,52 @@ That creativity is impossible to define because in its definition you confine it
 ---
 <a id="HW6"></a>
 ## Homework 6
-###Question 5 
-What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?
+### Question 1 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/8c917df0-d337-4f28-b353-86c76378efeb)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/db15ce76-aa25-4af4-9aaa-799e5285b202) 
+---
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/c38aaa0b-7f95-4760-b953-af3ee1f9ac87)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/e5f7bf66-ec34-4a45-83cc-374074d72b27)
 
-The tokens that have smaller integers might be words that are more frequently used. Larger token ID's correspond with more rare words. 
+### Question 2 
+What are the two special tokens added to the end of the vocabulary shown in the tokenizer below? What are their token IDs?
+'unk' ID 783 signifies a word unknown in the tokenizers vocabulary 
+'<endoftext>' allows the model to recognize the end of a sequence. This can be useful to indicate boundaries of scope of the context. 
+
+### Question 3 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/8f4f88f8-a368-48a2-a3eb-f56574c965cb)
+The '<endoftext>' token is used to separate the documents. Prior to concatenation this dataset was composed of four original documents. 
+
+### Question 4
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/d1c12690-8c55-43f3-9e17-ee716340bf13)
+BPE's tokenizer which breaks down words into smaller units allows ML models to expand vocabulary and improve performance. 
+
+1. It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano". <br>
+Breaking down words into smaller units allows could potentially allow the model to understand the context/ semantics amongst words. <br>
+2. This approach can work in any language, not just English.<br>
+BPE operates on sequences of characters as opposed to langauge specific rules. <br>
+3. All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.<br>
+As long as rules stay consistent, words will always be tokenized in the same way. <br>
+4. The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.<br>
+The model handling words it has not seen during training could be beneficial when handing technical concepts<br>
+
+5. It is easier than looking up the word in a hashtable, not finding it, and using a single unknown special token.<br>
+Looking up an unrecognized word in a hash table and providing an '<unk>' token provides no insight into the words meaning. Breaking down words into sub-units could potentially allow the model to understand context/ semantics <br>
+
+###Question 5 
+What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?  <br>
+
+The tokens that have smaller integers are associated with frequently used words. Larger token ID's correspond with more rare words. Suffixes  (like "lit" in "sunlit") do not have a space before them when decoded.
+Function decode(token_ids):
+    Initialize an empty string 'sentence'
+    Loop through each 'id' in 'token_ids':
+        Convert 'id' to its corresponding token
+        If it's the first token:
+            Add it directly to 'sentence'
+        Else:
+            If the token is a continuation of the previous word:
+                Append the token to 'sentence' without a space
+            Else:
+                Append a space followed by the token to 'sentence'
+---
+## Human Writing 
