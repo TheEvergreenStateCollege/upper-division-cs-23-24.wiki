@@ -13,6 +13,7 @@
 [4](#HW4)<br>
 [5](#HW5)<br>
 [6](#HW6)<br>
+[7](#HW7)<br>
 ---
 
 <a id="LW5"></a>
@@ -484,3 +485,35 @@ What other legal case is similar? Compare and contrast the two cases <br>
 One similar legal case is Authors guild vs Google. This case involved Googles library project, where books were digitized to be made available online. The Authors guild sued and claimed Google was scanning and displaying parts of copywritten books without permission. In 2013 the court ruled in favor of Google, stating the library project constituted fair use. They highlighted the public benefit, where out of print books were made accessible to a wider audience. Both of these case delve into implications of digital tech on traditional copyright law & the balance between copyright  public access to knowledge. 
 Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion? <br>
 If I was the judge in Hachette v Electronic Frontier Foundation, I would rule in favor of the Internet Archive. One convincing argument in favor of EFF is that they help to foster research and learning by allowing patrons access books and "keep books in circulation when their publishers have lost interest." The rule that Internet Archive only lends digital copies equal to the number books they own physically make this practice no different from traditional libraries. <br>
+---
+<a id="HW7"></a>
+## Homework 7 
+### Question 0 
+A "One Hot Encoding" is a way to turn categories into a format that computers can work with. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/305667de-4dbc-4d15-9f69-00eeea41abb8)
+The second matrix in this example represents a "One Hot Encoding." Algorithms usually require a numerical input. In the example, 2 is represented by 0010. This allows the computer to assign the category to a numeric format. 
+### Question 1 
+What is an (x,y) training example (in English)? <br>
+x (input): data <br>
+y (output): desired result/ target 
+### Question 2 
+Max_length in:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/352fb2c0-6b02-416c-b147-a430b8c96a6c) <br>
+Stride:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/237ea3bc-e7ac-43bb-afe9-700b8bc082a1) <br>
+Batch Size: 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/cccbf3ae-0ed7-4d12-8f90-4e9dca3ba30e)
+### Question 3 
+What if the embeddings matrix took you from a vocabulary size of 7 to an output dimension of 128. What is the shape of that matrix? <br>
+Each word would be represented by a 128 dimensional Vector. Each of the 128 collums represent a dimension of the feature space where the words are embedded. Each row corresponds to one word. Ans: 7*128
+### Question 4 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/20453257-b201-4639-97a5-f94ba7f63513)
+If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12, what is the shape of the output matrix when we embed a batch of 8 chunks? <br>
+The resulting matrix would be 8*12. The embedding matrix takes each of the 8 chunks and transfroms it into a 12 dimensional vector. Each chunk represents token from the vocabulary of size 6 
+### Question 5
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/9ee3e777-40b0-481e-a3a2-f78ed9150bbb)
+Your vocabulary has six unique token ID's. The embedding output dimension is four. 
+
+
+
+
