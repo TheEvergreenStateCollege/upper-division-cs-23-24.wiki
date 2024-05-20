@@ -1,4 +1,8 @@
 ![thing](8.1a.png)
+![thing](/.morgans_diary/Chapter8_Screenshots/8.1a.png)
+
+![thing](/.morgans_diary/Chapter8_Screenshots/8.1a.png)
+![thing](Chapter8_Screenshots/8.1a.png)
 
 
 
