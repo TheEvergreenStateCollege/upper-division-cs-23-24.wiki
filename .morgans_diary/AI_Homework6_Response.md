@@ -70,13 +70,21 @@ like "Pn-eu-mono-ul-tra-micro-scopic-silico-volcano-conio-sis".
 For each choice
 below, explain why it is an advantage of disadvantage of this
 approach.
+<table>
 
-* It lets the GPT learn connections between the long word and shorter
-words based on common parts, like "pneumonia", "microscope", or "volcano".
-* This approach can work in any language, not just English.
-* All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
-* The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
-* It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.
+<tr><td>It lets the GPT learn connections between the long word and shorter
+words based on common parts, like "pneumonia", "microscope", or "volcano".</td><td>This is an advantage, because it allows GPT to understand the relationship between words with shared prefixes, suffixes, and roots.</td></tr>
+<tr><td>This approach can work in any language, not just English.</td><td>This is an advantage, because it's inclusive and allows access to a broader set of data.</td></tr>
+<tr><td>
+* All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.</td><td>hello</td></tr>
+<tr><td>The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.</td><td>This can be an advantage, because the system won't crash and will instead have the opportunity to accomplish a process similar to humans: use "context clues" to guess at the word meaning. However, the disadvantage could misinterpret a word or its use. </td></tr>
+<tr><td>It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.</td><td>hello</td></tr>
+
+</table>
+
+
+
+
 
 5. A BPE tokenized encoding is shown below with successively longer lists of token IDs.
 
