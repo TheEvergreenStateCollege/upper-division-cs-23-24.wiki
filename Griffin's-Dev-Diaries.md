@@ -10,6 +10,7 @@
 
 ## SC:
 * Git Tac Toe: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Git-Tac-Toe
+* SC HW 1: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-1-Griffin-Loiselle
 * SC HW 2: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-2-Griffin-Loiselle
 * SC HW 3: 
 * SC HW 6: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-HW-06
