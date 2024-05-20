@@ -42,20 +42,21 @@ comment line `// I AM NOT DONE`
 
 Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d.
 
-## Part 3. Rustwasm Game of Life (30 points)
+## Part 3. Rustwasm Game of Life (50 points)
 
 Our main project for the remainder of the quarter will be implementing Conway's Game of Life, 
 a cellular automata simulation and pixel art experience.
 
-For this homework, read through [the Rustwasm Book's tutorial](https://rustwasm.github.io/docs/book/game-of-life/introduction.html) including Chapters 1, 2, 3, and 4, up to Section 4.4,
+For this homework, read through [the Rustwasm Book's tutorial](https://rustwasm.github.io/docs/book/game-of-life/introduction.html) including up to Sections 4.5, 4.6, 4.7
 as shown in the screenshot below.
 
-<img width="256" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2a206717-8704-4227-9d33-eafd288e19bb">
+<img width="244" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/db450211-059e-436e-969a-512ccb1f9c09">
 
-In your local copy of the class monorepo `upper-division-cs`, create a personal assignments directory
+In your local copy of the class monorepo `upper-division-cs`, use you personal assignments directory
+that you created [in the previous assignment]().
 
 ```
-cd <repo_dir>/sc-24sp/assignments/<your_github_usernames>
+cd <repo_dir>/sc-24sp/assignments/<your_github_usernames>/wasm-game-of-life
 ```
 
 ### Additional Setup
@@ -82,21 +83,23 @@ cargo install cargo-generate
 
 Follow the instructions in the Rustwasm Book's setup, including running `cargo generate`.
 
-This part of the homework is complete when you can take a screenshot like the following,
-at the end of Section 4.4.
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/106fe54a-c027-449d-a187-7f44e68eeeb4)
+This part of the homework is complete when you complete the following five parts,
+including dev diary entries, which should include code snippets and screenshots
+similar to those shown below.
 
 At the end of each work session, and for your homework submission, commit and push using our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow).
 
-* 10 points for committing any code that makes progress towards Section 4.4 in the book listings
-* 10 points for committing code that compiles
-* 10 points for code that produces the web visualization above
+[Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first, and link to a page or section called `## <today's date> <yourusername>-SC-HW-08`
 
-## Part 4. Dev Diary (40 points)
+* 10 points for committing code that solves equivalent problems to Section 4.5 (testing)
+* 10 points for committing code that solves equivalent problems to that in Section 4.6 (debugging)
+* 10 points for adding a screenshot to your dev diary similar to the below
 
-[Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a113bcb9-2e8d-4c70-bd06-0dfe2ebf1599)
 
-Add a dev diary entry with screenshots of your quizzes from the Rust Book after you pass them, and add markdown text explaining your answer to each quiz question.
+* 10 points for committing code that solves equivalent problems to that in Section 4.7 (interactivity)
+* 10 points for doing exercises in Secton 4.7 and describing in a dev diary entry.
+
+<img width="798" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/adac648e-5082-48ee-825e-b568bc854254">
 
 Document any challenges or successes you experience as you complete the Rustwasm Game of Life above.
