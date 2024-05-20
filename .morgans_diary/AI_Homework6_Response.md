@@ -2,40 +2,32 @@
 _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9006)_
 ***
 
-# AI Homework 06
-
-[Back to AI Self-Hosting]()
-
-## AI Reading
-
-Read the second half of Chapter 2 in the Raschka LLM book,
-from Section 2.6 until the end.
-
-Read Appendix A in the same book, up to and including Section A.5,
-on PyTorch and tensors.
-
-Attempt a response to the following questions in a [dev diary entry](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries).
-
 ### Questions
-
+<details>
+<summary>
 1. Match each of the red or the blue diagram below with one
 of the following processes:
-
+</summary><br>
 * **Encoding text from words to token IDs (integers). -->**
 <img width="500" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/df9a3bb3-cf44-41d8-84b4-cce55554d474">
 
 
 * **Decoding from token IDs (integers) to words. -->**
 <img width="497" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7b116282-c1ad-475e-b554-8d260207bd85">
+</details>
 
+<details>
+<summary>
 2. What are the two special tokens added to the end of the vocabulary shown in the tokenizer below? What are their token IDs?
-
+</summary><br>
 <img width="499" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8103b081-484b-4a0a-8b20-f1a0b772b3cf">
 
 **<|unk|> : Token ID 783. Indicates a word that's not in the tokenized dataset's input vocabulary.**
 
 **<|endoftext|> : Token ID 784. Indicates end of text.**
-
+</details>
+<details>
+<summary>
 3. The following diagram shows multiple documents being
 combined (concatenated) into a single large document to
 provide a high-quality training dataset for a GPT.
@@ -43,15 +35,17 @@ provide a high-quality training dataset for a GPT.
 What is the special token that separates the original
 documents in the final combined dataset? How can you tell
 how many original documents were combined into this dataset?
-
+</summary><br>
 <img width="500" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8bb174be-220f-4b86-89ac-d2edc3548e81">
 
 <b>The <|endoftext|> token seperates original documents, so counting the number of times this token occurs would demonstrate the number of original documents in a combined dataset. </b>
-
+</details>
+<details>
+<summary>
 4. Using the byte-pair-encoding tokenizer, unknown words
 are broken down into single and double-letter pairs.
 
-<img width="594" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/0ebf9b2a-45f7-42d1-b318-f1d01315c80e">
+<img width="300" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/0ebf9b2a-45f7-42d1-b318-f1d01315c80e">
 
 What are some of the advantages of this approach?
 Let's use the example of a long, but unusual word,
@@ -59,9 +53,8 @@ Let's use the example of a long, but unusual word,
 might be broken down into smaller word parts 
 like "Pn-eu-mono-ul-tra-micro-scopic-silico-volcano-conio-sis". 
 
-For each choice
-below, explain why it is an advantage of disadvantage of this
-approach.
+For each choice below, explain why it is an advantage of disadvantage of this approach.
+</summary>
 <table>
 
 <tr><td>It lets the GPT learn connections between the long word and shorter
@@ -73,11 +66,10 @@ All words are broken down in the same way, so the process is deterministic and r
 <tr><td>It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.</td><td>This is an advantage, because it allows for less words to end up in the forbidden land of unk tokens. On the flip side, the result is that words that might not benefit from being broken down could be misinterpreted; i.e. "flower" broken into "flow" and "er" might have a meeting unrelated to the petaled fuana.</td></tr>
 
 </table>
+</details>
 
-
-
-
-
+<details>
+<summary>
 5. A BPE tokenized encoding is shown below with successively longer lists of token IDs.
 
 The code that produced it is
@@ -115,7 +107,7 @@ Python programmer writing the `tokenizer.decode` method that produced
 the English string below from a list of integers, how would you
 implement the feature of letting these "sub-word" tokens join the
 sentence with or without a space?
-
+</summary>
 <b>
 Words that are more popular - in our example "the", "In", and "of" - have the smallest token id value. 
 
@@ -124,5 +116,6 @@ It's hard to determine a pattern for the words that contain multiple tokens. The
 The tokens "terraces" and "unknown" are more perplexing - "terraces" is two tokens, "terr" and "aces". Each word does not contain meaning on its own, and the meaning of "aces" doesn't contribute much to the meaning of "terraces". 
 
 Following the pattern of "terraces", one would expect "unknown" to be broken down into two tokens. Strangely enough it isn't....</b>
+</details>
 
 ## Human Writing
