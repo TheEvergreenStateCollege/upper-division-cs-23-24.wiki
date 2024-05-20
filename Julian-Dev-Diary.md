@@ -513,7 +513,14 @@ The resulting matrix would be 8*12. The embedding matrix takes each of the 8 chu
 ### Question 5
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/9ee3e777-40b0-481e-a3a2-f78ed9150bbb)
 Your vocabulary has six unique token ID's. The embedding output dimension is four. 
+---
+## Human Writing 
+### Summarize the main point or thesis 
+AI energy article: 
+" In West Des Moines, Iowa, a giant data-centre cluster serves OpenAI’s most advanced model, GPT-4. A lawsuit by local residents revealed that in July 2022, the month before OpenAI finished training the model, the cluster used about 6% of the district’s water"
+"globally, the demand for water for AI could be half that of the United Kingdom by 2027."
+The scale of generative AI systems is having drastic environmental effects. Standards should be set for the enviorenmental impact of AI. I agree that legislators should incentivise these companies to create more effecient models. This can be done through setting benchmarks for energy and water consumption. If open AI for example uses significantly less resources than is the standard 
 
-
+permacomputing article:
 
 
