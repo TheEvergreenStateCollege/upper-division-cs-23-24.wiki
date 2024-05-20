@@ -1,11 +1,6 @@
-### AI Homework Week 3
-_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9003)_
-***
-
 **"Deep Learning" Responses:**
 <details>
   <summary>1. What is connectionism and the distributed representation approach? How does it relate to the MNIST classification of learning the idea of a circle, regardless of whether it is the top of the digit 9 or the top / bottom of the digit 8?</summary>
-
 “Connectionism” is a term that was used for deep learning in the 80s and 90s. The term connecionism was popularized when it was used to describe a type of deep learning based around the distributed representation approach. According to this approach, the target becomes sets of features which indicate the output, instead of the output themselves.
 
 Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, the intermediate layers may have more to do with the features they’re extracting – like the loops found in 6, 8, 9 or 0 – or the horizontal lines in 2, 4, or 7.
@@ -23,8 +18,7 @@ Although in the MNIST dataset the 10 target nodes do represent the 10 outputs, t
     
    <details>
         <summary>3. How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate? (You may use a search engine or an AI chat itself to speculate).</summary>
-       
-According to figure 1.11, the biggest AI supercomputer had between 10⁶ and 10⁷ neurons. The human brain was listen of have 10^10. Super computers today have 1.15 billion, or a little more than 10^9 billion neurons. 
+       According to figure 1.11, the biggest AI supercomputer had between 10⁶ and 10⁷ neurons. The human brain was listen of have 10^10. Super computers today have 1.15 billion, or a little more than 10^9 billion neurons. 
     </details>
     
 
@@ -33,7 +27,6 @@ According to figure 1.11, the biggest AI supercomputer had between 10⁶ and 10�
     <summary>4. Let's say you are training your neural network on pairs of where is a training datapoint (an image in MNIST) and _ is the correct label for _. 
     Why does the neural network, before you've trained it on the first input, output "trash", or something that is very far from the corresponding _? 
  </summary>
-
 An untrained neural network on the first run is initialized with randomized weight values. As more epochs or batches run through the network and the weights are updated according to their similarity to the output (label) the results of the input will more closely match the label.
     </details>
 
@@ -44,7 +37,6 @@ For example (p,q,r) is a tensor of third rank, with p along the first dimension 
   [5,6,7,8],
   [9,10,11,12]]
 )</summary>
-
 Answer: (1, 3, 4)
     </details>
 
@@ -52,7 +44,6 @@ Answer: (1, 3, 4)
 net = Network([7,13,2])
 What is the shape of the self.weights and self.biases members in the constructor of Network? Use the same shape notation as in the previous question.
 </summary>
-
 I’m glad you asked this question because I always get confused by this...
                   self.weights.shape :
                           layer 1(between a0 and a1): (7, 13),
@@ -65,7 +56,6 @@ I’m glad you asked this question because I always get confused by this...
 
 <details>
      <summary>7. From the notes, answer this question ordering the given outputs in terms of the cost function they give out.</summary>
-
 Answer: B > A  > C > D
 B – No error-cost, because all outputs are marked correctly.
 A – Some error-cost because 4 in not marked. The rest of the outputs are marked correctly.
@@ -93,6 +83,3 @@ D – Lots of error cost. Dead wrong for every output marker.
 
 **Human Response**
 :book: [HumanPrompt(Week 3)](AI_Hmwk3_HumanPrompt) :book:
-
-
-:books: [return to diary homepage...](Morgan-Dev-Diary) :book: 
