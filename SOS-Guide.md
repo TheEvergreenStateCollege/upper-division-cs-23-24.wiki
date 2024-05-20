@@ -31,6 +31,7 @@
 - [ ] [SC Lab 5](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%902024%E2%80%9004%E2%80%9029%E2%80%90Afternoon)
 - [ ] [SC Lab 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9006%E2%80%90Afternoon)
 - [ ] [SC Lab 7](https://canvas.evergreen.edu/courses/6250/assignments/119824)
+- [ ] [SC Lab 8](https://canvas.evergreen.edu/courses/6250/assignments/120084)
 
 Note: If you make a copy, boxes can be marked like so:
 - [ ] Snakes give milk
