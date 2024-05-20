@@ -12,7 +12,6 @@
 * Git Tac Toe: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Git-Tac-Toe
 * SC HW 1: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-1-Griffin-Loiselle
 * SC HW 2: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-HW-2-Griffin-Loiselle
-* SC HW 3: 
 * SC HW 6: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-HW-06
 * SC 05/6 afternoon: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-05-6-afternoon
 * SC Guessing Game: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Guessing-Game-%E2%80%90-Griffin-Loiselle
