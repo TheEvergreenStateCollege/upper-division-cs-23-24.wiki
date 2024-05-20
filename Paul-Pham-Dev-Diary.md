@@ -1,5 +1,42 @@
 # Paul Pham Dev Diary
 
+## 2024-05-20 SC Week 08 Prep
+
+I found the step I was missing [from the tutorial](https://rustwasm.github.io/docs/book/game-of-life/hello-world.html#putting-it-into-a-web-page)
+to connect our webpack'd web app to our custom wasm file.
+
+I made a change to the `lib.rs` Rust application
+
+<img width="484" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/72bbb901-856a-419a-916c-c81b3dbc2935">
+
+and re-ran
+
+```
+wasm-pack build
+```
+
+I did have to install it again
+
+```
+cargo install wasm-pack
+```
+
+which I believe is because GitPod only persists certain temporary layers within its Dockerfile, which are those that are tracked inside the git repo.
+
+I changed the greet message in `www/index.js`, ran
+
+```
+npm run build
+```
+to webpack it, and
+
+```
+npm start
+```
+to serve it and made the web app available locally.
+
+<img width="493" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bb08d808-404e-47b3-8ce3-f159f5d6a239">
+
 ## 2024-05-16 AI Week 07 Lab
 
 Starting Chapter 3, to train simple attention weights.
