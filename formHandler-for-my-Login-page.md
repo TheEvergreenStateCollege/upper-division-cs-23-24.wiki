@@ -98,4 +98,42 @@ In your main function, print out the size of the addresses, the number of Street
 ![Screenshot (559)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/395da4fe-ec3e-4730-83e4-f5f64b673495)
 ![Screenshot (560)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/7e6ca465-abf9-46e5-91be-9ae8140960a7)
 
+## 05/20/22024
+
+### Conway's Game of Life
+
+Rust toolchain:<br>
+
+
+` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
+
+
+```
+rustup --version
+rustc --version
+cargo --version
+
+```
+next:<br>
+
+` curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh `
+
+next:<br>
+
+` cargo install cargo-generate `
+
+next:<br>
+
+` npm install npm@latest -g `
+
+Clone the Project:<br>
+
+` cargo generate --git https://github.com/rustwasm/wasm-pack-template `
+
+The new project name will be:<br>
+
+
+`wasm-game-of-life`
+
+
 
