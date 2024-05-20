@@ -1,5 +1,7 @@
 # Chapter 8: Common Collections (Vector, 
 
+https://canvas.evergreen.edu/courses/6250/assignments/119632
+
 ##  Vector
 - a collection that stores values of the same type
 - mutable
