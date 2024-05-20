@@ -15,6 +15,7 @@
 * SC HW 6: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-HW-06
 * SC 05/6 afternoon: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-SC-05-6-afternoon
 * SC Guessing Game: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Guessing-Game-%E2%80%90-Griffin-Loiselle
+* Game of Life: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin's-Game-of-Life
 
 
 
