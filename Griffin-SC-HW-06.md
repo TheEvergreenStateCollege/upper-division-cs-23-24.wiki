@@ -39,12 +39,22 @@ v is a vector, and 5 is added to the vector <br>
 ### Referencing a Vector:
 There are two ways: indexing and the **get** method. 
 
-### Vector Quiz:
+Example of indexing: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8cd24663-9f47-4a19-8d10-c716cd89bec8)
+
+
+### Vector Quiz 1:
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a5194731-8309-4d99-9110-9afa82debf92)
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/0de5c533-9e69-4a7f-b1bc-c97024372751)
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/e9685ce6-689b-4e64-bdb2-60c73ad5769f)
 
+
+### Vector Quiz 2:
+
+## Strings
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8e2a8765-73f1-4494-a594-238edec19a78)
 
 
