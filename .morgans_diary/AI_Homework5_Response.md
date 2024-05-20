@@ -3,15 +3,6 @@ _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper
 ***
 ### Chapter 1 Questions
 
-- [ ] 8
-
-Chapter 2:
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 4
-
-
 <details>
     <summary>1. What is the difference between a GPT and an LLM? Are the terms synonymous?</summary>
 
@@ -141,23 +132,60 @@ Answer selected in <b>bold</b>
 
 <details>
 <summary>     
-1. Why can't LLMs operate on words directly? (Hint: think of how the MNIST neural network works, with nodes that have weighted inputs, that are converted with a sigmoid, and fire to the next layer. These are represented as matrices of numbers, which we practiced multiplying with Numpy arrays. The text-to-speech system TTS similarly does not operate directly on sound data.)</summary>
+1. Why can't LLMs operate on words directly? (Hint: think of how the MNIST neural network works, with nodes that have weighted inputs, that are converted with a sigmoid, and fire to the next layer. These are represented as matrices of numbers, which we practiced multiplying with Numpy arrays. The text-to-speech system TTS similarly does not operate directly on sound data.)</summary><br>
+LLMs needs to operate mathematically on its input to predict an output, so all words needs to be tokenized to prepare them as input. 
+</details>
+
+
+<details>
+<summary>     
+2. What is an embedding? What does the dimension of an embedding mean?</summary><br>
+<b>An embedding is a vector representation of a token - the dimension of the embedding represents the length of this vector.</b>
 </details>
 <details>
 <summary>     
-2. What is an embedding? What does the dimension of an embedding mean?</summary>
+3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"? What is it for GPT-3?</summary><br>
+<table>
+
+<tr>
+<td></td>
+<td>dimension</td>
+</tr>
+<tr>
+<td>"The Verdict"</td>
+<td>256</td>
+</tr>
+<tr>
+
+<td>GPT-3</td>
+<td>12,228</td>
+</tr>
+</table>
 </details>
 <details>
 <summary>     
-3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"? What is it for GPT-3?</summary>
-</details>
-<details>
-<summary>     
-4. Put the following steps in order for processing and preparing our dataset for LLM training</summary>
-A. Adding position embeddings to the token word embeddings 
-B. Giving unique token IDs (numbers) to each token. 
-C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" 
-D. Converting token IDs to their embeddings, for example, using Word2Vec
+4. Put the following steps in order for processing and preparing our dataset for LLM training</summary><br>
+<table>
+<tr>
+<td>1.</td>
+<td>C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" </td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td> B. Giving unique token IDs (numbers) to each token. </td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td> D. Converting token IDs to their embeddings, for example, using Word2Vec</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>A. Adding position embeddings to the token word embeddings </td>
+</tr>
+</table>
 </details>
 
 ### Human Writing
