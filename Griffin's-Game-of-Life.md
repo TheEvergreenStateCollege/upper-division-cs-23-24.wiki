@@ -24,7 +24,8 @@ The Rust Toolchain: <br>
 * **Cargo-generate**  – used to create new cargo projects based on a template <br>
 Command to install: cargo install cargo-generate
 * **Npm** – a package manager for JavaScript
-Setup npm: https://docs.npmjs.com/getting-started
+Setup npm: https://docs.npmjs.com/getting-started <br>
+or use command: npm install -g npm
 
 ### Hello, World!
 
