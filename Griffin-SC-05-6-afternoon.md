@@ -1,4 +1,10 @@
-# Step 0:
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9006%E2%80%90Afternoon
+
+##  Step 0:
+copy code.
+
+## Step 1:
+
 
 
 Things I learned: <br>
