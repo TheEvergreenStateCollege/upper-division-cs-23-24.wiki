@@ -37,6 +37,7 @@ _-_ Labwork _-_
 - [ ] :sparkles:  [SC Lab Report (Week 1)](SC_LabReport_Week1) :sparkles:
 - [ ] :space_invader:  [SC Lab Report (Week 2)](SC_LabReport_Week2) :space_invader:
 - [ ] :droplet:  [SC Lab Report (Week 5)](SC_LabReport_Week5) :droplet:
-- [ ] :1234:   [SC Lab Report (Week 6)](SC_LabReport_Week6) :1234:
+- [X] :1234:   [SC Lab Report (Week 6)](SC_LabReport_Week6) :1234:
+- [X] :fire: [SC Lab Report (Week 7)](SC_LabReport_Week7) :fire:
 
 
