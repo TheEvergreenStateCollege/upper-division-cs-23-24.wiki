@@ -1,11 +1,3 @@
-![thing](8.1a.png)
-![thing](/.morgans_diary/Chapter8_Screenshots/8.1a.png)
-
-![thing](/.morgans_diary/Chapter8_Screenshots/8.1a.png)
-![thing](Chapter8_Screenshots/8.1a.png)
-
-
-
 ### AI Homework Week 6
 _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9006)_
 ***
@@ -74,11 +66,11 @@ approach.
 
 <tr><td>It lets the GPT learn connections between the long word and shorter
 words based on common parts, like "pneumonia", "microscope", or "volcano".</td><td>This is an advantage, because it allows GPT to understand the relationship between words with shared prefixes, suffixes, and roots.</td></tr>
-<tr><td>This approach can work in any language, not just English.</td><td>This is an advantage, because it's inclusive and allows access to a broader set of data.</td></tr>
+<tr><td>This approach can work in any language, not just English.</td><td>This is an advantage, because it's more inclusive, allowing the GPT access to a broader set of data.</td></tr>
 <tr><td>
-* All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.</td><td>hello</td></tr>
+All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.</td><td>The advantage of this is stability and a feeling of general safety and wellbeing, just as all deterministic outputs provide us.</td></tr>
 <tr><td>The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.</td><td>This can be an advantage, because the system won't crash and will instead have the opportunity to accomplish a process similar to humans: use "context clues" to guess at the word meaning. However, the disadvantage could misinterpret a word or its use. </td></tr>
-<tr><td>It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.</td><td>hello</td></tr>
+<tr><td>It is easier than looking up the word in a hashtable, not finding it, and using a single `<|unk|>` unknown special token.</td><td>This is an advantage, because it allows for less words to end up in the forbidden land of unk tokens. On the flip side, the result is that words that might not benefit from being broken down could be misinterpreted; i.e. "flower" broken into "flow" and "er" might have a meeting unrelated to the petaled fuana.</td></tr>
 
 </table>
 
