@@ -34,9 +34,9 @@ _-_ Homework _-_
 - [ ] :+1: [SC Homework 7 Response](SC_Homework7_Response) :+1:
 
 _-_ Labwork _-_
-- [ ] :sparkles:  [SC Lab Report (Week 1)](SC_LabReport_Week1) :sparkles:
-- [ ] :space_invader:  [SC Lab Report (Week 2)](SC_LabReport_Week2) :space_invader:
-- [ ] :droplet:  [SC Lab Report (Week 5)](SC_LabReport_Week5) :droplet:
+- [X] :sparkles:  [SC Lab Report (Week 1)](SC_LabReport_Week1) :sparkles:
+- [X] :space_invader:  [SC Lab Report (Week 2)](SC_LabReport_Week2) :space_invader:
+- [X] :droplet:  [SC Lab Report (Week 5)](SC_LabReport_Week5) :droplet:
 - [X] :1234:   [SC Lab Report (Week 6)](SC_LabReport_Week6) :1234:
 - [X] :fire: [SC Lab Report (Week 7)](SC_LabReport_Week7) :fire:
 
