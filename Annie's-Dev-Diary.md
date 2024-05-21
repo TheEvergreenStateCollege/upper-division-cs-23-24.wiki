@@ -134,7 +134,6 @@ The func rerender calls, the display would show the current buffer. Like if I pr
         buttonClick(event.target.innerText);
     });
 }
-
 init();`
 
 When a button inside this element is clicked, the func buttonClick is called with the inner text of the clicked button as an argument.
