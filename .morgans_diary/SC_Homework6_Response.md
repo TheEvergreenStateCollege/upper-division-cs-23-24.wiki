@@ -4,3 +4,4 @@ _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper
 
 Chapter 08 and 09 Quizzes and Screenshots
 
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC_LabReport_Week2
