@@ -524,6 +524,7 @@ AI energy article:
 "globally, the demand for water for AI could be half that of the United Kingdom by 2027."
 The scale of generative AI systems is having drastic environmental effects. Standards should be set for the enviorenmental impact of AI. I agree that legislators should incentivise these companies to create more effecient models. This can be done through setting benchmarks for energy and water consumption. If open AI for example uses significantly less resources than is the standard 
 <br>
+<br>
 permacomputing article: 
 In the permacomputing article, the author, Ville-Matias discuses how permaculture ideas should be applied to the computer world.
 In summary permaculture is the development of agriculture systems to be self sufficient and sustainable. Due to a number of factors, progress in the digital world has been been the polar opposite of these practices. 
