@@ -2,12 +2,12 @@ Placeholder text (sua trang nay them cua chi la duoc, nhan cai nut edit ben goc 
 
 Great start, Annie (em co gang cho ket qua thanh cong nhe.)
 
-# ## ### Homework 2 ### ## # ### ## #  
+# ## ### Homework 2 ### ## #  
 
-"let buffer = "0";
+`let buffer = "0";
 let runningTotal = 0;
 let previousOperator = null;
-const screen = document.querySelector('.screen');"
+const screen = document.querySelector('.screen');`
 
 * buffer: Holds the current input value as a string.
 * runningTotal: Keeps track of the cumulative total during calculations.
@@ -16,7 +16,7 @@ const screen = document.querySelector('.screen');"
 
 ------buttonClick------
 
-'function buttonClick(value) {
+`function buttonClick(value) {
     console.log(value);
     if (isNaN(parseInt(value))) {
         handleSymbol(value);
@@ -24,7 +24,7 @@ const screen = document.querySelector('.screen');"
         handleNumber(value);
     }
     rerender();
-}'
+}`
 
 * If the clicked value is symbol, it ==> handleSymbol.
 * If the clicked value is a number, it ==> handleNumber.
@@ -32,20 +32,20 @@ const screen = document.querySelector('.screen');"
 
 --------handleNumber-------
 
-'function handleNumber(number) {
+`function handleNumber(number) {
     if (buffer === "0") {
         buffer = number;
     } else {
         buffer += number;
     }
-}'
+}`
 
 * If the buffer is "0", it replaces it with the clicked number.
 * Otherwise, it appends the clicked number to the buffer.
 
 --------handleSymbol-------
 
-'function handleSymbol(symbol) {
+`function handleSymbol(symbol) {
     switch (symbol) {
         case "AC":
             buffer = "0";
@@ -73,7 +73,7 @@ const screen = document.querySelector('.screen');"
             handleMath(symbol);
             break;
     }
-}'
+}`
 
 * AC: clear the calc by resetting the buffer to "0".
 * = : computes the result using the last operator, updates the buffer, or resets the running total.
@@ -82,7 +82,7 @@ const screen = document.querySelector('.screen');"
 
 ------handleMath--------
 
-'function handleMath(value) {
+`function handleMath(value) {
     if (buffer === "0") {
         return;
     }
@@ -94,7 +94,7 @@ const screen = document.querySelector('.screen');"
     }
     previousOperator = value;
     buffer = "0";
-}' 
+}`
 
 * If the buffer is not zero, it converts the buffer to an integer by using parseInt.
 * It updates the running total based on the previous operator and current buffer.
@@ -102,7 +102,7 @@ const screen = document.querySelector('.screen');"
 
 -----flushOperation-------
 
-'function flushOperation(intBuffer) {
+`function flushOperation(intBuffer) {
     if (previousOperator === '+') {
         runningTotal += intBuffer;
     } else if (previousOperator === '-') {
@@ -112,7 +112,7 @@ const screen = document.querySelector('.screen');"
     } else {
         runningTotal /= intBuffer;
     }
-}'
+}`
 Checks the value of the previousOperator:
 * If it's '+', it adds the intBuffer to the runningTotal.
 * If it's '-, it subtracts the intBuffer from the runningTotal.
@@ -121,21 +121,21 @@ Checks the value of the previousOperator:
 
 -------rerender-------
 
-'function rerender() {
+`function rerender() {
     screen.innerText = buffer;
-}'
+}`
 
 The func rerender calls, the display would show the current buffer. Like if I press the button number 1, the buffer would update to number 1, then call the func rerender, and it sets the screen.innerText to number 1. 
 
 -------------init---------
 
-'function init() {
+`function init() {
     document.querySelector('.calc-buttons').addEventListener("click", function(event) {
         buttonClick(event.target.innerText);
     });
 }
 
-init();'
+init();`
 
 When a button inside this element is clicked, the func buttonClick is called with the inner text of the clicked button as an argument.
 The func init is called to set up the event listener when the script is loaded. This allows the calculator to respond to button clicks and perform calculations. 
