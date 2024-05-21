@@ -476,7 +476,9 @@ The tokens that have smaller integers are associated with frequently used words.
 ```
 ---
 ## Human Writing 
+
 Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged). <br>
+
 From the perspective of Hachette and the publishers the CDL lending program is costing them "millions of dollars in revenue." Readers who would otherwise purchase the book full price are instead renting the title for free. The publishers argue that issuing temporary digital licenses is not equivalent to standard library lending. <br>
 Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side.  <br>
 The Internet Archive is a non-profit digital library. They allow people to check out digital copies of books not exceeding the number of physical copies that they own. They claim that this service is no different from conventional libraries, which do not require additional licenses to lend books.
@@ -517,10 +519,11 @@ Your vocabulary has six unique token ID's. The embedding output dimension is fou
 ## Human Writing 
 ### Summarize the main point or thesis 
 AI energy article: 
+
 " In West Des Moines, Iowa, a giant data-centre cluster serves OpenAI’s most advanced model, GPT-4. A lawsuit by local residents revealed that in July 2022, the month before OpenAI finished training the model, the cluster used about 6% of the district’s water"
 "globally, the demand for water for AI could be half that of the United Kingdom by 2027."
 The scale of generative AI systems is having drastic environmental effects. Standards should be set for the enviorenmental impact of AI. I agree that legislators should incentivise these companies to create more effecient models. This can be done through setting benchmarks for energy and water consumption. If open AI for example uses significantly less resources than is the standard 
-
+<br>
 permacomputing article: 
 In the permacomputing article, the author, Ville-Matias discuses how permaculture ideas should be applied to the computer world.
 In summary permaculture is the development of agriculture systems to be self sufficient and sustainable. Due to a number of factors, progress in the digital world has been been the polar opposite of these practices. 
