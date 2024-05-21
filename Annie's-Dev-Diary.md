@@ -4,10 +4,10 @@ Great start, Annie (em co gang cho ket qua thanh cong nhe.)
 
 # ## ### Homework 2 ### ## # ### ## #  
 
-'let buffer = "0";
+"let buffer = "0";
 let runningTotal = 0;
 let previousOperator = null;
-const screen = document.querySelector('.screen');'
+const screen = document.querySelector('.screen');"
 
 * buffer: Holds the current input value as a string.
 * runningTotal: Keeps track of the cumulative total during calculations.
