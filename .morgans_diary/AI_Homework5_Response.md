@@ -88,8 +88,37 @@ Yes; our MNIST classifier had 3 layers - although 3Blue1Brown's model had 4.
     <li>classifying items, such as a piece of mail as spam, or a passage of text as an example of Romantic vs. realist literature 
     <li>Answering questions on a subject after being trained with question-answer examples </ul> Open your favorite AI chat (these are probably all GPTs currently) such as OpenAI ChatGPT, Google's Gemini, Anthropic's Claude, etc.
 Have a conversation where you try to understand how these three tasks are the same or different. In particular, is one of these tasks general-purpose enough to implement the other two tasks?
-Copy and paste a link to your chat into your dev diary entry.</summary>
+Copy and paste a link to your chat into your dev diary entry.</summary><br>
+<b>If few-shot prompting had been more successful - I might have imagined it could substitute for the other two tasks.  </b>
+
+<b>Note - I was not able to save links to my confirmation (perhaps because my plebian-level access to Claude. Screenshots included below instead.</b>
+<table>
+<tr>
+<th>Task</th>
+<th>Outcome</th>
+<th>Grade</th>
+</tr>
+<tr>
+<td>Prediction</td>
+<td><img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/ae1130d0-df16-41f8-852e-2478e7015ace" width=600/></td>
+<td> :green_circle: </td> 
+</tr>
+
+<tr>
+<td>Few-Shot Prompting</td>
+<td><img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/67229dc4-f846-4819-ad7d-7f4a77b5f2ff" width=600/></td>
+<td> :red_circle: </td> 
+</tr>
+
+<tr>
+<td>Classification</td>
+<td><img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/edf868f4-8785-4997-8a13-3d2cc6fdddf9" width=600/></td>
+<td> :red_circle: </td> 
+</tr>
+
+</table>
 </details>
+
 <details>
 <summary>    
  9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer. </summary>
