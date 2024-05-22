@@ -104,6 +104,16 @@ getting back resulting key matrix responses, per word.
 
 <img width="1416" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/08c3fa25-5cbe-41d6-b0ea-fdebbfc126e0">
 
+Questions:
+
+* How many query / key matrices are there? How do we choose the number, and how do we train them differently?
+  * Is the number of query / key matrices another dimension or hyperparameter or training?
+  * Is the number of query / key matrices one-to-one?
+  * How is this number related to single- vs. multi-headed attention mechanisms?
+
+<img width="1430" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a698f9df-4d49-4b18-8978-e287bb7fdf51">
+
+
 ### Masking Attention
 
 We want to disallow later words to influence or "attend to" earlier words in a context length (chunk),
@@ -117,3 +127,55 @@ like housing prices, animal populations, etc. You only want to train on past dat
 inference, you don't have access to the future.
 
 <img width="1053" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/fedd8813-79d7-449f-809a-7cb0cf2fe9b6">
+
+### Value Matrix / Vector
+
+The (masked) product of the query and key matrices in the previous step
+tell you how *much* influence earlier words in a context length (chunk) have on later words.
+
+Multiply a word's embedding by a value matrix gives a *value vector*
+
+<img width="1408" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2a35bc14-533b-482a-b791-a0a384d55ee1">
+
+
+Interpretation: if the (previous) word is relevant (attends to) a later word, the value vector gives
+the shift to add to the later word in order to better reflect the two words together (in order).
+
+Questions: (similar to the ones for key-query matrices above)
+* How many value matrices are there?
+  * Are they one-to-one for each key-query matrix, or is there just one for all words? (seems unlikely)
+
+Multiply single (masked) value matrix by block of column word vectors to get the updates $$\Delta \hat{E}$$
+that we add to our embeddings $$\hat{E}$$.
+
+### One Head of Attention
+
+
+
+Each head of attention is parameterized by these three matrices: key, query, value, which update all the
+word embeddings in a context length (chunk) at once.
+
+<img width="1195" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/4ca4306b-e317-4fd3-b4f4-b6b7ae13032d">
+
+<img width="855" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/6008c9fb-735f-43c6-8447-870339402eab">
+
+Parameters / Matrix Shape Check
+
+<img width="843" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/c06e7152-9282-4013-887c-cb260dae23bb">
+
+<img width="1277" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/5510452a-127c-4307-a72a-653e34639afa">
+
+<img width="899" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/cc6f457e-c983-473f-a25b-dded789216f8">
+
+<img width="904" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/36cc265c-88a8-46b8-a0d4-0e40656fa7c1">
+
+Our single head of attention so far was based on 
+adjectives updating nouns
+
+<img width="850" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/5ff148be-f253-4ebe-a735-5f93d71fa913">
+
+<img width="834" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/db022062-0e66-4f7c-8eb2-545f7bbfc2ac">
+
+<img width="854" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/216a59bd-198a-465d-96da-3495ffafc4e3">
+
+<img width="832" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/4e224853-c778-4238-a869-793623c9acfa">
