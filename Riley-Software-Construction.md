@@ -144,4 +144,15 @@ Chapter 8:
 
 Chapter 9:
 
+![Screenshot 2024-05-21 154635](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/4471d45e-0c6a-4c12-b0de-3c7c8a23f0dc)
+![Screenshot 2024-05-21 154654](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/4510cebc-a1dd-45ca-9e8c-840b189e7dbb)
+![Screenshot 2024-05-22 130630](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/75900dfc-99ac-4b17-8927-969f25fe8f8b)
+![Screenshot 2024-05-22 132711](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/ab144788-8123-4b0f-a0a7-8501e6f54d0c)
+![Screenshot 2024-05-22 132737](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/c916784d-bb0f-4519-9318-9f859e663215)
+![Screenshot 2024-05-22 134058](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/c6a89abb-840c-438c-831a-821515c57186)
+
+Rustlings:
+
+![Screenshot 2024-05-22 135648](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/fe581980-2f27-4e81-9909-9d2dda9bb436)
+
 </details>
