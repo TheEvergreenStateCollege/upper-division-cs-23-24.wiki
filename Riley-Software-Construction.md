@@ -182,5 +182,5 @@ Chapter 10:
 ![Screenshot 2024-05-22 162251](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/324bc519-aef7-4769-971f-8115ce683581)
 
 Chapter 11:
-
+Left at quizzes on 11.1
 </details>
