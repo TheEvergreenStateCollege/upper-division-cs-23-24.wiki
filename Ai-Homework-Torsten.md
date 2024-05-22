@@ -242,7 +242,7 @@ Q: Is it necessary for AIs to be creative in order to be considered intelligent,
 A: My opinion is no. Ais are creative such as the use of generative AI because they follow human prompts and algorithms. Not because they are necessary "intelligent". Even Ais make mistakes humans would not make which was shared in the podcast where ChatGPT was told to fix something, and it did not fix it at all.  
 
 # Ai Homework 06
-
+1) 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146137721/99ce00b5-86ad-4e26-add7-797fbb36e4f2)
 
 Encoding text from words to token IDs (integers)
@@ -250,3 +250,6 @@ Encoding text from words to token IDs (integers)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146137721/6c15923c-4013-442e-8717-95608a08ee95)
 
 Decoding from token IDs (integers) to words.
+
+2) 
+
