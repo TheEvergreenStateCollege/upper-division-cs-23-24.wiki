@@ -17,14 +17,14 @@ _-_ Homework _-_
 _-_ Labwork _-_
 - [ ] :sparkles:  [AI Lab Report (Week 3) - Training MNIST Model Part 3](AI_LabReport_Week3) :sparkles:
 - [X] :space_invader:  [AI Lab Report (Week 4) - Cloning Richard Weiss](AI_LabReport_Week4) :space_invader:
-- [X] :droplet:  [AI Lab Report (Week 5) - Building a Large-Language Model From Scratch: Chapter 1](AI_LabReport_Week5) :droplet:
-- [X] :1234:   [AI Lab Report (Week 6) - Building a Large-Language Model From Scratch: Chapter 2](AI_LabReport_Week6) :1234:
-- [X] :tropical_fish:  [AI Lab Report (Week 7) - Building a Large-Language Model From Scratch: Chapter 3](AI_LabReport_Week7) :tropical_fish:
+- [X] :droplet:  [AI Lab Report (Week 5) - Building a LLM From Scratch: Chapter 1](AI_LabReport_Week5) :droplet:
+- [X] :1234:   [AI Lab Report (Week 6) - Building a LLM From Scratch: Chapter 2](AI_LabReport_Week6) :1234:
+- [X] :tropical_fish:  [AI Lab Report (Week 7) - Building a LLM From Scratch: Chapter 3](AI_LabReport_Week7) :tropical_fish:
 
 
 ### Software Construction
 
-- [X] :heart_on_fire:  [SC Quiz Screenshot and Explanations (Rust Chapters 5-7)](SC_Homework2_QuizCheck) :heart_on_fire:
+- [X] :heart_on_fire:  [SC Quiz Screenshots (Rust Chapters 5-7)](SC_Homework2_QuizCheck) :heart_on_fire:
 
 
 _-_ Homework _-_
