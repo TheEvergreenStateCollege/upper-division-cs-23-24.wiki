@@ -5,6 +5,7 @@
 * AI HW 01: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-HW-01-Griffin
 * AI Training: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Training-Prototype-06
 * AI HW 03: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-Homework-03
+* AI HW 04: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-HW-04
 * AI 04/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-04-24
 * AI 5/8/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-5-8-2024
 
