@@ -47,4 +47,24 @@ Stocastic Gradient Descent --
 
 5. (1, 3, 4)
 
-6. 
+6. self.weights = (6, 13, 2)
+   self.biases = (5, 13, 2)
+
+7.
+
+8. Changing the learning rate will effect the size of each step in Stochastic Gradient Descent. A higher learning rate will update the weights faster, however it may step completely over a local minima.
+
+9. in Stochastic gradient descent we take a single input, run it through the model and find the difference between the target and reality. This difference is out cost function. We use it to update all parameters (weights and biases).
+
+Whereas in gradient descent, we take all of the inputs, run them through the model. The cost function is an average of all of the differences. Then we update the weights and biases 1 time based on the average we calculated.
+
+Human Writing:
+1. As a writing tutor I think schools shouldn't care if students use chatgpt. Most people don't need to know rules of grammar. They are going to follow a template that their teacher gave them anyways. I'd write out my answers to a question, then ask chatgpt to organize/structure them. Then I'd ask chat gpt to fix any grammar issues. As long as the substance originated from the student, then I don't care what tools they used to reach that point. It's our job as the current generations to build tools for future generations, so their lives are easier. If we don't allow tools like chatgpt, then we are failing those next generations. 
+
+1. framing is when you take a story and only show the parts that paint the picture you want. Framing crops out a lot of details and nuance, and can be used to control a narrative.
+
+2. the system prompt is like the frame. It's the context that the AI is given. If the AI is given a biased view then it'll be biased.
+
+3. if AI are fed the standard story, then that is what it knows, and will relay.
+
+4. the information the AI is telling the person is biased. I'm not actually sure how this would effect programming languages, but I imagine the AI may have "preferences" for the syntax/structure of each language. 
