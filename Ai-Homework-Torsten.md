@@ -240,3 +240,5 @@ Creativity is the use of imagination to generate something unique. In my opinion
 
 Q: Is it necessary for AIs to be creative in order to be considered intelligent, or vice versa? 
 A: My opinion is no. Ais are creative such as the use of generative AI because they follow human prompts and algorithms. Not because they are necessary "intelligent". Even Ais make mistakes humans would not make which was shared in the podcast where ChatGPT was told to fix something, and it did not fix it at all.  
+
+# Ai Homework 06
