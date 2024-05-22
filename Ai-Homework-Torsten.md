@@ -251,5 +251,9 @@ Encoding text from words to token IDs (integers)
 
 Decoding from token IDs (integers) to words.
 
-2) 
+2)
+The <|unk|> token is added to represent new and unknown words that were not part of the training data meaning not part of the vocabulary. The <|endoftext|> token is used to separate two unrelated text sources. Their token ids are 783 and 784. 
+
+3)
+
 
