@@ -145,3 +145,121 @@ I am a musician, creativity is very important to me. I want my music to be made 
 I don’t think that generative AI should be banned in any way. I am very against regulation of things of this nature (plus what would the logistics of this even be). I still however am not a fan of art being made by software, and only by software. Once an AI is properly intelligent, and sentient, it might be a different story. As of now, however, every AI script is basically a glorified autocomplete: “completing” data from a prompt a user entered. While it may look like new content, be it written, sonic, or visual, it technically isn't. It is filling in the gaps from its vast array of data to generate something that seems new, but its really just everything it has been trained on regurgitated in a seemingly organised fashion. 
 
 Overall, I think creativity is a trait that is exclusively sentient. By the time AI is able to catch up to  us, and be sentient. There won’t be a need for humans on this planet anymore. 
+
+## 21-MAY-2024
+
+*Sidenote: I may have to figure out a more organised way to do this dev-diary. It is starting to become a mess just adding entries sequentially*
+
+### SC HW Quiz Screenshots:
+
+#### Chapter 10:
+
+**Q1-1:**
+
+<img width="627" alt="Q1-1" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/036e5328-c855-44bc-b742-5fd774d54abe">
+
+3 seemed like an obvious answer to me for this one
+
+
+**Q1-2:**
+
+<img width="620" alt="Q1-2" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/3b32efa1-3543-4bda-a33c-35d839e73a18">
+
+this snippet of program didn't seem complete enough to compile correctly to me. 
+
+
+**Q1-3:**
+
+<img width="622" alt="Q1-3" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/d4fe3d72-bcef-4366-8726-d47ce7f1ce70">
+
+This also didn't seem like it would compile correctly to me. 
+
+
+**Q2-1:**
+
+<img width="621" alt="Q2-1" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/817efafa-d6e8-4b94-abea-add4f98461be">
+
+The syntax to me looked correct off the bat, but it took some thinking as to what the output would be. Since `Dog` was the only one defined with a noise, it made sense that `bark` would come before `(silence)`
+
+
+**Q2-2:**
+
+<img width="627" alt="Q2-2" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/be6259f2-7daa-482c-8f25-7518c8c37de9">
+
+I was unable to figure out the correct answer and to be honest the correct one doesn't even make sense to me. 
+
+
+**Q3-1,2:**
+
+<img width="562" alt="Q3" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/95944593-2b4b-4e7e-9064-03033aa84cf8">
+
+1: This didn't seem like it would compile
+2: I actually cant remember my reasoning for this one. 
+
+
+**Q4-1,2:**
+
+<img width="559" alt="Q4" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/bce0a177-e3e6-43bb-a25d-65c67e744f2f">
+
+1: I also can't remember my reasoning for this answer as well
+2: the program didn't look complete
+
+
+**Q5-1,2,3:**
+
+<img width="373" alt="Q5" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/f6442438-72d5-4f23-b0de-e92e1b2d9332">
+
+1,2,3: I had a lot of trouble with this one and on numerous attempts I didn't get it right. There is something I didn't understand. 
+
+
+**Q6-1,2,3,4,5,6:**
+ 
+<img width="370" alt="Q6-1,2" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/918e4fd3-f5be-46f9-81f7-8419308662c4">
+<img width="366" alt="Q6-3,4" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/aaf10988-d8e0-4002-baa0-048d7b5dd96b">
+<img width="551" alt="Q6-5" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/5eda3f5d-7fd9-4491-9aa7-620b88de5839">
+<img width="551" alt="Q6-6" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/9d9968d1-b76a-4657-937b-c505a5f12c4f">
+
+1: The first one seemed obvious to me, that you cannot `elms` as mutable
+2: They all didn't seem complete
+3: This chunk seemed to be the right one to me
+4: This one also had to do with borrowing mutables. 
+5: None of these seemed correct either
+6: This was one of the simplest answers and it looked like it would work to me. 
+
+
+#### Chapter 11:
+
+**Q1-1,2:**
+
+<img width="553" alt="Q1" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/b1148acb-9bc6-4736-9b6e-2b95fcbc7949">
+
+1: This just seemed obvious, the `#[blank]` format is how the annotations work in rust
+2: The context explains it `#[should_err]` doesnt exist in rust.
+
+
+**Q2-1,2:**
+
+<img width="552" alt="Q2" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/8a07e0dc-5667-4874-a93a-463adcdd1808">
+
+1: This one seemed like it could cause a race condition. 
+2: Upon seeing the answer I realised mine was stupid but I didn't think of it at the time and I didn't want to keep guessing. 
+
+
+**Q3-1:**
+
+<img width="552" alt="Q3" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/130506539/a7a95132-ca5a-4dc8-986a-2a1089312b50">
+
+This one seemed redundant, as all tests have access to private functions. 
+
+
+#### Update on Game of Life
+
+I had some good progress with the project this week, and I was able to get it to properly animate using canvas instead of unicode characters. The book is hard to follow but I managed to figure it out. Working on continuing to implement code from the book this week. 
+
+
+
+
+
+
+
+
