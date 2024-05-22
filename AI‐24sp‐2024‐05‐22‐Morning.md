@@ -23,7 +23,13 @@ GPT-4o ("omni", or multi-modal) released in past week
 * (image, text) -> (image, text)
   * "This is a photo of a house with a collapsed roof, can you generate an image of what the house will look like with a new roof?"
 
-In some tasks, 
+* Stable diffusion images 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/3839d1df-336d-406f-86e7-32c7fe35a54d)
+
+In some tasks, we reduce one problem to another:
+
+for speech synthesis, takes text to an image of sound frequencies, then transforms that into sound.
 
 [Mel Sonograms]()
 
