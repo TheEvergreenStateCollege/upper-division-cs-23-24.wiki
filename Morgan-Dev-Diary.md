@@ -23,7 +23,7 @@ _-_ Labwork _-_
 - [X] :droplet:  [AI Lab Report (Week 5) - Building a LLM From Scratch: Chapter 1](AI_LabReport_Week5) :droplet:
 - [X] :1234:   [AI Lab Report (Week 6) - Building a LLM From Scratch: Chapter 2](AI_LabReport_Week6) :1234:
 - [X] :tropical_fish:  [AI Lab Report (Week 7) - Building a LLM From Scratch: Chapter 3](AI_LabReport_Week7) :tropical_fish:
-- [ ] :orange_heart: [AI Lab Report Week 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008):orange_heart: 
+- [ ] :orange_heart: [AI Lab Report Week 8](AI_LabReport_Week8):orange_heart: 
 
 
 
