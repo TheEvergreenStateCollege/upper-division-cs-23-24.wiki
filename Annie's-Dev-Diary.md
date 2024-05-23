@@ -141,4 +141,208 @@ The func init is called to set up the event listener when the script is loaded. 
 
 # ## ### Homework 3 ### ## # 
 
+This project is to create a word guessing game where the player has six attempts to guess a five-letter word, with feedback provided on each guess. The game initializes correctly, handles user input, validates guesses, and updates the display. Further improvements could include enhancing the UI and adding additional features such as difficulty levels or a hint system.
+
+---------Initial Setup and Global Variables-------------
+- Define the global constants and select necessary HTML elements.
+- Defined `ANSWER_LENGTH` and `ROUNDS` to set the game parameters.
+- Selected all letter elements and the loading indicator from the DOM:
+
+  `const ANSWER_LENGTH = 5;
+  const ROUNDS = 6;
+  const letters = document.querySelectorAll(".scoreboard-letter");
+  const loadingDiv = document.querySelector(".info-bar");`
+  
+* Successfully set up the initial game parameters and DOM references.
+
+----------- Fetching the Word of the Day--------------
+- Implement functions to fetch and validate words.
+- Created `fetchWord` to get the word of the day from the API:
+
+  `async function fetchWord() {
+    const res = await fetch("https://words.dev-apis.com/word-of-the-day");
+    const { word: wordRes } = await res.json();
+    return wordRes.toUpperCase();
+  }`
+  
+- Created `validateWord` to check if a guessed word is valid:
+
+  `async function validateWord(word) {
+    const res = await fetch("https://words.dev-apis.com/validate-word", {
+      method: "POST",
+      body: JSON.stringify({ word }),
+    });
+    const { validWord } = await res.json();
+    return validWord;
+  }`
+  
+* Implemented functions to fetch and validate words.
+
+-----------Initialization and Loading--------
+- Wrote the `init` function to set up the game state and start the game:
+
+  `async function init() {
+    let currentRow = 0;
+    let currentGuess = "";
+    let done = false;
+    let isLoading = true;
+
+    try {
+      const word = await fetchWord();
+      const wordParts = word.split("");
+      isLoading = false;
+      setLoading(isLoading);
+      // Additional setup and event listeners here
+    } catch (error) {
+      console.error("Error occurred during initialization:", error);
+      isLoading = false;
+      setLoading(isLoading);
+    }
+  }
+  init();`
+  
+- Implemented `setLoading` to toggle the loading indicator:
+
+  `function setLoading(isLoading) {
+    loadingDiv.classList.toggle("hidden", !isLoading);
+  }`
+  
+* The game initializes correctly and handles loading state.
+
+---------Handling User Input and Display Updates----------
+
+- Created `addLetter` to manage letter input:
+
+  `function addLetter(letter) {
+    currentGuess += letter;
+    if (currentGuess.length > ANSWER_LENGTH) {
+      currentGuess = currentGuess.slice(0, ANSWER_LENGTH);
+    }
+    updateLettersDisplay();
+  }`
+  
+- Created `backspace` to handle backspace key:
+
+  `function backspace() {
+    currentGuess = currentGuess.slice(0, -1);
+    updateLettersDisplay();
+  }`
+  
+- Created `updateLettersDisplay` to update the display with the current guess:
+
+  `function updateLettersDisplay() {
+    for (let i = 0; i < currentGuess.length; i++) {
+      letters[currentRow * ANSWER_LENGTH + i].innerText = currentGuess[i];
+    }
+  }`
+  
+* Implemented user input handling and display update functions.
+
+-------Committing a Guess and Providing Feedback--------
+
+- Created `commit` to process and validate the guess:
+
+  `async function commit() {
+    if (currentGuess.length !== ANSWER_LENGTH) {
+      return;
+    }
+
+    isLoading = true;
+    setLoading(isLoading);
+
+    try {
+      const validWord = await validateWord(currentGuess);
+      isLoading = false;
+      setLoading(isLoading);
+
+      if (!validWord) {
+        markInvalidWord();
+        return;
+      }
+
+      const guessParts = currentGuess.split("");
+      const map = makeMap(wordParts);
+      let allRight = true;
+
+      for (let i = 0; i < ANSWER_LENGTH; i++) {
+        if (guessParts[i] === wordParts[i]) {
+          letters[currentRow * ANSWER_LENGTH + i].classList.add("correct");
+          map[guessParts[i]]--;
+        }
+      }
+
+      for (let i = 0; i < ANSWER_LENGTH; i++) {
+        if (guessParts[i] === wordParts[i]) {
+          // do nothing
+        } else if (map[guessParts[i]] && map[guessParts[i]] > 0) {
+          allRight = false;
+          letters[currentRow * ANSWER_LENGTH + i].classList.add("close");
+          map[guessParts[i]]--;
+        } else {
+          allRight = false;
+          letters[currentRow * ANSWER_LENGTH + i].classList.add("wrong");
+        }
+      }
+
+      currentRow++;
+      currentGuess = "";
+
+      if (allRight) {
+        alert("You Won!!");
+        document.querySelector(".brand").classList.add("winner");
+        done = true;
+      } else if (currentRow === ROUNDS) {
+        alert(`You lose, the word was ${word}`);
+        done = true;
+      }
+    } catch (error) {
+      console.error("Error occurred during word validation:", error);
+      isLoading = false;
+      setLoading(isLoading);
+    }
+  }`
+  
+* Successfully processes guesses, validates them, and updates the UI with feedback.
+
+-------Add utility Functions and Event Listeners-------
+
+- Created `makeMap` to count letter occurrences:
+
+  `function makeMap(array) {
+    const obj = {};
+    for (let i = 0; i < array.length; i++) {
+      if (obj[array[i]]) {
+        obj[array[i]]++;
+      } else {
+        obj[array[i]] = 1;
+      }
+    }
+    return obj;
+  }`
+  
+- Created `isLetter` to check if a character is a letter:
+
+  `function isLetter(letter) {
+    return /^[a-zA-Z]$/.test(letter);
+  }`
+  
+- Set up event listeners for key presses:
+
+  `document.addEventListener("keydown", function handleKeyPress(event) {
+    if (done || isLoading) {
+      return;
+    }
+
+    const action = event.key;
+
+    if (action === "Enter") {
+      commit();
+    } else if (action === "Backspace") {
+      backspace();
+    } else if (isLetter(action)) {
+      addLetter(action.toUpperCase());
+    }
+  });`
+  
+* Added utility functions and configured key event listeners.
 
