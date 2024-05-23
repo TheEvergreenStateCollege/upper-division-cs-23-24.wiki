@@ -6,6 +6,7 @@
 - [ ] _[AI Homework 5](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9005)_
 - [ ] _[AI Homework 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9006)_
 - [ ] _[AI Homework 7](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9007)_
+- [ ] _[AI Homework 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008)_
 
 ### :smiling_imp: AI Labs :smiling_imp:   
 
@@ -16,6 +17,8 @@
 - [ ] _[AI Lab 5](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9002%E2%80%90Afternoon)_
 - [ ] _[AI Lab 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9009%E2%80%90Afternoon)_
 - [ ] _[AI Lab 7](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9016%E2%80%90Afternoon)_
+- [ ] _[AI Lab 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008)_
+
 
 ### :steam_locomotive: SC Homework :steam_locomotive: 
 - [ ] [SC Homework 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9001)
