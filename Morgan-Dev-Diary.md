@@ -14,6 +14,7 @@ _-_ Homework _-_
 - [X] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
 - [ ] :grapes: [AI Homework 7 Human Prompt](AI_Hmwk7_HumanPrompt) :grapes:
 - [ ] :orange_heart: [AI Homework 8 Response](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008):orange_heart: 
+- [ ] [AI Homework 8 Human Response](AI_Hmwk8_HumanPrompt) 
 
 
 _-_ Labwork _-_
