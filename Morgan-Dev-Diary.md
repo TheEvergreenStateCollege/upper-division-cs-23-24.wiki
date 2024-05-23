@@ -13,6 +13,8 @@ _-_ Homework _-_
 - [X] :yarn: [AI Homework 6 Human Prompt](AI_Hmwk6_HumanPrompt)
 - [X] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
 - [ ] :grapes: [AI Homework 7 Human Prompt](AI_Hmwk7_HumanPrompt) :grapes:
+- [ ] :orange_heart: [AI Homework 8 Response](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008):orange_heart: 
+
 
 _-_ Labwork _-_
 - [ ] :sparkles:  [AI Lab Report (Week 3) - Training MNIST Model Part 3](AI_LabReport_Week3) :sparkles:
@@ -20,6 +22,8 @@ _-_ Labwork _-_
 - [X] :droplet:  [AI Lab Report (Week 5) - Building a LLM From Scratch: Chapter 1](AI_LabReport_Week5) :droplet:
 - [X] :1234:   [AI Lab Report (Week 6) - Building a LLM From Scratch: Chapter 2](AI_LabReport_Week6) :1234:
 - [X] :tropical_fish:  [AI Lab Report (Week 7) - Building a LLM From Scratch: Chapter 3](AI_LabReport_Week7) :tropical_fish:
+- [ ] :orange_heart: [AI Lab Report Week 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008):orange_heart: 
+
 
 
 ### Software Construction
