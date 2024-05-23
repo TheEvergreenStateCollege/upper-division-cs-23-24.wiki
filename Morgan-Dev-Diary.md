@@ -10,7 +10,7 @@ _-_ Homework _-_
 - [X] :green_apple:  [AI Homework 5 Response](AI_Homework5_Response) :green_apple:
 - [ ] :rose:  [AI Homework 5 Human Prompt](AI_Hmwk5_HumanPrompt) :rose:
 - [X] :red_circle:  [AI Homework 6 Response](AI_Homework6_Response) :red_circle:
-- [ ] :yarn: [AI Homework 6 Human Prompt](AI_Hmwk6_HumanPrompt)
+- [X] :yarn: [AI Homework 6 Human Prompt](AI_Hmwk6_HumanPrompt)
 - [X] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
 - [ ] :grapes: [AI Homework 7 Human Prompt](AI_Hmwk7_HumanPrompt) :grapes:
 
