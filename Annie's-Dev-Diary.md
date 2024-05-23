@@ -246,25 +246,31 @@ This project is to create a word guessing game where the player has six attempts
     if (currentGuess.length !== ANSWER_LENGTH) {
       return;
     }
+
     isLoading = true;
     setLoading(isLoading);
+
     try {
       const validWord = await validateWord(currentGuess);
       isLoading = false;
       setLoading(isLoading);
+
       if (!validWord) {
         markInvalidWord();
         return;
       }
+
       const guessParts = currentGuess.split("");
       const map = makeMap(wordParts);
       let allRight = true;
+
       for (let i = 0; i < ANSWER_LENGTH; i++) {
         if (guessParts[i] === wordParts[i]) {
           letters[currentRow * ANSWER_LENGTH + i].classList.add("correct");
           map[guessParts[i]]--;
         }
       }
+
       for (let i = 0; i < ANSWER_LENGTH; i++) {
         if (guessParts[i] === wordParts[i]) {
           // do nothing
@@ -277,8 +283,10 @@ This project is to create a word guessing game where the player has six attempts
           letters[currentRow * ANSWER_LENGTH + i].classList.add("wrong");
         }
       }
+
       currentRow++;
       currentGuess = "";
+
       if (allRight) {
         alert("You Won!!");
         document.querySelector(".brand").classList.add("winner");
@@ -293,7 +301,7 @@ This project is to create a word guessing game where the player has six attempts
       setLoading(isLoading);
     }
   }`
-  
+
 * Successfully processes guesses, validates them, and updates the UI with feedback.
 
 -------Add utility Functions and Event Listeners-------
