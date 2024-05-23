@@ -248,12 +248,10 @@ This project is to create a word guessing game where the player has six attempts
     }
     isLoading = true;
     setLoading(isLoading);
-
     try {
       const validWord = await validateWord(currentGuess);
       isLoading = false;
       setLoading(isLoading);
-
       if (!validWord) {
         markInvalidWord();
         return;
@@ -261,7 +259,6 @@ This project is to create a word guessing game where the player has six attempts
       const guessParts = currentGuess.split("");
       const map = makeMap(wordParts);
       let allRight = true;
-
       for (let i = 0; i < ANSWER_LENGTH; i++) {
         if (guessParts[i] === wordParts[i]) {
           letters[currentRow * ANSWER_LENGTH + i].classList.add("correct");
