@@ -23,6 +23,7 @@
 - #### [SC Homework #6](#sc-hw-6)
 - #### [SC Homework #7](#sc-hw-7)
 - #### [SC Lab #6](#sc-lab-6)
+- #### [SC Homework #8](#sc-hw-8)
 - #### [Place Holder](#place-holder)
 - #### [Place Holder](#place-holder)
 
@@ -39,6 +40,7 @@
 - #### [AI Homework #7](#ai-hw-7)
 - #### [AI Pre Lab #5](#ai-pre-lab-5)
 - #### [AI Pre Lab #7](#ai-lab-7)
+- #### [AI Homework #8](#ai-hw-8)
 
 </td>
 <td>
@@ -50,7 +52,8 @@
 - #### [Memory](#os-mem)
 - #### [Concurrency](#os-con)
 - #### [Condition Variables](#os-con-var)
-- #### [Place Holder](#place-holder)
+- #### [Deadlock](#os-dead)
+- #### [Semaphores](#os-sem)
 - #### [Place Holder](#place-holder)
 
 </td>
@@ -512,7 +515,7 @@ ___
 <details><summary>SC Homework #6</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters 10.
+#### Rust Book Chapters 10 and 11.
 
 
 10. 
@@ -554,6 +557,49 @@ ___
 </details>
 </div-->
 
+<div align = "center">
+<a name="sc-hw-6"></a>
+<details><summary>SC Homework #6</a></summary>
+<div align = "left">
+
+#### Rust Book Chapters 12 and 13.
+
+12. 
+
+####
+
+####
+
+####
+
+####
+
+####
+
+####
+
+####
+
+####
+
+
+13. 
+
+####
+
+
+####
+
+####
+
+####
+
+#### Complete Rustlings 16, 17, and 18.
+
+___
+</div>
+</details>
+</div>
 
 ---
 ***
@@ -1692,7 +1738,330 @@ tensor([[0.4421, 0.5931, 0.5790],
 Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
 ```
 
+___
+</div>
+</details>
+</div>
 
+<div align = "center">
+<a name="ai-hw-8"></a>
+<details><summary>AI Homework 8</a></summary>
+<div align = "left">
+
+## 2024-05-23 AI Lab #8
+
+### 3.4.1
+```
+tensor([1.4274, 1.1425])
+keys.shape: torch.Size([6, 2])
+values.shape: torch.Size([6, 2])
+tensor(2.8430)
+tensor([2.4696, 2.8430, 2.8140, 1.4756, 1.5018, 1.8638])
+tensor([0.1912, 0.2490, 0.2440, 0.0947, 0.0965, 0.1246])
+tensor([0.7687, 0.3144])
+```
+
+### 3.4.2
+```
+tensor([[0.7475, 0.3051],
+        [0.7687, 0.3144],
+        [0.7678, 0.3139],
+        [0.7419, 0.3035],
+        [0.7337, 0.2963],
+        [0.7533, 0.3097]], grad_fn=<MmBackward0>)
+tensor([[-0.0739,  0.0713],
+        [-0.0748,  0.0703],
+        [-0.0749,  0.0702],
+        [-0.0760,  0.0685],
+        [-0.0763,  0.0679],
+        [-0.0754,  0.0693]], grad_fn=<MmBackward0>)
+```
+
+### 3.5.1
+```
+tensor([[0.1921, 0.1646, 0.1652, 0.1550, 0.1721, 0.1510],
+        [0.2041, 0.1659, 0.1662, 0.1496, 0.1665, 0.1477],
+        [0.2036, 0.1659, 0.1662, 0.1498, 0.1664, 0.1480],
+        [0.1869, 0.1667, 0.1668, 0.1571, 0.1661, 0.1564],
+        [0.1830, 0.1669, 0.1670, 0.1588, 0.1658, 0.1585],
+        [0.1935, 0.1663, 0.1666, 0.1542, 0.1666, 0.1529]],
+       grad_fn=<SoftmaxBackward0>)
+tensor([[1., 0., 0., 0., 0., 0.],
+        [1., 1., 0., 0., 0., 0.],
+        [1., 1., 1., 0., 0., 0.],
+        [1., 1., 1., 1., 0., 0.],
+        [1., 1., 1., 1., 1., 0.],
+        [1., 1., 1., 1., 1., 1.]])
+tensor([[0.1921, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.2041, 0.1659, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.2036, 0.1659, 0.1662, 0.0000, 0.0000, 0.0000],
+        [0.1869, 0.1667, 0.1668, 0.1571, 0.0000, 0.0000],
+        [0.1830, 0.1669, 0.1670, 0.1588, 0.1658, 0.0000],
+        [0.1935, 0.1663, 0.1666, 0.1542, 0.1666, 0.1529]],
+       grad_fn=<MulBackward0>)
+tensor([[1.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.5517, 0.4483, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.3800, 0.3097, 0.3103, 0.0000, 0.0000, 0.0000],
+        [0.2758, 0.2460, 0.2462, 0.2319, 0.0000, 0.0000],
+        [0.2175, 0.1983, 0.1984, 0.1888, 0.1971, 0.0000],
+        [0.1935, 0.1663, 0.1666, 0.1542, 0.1666, 0.1529]],
+       grad_fn=<DivBackward0>)
+tensor([[0.2899,   -inf,   -inf,   -inf,   -inf,   -inf],
+        [0.4656, 0.1723,   -inf,   -inf,   -inf,   -inf],
+        [0.4594, 0.1703, 0.1731,   -inf,   -inf,   -inf],
+        [0.2642, 0.1024, 0.1036, 0.0186,   -inf,   -inf],
+        [0.2183, 0.0874, 0.0882, 0.0177, 0.0786,   -inf],
+        [0.3408, 0.1270, 0.1290, 0.0198, 0.1290, 0.0078]],
+       grad_fn=<MaskedFillBackward0>)
+tensor([[1.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.5517, 0.4483, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.3800, 0.3097, 0.3103, 0.0000, 0.0000, 0.0000],
+        [0.2758, 0.2460, 0.2462, 0.2319, 0.0000, 0.0000],
+        [0.2175, 0.1983, 0.1984, 0.1888, 0.1971, 0.0000],
+        [0.1935, 0.1663, 0.1666, 0.1542, 0.1666, 0.1529]],
+       grad_fn=<SoftmaxBackward0>)
+```
+
+### 3.5.2
+```
+tensor([[2., 2., 2., 0., 2., 2.],
+        [0., 0., 2., 2., 2., 2.],
+        [2., 0., 0., 2., 0., 2.],
+        [2., 0., 0., 2., 0., 2.],
+        [0., 2., 2., 2., 2., 0.],
+        [0., 2., 0., 2., 0., 0.]])
+tensor([[2.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.7599, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000],
+        [0.5517, 0.0000, 0.0000, 0.4638, 0.0000, 0.0000],
+        [0.0000, 0.3966, 0.3968, 0.3775, 0.3941, 0.0000],
+        [0.0000, 0.3327, 0.0000, 0.3084, 0.0000, 0.0000]],
+       grad_fn=<MulBackward0>)
+```
+
+### 3.5.3
+```
+torch.Size([2, 6, 3])
+tensor([[[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]],
+
+        [[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]]], grad_fn=<UnsafeViewBackward0>)
+context_vecs.shape: torch.Size([2, 6, 2])
+```
+
+### Causal Attention Class Parameter Values
+
+In Section 3.5.3, there is a code listing for a compact self-attention class.
+
+<img width="566" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/6b9b1688-e497-4bae-b2cf-f196a0eff335">
+
+* On line 2 are the parameters to the constructor.
+  * When we call this class later in the section, what exact numbers do we give for each parameter value?
+    * `d_in`
+    * `d_out`
+    * `context_length`
+    * `dropout`
+
+#### My answer is:
+- d_in: 3
+- d_out: 2
+- context_length:
+```
+tensor([[[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]],
+
+        [[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]]], grad_fn=<UnsafeViewBackward0>)
+```
+- dropout: Dropout(p=0.0, inplace=False)
+
+<img width="616" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/8ad5e246-14cc-4ff5-b941-e70e3f4bd616">
+
+Give the values of the variables on line 16:
+  * `b`
+  * `num_tokens`
+  * `d_in`
+
+- b: 2
+- num_tokens: 6
+- d_in: 3
+
+Give the shape of the variables on lines 18-20:
+  * `keys`
+  * `values`
+  * `queries`
+
+- keys:
+```
+tensor([[[-0.1955,  0.4681],
+         [-0.4527,  0.5057],
+         [-0.4222,  0.4954],
+         [-0.3403,  0.2727],
+         [ 0.2456,  0.1702],
+         [-0.6476,  0.3915]],
+
+        [[-0.1955,  0.4681],
+         [-0.4527,  0.5057],
+         [-0.4222,  0.4954],
+         [-0.3403,  0.2727],
+         [ 0.2456,  0.1702],
+         [-0.6476,  0.3915]]], grad_fn=<UnsafeViewBackward0>)
+```
+- values:
+```
+tensor([[[-0.1263, -0.4881],
+         [-0.4081, -0.5302],
+         [-0.3888, -0.5227],
+         [-0.2916, -0.2766],
+         [ 0.0693, -0.2418],
+         [-0.4905, -0.3688]],
+
+        [[-0.1263, -0.4881],
+         [-0.4081, -0.5302],
+         [-0.3888, -0.5227],
+         [-0.2916, -0.2766],
+         [ 0.0693, -0.2418],
+         [-0.4905, -0.3688]]], grad_fn=<UnsafeViewBackward0>)
+tensor([[[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]],
+
+        [[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]]], grad_fn=<UnsafeViewBackward0>)
+```
+- queries:
+```
+tensor([[[ 0.2561,  0.3511],
+         [-0.1963,  0.4377],
+         [-0.1863,  0.4377],
+         [-0.1927,  0.2190],
+         [ 0.0465,  0.3153],
+         [-0.2921,  0.2356]],
+
+        [[ 0.2561,  0.3511],
+         [-0.1963,  0.4377],
+         [-0.1863,  0.4377],
+         [-0.1927,  0.2190],
+         [ 0.0465,  0.3153],
+         [-0.2921,  0.2356]]], grad_fn=<UnsafeViewBackward0>)
+```
+
+Give the shape of the variable on line 22
+  * `attn_scores` 
+
+- attn_scores:
+```
+tensor([[[ 0.1143,  0.0616,  0.0658,  0.0086,  0.1226, -0.0284],
+         [ 0.2433,  0.3102,  0.2997,  0.1862,  0.0263,  0.2985],
+         [ 0.2413,  0.3057,  0.2955,  0.1828,  0.0287,  0.2920],
+         [ 0.1402,  0.1980,  0.1899,  0.1253, -0.0101,  0.2106],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,  0.0933],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]],
+
+        [[ 0.1143,  0.0616,  0.0658,  0.0086,  0.1226, -0.0284],
+         [ 0.2433,  0.3102,  0.2997,  0.1862,  0.0263,  0.2985],
+         [ 0.2413,  0.3057,  0.2955,  0.1828,  0.0287,  0.2920],
+         [ 0.1402,  0.1980,  0.1899,  0.1253, -0.0101,  0.2106],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,  0.0933],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]]],
+       grad_fn=<UnsafeViewBackward0>)
+```
+
+and line 25
+  * `attn_weights`
+
+- attn_weights:
+```
+tensor([[[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]],
+
+        [[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]]],
+       grad_fn=<MaskedFillBackward0>)
+```
+
+Use Python3's `print` function in your `3_5_3_causal_class.py` to verify your answers,
+and copy and paste the output into your dev diary.
+
+### Exercise 3.2 Returning 2-dimensional embedding vectors
+
+In Section 3.5.4, when you are working on multi-headed attention:
+
+Change the input arguments for the MultiHeadAttentionWrapper(..., num_heads=2) call such that the output context vectors are 2-dimensional instead of 4-dimensional while keeping the setting num_heads=2. Hint: You don't have to modify the class implementation; you just have to change one of the other input arguments.
+
+Run and test your work in `3_4_3_multi_head.py`.
+
+### 3.4.3 (6.1)
+```
+tensor([[[-0.4519,  0.2216,  0.4772,  0.1063],
+         [-0.5874,  0.0058,  0.5891,  0.3257],
+         [-0.6300, -0.0632,  0.6202,  0.3860],
+         [-0.5675, -0.0843,  0.5478,  0.3589],
+         [-0.5526, -0.0981,  0.5321,  0.3428],
+         [-0.5299, -0.1081,  0.5077,  0.3493]],
+
+        [[-0.4519,  0.2216,  0.4772,  0.1063],
+         [-0.5874,  0.0058,  0.5891,  0.3257],
+         [-0.6300, -0.0632,  0.6202,  0.3860],
+         [-0.5675, -0.0843,  0.5478,  0.3589],
+         [-0.5526, -0.0981,  0.5321,  0.3428],
+         [-0.5299, -0.1081,  0.5077,  0.3493]]], grad_fn=<CatBackward0>)
+context_vecs.shape: torch.Size([2, 6, 4])
+```
+
+## Human Writing
+
+Read pages 1-7 and the last paragraph on page 8, of
+[Ethics and Second-Order Cybernetics](http://www.jlombardi.net/pdf/HvF_ethics_cybernetics.pdf).
+
+In your dev diary, write an essay responding to one or more of the following prompts:
+
+* What is cybernetics?
+* What is the relationship of cybernetics to artificial intelligence?
+* What is ethics...
+  * ...in your personal understanding before reading this essay?
+  * ...as described in this essay?
+  * As far as your personal view is similar to or different from the meaning of ethics implied in the essay, say more about how your view developed
+* What is the cybernetics of cybernetics?
+* What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions?
+  * For non-verbal experiences which are currently impossible to have with an LLM, do you think it will ever be possible, and how will you know?
+* How can cybernetics affect artificial intelligence, in particular language interactions and recent LLM progress?
+* How can artificial intelligence, in particular LLM progress, affect cybernetics?
+
+
+#### My essay response: 
 
 ___
 </div>
@@ -1806,6 +2175,55 @@ ___
 
 Local counter var vs global counter 
 When the local counter gets to a certain point copy the value to the global counter 
+
+___
+</div>
+</details>
+</div>
+</div>
+
+<div align = "center">
+<a name="os-dead"></a>
+<details><summary>Deadlock</a></summary>
+<div align = "left">
+
+### 3 most common types of bugs: 
+
+-violation of atomicity assumption 
+- deadlock or assume it's not in the right order 
+- Violation of order assumption 
+
+#### All create the possibility of deadlock 
+
+ 
+### Conditions for deadlock: 
+
+#### Mutual exclusion 
+
+#### Hold-and-wait – it has what you're waiting for prevent by partial ordering. Can't access the lock so unlock 1 and lock 2. 
+
+#### No preemption – releases the locks you have 
+
+#### Circular wait – waiting on resources when the lock has already acquired resource 
+
+### Deadlock vs livelock 
+
+#### Livelock: Livelock occurs when multiple threads can execute, without blocking indefinitely (the deadlock case), but the system as a whole is unable to proceed, because of a repeated pattern of resource contention. 
+
+#### Prevent any of these to prevent deadlock 
+
+___
+</div>
+</details>
+</div>
+</div>
+
+<div align = "center">
+<a name="os-sem"></a>
+<details><summary>Semephores</a></summary>
+<div align = "left">
+
+#### SEm
 
 ___
 </div>
