@@ -182,5 +182,11 @@ Chapter 10:
 ![Screenshot 2024-05-22 162251](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/324bc519-aef7-4769-971f-8115ce683581)
 
 Chapter 11:
-Left at quizzes on 11.1
+
+![Screenshot 2024-05-23 160448](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/56bb9a89-4bbe-4cf0-a1d4-b953f0694169)
+![Screenshot 2024-05-23 155200](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/d6862d6f-bfa2-4233-96ce-7372d3519c4a)
+![Screenshot 2024-05-23 153637](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/8e1d6396-cca3-48c9-b821-01ad74b87b8e)
+![Screenshot 2024-05-23 153610](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a4c12c8a-7309-44af-85e2-0a5549c9c9ae)
+
+Rustlings: Already Done in HW-6
 </details>
