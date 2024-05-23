@@ -2220,7 +2220,7 @@ ___
 
 <div align = "center">
 <a name="os-sem"></a>
-<details><summary>Semephores</a></summary>
+<details><summary>Semaphores</a></summary>
 <div align = "left">
 
 #### SEm
