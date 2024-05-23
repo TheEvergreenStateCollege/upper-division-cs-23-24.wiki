@@ -283,10 +283,8 @@ This project is to create a word guessing game where the player has six attempts
           letters[currentRow * ANSWER_LENGTH + i].classList.add("wrong");
         }
       }
-
       currentRow++;
       currentGuess = "";
-
       if (allRight) {
         alert("You Won!!");
         document.querySelector(".brand").classList.add("winner");
@@ -300,8 +298,9 @@ This project is to create a word guessing game where the player has six attempts
       isLoading = false;
       setLoading(isLoading);
     }
-  }`
+  } `
   
+
 * Successfully processes guesses, validates them, and updates the UI with feedback.
 
 -------Add utility Functions and Event Listeners-------
