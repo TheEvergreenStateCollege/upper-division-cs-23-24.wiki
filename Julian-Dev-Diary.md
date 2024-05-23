@@ -14,6 +14,7 @@
 [5](#HW5)<br>
 [6](#HW6)<br>
 [7](#HW7)<br>
+[8](#HW8)<br>
 ---
 
 <a id="LW5"></a>
@@ -531,3 +532,39 @@ In summary permaculture is the development of agriculture systems to be self suf
 
 In the energy section the author makes the point that "Instead of planned obsolescence, there should be planned longevity." This sentiment echo's that of the right to repair movement. This is a "legal right for owners of devices and equipment to freely modify and repair products such as automobiles, electronics, and farm equipment." The permacomputing article and right to repair movement focus on technology that is durable, repairable, and ecologically sensitive. The article emphasizes the idea of planned longevity and reparability. This mirrors the RTR movement, which advocates for consumers right to modify & fix their own electronics. The industry standard of repairable electronics would be a big step towards reduction of E-waste. "Current consumer-oriented computing systems often go to ridiculous lengths to actually prevent the user from knowing what is going on." Currently there are many barriers in electronic repair. This includes proprietary software and parts made unavailable to the public. The article criticizes planned obsolescence, the practice of designing products with an artificially limited life. RTR seeks to combat this practice by enabling people to maintain and repair their devices beyond the manufacturer's intended lifespan. 
 Ville-Matias also highlights community and local solutions. This aligns with the philosophy of RTR, which promotes local and DIY repairs as opposed to centralization and repairs exclusive to manufacture authorization. Finally, advocating for chips that are designed to be open and flexible so they can be repurposed is another principle that promotes reparable, versatile technology. "Computer systems should also make their own inner workings as observable as possible." The ideas discussed in the article reflect a broader desire to create a tech ecosystem that is sustainable, repairable, and less dependent on continual consumption of new products, which is the heart of the Right to Repair movement. These principles empower users to take control of their devices, leading to a more sustainable interaction with technology.
+
+---
+## Homework 8
+<a id="HW8"></a>
+### 3_4_1_manual_attention.py
+
+### 3_4_2_compact_class.py
+### 3_5_1_causal_mask.py
+### 3_5_2_dropout.py
+### 3_5_3_causal_class.py
+
+---
+## Human Writing 
+### What is cybernetics? 
+
+
+### What is the relationship of cybernetics to artificial intelligence?
+### What is ethics...
+...in your personal understanding before reading this essay? <br>
+To act ethically means to make morally sounds decision's. From my perspective this involves compassion, thoughtfulness and being forthright. 
+...as described in this essay? <br>
+separation of the observer from the observed. It is the principle of objectivity
+How has your view developed ? <br>
+### What is the cybernetics of cybernetics? 
+Cybernetics is defined as " when effectors (say, a motor, an engine, our muscles, etc.) are connected to a sensory organ which in turn acts with its signals upon the effectors" "“Cybernetics is a branch of mathematics dealing with problems of control,
+recursiveness and information"
+### What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions?
+### For non-verbal experiences which are currently impossible to have with an LLM, do you think it will ever be possible, and how will you know?
+### How can cybernetics affect artificial intelligence, in particular language interactions and recent LLM progress?
+### How can artificial intelligence, in particular LLM progress, affect cybernetics?
+
+
+
+
+
+
