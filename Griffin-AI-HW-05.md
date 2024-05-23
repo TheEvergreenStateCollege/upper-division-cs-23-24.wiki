@@ -1,3 +1,5 @@
+https://canvas.evergreen.edu/courses/6250/assignments/119406
+
 ## Chapter 1 notes:
 LLMs utilize the **transformer** architecture, which allows them to pay selective attention to different parts of the input when making predictions
 
