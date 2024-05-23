@@ -29,7 +29,7 @@ _-_ Labwork _-_
 
 _-_ Homework _-_
 - [X] :1st_place_medal:  [SC Homework 1 Response](SC_Homework1_Response) :1st_place_medal:
-- [ ] :trackball:  [SC Homework 2 Response](SC_Homework2_Response) :trackball:
+- [X] :trackball:  [SC Homework 2 Response](SC_Homework2_Response) :trackball:
 - [ ] :trophy:  [SC Homework 6 Response](SC_Homework6_Response) :trophy:
 - [ ] :+1: [SC Homework 7 Response](SC_Homework7_Response) :+1:
 
