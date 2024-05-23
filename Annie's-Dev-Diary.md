@@ -344,3 +344,4 @@ This project is to create a word guessing game where the player has six attempts
   
 * Added utility functions and configured key event listeners.
 
+# ## ### Homework 6 ### ## # 
