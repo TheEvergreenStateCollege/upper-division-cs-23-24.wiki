@@ -269,9 +269,9 @@ This project is to create a word guessing game where the player has six attempts
           letters[currentRow * ANSWER_LENGTH + i].classList.add("correct");
           map[guessParts[i]]--;
         }
-      }
+      }`
 
-      for (let i = 0; i < ANSWER_LENGTH; i++) {
+      `for (let i = 0; i < ANSWER_LENGTH; i++) {
         if (guessParts[i] === wordParts[i]) {
           // do nothing
         } else if (map[guessParts[i]] && map[guessParts[i]] > 0) {
@@ -298,9 +298,8 @@ This project is to create a word guessing game where the player has six attempts
       isLoading = false;
       setLoading(isLoading);
     }
-  } `
+  }`
   
-
 * Successfully processes guesses, validates them, and updates the UI with feedback.
 
 -------Add utility Functions and Event Listeners-------
