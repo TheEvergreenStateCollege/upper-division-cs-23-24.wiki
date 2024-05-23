@@ -246,7 +246,6 @@ This project is to create a word guessing game where the player has six attempts
     if (currentGuess.length !== ANSWER_LENGTH) {
       return;
     }
-
     isLoading = true;
     setLoading(isLoading);
 
@@ -259,7 +258,6 @@ This project is to create a word guessing game where the player has six attempts
         markInvalidWord();
         return;
       }
-
       const guessParts = currentGuess.split("");
       const map = makeMap(wordParts);
       let allRight = true;
@@ -269,9 +267,8 @@ This project is to create a word guessing game where the player has six attempts
           letters[currentRow * ANSWER_LENGTH + i].classList.add("correct");
           map[guessParts[i]]--;
         }
-      }`
-
-      `for (let i = 0; i < ANSWER_LENGTH; i++) {
+      }
+      for (let i = 0; i < ANSWER_LENGTH; i++) {
         if (guessParts[i] === wordParts[i]) {
           // do nothing
         } else if (map[guessParts[i]] && map[guessParts[i]] > 0) {
@@ -330,9 +327,7 @@ This project is to create a word guessing game where the player has six attempts
     if (done || isLoading) {
       return;
     }
-
     const action = event.key;
-
     if (action === "Enter") {
       commit();
     } else if (action === "Backspace") {
