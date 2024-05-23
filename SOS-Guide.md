@@ -22,6 +22,8 @@
 - [ ] [SC Homework 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9002)
 - [ ] [SC Homework 6](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9006)
 - [ ] [SC Homework 7](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9007)
+- [ ] [SC Homework 8](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9008)
+
 
 ### :see_no_evil: SC Lab :see_no_evil: 
 - [ ] [SC Lab 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9001%E2%80%90Afternoon)
