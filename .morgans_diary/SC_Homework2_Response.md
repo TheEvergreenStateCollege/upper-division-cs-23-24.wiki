@@ -1,6 +1,270 @@
 ### SC Homework Week 2
 _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%90Homework%E2%80%9002)_
 ***
+
+5.1.
+<table>
+<tr>
+<td>
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f9114b58-0244-4319-9e1e-0d000d7d9063" width=400/></td>
+<td>The program compiles and the output will be 2, because on line 9 b takes ownership of a.x. </td></tr>
+<tr>
+<td>
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f9114b58-0244-4319-9e1e-0d000d7d9063" width=400/>
+</td>
+<td>The program compiles and the output is 2 3, because by using the & operator, in lines 8 and 9 the value is being borrowed by making a referance. This is possible because p is mutable.</td>
+</tr>
+</table>
+
+5.2
+<table>
+<tr>
+<td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            On line 8, rect1 is instantiated as an immutable object, then on line 13 a calls area(). The function doesn't take a reference as an argument, but a Rectangle object itself. This results in the ownership being passed to the function (I'm not sure if that's the right way to word that). As a result when rect1 is called again on line 14, the program would encounter an error preventing compilation.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Display and Debug are traits objects can implement, allowing them the functionality provided by the trait. Debug allows us to present errors, whereas Display allows us to print out the object. That's why Display is for an end-user, but Debug is for internal use. 
+        </td>
+    </tr>
+</table>
+
+
+
+
+5.3A
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            There isn't a constructor keyword, so the developer has the option to make their own. The context states that the function name "new" is a common choice.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            This program doesn't compile. The implementation would have worked defined outside the main function, for the type Point, but not for the variable p which holds an instance of Point. 
+        </td>
+    </tr>
+</table>
+
+
+
+5.3B
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The use of the &self parameter within a trait's function definition refers only to immutable refernces. However, this still compiles and allows us to find the length of the mutable vector v because the function is reborrowing the reference to the vector as an immutable reference, instead of a mutable one. 
+        </td>
+    </tr><tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The use of a reference in the incr_v2 function is idiomatic, because it does not take ownership of that instance of Point. 
+        </td>
+    </tr><tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The value of p.0 is 0 when p is instantiated, then the tuple item in index 0 is increased in the incr_x function which calls a mutable reference to self. 
+        </td>
+    </tr><tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The variable x contains a mutable reference to the Point struct 'p' to access the value of x. This means that this reference is live when x is called on line 16, preventing access to p.y because x has now consumed ownership.  
+        </td>
+    </tr>
+</table>
+
+
+6.2 
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            This passes the compiler. The second arm "Location::Range(_, n) => n" is true, so variable n takes the second value of the tuple, 5. This is printed. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Similar to unwrap, this function attempts to return an object wrapped within the Option type. Instead of throwing an error in the case of a None value, an action "other" is executed instead. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            When the second match arm is called without the match statement using a reference to x, and without the use of a placeholder, ownership is consumed and x becomes inaccessible on the successive line.</td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Both functions have the same functionality, implemented with different syntax. 
+        </td>
+    </tr>
+</table>
+
+Chapter 6
+6.1
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The keyword "null" does not exist. If an object could have a None value - the Option type should be used. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            A struct can contain option types, so this is not a valid reason. 
+        </td>
+    </tr>
+</table>
+
+6.3
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            In this case "if let" makes the most sense, since there is only one condition to check. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Since there are multiple values paired with unique actions (return statements), a match statement is the most suitable choice. 
+        </td>
+    </tr>
+</table>
+
+7.1 
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Packages contain crates. Crates contain modules. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            main.rs, lib.rs and bin/alt.rs each produce creates. main.rs and bin/art.rs produce binary crates, however, and lib.rs produces a library crate. 
+        </td>
+    </tr>
+</table>
+
+7.2
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Modules are effective for organization during compile-time. They do not speed up or effect runtime performance.      
+        </td>
+    </tr>
+</table>
+
+7.3
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The crate is the root, so the start of the absolute path to an item in the current crate is either the name of the crate or the keyword crate. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The module bar is private, and while the function within it is marked public the scope of that visibility only applies within the scope of the private module. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Because module bar is public, the value of the public function b contained within bar is accessible from the root "foo".
+        </td>
+    </tr>
+</table>
+
+7.4
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            The keyword "use" lets us refer to the path once, so that we may reduce verbosity in our code. 
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            From main, we cannot access b. We can access a using the full path including the parent module (parent::a), or because a "use" statement is included, we can just refer to it directly: a. Because c is contained in child, and child is also given the alias 'alias', we can use three paths. parent::child::c, child::c, and finally alias::c. 
+        </td>
+    </tr>
+</table>
+
+7.5
+<table>
+    <tr>
+        <td>
+            <img src="" width="400"/>
+        </td>
+        <td>
+            Because foobar is the name of our package (visible at the root of the tree), and it contains the crate engine.rs which contains run, the resultant path is foobar::engine::run. 
+        </td>
+    </tr>
+</table>
+
+
+
 <details>
   <summary>Chapter 5</summary>
 <details>
