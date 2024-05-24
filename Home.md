@@ -35,7 +35,7 @@ Your dev diary entries should be useful and interesting to
 * [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul-Pham-Dev-Diary)
 * [Jeff Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jeff-Dev-Diary)
 * [MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
-* [Nathan Deanon Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/NathanDeanon%E2%80%90Dev%E2%80%90Diary)
+* [Nathan Deanon Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Nathan_Deanon_Dev_Diary)
 * [Riley Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary)
 * [Griffin L Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin's-Dev-Diaries)
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
