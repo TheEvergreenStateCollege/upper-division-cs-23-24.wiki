@@ -7,6 +7,9 @@ My Name is Nathan Deanon and I like coding, most of the time.
 
 ## Software Construction Homework
 cargo run....pls
+* [SC Homework 1](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EYx94zrxy_BKnMkOrHgTJFUBoiL6o5bSXn48lCFO0nlKhg?e=3m8s6H)
+* [Rustling HW 1](https://github.com/ndeanon25/rustlings/tree/main/exercises)
+
 
 
 ## AI Hosting Homework
