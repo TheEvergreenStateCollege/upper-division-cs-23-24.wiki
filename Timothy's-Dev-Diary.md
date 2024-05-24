@@ -2187,6 +2187,12 @@ ___
 <details><summary>Deadlock</a></summary>
 <div align = "left">
 
+### Classwork and Lab
+
+#### Ran main-deadlock.c, main-race.c, and main-signal.c
+
+### Notes
+
 ### 3 most common types of bugs: 
 
 -violation of atomicity assumption 
@@ -2223,7 +2229,7 @@ ___
 <details><summary>Semaphores</a></summary>
 <div align = "left">
 
-#### SEm
+#### Added semaphores and ran fork-join.c, rendezvous.c, and barrier.c
 
 ___
 </div>
