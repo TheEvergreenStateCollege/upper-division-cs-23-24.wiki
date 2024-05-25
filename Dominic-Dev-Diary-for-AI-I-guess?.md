@@ -253,4 +253,39 @@ Creativity is admittedly hard to define. As I'm sitting here thinking instead of
 
 ## AI HW 6
 
+1, encoding is blue decoding is red. Like.. obviously 
+
+2, junk and EOF. so we have a way of saying "thing we don't know" and "done"
+
+3, EOF. ok fine end of text. sense.. now were using it differently. Not quite what I was expecting. 
+
+4, a, advantage because it helps with understanding relation
+   b, advantage.. would you want it to only work on one language? is that.. ok moving on. 
+   c, advantage... are these not.. all advantages? I mean. I guess theres some trade off.. Like, you probably want a system like a LLM to be interpretive.
+   d, I mean thats nice ish. Like.. thats useful. thats simple. simple is often nice.
+
+5, Its all on frequency, right? more often a word shows up the smaller the counter. this is kinda like a week categorizations of how like "study able" a word can be. Or more how significant it is. I actually find this a pretty untuitive way to think of language. A while back I was looking at constructed languages and one of the principles I used for it was the more simple the construct the shorter the word. Same kind of idea. Fundamental thing smaller. That allows you to make meaning out of combining words. Which, I believe is the point here. 
+
+#### The human bit, again. 
+
+Ok, well, copy write law kinda just makes me sad. Oh how the best of intentions can be continuously used for evil. Thought I think this in particular has more implications on what learning is and the purpose of information and text. So lets ask some fundamental questions. Why do we write things down? There are two arguments. One, Persistence, as we computer scientist call it. Archival. So that we may capture an idea. Two, to share that idea. Even if you do this for only one reason the other is a  more or less natural consequence, regardless of how well it does the job, it inevitably attempts both. Its also relatively fair to say that persistence is arguably just sharing with yourself and thus just a specialized case of the other. You can start to see how they are pretty tightly coupled. 
+
+So, if that is the point of writing things down. Then, you would imagine a publishers dream would be to have there book accessible and persistent. Alas, that is not what they actually do for a living. See we got this strange concept currency involved and that kinda made things a little jank to say the least. But refraining from that can of worms. Id rather talk about what the transfer of information looked like pre internet and pre printing press.
+
+Before the printing press books were transcribed by hand. It was slow and arduous. As you can imagine. One of the reasons the printing press was such a big deal is books became cheaper, information became more preventable and easier to propagate. I guess I don't know it for a fact. But I imagine this lead to a jump in humans similar to how the discovery of fire and cooking lead to our brain development as we were able to digest proteins better. I mean, we also had to get people reading more but I suppose that probably wouldn't have happened without things to read being easier to get. 
+
+before the internet in contrast, It was all about finding the information tucked away in books across vast libraries. Librarians study and practice the act of finding and organizing information after all. Any number of books could be the right book. Its easy to see how the internet became a natural extension of information with the ability to query a insurmountable amount of information. 
+
+That all being said. What is the purpose of books if not to learn from. If I can learn from a book, why not an LLM.
+
+I do however suspect using LLMs as a learning tool has a few problems with information condensing. Cliff notes is a good example of this. The nuance of the original material is often loss which holds its own kind of value. The ability to interpret for yourself is very important. So it makes a good starting point like Cliff notes *might* do. We already see this is the correct use of informational ML and LLMs. Its a starting point. But just like Cliff notes its not always being used correctly. 
+
+Is my friend who has read a book subject to copy write infringement if they tell me the plot? I would like to see how that plays out. 
+
+in a sense, all books are just a tedious to make save files. This digitalization is a partial conclusion. But Just as books have not replaced storytelling around a campfire, the internet hasn't replaced books and LLMs cant replace the internet. They are all different mechanisms.
+
+## AI 07
+
+0, 
+
 ## AI HW 8
