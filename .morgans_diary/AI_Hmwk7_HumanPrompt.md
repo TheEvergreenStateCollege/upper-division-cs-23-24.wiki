@@ -26,8 +26,5 @@ In the same dev diary entry as above, write a response of at least 500 words add
 
 If you use an AI chat to help develop your response, include a link to your chat and attempt to make it a 50%-50% chat: write prompts, questions, or your own summaries that are at least as long (in number of words) as the responses the AI gives you, or ask the AI to deliberately shorten its answers.
 
-Note: Come up with your own thesis statement after reading the article before talking to anyone else, either a classmate or an AI. Do not ask another entity to develop ideas from scratch or come to a conclusion for you.
-
-You may wish to use other sources only to check your own understanding, knowing that you should independently verify and do additional work outside of this conversation to make sure the contributions are usable, true, and support your main point.
 
 A google search for "environmental crisis artificial intelligence" yields results claiming AI's positive impact on our looming future. "Existing AI systems include tools that predict weather, track icebergs and identify pollution," the results boast. Yet, even these claims don't boast to work toward the underlying problem. These issues are remarked upon in the readings this week. The first, "Generative AI’s environmental costs are soaring — and mostly secret" describes how the snowballing energy expenses of AI are beginning to be regarded as a serious threat, and congress is considering a bill to respond to these growing threats. The second "Thoughts on Permacomputing", 
