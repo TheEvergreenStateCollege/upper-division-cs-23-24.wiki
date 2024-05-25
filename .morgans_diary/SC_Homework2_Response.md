@@ -131,22 +131,34 @@ _Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper
 </table>
 
 Chapter 6
+
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f8cd8768-1cd1-460a-88ca-9d115362ee7d" alt="6.1" width="400"/>
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/bd0af6b4-35c2-4599-afa0-a3fd5f8dcb08" alt="6.2" width="400"/>
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/49b46674-4e02-4d6f-a84c-8ed380f23f7f" alt="6.3" width="400"/>
 6.1
 <table>
     <tr>
         <td>
-            <img src="" width="400"/>
+            <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f8cd8768-1cd1-460a-88ca-9d115362ee7d" alt="6.1" width="400"/>
         </td>
         <td>
-            The keyword "null" does not exist. If an object could have a None value - the Option type should be used. 
+            Why? 
         </td>
     </tr>
     <tr>
         <td>
-            <img src="" width="400"/>
+            <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/bd0af6b4-35c2-4599-afa0-a3fd5f8dcb08" alt="6.2" width="400"/>
         </td>
         <td>
-            A struct can contain option types, so this is not a valid reason. 
+            Why?
+        </td>
+    </tr>
+    <tr>
+        <td>
+         <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/49b46674-4e02-4d6f-a84c-8ed380f23f7f" alt="6.3" width="400"/>
+        </td>
+        <td>
+            Why?
         </td>
     </tr>
 </table>
@@ -309,23 +321,13 @@ Chapter 6
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/a58a7517-e714-40bf-aa80-0aa7d7902a27" width=400/>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/bd56d1ac-1fb2-4ce1-be28-4255d32edfd0" width=400/>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f9114b58-0244-4319-9e1e-0d000d7d9063" width=400/>
-![6 3](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/1f07e88b-b042-4cb8-9d6a-8483467ca236)
-![6 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/8e2f9827-12a0-4981-bd3c-cc4c6fa91e57)
-
-![6 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/bd0af6b4-35c2-4599-afa0-a3fd5f8dcb08)
-![7 1](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/452adf2d-5971-4827-8b5d-e2ca8f1
-![7 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/b584a967-8ec4-42e9-bae6-4c07f3078959)
-a6fde)
-![7 3](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f8cd8768-1cd1-460a-88ca-9d115362ee7d)
 
 
 </details>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/452adf2d-5971-4827-8b5d-e2ca8f1" alt="7.1" width="400"/>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/b584a967-8ec4-42e9-bae6-4c07f3078959" alt="7.2" width="400"/>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/f8cd8768-1cd1-460a-88ca-9d115362ee7d" alt="7.3" width="400"/>
-
-<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/49b46674-4e02-4d6f-a84c-8ed380f23f7f" alt="7.5" width="400"/>
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/ccc7b279-482f-442f-a544-e048a9764913" alt="7.4" width="400"/>
-
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/49b46674-4e02-4d6f-a84c-8ed380f23f7f" alt="7.5" width="400"/>
 
 :books: [return to diary homepage...]
