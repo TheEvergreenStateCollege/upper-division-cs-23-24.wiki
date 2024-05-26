@@ -289,3 +289,26 @@ in a sense, all books are just a tedious to make save files. This digitalization
 0, 
 
 ## AI HW 8
+
+0, on line 2 (which isnt like.. stable.. btw.)
+d_in = 3
+d_out = 2
+context_length = 6
+
+1, on line 16
+d_in = 2 
+num_tokens = 6
+b = 2
+
+2, on line 18-20..
+keys  [2, 6, 2]
+values [2, 6, 2]
+queries [2, 6, 2]... kinda starting to question if this code is right..
+
+3, on line 22 / 25
+attn_scores  = attn_weights = [2, 6, 6]
+
+why did I type them if I was just going to paste an image..
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d30724bb-0196-438f-8eb5-7aea2eb679ea)
+
+
