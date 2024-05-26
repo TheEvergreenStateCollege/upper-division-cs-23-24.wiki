@@ -24,20 +24,19 @@ Give the shape of the variables on lines 18-20:
     queries = (b, num_tokens, d_out) / (2, 6, 2)
 
 Give the shape of the variable on line 22
-
-    attn_scores
+* attn_scores = queries @ keys.transpose(1, 2) 
+* * = (b, num_tokens, d_out) @ (b, d_out, num_tokens) 
+* * = (2, 6, 3) @ (2, 3, 6) 
+* * = <b>(2, 6, 6)</b> 
 
 and line 25
 
-    attn_weights
+attn_weights = torch.softmax(attn_scores / keys.shape[-1]**0.5, dim=-1)
 
-Use Python3's print function in your 3_5_3_causal_class.py to verify your answers, and copy and paste the output into your dev diary.
-Exercise 3.2 Returning 2-dimensional embedding vectors
 
-In Section 3.5.4, when you are working on multi-headed attention:
 
-Change the input arguments for the MultiHeadAttentionWrapper(..., num_heads=2) call such that the output context vectors are 2-dimensional instead of 4-dimensional while keeping the setting num_heads=2. Hint: You don't have to modify the class implementation; you just have to change one of the other input arguments.
+![Screenshot from 2024-05-25 19-36-51](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/74734235/2d0effb5-9d67-438f-8783-aace1b3bd334)
 
-Run and test your work in 3_4_3_multi_head.py.
+
 Human Writing
 
