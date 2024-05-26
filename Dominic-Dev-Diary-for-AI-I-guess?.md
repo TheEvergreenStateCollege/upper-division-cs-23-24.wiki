@@ -227,7 +227,7 @@ all just pattern recognition anyways.
 
 9 encoding is the network bit. That's the, what do words mean. Decoding probably is too for similar reasons.
  
-10, zero shot learning is that idea of expanding knowledge based on information. I think IBM Watson was all interesting because of a similar concept. B might, who knows. its all just pitches and vibrations anyways. C Though, if you ask it, it says it doesn't So, maybe it doesn't. So Im going to say it doesn't. But id like it to. The example I keep getting is for image analysis. so in a similar sense I guess email filters could be? It seems to me its more of a choice based on input not output. Like, if your training something with little info you few shot, if your training with Something that is definable ridged and finite, you want many shot. If you want that sweet flexibility and have the data to boot, you want zero shot. Perhaps it should be called infinite shot just to put many shot and itself sorted in nomenclature as well as data size requirements. 
+10, zero shot learning is that idea of expanding knowledge based on information. I think IBM Watson was all interesting because of a similar concept. B might, who knows. its all just pitches and vibrations anyways. C Though, if you ask it, it says it doesn't So, maybe it doesn't. So I'm going to say it doesn't. But id like it to. The example I keep getting is for image analysis. so in a similar sense I guess email filters could be? It seems to me its more of a choice based on input not output. Like, if your training something with little info you few shot, if your training with Something that is definable ridged and finite, you want many shot. If you want that sweet flexibility and have the data to boot, you want zero shot. Perhaps it should be called infinite shot just to put many shot and itself sorted in nomenclature as well as data size requirements. 
 
 Did I accidentally answer 11 enough? 
 
@@ -237,7 +237,7 @@ Did I accidentally answer 11 enough?
 
 1, LLMs can't operate on words directly. To start think of all the extra memory that would need. I kid. But what would that even mean? how do you math words? what would it mean to put words into vector space. you cant index by "what" instead of 324. Really its a failure in the design of language that it cannot. If only we made words with mathematics in mind.
 
-2, I believe embeding is the process of getting something as unmathable as words into vector space. So that it can be have math done to it. 
+2, I believe embedding is the process of getting something as unmathable as words into vector space. So that it can be have math done to it. 
 
 3, I don't quite know what the verdict would be. Thats not dependant on the text but what we do to it, right? I don't think we talked much more beyond frequency. as for ChatGPT, if you think about how it has 175 billion params and that this number is s whatever its vocabulary is and its dimensionality. Then we can maybe think of some idea. But its pretty large. 
 
@@ -298,6 +298,19 @@ batch size = iii
 
 3,
 this... isn't a question. this is a statement. So I agree. Affirmative. What is the actual question? Is this a game of jeopardy? 
+
+#### human bit once more. 
+
+This is actually a really interesting read. When I hear the word cybernetics I think of the thing in video games that turn your player character into robo cop. A fun misconception. 
+
+In reality this thought of cybernetic is in some form or another speaking on this idea of how complex systems are effected by an observer. Very Schrödinger's cat. Not even sure you need to get to complex for this to be an issue. Someone working vs someone working with a person watching over there shoulder is different. 
+
+I think If I am understanding this correct that cybernetics is the study of how complex systems interact. First order cybernetics speaks form a place of absolute objective viewpoint. Not really an obtainable thing. Where second order acknowledges that the viewer of a system must have an effect on it, and that no outside observer can have an absolute viewpoint. 
+
+Any observation effects the system. But I suppose the point is that an observer that is in a system longer effects it less. The system gets comfortable. It adapts. maybe? that part is a bit more wishy washy. 
+
+I think what I want to talk most about here is in what way things can be subject to second order cybernetics. Like, If I try and time a program the very effect of trying to time it effects its run time because there is some amount of overhead to set and check those timers. In fact the OS tries to account for this with knowledge from the scheduler for how a user uses a computer. Its not just a timer but a series of timers meaning different things. Or how a loading bar will always make loading take longer.  
+
 
 
 ## AI HW 8
