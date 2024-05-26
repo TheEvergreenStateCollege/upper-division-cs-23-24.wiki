@@ -13,15 +13,15 @@ In Section 3.5.3, there is a code listing for a compact self-attention class.
 
 Give the values of the variables on line 16:
 
-    b
-    num_tokens
-    d_in
+    b = 2           // batch dimension
+    num_tokens = 6  // tokens per batch
+    d_in = 3        // dim in token embedding vec
 
 Give the shape of the variables on lines 18-20:
 
-    keys
-    values
-    queries
+    keys = (b, num_tokens, d_out) / (2, 6, 2)
+    values = (b, num_tokens, d_out) / (2, 6, 2)
+    queries = (b, num_tokens, d_out) / (2, 6, 2)
 
 Give the shape of the variable on line 22
 
