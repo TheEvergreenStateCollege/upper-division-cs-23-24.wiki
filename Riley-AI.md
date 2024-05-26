@@ -5,6 +5,9 @@
 The case for CGI resurrection is a tricky one. On one hand, I think it could theoretically be a great way to pay homage to an actor. I say theoretically because I can’t think of a single instance where an actor’s likeness was recreated post-mortem with CGI and it not be ominous. An example of this is the use of it for the scene that paid homage to actress Nancy Marchand in the series The Sopranos, who passed away during the third season. The scene acts as a farewell to the character, but this intention is spoiled by the uncanny-valley effect caused by the early 2000’s CGI.
 
 While it’s good in theory, in reality the use of CGI can never fully replicate the actor that is being revived. For this reason, and for the fact that it’s impossible to know whether the actor would agree to being recreated, I believe it shouldn’t be done. Even if these actors were to sign away the use of their likeness before their death, they can’t agree to a specific use of it.There are other methods to pay homage to an actor than literally recreating their physicality.
+Here is a link to the MNIST classifier I made:
+https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1551
+I already made a MNIST classifier in prototype-01, but I coded another as I went through the reading because I wanted to understand it better
 </details>
 
 <details>
