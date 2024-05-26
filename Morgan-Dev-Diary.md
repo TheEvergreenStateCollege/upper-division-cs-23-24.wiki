@@ -13,7 +13,7 @@ _-_ Homework _-_
 - [X] :yarn: [AI Homework 6 Human Prompt](AI_Hmwk6_HumanPrompt)
 - [X] :envelope_with_arrow:  [AI Homework 7 Response](AI_Homework7_Response) :envelope_with_arrow:
 - [ ] :grapes: [AI Homework 7 Human Prompt](AI_Hmwk7_HumanPrompt) :grapes:
-- [ ] :pig2: [AI Homework 8 Response](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008):pig2: 
+- [ ] :pig2: [AI Homework 8 Response](AI_Homework8_Response):pig2: 
 - [ ] :rocket: [AI Homework 8 Human Response](AI_Hmwk8_HumanPrompt) :rocket: 
 
 
