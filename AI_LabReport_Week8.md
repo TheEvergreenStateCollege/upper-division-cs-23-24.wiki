@@ -5,10 +5,10 @@ In Section 3.5.3, there is a code listing for a compact self-attention class.
 
     On line 2 are the parameters to the constructor.
         When we call this class later in the section, what exact numbers do we give for each parameter value?
-            d_in
-            d_out
-            context_length
-            dropout
+            d_in = 3
+            d_out = 2
+            context_length = 6
+            dropout = 0.0
 
 
 Give the values of the variables on line 16:
