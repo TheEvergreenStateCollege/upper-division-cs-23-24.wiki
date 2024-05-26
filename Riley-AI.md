@@ -1,7 +1,14 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### AI Self Hosting
 <details>
-<summary>4/25/24 Thursday</summary>
+<summary>HW 1</summary>
+The case for CGI resurrection is a tricky one. On one hand, I think it could theoretically be a great way to pay homage to an actor. I say theoretically because I can’t think of a single instance where an actor’s likeness was recreated post-mortem with CGI and it not be ominous. An example of this is the use of it for the scene that paid homage to actress Nancy Marchand in the series The Sopranos, who passed away during the third season. The scene acts as a farewell to the character, but this intention is spoiled by the uncanny-valley effect caused by the early 2000’s CGI.
+
+While it’s good in theory, in reality the use of CGI can never fully replicate the actor that is being revived. For this reason, and for the fact that it’s impossible to know whether the actor would agree to being recreated, I believe it shouldn’t be done. Even if these actors were to sign away the use of their likeness before their death, they can’t agree to a specific use of it.There are other methods to pay homage to an actor than literally recreating their physicality.
+</details>
+
+<details>
+<summary>Lab 3</summary>
 So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that. </br />
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b")>
 </br />
@@ -18,7 +25,7 @@ Questions:
 How deep the neural network goes, how the audio files compare to the handwriting png's
 </details>
 <details>
-<summary>5/5/24 Thursday</summary>
+<summary>Lab 4</summary>
 
 ```
 Output 1: Counting total words and printing the first hundred words
