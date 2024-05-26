@@ -285,8 +285,20 @@ Is my friend who has read a book subject to copy write infringement if they tell
 in a sense, all books are just a tedious to make save files. This digitalization is a partial conclusion. But Just as books have not replaced storytelling around a campfire, the internet hasn't replaced books and LLMs cant replace the internet. They are all different mechanisms.
 
 ## AI 07
+ ok this is the 3rd time I have written this now and IDK WHY it is not here. But here we go again... I thought I sublited this in a text box but who knows.. just gone now.
 
-0, 
+0, the vector is 0010. one hot encoding is cool. its in the TLB for memory fetching. guarentees one out put for any one input by using one 'hot' bit. 
+
+1, our inputs are x, the training data, with our label is y. 
+
+2, 
+stride = i
+max_len = ii
+batch size = iii
+
+3,
+this... isn't a question. this is a statement. So I agree. Affirmative. What is the actual question? Is this a game of jeopardy? 
+
 
 ## AI HW 8
 
