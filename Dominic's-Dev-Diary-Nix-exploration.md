@@ -50,3 +50,5 @@ At this point. You dear reader may have noticed nix is a bit like quantum physic
 after doing some searching, it seems that the most up to date version of rustc is 1.73 inside of nixpkgs. SO, thats a problem.. 
 
 In my previous nix config for WASM, I was using fenix, fe as in iron, nix as in.. you get it. But that is updated nightly. That is the big appeal. So, I might need to convert this to use fenix, which.. is going to be a lot of work. *sigh*
+
+It also might be possible to tell nix to use an old version of clap, the thing that is failing to build. 
