@@ -48,3 +48,5 @@ So we can see we have the version rustc-1.72.0. Great, I mean, we knew that but 
 At this point. You dear reader may have noticed nix is a bit like quantum physics in that it sorta does a super position thing until it collapses. Which is cool, but confusing.
 
 after doing some searching, it seems that the most up to date version of rustc is 1.73 inside of nixpkgs. SO, thats a problem.. 
+
+In my previous nix config for WASM, I was using fenix, fe as in iron, nix as in.. you get it. But that is updated nightly. That is the big appeal. So, I might need to convert this to use fenix, which.. is going to be a lot of work. *sigh*
