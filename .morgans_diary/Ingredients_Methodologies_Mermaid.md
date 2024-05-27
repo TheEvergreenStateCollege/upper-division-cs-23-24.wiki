@@ -1,7 +1,4 @@
-
-
 ```mermaid
-
 graph TB
     attn_scores[attn_scores]--> saweights[self_attention_weight] 
     queries[queries]--> attn_scores[attn_scores]
@@ -12,7 +9,13 @@ graph TB
 
     maskq("<b>Masking</b> attn_scores.mask_fill()")--Masking is the process<br/>of hiding future input tokens<br/>in the matrix -->maska(ok)
     casat(Casual Attention or <b>Masked</b> Attention)-->maskq
- 
+
+```
+
+
+```mermaid
+
+graph TB
     subgraph Casual_Attention
         direction LR
         top2[top] --> bottom2[bottom]
@@ -22,11 +25,11 @@ graph TB
         top3[Attnetion Scores = queries @ keys.T] --> bottom3[bottom]
         subgraph Keys
         direction TB
-        top4["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom4["The 'value' in this context is similar to the value in a key-value pair in a database. It represents the actual content or representation of the input items. Once the model determines which keys (and thus which parts of the input) are most relevant to the query (the current focus item), it retrieves the corresponding values."]
+        top4["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom4["The 'value' in<br/> this context<br/> is similar to the value<br/> in a key-value <br/>pair in a database.<br/> It represents the <br/>actual content <br/>or representation of <br/>the input items.<br/> Once the model <br/>determines which keys<br/> (and thus which parts<br/> of the input)<br/> are most relevant to<br/> the query (the<br/> current focus item),<br/> it retrieves the<br/> corresponding values."]
         end
         subgraph Queries
         direction TB
-        top5["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom5["A 'query' is analogous<br/> to a search query in<br/> a database. It<br/> represents the current<br/> item (e.g., a word<br/> or token in a sentence)<br/> the model focuses on or<br/> tries to understand.<br/> The query is used<br/> to probe the other<br/> parts of the input<br/> sequence to determine<br/> how much<br/> attention to pay<br/> to them.<br/>"]
+        top5["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom5["A 'query' is analogous<br/> to a search query in<br/> a database. It<br/> represents the current<br/> item (e.g., a word<br/> or<br/> token in a sentence)<br/> the model focuses on or<br/> tries to understand.<br/> The query is used<br/> to probe the other<br/> parts of the input<br/> sequence to determine<br/> how much<br/> attention to pay<br/> to them.<br/>"]
         end
         Queries -- @ --> Keys
         end
