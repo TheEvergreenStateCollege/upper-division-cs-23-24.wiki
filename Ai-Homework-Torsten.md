@@ -94,7 +94,7 @@ The average human brain contains around 86 billion neurons.
 
 5 ) (1, 3, 4)
 
-6 ) [(,),(,)]
+6 ) [(13,7),(2,13)]
 
 7 ) D > C > A > B 
 
@@ -177,6 +177,86 @@ I think a person should have the right to synthesize their voice if they have et
 
 personally, once I pass I would not like my voice to be played with or brought back. Nor would I want an AI simulated personality of someone I know or loved because it would not make me feel better in anyway because I know it's not really them. I think families should have the right to do what is ethical to them for deceased loved ones whether that is letting them rest or "bringing them back to life" to try and bring joy. 
 
+# Ai Homework 05
 
+### Chapter 1 Questions
+
+1) A GPT and an LLM are both types of large language models but have different architectures and training methods, and applications. GPTs are trained using unsupervised learning on large amounts of text data. They learn to predict the next word in a sequence given the previous words.
+
+2) d,Posts on Quora and their replies
+
+3) The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
+                        
+   answer: C, Machine translation from one human language to another
+
+4) In the Rashka text, three or more layers in a neural network is considered deep learning (3)
+
+5) Our MNIST classifier is a deep learning neural network by this definition above because it has 4 layers. An input layer, two hidden layers, and then an output layer. 
+
+6) a) True, Pre-training LLMs requires access to significant resources and is very expensive. Not only is it expensive, it takes time from weeks to months where as fine-tuning for a specific task will take less time. 
+
+   b) False, Pre-training is typically done on large amounts of unlabeled text data, while fine-tuning often involves using meticulously labeled data for specific tasks. 
+
+   c) True, A model can be fine-tuned by different people than the ones who originally pre-trained a model. There are many pretrained LLMs, available as open-source models, can be used as general purpose tools to write, extract, and edit texts that were not part of the training data. Also, LLMs can be finetuned on specific tasks with relatively smaller datasets, reducing the computational resources needed and improving performance on the specific task(13).
+
+   d) True, Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks
+
+   e) True, Fine-tuning usually uses less data than pre-training
+
+   f) True, Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+
+7) A,The existing words in sentences it has already produced in the past. B,Prompts from the user. So A and B. 
+
+8) Chat with ChatGPT: https://chat.openai.com/share/2b8f32fa-6ab0-4fc2-be80-c91143120e25
+
+9) C. Decoder, the translates from a higher-dimensional vector space of features back to words. The GPT is a decoder and used for generative and predictive purposes which is what Our MNIST classifier did by predicting a number 0-9 given an input of a hand written digit. 
+
+10) C, an example of zero-shot learning that we have encountered in this class is Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples. I can just ask gpt anything without giving it examples but providing examples would provide a better answer from GPT. 
+
+11) Zero-shot learning is the ability for the model to generalize to completely unseen tasks without any prior specific examples. With few shot leanring, the model is provided a few examples. 
+
+12) gpt 3 has 175 billion parameters
+
+### chapter 2 Questions
+
+1) LLMs cannot operate on words directly is because raw text is categorical, so it isn't compatible with the mathematical operations used to implement and train neural networks (19). We need a way to trun text into numbers for the computer to understand which is embedding. 
+
+2) Embedding is the process of turning data such as raw text into a vector format. In other words, into numbers that the computer understands better than raw text. 
+
+3) GPT-3 uses uses an embedding size of 12,288 dimensions.
+
+4) Put the following steps in order for processing and preparing our dataset for LLM training
+
+A. Adding position embeddings to the token word embeddings B. Giving unique token IDs (numbers) to each token. C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" D. Converting token IDs to their embeddings, for example, using Word2Vec
+
+    A: A-> C -> B -> D
+
+### Human Writing
+
+Q: What is a use of AI that you are interested in, either that you've seen publicly or that you've considered as a thought experiment?
+A: Originally, I wanted to do game development as a carrier more particularly programming. But with the growth of ai, I got inspired and impressed by chatbots such as ChatGPT and other cool things Ai can do from watching some documentaries. A documentary I enjoyed watching was the show NOVA on PBS. I don't watch this show but they recently launched an episode about artificial intelligence which I got excited about right away. After watching the show, a use of ai I am interested in doing is using ai to combat diseases and illnesses. In the documentary, they had a model that could detect early signs of cancer. I also like chat bots as well. So I would like something under those lines like my own chatbot or using ai to do something good for the world.   
+
+Creativity is the use of imagination to generate something unique. In my opinion, content produced through generative AI is creative because it defines my definition of creativity. Generative AI can create unique images that humans would have never thought of. David Deutsch does not have a definition of creativity because he believes that creativity is fundamentally impossible to define. David Deutsch claims that once something is defined, you can set up a formal system that if something does not follow the system (definition), it does not work because it is considered outside the system. 
+
+Q: Is it necessary for AIs to be creative in order to be considered intelligent, or vice versa? 
+A: My opinion is no. Ais are creative such as the use of generative AI because they follow human prompts and algorithms. Not because they are necessary "intelligent". Even Ais make mistakes humans would not make which was shared in the podcast where ChatGPT was told to fix something, and it did not fix it at all.  
+
+# Ai Homework 06
+1) 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146137721/99ce00b5-86ad-4e26-add7-797fbb36e4f2)
+
+Encoding text from words to token IDs (integers)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146137721/6c15923c-4013-442e-8717-95608a08ee95)
+
+Decoding from token IDs (integers) to words.
+
+2)
+The <|unk|> token is added to represent new and unknown words that were not part of the training data meaning not part of the vocabulary. The <|endoftext|> token is used to separate two unrelated text sources. Their token ids are 783 and 784. 
+
+3)
+ The special token that separates the original documents in the final combined dataset is the <|endoftext|> token
+  
+4)
 
 

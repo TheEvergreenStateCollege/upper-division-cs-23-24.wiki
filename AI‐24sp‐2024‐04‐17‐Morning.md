@@ -65,3 +65,26 @@ In teams or solo:
 * Load it again, so we don't have to train each time, and classify some MNIST digits from the validation set
 * Exchange it with another team and compare our files.
 * What to pass along about the model's training
+
+## Grassy Knoll Exercise 
+
+Questions
+
+1) What are some cost functions that would compare two vectors of size 10, and produce 1 number?
+2) An epoch is going through, minimizing the cost function through all the datapoints once.
+Why isn’t one epoch enough?
+
+Post Grassy Knoll Exercise
+3) What if you choose multiple starting points?
+(e.g. one in each corner and in the middle)
+   MNIST images are square.
+   Cost function Landscape is not the same input image size,
+   Exists in > 784-dimensional space . What is a corner?
+What if we choose random sets of random locations?
+Does this help?
+
+What if different mini-batches start at different starting points?
+
+Save the best location (weights/biases) so far, and continue exploring.
+
+92%

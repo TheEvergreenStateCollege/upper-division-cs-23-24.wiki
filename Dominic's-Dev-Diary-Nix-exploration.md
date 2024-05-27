@@ -1,0 +1,56 @@
+I was attempting to continue rustlings on my PC instead of my laptop and decided to try to use the nix flake instead. However, it doesn't seem to be working. Giving this error if you do nix develop
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/583e2b36-adb6-477a-92ce-2a75cb72d58c)
+
+and this if you use nix-shell
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/b8e19d84-d965-4244-98fd-57984bbc2769)
+
+Now is this me using it wrong or is this the flake file being done wrong. I do not know yet. But, as I want to explore nix and have done some already this seemed like a good time to start documenting that process. 
+
+rustlings says this for context
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/af011848-60e4-454d-93ac-f9726e0cd851)
+
+So we can clearly see that something has changed sense then. I assume, by these error message (more or less) matching that rustlings updated and the flake file wasn't changed. So, lets see if we can look at the flake file to see what we can do. 
+
+While I do not know what clap is, its clear that it needs rustc (the rust compiler) version 1.74 instead of 1.72 is what this flake is aware of. So, lets see where the flake gets its rustc from. 
+
+In the flake we see
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/2f6032c7-9d1a-4410-ba44-b2bcc0288ab7)
+Were defining devShell from things within pkgs.mkShell.
+
+this line of:
+```nix
+buildInputs = with pkgs; [ #this
+  cargo
+  rustc
+  rust-analyzer
+  rustlings
+  rustfmt
+  clippy
+] ++ cargoBuildInputs;
+```
+means all of these things after start with pkgs. (I think)
+so cargo rustc and all that jazz. comes from pkgs. so where is pkgs defined?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/fbf2fa3e-62c6-4433-8e80-26c03e8ee1a0)
+Here we can see that pkgs is some sub component of nixpkgs which seems to be created from this:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/549e26d2-c87a-466a-92c0-e4a1b671ae7f)
+Ok. so.. what does that mean?
+
+Donno yet. this is clearly apart of the nixpkgs repo but this bit of legacy is concerning. I think that means it needs to use something that is old. So lets see how we can edit this. 
+
+OK, so, using `nix repl ./` we can load a nix file in our current directory
+if we then go devshell.<TAB> we get to see all the things we can build for. I am on x86 linux so im going to look there. and if we look at build inputs we can see this:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/426f8a0f-c152-4cfe-a8f1-ccc7c68a134c)
+
+So we can see we have the version rustc-1.72.0. Great, I mean, we knew that but now we know for sure. 
+
+At this point. You dear reader may have noticed nix is a bit like quantum physics in that it sorta does a super position thing until it collapses. Which is cool, but confusing.
+
+after doing some searching, it seems that the most up to date version of rustc is 1.73 inside of nixpkgs. SO, thats a problem.. 
+
+In my previous nix config for WASM, I was using fenix, fe as in iron, nix as in.. you get it. But that is updated nightly. That is the big appeal. So, I might need to convert this to use fenix, which.. is going to be a lot of work. *sigh*
+
+It also might be possible to tell nix to use an old version of clap, the thing that is failing to build. 
+
+further inspecting the rustlings repo, this was fixed already! Interestingly. all just by changing the .lock file. soo. I need to figure out what that means. 

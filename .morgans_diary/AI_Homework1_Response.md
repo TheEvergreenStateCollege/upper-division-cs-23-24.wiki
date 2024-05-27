@@ -1,3 +1,6 @@
+### AI Homework Week 1
+_Link to [original assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9001)_
+***
 April 4th, 2024 - AI This-is-a-liberal-arts-college Homework 1 Repsonse
 
 The Unjust Enrichment Lawsuit illustrates a side-effect of the progression of artificial intelligence research and commercial application. The lawsuit regards the use of a late actor’s image, crafted with the assistance of AI image generation technologies, playing the role of a character in the film. The lawsuit is being brought to court by the film production company which claims to hold the rights to use of the actor’s image, based on an agreement signed shortly before the actor’s death. The lawsuit is being brought against five defendants, including the actor’s estate, who chose to cinematically resurrect him in a 2016 Disney film.

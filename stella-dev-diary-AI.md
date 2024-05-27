@@ -5,6 +5,8 @@ Input Data: Presenting the 784-pixel image (MNIST dataset) to the input layer.
 Layer Calculations: Calculating subsequent layers based on weights from the previous layer and comparing to biases.
 Output Comparison: At the output layer, comparing the results to the label (the text is cut off here, but it likely refers to comparing the network’s output to the true label or target value).
 
+The legal case involving the resurrection of actor Peter Cushing in "Rogue One" is a complex matter centered on the ownership and exploitation of intellectual property rights. Tyburn Film Productions argues that they hold the rights to Peter Cushing's likeness under a 1993 agreement, claiming that the use of his image in the 2016 film constituted unjust enrichment for the defendants. They allege that the defendants, including Cushing's estate, have profited from a right that Tyburn was in a position to control. The defendants contend they had the right to resurrect Cushing based on a 1976 agreement with his production company and a subsequent 2016 agreement. They argue that these agreements granted them the necessary permissions, and thus no unjust enrichment occurred. Because the agreement was drafted in an era before artificial intelligence of this magnitude existed, there is a possibility for Cushing’s visage to be saved. This dispute draws parallels to other cases in the entertainment industry involving the use of deceased celebrities' likenesses, such as the legal battles over the holographic performances of musicians like Tupac, Frank Zappa and Amy Winehouse. Both cases highlight the evolving nature of performers' rights and the challenges in navigating historical agreements alongside technological advancements like CGI and holography. The High Court's decision to proceed with a full factual inquiry, as noted by Master Kaye, underscores the unresolved nature of the legal issues at hand. The case's outcome could set a significant precedent for IP and performers' rights, potentially influencing future legislative reforms. 
+
 **HW3**
 
 1. Connectionism and Distributed Representation Approach:
@@ -198,3 +200,120 @@ Many-shot learning refers to the traditional model training approach where the m
 12.     GPT-3: 175B
         GPT-3.5: 20B
         GPT-4: 175 - 500B
+**w5 small essay goes here**
+**not done**
+ genuinely believe that we are living in a casual arms race. There are no real ethical or consensual ways of collecting these massive datasets. The majority of the data that these massive GA/LLMs are sources from the unsuspecting or unaware public. Generative AI, like Sora is a good example of this. OpenAI scraped billions of images and videos for its Sora training dataset. It is still unknown how much or exactly where they got their training data from, when representatives from OpenAI are confronted with this issue, they deflect and refuse to give straight answers.  
+
+This has caused issues 
+
+
+HW6
+
+1.
+    Red -Encoding text from words to token IDs (integers).
+    Blue -Decoding from token IDs (integers) to words.
+
+2. <lunkl> 783 <|endoftext|> 784
+
+3. At the end/in between each concatenated document there is <|endoftext|>. You can tell by how many times <|endoftext|> appears. 
+
+4. For each choice below, explain why it is an advantage of disadvantage of this approach.
+
+    It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano".
+    This approach can work in any language, not just English.
+     It could probably work in other non-Germanic/Latin based languages but will probably make more mistakes for tonal languages with many different meanings for the same word/prefix/suffix/character depending on the context.
+
+    All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
+
+    The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
+
+    It is easier than looking up the word in a hash table, not finding it, and using a single <|unk|> unknown special token.
+
+5. Monosyllabic words have a smaller token id while more complex words have a larger token id. When a word could be pronounced in a similar but mean different things depending on the context.Larger integers for token IDs tend to be associated with less common words or specific terms.
+   Tokens smaller than words, including prefixes, suffixes, or single characters. These are used to handle rare words, out-of-vocabulary words, or morphological variants.
+ if token_str.startswith("##"):  possible '##' prefix for sub-word tokens.
+            decoded_string += token_str[2:]  append w/o spaces
+
+6.
+The legal battle between the Internet Archive and major publishers over the Controlled Digital Lending (CDL) program highlights important issues about digital rights and the ethical use of digital resources, crucial for selecting training datasets for AI models like GPT. Hachette, HarperCollins, Wiley, and Penguin Random House argue that the Internet Archive’s CDL program infringes on their copyrights by digitizing and lending books without permission. They claim this practice undermines sales, causes financial losses, and disincentivizes the production of new works by violating their exclusive rights to reproduce and distribute content. The Internet Archive, led by founder Brewster Kahle and supported by the Electronic Frontier Foundation (EFF), argues that CDL is an extension of traditional library lending. They contend that CDL, which allows digital lending only as many times as physical copies are owned, benefits public access to knowledge and preserves texts, operating under fair use principles without significant financial harm to publishers. The Google Books Project faced similar lawsuits for scanning millions of books and providing searchable snippets. Courts ruled this as fair use due to its transformative nature and public benefit, contrasting with the ruling against the Internet Archive's CDL. The Internet Archive’s argument that CDL is an extension of traditional library practices is compelling, emphasizing fair use and public benefit. If I were the judge, I would consider the educational and non-commercial intent, alongside the controlled nature of digital lending, as strong factors in favor of fair use. Training a GPT model based on classmates' work would involve similar ethical considerations, obtaining explicit permissions and transparency would be ideal in a perfect world.
+
+**HW7**
+
+Question 0. Which of the following vectors is a one-hot encoding?
+How would you describe a one-hot encoding in English?
+The one hot encoding  vector is the 1, represents categorical variables as numerical values in a machine learning model.
+
+Question 1. What is an (x,y) training example (in English)?
+
+An (x, y) training example consists of an input feature vector x and its corresponding target label y. In the context of MNIST, x is a 784-dimensional vector representing the pixel values of an image, and y is a single digit from 0 to 9 representing the label of the image
+
+Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the
+text in a sliding window (or batches of words).
+
+Match the following terms (A,B,C) with its definition below (1,2,3):
+
+    A. max_length
+        ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
+
+    B. stride
+        i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
+
+    C. batch size
+        iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+
+Question 3: Weights Matrix Size
+The size of the weights matrix is 3x4
+
+
+
+
+**Lab 05/16/24**/**HW 8**
+tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
+tensor(0.9544)
+tensor(0.9544)
+Attention weights: tensor([0.1455, 0.2278, 0.2249, 0.1285, 0.1077, 0.1656])
+Sum: tensor(1.0000)
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+tensor([0.4419, 0.6515, 0.5683])
+tensor([[0.9995, 0.9544, 0.9422, 0.4753, 0.4576, 0.6310],
+        [0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865],
+        [0.9422, 1.4754, 1.4570, 0.8296, 0.7154, 1.0605],
+        [0.4753, 0.8434, 0.8296, 0.4937, 0.3474, 0.6565],
+        [0.4576, 0.7070, 0.7154, 0.3474, 0.6654, 0.2935],
+        [0.6310, 1.0865, 1.0605, 0.6565, 0.2935, 0.9450]])
+tensor([[0.2098, 0.2006, 0.1981, 0.1242, 0.1220, 0.1452],
+        [0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581],
+        [0.1390, 0.2369, 0.2326, 0.1242, 0.1108, 0.1565],
+        [0.1435, 0.2074, 0.2046, 0.1462, 0.1263, 0.1720],
+        [0.1526, 0.1958, 0.1975, 0.1367, 0.1879, 0.1295],
+        [0.1385, 0.2184, 0.2128, 0.1420, 0.0988, 0.1896]])
+Row 2 sum: 1.0
+All row sums: tensor([1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000])
+tensor([[0.4421, 0.5931, 0.5790],
+        [0.4419, 0.6515, 0.5683],
+        [0.4431, 0.6496, 0.5671],
+        [0.4304, 0.6298, 0.5510],
+        [0.4671, 0.5910, 0.5266],
+        [0.4177, 0.6503, 0.5645]])
+Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
+tensor([0.4306, 1.4551])
+keys.shape: torch.Size([6, 2])
+values.shape: torch.Size([6, 2])
+tensor(1.8524)
+tensor([1.2705, 1.8524, 1.8111, 1.0795, 0.5577, 1.5440])
+tensor([0.1500, 0.2264, 0.2199, 0.1311, 0.0906, 0.1820])
+tensor([0.3061, 0.8210])
+
+
+**HW 8**
+inputs = torch.tensor(
+tensor([[0.2996, 0.8053],
+        [0.3061, 0.8210],
+        [0.3058, 0.8203],
+        [0.2948, 0.7939],
+        [0.2927, 0.7891],
+        [0.2990, 0.8040]], grad_fn=<MmBackward0>)
+Traceback (most recent call last):

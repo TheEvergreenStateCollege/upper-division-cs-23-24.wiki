@@ -1,0 +1,314 @@
+[Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
+### AI Self Hosting
+<details>
+<summary>HW 1</summary>
+The case for CGI resurrection is a tricky one. On one hand, I think it could theoretically be a great way to pay homage to an actor. I say theoretically because I can’t think of a single instance where an actor’s likeness was recreated post-mortem with CGI and it not be ominous. An example of this is the use of it for the scene that paid homage to actress Nancy Marchand in the series The Sopranos, who passed away during the third season. The scene acts as a farewell to the character, but this intention is spoiled by the uncanny-valley effect caused by the early 2000’s CGI.
+
+While it’s good in theory, in reality the use of CGI can never fully replicate the actor that is being revived. For this reason, and for the fact that it’s impossible to know whether the actor would agree to being recreated, I believe it shouldn’t be done. Even if these actors were to sign away the use of their likeness before their death, they can’t agree to a specific use of it.There are other methods to pay homage to an actor than literally recreating their physicality.
+
+Here is a link to the MNIST classifier I made:
+
+https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1551
+
+I already made a MNIST classifier in prototype-01, but I coded another as I went through the reading because I wanted to understand it better
+</details>
+
+<details>
+<summary>Lab 3</summary>
+So I followed most of the instructions with some shortcuts that I found were easier. I recorded 5 minutes of a food review from Reviewbrah (Report of the Week). I installed TTS while I was recording the 5 minutes of the video. I just used a free converter online to convert the .webm to a .ogg. I then just dragged the .ogg into my codespace and ran it through sox to get rid of the silent portions. I ran the TTS with the converted .wav and was able to get decently convincing voice synthesis. I used his intro in the first test, and one of his iconic sayings "My disappointment is immeasurable... and my day is ruined". I didn't realize how much he emphasizes certain words in his intro, which I attempted to recreate with the text, but didn't end up nailing it. Also, he was outside for the review, which added a lot of background noise to the recording. Next time I will use a review that is filmed inside to minimize that. </br />
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1f4fa7b2-8be4-4fff-aec9-48c6a1606c7b")>
+</br />
+<img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/23ee53ec-3893-4df2-a482-cbaf90d51cc4")>
+</br />
+
+Questions:
+
+**Has listening to your chosen voice produced an emotional reaction for you? Say as much as you're comfortable.**\
+    Not really, I imagine it would be more emotional had I done my own voice/someone I know.\
+**Has it changed your ethical considerations that you wrote about at the beginning of the lab?**\
+    I already had reservations about how ethical voice synthesis was, and this kind of reinforced my feeling that it can be really dangerous depending on who's voice you are synthesizing.\
+**What would you better like to understand about the voice cloning process?**\
+How deep the neural network goes, how the audio files compare to the handwriting png's
+</details>
+<details>
+<summary>Lab 4</summary>
+
+```
+Output 1: Counting total words and printing the first hundred words
+Total number of character: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of 
+
+Output 2: Splitting on whitespace and punctuation marks
+['\ufeffThe', 'Project', 'Gutenberg', 'eBook', 'of', 'Betty', 'Crocker', 'picture', 'cooky', 'book', 'This', 'ebook', 'is', 'for', 'the', 'use', 'of', 'anyone', 'anywhere', 'in', 'the', 'United', 'States', 'and', 'most', 'other', 'parts', 'of', 'the', 'world']
+
+Output 3: Assigning vocabulary words to token IDs
+('!', 0)
+('"', 1)
+('#72443]', 2)
+('$1', 3)
+('$5', 4)
+('(', 5)
+(')', 6)
+('***', 7)
+('*2', 8)
+('*4', 9)
+('*In', 10)
+('*Or', 11)
+('*⅓', 12)
+(',', 13)
+('-', 14)
+('--', 15)
+('.', 16)
+('000', 17)
+('1', 18)
+('1-cup', 19)
+('10', 20)
+('11', 21)
+('12', 22)
+('128', 23)
+('12″', 24)
+('13', 25)
+('14', 26)
+('14-15', 27)
+('15', 28)
+('15-oz', 29)
+('1500', 30)
+('16', 31)
+('16-21', 32)
+('17', 33)
+('175', 34)
+('18', 35)
+('19', 36)
+('1939', 37)
+('1948', 38)
+('1¼', 39)
+('1¼″', 40)
+('1½', 41)
+('1½″', 42)
+('1¾', 43)
+('1″', 44)
+('1⅓', 45)
+('1⅔', 46)
+('1⅛', 47)
+('1⅜', 48)
+('2', 49)
+('20', 50)
+
+Output 4: Encoding a sentence from the dataset
+[3375, 1025, 654, 1854, 2462, 301, 437, 2583, 1662, ... 16]
+
+Output 5: Round-trip decoding back to a sentence from token IDs
+"The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
+
+Output 6: Encoding a new test sentence not from the dataset
+Traceback (most recent call last):
+File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 135, in <module>
+     tokenizer.encode(text)
+   File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 14, in encode
+    ids = [self.str_to_int[s] for s in preprocessed]
+ File "/workspaces/upper-division-cs/ai-24sp/assignments/rilesbe/week5/tokenizer.py", line 14, in <listcomp>
+  ids = [self.str_to_int[s] for s in preprocessed]
+ KeyError: 'Hello'
+
+Output 7: Adding meta-tokens to end of vocabulary
+('\ufeffThe', 3375)
+('<|endoftext|>', 3376)
+('<|unk|>', 3377)
+
+Output 8: Encoding a sentence using both known and unknown tokens
+"The Project Gutenberg eBook of Betty Crocker picture cooky book ..."
+```
+</details>
+
+<details>
+<summary>AI Morning Exercises 07</summary>
+
+**Question 0. Which of the following vectors is a one-hot encoding?**
+
+The vector to the right is a one-hot encoding.
+
+How would you describe a one-hot encoding in English?
+
+Converting categorical information into a format that can be used in a learning algorithm.
+
+**Question 1. What is an (x,y) training example (in English)?**
+
+Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.
+
+An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.
+
+**Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the**
+
+**text in a sliding window (or batches of words).**
+
+Match the following terms (A,B,C) with its definition below (1,2,3):
+
+A. max_length in = ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
+
+B. stride = i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
+
+C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+
+**Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored**
+
+**in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.**
+
+For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
+
+We ignore biases for now, or assume they are biases of all zeros.
+
+The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. **Using the rules of matrix multiplication, what is the size of this weights matrix?**
+
+7 x 128
+</details>
+
+<details>
+<summary>5/16/24 Thursday Lab</summary>
+
+2.6 Sampling
+
+```
+PyTorch version: 2.2.2+cu121
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+torch.Size([8, 4, 256])
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+tiktoken version: 0.6.0
+39158
+x: [198, 10919, 15485, 13]
+y:      [10919, 15485, 13, 921]
+[198] ----> 10919
+[198, 10919] ----> 15485
+[198, 10919, 15485] ----> 13
+[198, 10919, 15485, 13] ----> 921
+
+ ----> what
+
+what ----> soever
+
+whatsoever ----> .
+
+whatsoever. ---->  You
+[tensor([[171, 119, 123, 464]]), tensor([[ 119,  123,  464, 4935]])]
+[tensor([[ 119,  123,  464, 4935]]), tensor([[  123,   464,  4935, 20336]])]
+Inputs:
+ tensor([[  171,   119,   123,   464],
+        [ 4935, 20336, 46566,   286],
+        [29504,  9325, 15280,  4286],
+        [ 4255,    88,  1492,   198],
+        [  220,   220,   220,   220],
+        [  198,  1212, 47179,   318],
+        [  329,   262,   779,   286],
+        [ 2687,  6609,   287,   262]])
+
+Targets:
+ tensor([[  119,   123,   464,  4935],
+        [20336, 46566,   286, 29504],
+        [ 9325, 15280,  4286,  4255],
+        [   88,  1492,   198,   220],
+        [  220,   220,   220,   198],
+        [ 1212, 47179,   318,   329],
+        [  262,   779,   286,  2687],
+        [ 6609,   287,   262,  1578]])
+```
+
+2.7 Embedding
+
+```
+Parameter containing:
+tensor([[ 0.3374, -0.1778, -0.1690],
+        [ 0.9178,  1.5810,  1.3010],
+        [ 1.2753, -0.2010, -0.1606],
+        [-0.4015,  0.9666, -1.1481],
+        [-1.1589,  0.3255, -0.6315],
+        [-2.8400, -0.7849, -1.4096]], requires_grad=True)
+tensor([[ 1.2753, -0.2010, -0.1606],
+        [-0.4015,  0.9666, -1.1481],
+        [-2.8400, -0.7849, -1.4096],
+        [ 0.9178,  1.5810,  1.3010]], grad_fn=<EmbeddingBackward0>)
+```
+
+2.8 Positional
+
+```
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+Total number of characters: 120284
+The Project Gutenberg eBook of Betty Crocker picture cooky book
+    
+This ebook is for the use of a
+torch.Size([8, 4, 256])
+Token IDs:
+ tensor([[  171,   119,   123,   464],
+        [ 4935, 20336, 46566,   286],
+        [29504,  9325, 15280,  4286],
+        [ 4255,    88,  1492,   198],
+        [  220,   220,   220,   220],
+        [  198,  1212, 47179,   318],
+        [  329,   262,   779,   286],
+        [ 2687,  6609,   287,   262]])
+
+Inputs shape:
+ torch.Size([8, 4])
+torch.Size([8, 4, 256])
+torch.Size([4, 256])
+torch.Size([8, 4, 256])
+```
+
+3.3.1 Untrainable
+
+```
+tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
+tensor(0.9544)
+tensor(0.9544)
+Attention weights: tensor([0.1455, 0.2278, 0.2249, 0.1285, 0.1077, 0.1656])
+Sum: tensor(1.0000)
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+tensor([0.4419, 0.6515, 0.5683])
+```
+
+3.3.2 Trainable
+
+```
+tensor([[0.9995, 0.9544, 0.9422, 0.4753, 0.4576, 0.6310],
+        [0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865],
+        [0.9422, 1.4754, 1.4570, 0.8296, 0.7154, 1.0605],
+        [0.4753, 0.8434, 0.8296, 0.4937, 0.3474, 0.6565],
+        [0.4576, 0.7070, 0.7154, 0.3474, 0.6654, 0.2935],
+        [0.6310, 1.0865, 1.0605, 0.6565, 0.2935, 0.9450]])
+tensor([[0.9995, 0.9544, 0.9422, 0.4753, 0.4576, 0.6310],
+        [0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865],
+        [0.9422, 1.4754, 1.4570, 0.8296, 0.7154, 1.0605],
+        [0.4753, 0.8434, 0.8296, 0.4937, 0.3474, 0.6565],
+        [0.4576, 0.7070, 0.7154, 0.3474, 0.6654, 0.2935],
+        [0.6310, 1.0865, 1.0605, 0.6565, 0.2935, 0.9450]])
+tensor([[0.2098, 0.2006, 0.1981, 0.1242, 0.1220, 0.1452],
+        [0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581],
+        [0.1390, 0.2369, 0.2326, 0.1242, 0.1108, 0.1565],
+        [0.1435, 0.2074, 0.2046, 0.1462, 0.1263, 0.1720],
+        [0.1526, 0.1958, 0.1975, 0.1367, 0.1879, 0.1295],
+        [0.1385, 0.2184, 0.2128, 0.1420, 0.0988, 0.1896]])
+Row 2 sum: 1.0
+All row sums: tensor([1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000])
+tensor([[0.4421, 0.5931, 0.5790],
+        [0.4419, 0.6515, 0.5683],
+        [0.4431, 0.6496, 0.5671],
+        [0.4304, 0.6298, 0.5510],
+        [0.4671, 0.5910, 0.5266],
+        [0.4177, 0.6503, 0.5645]])
+Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
+```
+
+</details>

@@ -26,15 +26,16 @@ and you can paste screenshots directly into markdown.
 
 ### Guiding Principle
 
-* It should be useful and interesting to your classmates facing similar problems
-* or, if you were to time-travel back and give this dev diary to your past self
+Your dev diary entries should be useful and interesting to
+* your classmates facing similar problems and answering similar questions
+* your past self, if you were to time-travel back and give this dev diary to help aid understanding
 
 ### Add and Update Yours Here
 * [Torsten Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Torsten%E2%80%90Dev%E2%80%90Diary)
 * [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Paul-Pham-Dev-Diary)
 * [Jeff Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jeff-Dev-Diary)
 * [MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
-* [Nathan Deanon Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/NathanDeanon%E2%80%90Dev%E2%80%90Diary)
+* [Nathan Deanon Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Nathan_Deanon_Dev_Diary)
 * [Riley Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary)
 * [Griffin L Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin's-Dev-Diaries)
 * [Nathan McLaughlin Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/formHandler-for-my-Login-page)
@@ -47,6 +48,7 @@ and you can paste screenshots directly into markdown.
 * [Timothy Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Timothy's-Dev-Diary)
 * [pswish Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/pswish%E2%80%90dev%E2%80%90diary)
 * [Tyrese's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Tyrese's-dev-Diary's)
+* [Annie's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Annie's-Dev-Diary)
 
 
 List of wiki pages

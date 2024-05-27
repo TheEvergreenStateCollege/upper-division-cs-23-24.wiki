@@ -7,6 +7,7 @@ I ended the day with chasing a theory. see below week 6
 
 * Week 6: Worked on Addressor integration to my rust code, it complied but did not function, hung up on the printing of the grid. I might keep trying since i think this might be easier than trying to find the bug in the class code base. Regardless, this is the output:
 
+* Week7: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Pswish-week7
 ```
 Hello, city!
 Added Avenue 8

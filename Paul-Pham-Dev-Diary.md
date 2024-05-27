@@ -1,5 +1,192 @@
 # Paul Pham Dev Diary
 
+## 2024-05-20 SC Week 08 Prep
+
+I found the step I was missing [from the tutorial](https://rustwasm.github.io/docs/book/game-of-life/hello-world.html#putting-it-into-a-web-page)
+to connect our webpack'd web app to our custom wasm file.
+
+I made a change to the `lib.rs` Rust application
+
+<img width="484" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/72bbb901-856a-419a-916c-c81b3dbc2935">
+
+and re-ran
+
+```
+wasm-pack build
+```
+
+I did have to install it again
+
+```
+cargo install wasm-pack
+```
+
+which I believe is because GitPod only persists certain temporary layers within its Dockerfile, which are those that are tracked inside the git repo.
+
+I changed the greet message in `www/index.js`, ran
+
+```
+npm run build
+```
+to webpack it, and
+
+```
+npm start
+```
+to serve it and made the web app available locally.
+
+<img width="493" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bb08d808-404e-47b3-8ce3-f159f5d6a239">
+
+## 2024-05-16 AI Week 07 Lab
+
+Starting Chapter 3, to train simple attention weights.
+
+### Section 3.3.1 untrainable weights first
+
+```
+["Your", "journey", "starts", "with", "one", "step"]
+```
+
+It looks like we compute them first for a single query token
+(the second token $x^2$), and the weights represent how much
+that query token should pay attention to the other tokens
+in the chunk.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/492447ae-67cf-4933-a2a6-1cb42836c4cb)
+
+```
+$ python3 3_3_1_untrainable.py 
+tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
+```
+
+Because the 3-dimensional embedding for the above chunks
+was copied and pasted, the dot-product between the query
+token and each of the other tokens in the chunk is the
+overlap or similarity.
+
+Rolling our own dot product should give us the same result
+(and it does)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/20517106-46e7-41d2-84d3-7223cd910835)
+
+```
+Overlap should be 0.9544: 0.9544000625610352
+```
+
+and summing the attention weights / overlaps, gives us a sum for
+normalizing.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/52dddff8-421e-4062-b786-ae0739e3a293)
+
+```
+Attention weights: tensor([0.1455, 0.2278, 0.2249, 0.1285, 0.1077, 0.1656])
+Sum:  tensor(1.0000)
+```
+
+We smooth / normalize with softmax, which I suspect is like
+the sigmoid function we used for clamping / smoothing neural network
+inputs.
+
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+```
+Attention weights: tensor([0.1385, 0.2379, 0.2333, 0.1240, 0.1082, 0.1581])
+Sum: tensor(1.)
+```
+
+## 2024-05-15 AI Week 07
+
+Questions that came up during morning discussion.
+
+### Are Embedding Matrices multiplied with a single chunk vector, or a batch matrix, on the right or left?
+
+### Is a scalar a zero-dimensional tensor?
+
+### Why is adding the positional embedding to the token embedding the right thing to do?
+
+Can we just keep the two embedding outputs separate?
+
+## 2024-05-13 SC Lab 07
+
+Committed beginning Rustwasm Game of Life in [PR](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1511)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/999ace0c-bb7b-44ca-9664-43842b2634de)
+
+Stuck on customizing the `greet` method to include my name in the string.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/7ec6ec7d-d87f-4dcc-89bb-7c1de9031b32)
+
+
+## 2024-05-09 AI Lab 06
+
+### Show Overlapping (x,y) Pairs
+
+This code encodes text with `tiktoken`
+and prints out a sample (x,y) pair, shifted by one token
+so that `y` contains the predicted next token.
+
+```
+enc_sample = integers[50:]
+
+context_size = 4
+
+x = enc_sample[:context_size]
+y = enc_sample[1:context_size+1]
+
+print(f"x: {x}")
+print(f"y:        {y}")
+
+from dataloader import create_dataloader_v1
+
+dataloader = create_dataloader_v1(raw_text, batch_size=1, max_length=4, stride=1, shuffle=False)
+
+data_iter = iter(dataloader)
+first_batch = next(data_iter)
+print(first_batch)
+```
+
+```
+x: [220, 220, 2048, 645]
+y:        [220, 2048, 645, 8733]
+```
+
+### Batches with stride and max_length 
+
+This code creates a new dataloader by combining our
+custom dataset training example creator with PyTorch's
+built-in dataloader.
+
+```
+from dataloader import create_dataloader_v1
+
+dataloader = create_dataloader_v1(raw_text, batch_size=1, max_length=4, stride=1, shuffle=False)
+
+data_iter = iter(dataloader)
+first_batch = next(data_iter)
+print(first_batch)
+
+second_batch = next(data_iter)
+print(second_batch)
+```
+
+This produces the following output
+
+```
+[tensor([[47044,    46,  3483, 49656]]), tensor([[   46,  3483, 49656, 31300]])]
+[tensor([[   46,  3483, 49656, 31300]]), tensor([[ 3483, 49656, 31300,    56]])]
+```
+
+We set a max_length (chunk size) of 4, so we see each
+training example to have 4 tokens. The stride is 1,
+so we see successive (x,y) pairs have an overlap,
+and the `x` of the second batch just advances
+one new token (the sliding window) from the `y`
+of the first batch.
+
+We all see each call to `next` of the Python `iter`
+contains a batch of size one, which means just
+one (x,y) pair.
+
 ## 2024-05-06 SC Lab 06
 
 ### Step 1

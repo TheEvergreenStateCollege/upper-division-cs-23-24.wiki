@@ -51,13 +51,14 @@ LLMs don't necessarily use transformers. GPT's are models built on the transform
     <li>If the statement is true, write "True" and give an example. 
     <li>If the statement is false, write "False" and give a counter-example. </ul></summary>
 
-
-* A. Pre-training is usually much more expensive and time-consuming than fine-tuning. 
-* B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. 
-* C. A model can be fine-tuned by different people than the ones who originally pre-trained a model. 
-* D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks. 
-* E. Fine-tuning usually uses less data than pre-training. 
-* F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+| Title | T/F |
+| --- | --- |
+| A. Pre-training is usually much more expensive and time-consuming than fine-tuning. ||
+| B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data. | |
+| C. A model can be fine-tuned by different people than the ones who originally pre-trained a model. ||
+| D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks. ||
+| E. Fine-tuning usually uses less data than pre-training. ||
+| F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.||
 
 </details>
 <details>
