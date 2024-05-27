@@ -8,6 +8,7 @@ graph TB
     keys[keys]--> attn_scores[attn_scores]
 
     softmaxq(What is softmax?)-->softmaxa(Softmax is...)
+    q("Is there a reason it is queries @ key.T, instead of keys @ queries.T? or even queries.T @ keys?")-->n(ok)
 
     maskq("<b>Masking</b> attn_scores.mask_fill()")--Masking is the process<br/>of hiding future input tokens<br/>in the matrix -->maska(ok)
     casat(Casual Attention or <b>Masked</b> Attention)-->maskq
@@ -21,11 +22,11 @@ graph TB
         top3[Attnetion Scores = queries @ keys.T] --> bottom3[bottom]
         subgraph Keys
         direction TB
-        top4["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom4[bottom]
+        top4["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom4["The 'value' in this context is similar to the value in a key-value pair in a database. It represents the actual content or representation of the input items. Once the model determines which keys (and thus which parts of the input) are most relevant to the query (the current focus item), it retrieves the corresponding values."]
         end
         subgraph Queries
         direction TB
-        top5["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom5[bottom]
+        top5["nn.Linear(d_in, d_out, bias=qkv_bias)"] --> bottom5["A 'query' is analogous<br/> to a search query in<br/> a database. It<br/> represents the current<br/> item (e.g., a word<br/> or token in a sentence)<br/> the model focuses on or<br/> tries to understand.<br/> The query is used<br/> to probe the other<br/> parts of the input<br/> sequence to determine<br/> how much<br/> attention to pay<br/> to them.<br/>"]
         end
         Queries -- @ --> Keys
         end
