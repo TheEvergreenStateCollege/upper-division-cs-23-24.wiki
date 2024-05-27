@@ -52,3 +52,5 @@ after doing some searching, it seems that the most up to date version of rustc i
 In my previous nix config for WASM, I was using fenix, fe as in iron, nix as in.. you get it. But that is updated nightly. That is the big appeal. So, I might need to convert this to use fenix, which.. is going to be a lot of work. *sigh*
 
 It also might be possible to tell nix to use an old version of clap, the thing that is failing to build. 
+
+further inspecting the rustlings repo, this was fixed already! Interestingly. all just by changing the .lock file. soo. I need to figure out what that means. 
