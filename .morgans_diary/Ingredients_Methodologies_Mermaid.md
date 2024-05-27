@@ -1,6 +1,7 @@
 
 
 ```mermaid
+
 graph TB
     attn_scores[attn_scores]--> saweights[self_attention_weight] 
     queries[queries]--> attn_scores[attn_scores]
@@ -11,7 +12,7 @@ graph TB
     maskq("<b>Masking</b> attn_scores.mask_fill()")--Masking is the process<br/>of hiding future input tokens<br/>in the matrix -->maska(ok)
     casat(Casual Attention or <b>Masked</b> Attention)-->maskq
  
-    subgraph Casual Attention
+    subgraph Casual_Attention
         direction LR
         top2[top] --> bottom2[bottom]
         
@@ -34,6 +35,16 @@ graph TB
 
     classDef green fill:#9f6,stroke:#333,stroke-width:2px;
     classDef orange fill:#f96,stroke:#333,stroke-width:4px;
+    classDef att_score fill:salmon,stroke:#333,stroke-width:3px,color:white;
+    classDef keys_theme fill:rosybrown,stroke:#333,stroke-width:3px,color:white;
+    classDef blue_b fill:powderblue;
     class attn_scores,saweights green
     class keys orange
+    class Keys,top5,bottom5 keys_theme
+    class Queries,top4,bottom4 att_score
+    class Casual_Attention blue_b
+
+
 ```
+
+
