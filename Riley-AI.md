@@ -30,6 +30,64 @@ Questions:
 **What would you better like to understand about the voice cloning process?**\
 How deep the neural network goes, how the audio files compare to the handwriting png's
 </details>
+
+<details>
+<summary>HW 3</summary>
+Technical Reading
+
+1. Connectionism and distributed representation is the use of inputs that are represented by many features, and these features are representational of a variety of inputs. It uses neurons that activate depending on different combinations, which is similar to the MNIST classification. These approaches are similar because instead of just taking the entire digit and determining what it is from its entirety, it instead categorizes different common features that can be used in determining what the input is.
+
+2. More data is collected, meaning bigger datasets and more resources for deep learning algorithms. Also there are more computational resources to run larger models.
+
+3. The human brain has 10^11 or 100000000000 neurons, while the biggest AI supercomputer OMP-1 has around 3162277 (10^6.5?). I googled the latter question, and learned that the Sequoia supercomputer can simulate 530 billion neurons, which is less than 1% of the information processing capacity of a human.
+
+4. Because weights and biases are initialized to random weights and biases before training.
+
+5. (1,3,4)
+
+6. [(7, 13) (2, 13)] for self.weights and [(1,13), (1, 2)] for self.bias
+
+7. D > C > A > B
+
+8. The larger the learning rate means faster training, but also means that you may overshoot the minimum and it may take longer to reach it.
+
+9. Stochastic comes from the the fact that the path towards the cost minimum is not as direct as in gradient descent. These two differ in that SGD doesn’t accumulate weight updates like in GD optimization.
+
+Human Writing:
+
+**How do the essays hang together?**
+
+Don’t know what this means
+
+**Is 4’s essay, which responds to exactly the same prompt, an improvement on that of 3.5?**
+
+I’d say so, at least GPT4 provides more analysis and understands that “bring truth to a gunfight” isn’t literal.
+
+**What do you think of ChatGPT as a student writer? Would you want to use ChatGPT (or other AI) for an assignment like this?**
+
+I don’t really have a strong opinion on the use of ChatGPT as a student writer. I personally don’t use it but I know a lot of people do. I don’t use ChatGPT on any written assignment since I think it’s kind of counterintuitive to higher education.
+
+**If you did, how would you use it? For a first draft? To help edit a first draft you wrote yourself? Would you just submit ChatGPT’s version as is, maybe ‘making it your own’ a bit by changing a few words or adding a few things of your own?**
+
+As a programmer, I use it to explain code that I may not understand. It’s pretty good at explaining coding concepts/functions.
+
+**If you would use ChatGPT in any way, would you do that merely for convenience, or do you think it would contribute to your development as a thinker and academic writer?”**
+
+In the context of my usage of it, I think it benefits me by providing me with convenient answers to specific problems.
+
+1. I think framing in journalism is kind of the bias of a story, whether the story is viewed positively or negatively, or what its purpose is.
+
+2. Framing relates to system prompts because there is human influence and opinion in framing, which is replicated in system prompts.
+
+3. The most common and relevant information is going to be expressed by both?
+
+4. Because you are receiving help from both.
+
+Programming MNIST Classifier:
+
+Jonah and I worked on [prototype-3](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/ai-24sp/prototypes/prototype-03/README.md)
+
+</details>
 <details>
 <summary>Lab 4</summary>
 
