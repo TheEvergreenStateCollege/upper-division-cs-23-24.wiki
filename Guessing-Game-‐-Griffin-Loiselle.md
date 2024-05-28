@@ -23,3 +23,8 @@ I asked ChatGPT, and they said to try to make the directories/files manually: <b
 <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a79c2ab2-9e98-4dd7-86d7-6f7347dfd58b)
 
+### Feedback from Paul
+
+Good start, Griffin, especially showing your debugging steps to install the Rust tools and using screenshots.
+
+Did you encounter any challenges, errors, or problems while working on the guessing game from the Rust book, and can you continue documenting them here with screenshots and commentary?
