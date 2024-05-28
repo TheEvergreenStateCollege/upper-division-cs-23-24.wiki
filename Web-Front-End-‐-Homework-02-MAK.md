@@ -1,4 +1,6 @@
 ## Web Front End - Homework 02
+### [back to MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
+
 [upper-division-cs](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main)/[web-24wi](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi)/[assignments](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments)/[MAK](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments/MAK)/[frontend](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments/MAK/frontend)/[week2](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments/MAK/frontend/week2)/
 watch from [Complete Intro to Web Development, v3](https://frontendmasters.com/courses/web-development-v3/) (book [Complete Intro to Web Dev v3](https://btholt.github.io/complete-intro-to-web-dev-v3/)) and take notes
 	Section 3: Javascript
