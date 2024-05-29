@@ -72,3 +72,26 @@ F. true
 https://chatgpt.com/c/dfa757ac-7332-4b2f-a512-422c30c82588
 
 9. We use all 3 in the MNIST classifier. The encoder 
+
+10. we've seen zero-shot learning in our LLMs because they have generalized functionality without specific example
+C.
+
+11. zero shot learning is being able to perform a task without any examples, whereas few-shot learning there are a few examples about how to perform that task.
+
+12. 
+GPT-3 ~175 Billion
+GPT-3.5 ~175 Billion
+GPT-4 ~100 Trillion
+
+## Chapter 2 notes:
+this chapter is about preparing text for tokenization, which can then be **encoded** into vector representations for the LLM. This process of converting data into a vector format is often referred to as embedding. <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d064a043-94de-4eb1-ac39-0fa073e51fb3) <br>
+
+-how do we use these representations to train the LLM?
+
+### Tokenizing Text
+This is the process of splitting input text up into words and special characters into tokens to prepare for embedding
+
+1. text is categorical, i.e. incompatible with mathematical operations used to implement and train neural networks
+
+2. an embedding is a sequence of token samples. The dimension 
