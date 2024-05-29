@@ -2,6 +2,7 @@
 
 ### [Web Front-End HW 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Front-End-%E2%80%90-Homework-02-MAK)
 ### [Web Front‐End HW 06](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Front%E2%80%90End-HW-06-MAK)
+### [Web Infrastructure - HW 03](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK)
 
 ## 3/12/2024 - Tuesday
 
