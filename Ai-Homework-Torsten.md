@@ -257,6 +257,9 @@ The <|unk|> token is added to represent new and unknown words that were not part
 3)
  The special token that separates the original documents in the final combined dataset is the <|endoftext|> token
   
-4)
+4) 
+ It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano". - I think this is an advantage. 
+
+ This approach can work in any language, not just English-
 
 
