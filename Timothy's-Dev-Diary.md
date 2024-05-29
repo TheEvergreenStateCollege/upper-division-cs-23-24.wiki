@@ -39,7 +39,7 @@
 - #### [AI Homework #6](#ai-hw-6)
 - #### [AI Homework #7](#ai-hw-7)
 - #### [AI Pre Lab #5](#ai-pre-lab-5)
-- #### [AI Pre Lab #7](#ai-lab-7)
+- #### [AI Lab #7](#ai-lab-7)
 - #### [AI Homework #8](#ai-hw-8)
 
 </td>
@@ -558,8 +558,8 @@ ___
 </div-->
 
 <div align = "center">
-<a name="sc-hw-6"></a>
-<details><summary>SC Homework #6</a></summary>
+<a name="sc-hw-8"></a>
+<details><summary>SC Homework #8</a></summary>
 <div align = "left">
 
 #### Rust Book Chapters 12 and 13.
@@ -1616,7 +1616,7 @@ ___
 </div>
 
 <div align = "center">
-<a name="ai-pre-lab-5"></a>
+<a name="ai-lab-7"></a>
 <details><summary>AI Lab 7</a></summary>
 <div align = "left">
 
