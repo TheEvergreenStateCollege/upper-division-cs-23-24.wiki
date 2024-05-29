@@ -20,12 +20,12 @@
 
 - #### [SC Homework #1](#sc-hw-1)
 - #### [SC Homework #2](#sc-hw-2)
+
 - #### [SC Homework #6](#sc-hw-6)
 - #### [SC Homework #7](#sc-hw-7)
 - #### [SC Lab #6](#sc-lab-6)
 - #### [SC Homework #8](#sc-hw-8)
-- #### [Place Holder](#place-holder)
-- #### [Place Holder](#place-holder)
+- #### [SC Homework #9](#sc-hw-9)
 
 </td>
 <td>
@@ -511,8 +511,8 @@ ___
 </div>
 
 <!--div align = "center">
-<a name="sc-hw-6"></a>
-<details><summary>SC Homework #6</a></summary>
+<a name="sc-hw-8"></a>
+<details><summary>SC Homework #8</a></summary>
 <div align = "left">
 
 #### Rust Book Chapters 10 and 11.
@@ -558,11 +558,11 @@ ___
 </div-->
 
 <div align = "center">
-<a name="sc-hw-8"></a>
-<details><summary>SC Homework #8</a></summary>
+<a name="sc-hw-9"></a>
+<details><summary>SC Homework #9</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters 12 and 13.
+#### Rust Book Chapters if 9
 
 12. 
 
