@@ -2,6 +2,12 @@
 
 (Total 89 points)
 
+[Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first, and link to a page or section called `## <today's date> <yourusername>-SC-HW-09`
+
+This homework is complete when you complete the following parts and document them in your dev diary entry,
+which should include code snippets and screenshots
+similar to those shown below, taken from the computer that you work on and your own code.
+
 ## Part 1. Reading and Quizzes (20 points)
 
 10 points per chapter.
@@ -10,6 +16,9 @@ Read and do the exercises in The Rust Interaction Book for these two chapters:
 
 * [Fearless Concurrency](https://rust-book.cs.brown.edu/ch16-00-concurrency.html#fearless-concurrency)
 * [Object-Oriented Programming Features of Rust](https://rust-book.cs.brown.edu/ch17-00-oop.html#object-oriented-programming-features-of-rust)
+
+Take screenshots of your quiz answers and write a short discussion explaining your answers, adding them to your dev diary
+entry for this homework.
 
 ## Part 2. Rustlings (9 points)
 
@@ -40,6 +49,10 @@ comment line `// I AM NOT DONE`
 
 Do not add or commit your `rustlings` work. The `rustlings` directory is `gitignore`'d.
 
+Take screenshots of your code, even if it doesn't pass tests, as long as you can write a short discussion
+explaining your challenge, what you think may be happening when you run your code, or what the compiler
+errors may mean. Add these to your dev diary entry for this homework.
+
 ## Part 3. Rustwasm Game of Life (60 points)
 
 60 pts = 35 pts from Section 4.8 + 25 pts from Section 4.9
@@ -52,19 +65,13 @@ For this homework, read through [the Rustwasm Book's tutorial](https://rustwasm.
 <img width="217" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/a41fb97b-2755-4c74-9922-23542771ce14">
 
 In your local copy of the class monorepo `upper-division-cs`, use you personal assignments directory
-that you created [in the previous assignment]().
+that you created in previous assignments.
 
 ```
 cd <repo_dir>/sc-24sp/assignments/<your_github_usernames>/wasm-game-of-life
 ```
 
-This part of the homework is complete when you complete the following parts,
-including dev diary entries, which should include code snippets and screenshots
-similar to those shown below, but taken from the computer that you work on and your own code.
-
 At the end of each work session, and for your homework submission, commit and push using our [Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow).
-
-[Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first, and link to a page or section called `## <today's date> <yourusername>-SC-HW-09`
 
 ### Section 4.8 - Profiling (35 points)
 
