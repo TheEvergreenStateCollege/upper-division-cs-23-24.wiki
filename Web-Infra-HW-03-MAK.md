@@ -6,6 +6,8 @@ page index
   * [Routes & Middleware](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#routes--middleware)
 * [tasks](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#tasks)
 * [Instructions](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#Instructions)
+  * [Discord instructions](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#discord-instructions)
+  * [wiki page of info](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#page-of-info)
 
 # [Web Infrastructure - Homework 03](https://canvas.evergreen.edu/courses/6249/assignments/114549?module_item_id=494669)
 # Lap 1: Cloud Hosting
