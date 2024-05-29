@@ -9,6 +9,7 @@
 * AI HW 05: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-HW-05
 * AI 04/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-04-24
 * AI 5/8/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-5-8-2024
+* Building LLM: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-LLM
 
 ## SC:
 * Git Tac Toe: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Git-Tac-Toe
