@@ -49,6 +49,7 @@ Your dev diary entries should be useful and interesting to
 * [pswish Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/pswish%E2%80%90dev%E2%80%90diary)
 * [Tyrese's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Tyrese's-dev-Diary's)
 * [Annie's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Annie's-Dev-Diary)
+* [Cassidy's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Cassidy-Wilson-Dev-Diary)
 
 
 List of wiki pages
