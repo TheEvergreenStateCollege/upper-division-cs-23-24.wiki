@@ -1,11 +1,11 @@
 ### [<- back to MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
 
 page index
-* [readings and watchings](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK/_edit#readings-and-watchings)
-  * [prisma](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK/_edit#prisma)
-  * [Routes & Middleware](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK/_edit#routes--middleware)
-* [tasks](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK/_edit#tasks)
-* [Instructions](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK/_edit#Instructions)
+* [readings and watchings](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#readings-and-watchings)
+  * [prisma](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#prisma)
+  * [Routes & Middleware](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#routes--middleware)
+* [tasks](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#tasks)
+* [Instructions](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-03-MAK#Instructions)
 
 # [Web Infrastructure - Homework 03](https://canvas.evergreen.edu/courses/6249/assignments/114549?module_item_id=494669)
 # Lap 1: Cloud Hosting
