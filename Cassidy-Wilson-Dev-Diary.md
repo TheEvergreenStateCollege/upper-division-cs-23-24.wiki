@@ -74,3 +74,4 @@ And I made modified the import in my `index.js`:
 import { memory } from "wasm-game-of-life/wasm_game_of_life_bg.wasm";
 ```
 * Next I added interactivity by adding a play and pause button, and the ability to click on cells to toggle their state.
+![Screenshot_20240528_183448](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/20866468/91b2f4ee-57ea-4280-af11-35bc5fd98423)
