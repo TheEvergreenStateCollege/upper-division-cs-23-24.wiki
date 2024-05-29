@@ -95,5 +95,6 @@ This is the process of splitting input text up into words and special characters
 1. text is categorical, i.e. incompatible with mathematical operations used to implement and train neural networks
 
 2. an embedding is a sequence of words converted to token IDs? An embedding is created by encoding text using a token vocabulary. An embeddings dimensions 
-no, an embedding is a vector
+
+no, an embedding is a vector, and each dimension 
 
