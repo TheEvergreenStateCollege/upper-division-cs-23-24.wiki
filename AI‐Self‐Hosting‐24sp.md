@@ -73,7 +73,7 @@ GPT / LLM Week 4:
 
 ### Week 9
 
-* [2024-05-29 Wednesday Morning]()
+* [2024-05-29 Wednesday Morning](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%902024%E2%80%9005%E2%80%9029%E2%80%90Morning)
 * [2024-05-30 Thursday Afternoon]()
 
 ### Week 10
