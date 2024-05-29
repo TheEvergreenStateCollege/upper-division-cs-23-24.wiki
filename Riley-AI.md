@@ -223,6 +223,63 @@ The weights for the above neural network are a matrix that takes column vectors 
 </details>
 
 <details>
+<summary>HW 4</summary>
+
+**0.**
+
+A = iii
+
+B = iv
+
+C = i
+
+D =ii
+
+**1.** 4.2216
+
+**2.** Increase the bias associated with the digit-2 neuron and decrease the biases associated with all the other neurons.
+
+**3.** The biggest increases in weights (strengthening of connections) happen between the most active neurons (or the ones that could be the most active)
+
+**4.** changes to the weights of all the neurons "requested" by each training data.
+
+Possible changes by backpropagation include:
+
+changes to the activations of the previous layer, changes to the biases of all the neurons "requested" by each training data
+
+**5.** a drunk stumbling quickly down a hill
+
+making a small change to one law at a time chosen by random groups of people, until everyone in the country has been asked at least once
+
+**6.** 12
+
+**7.** (784 * 100) + (100 * 10)
+
+Would it be 3 since that is the number of weights?
+
+**8.**
+
+A = Activations from the previous layer
+
+B = Sigmoid, or squashing function, to smooth outputs to the 0.0 to 1.0 range
+
+C = Bias of the current layer
+
+D = Weights from the previous layer to this neuron
+
+E = Activations of the current layer
+
+**9.** 2, 3, 4, 6
+
+**Human Writing**
+
+Both of these instances of AI are used on people who may not agree to have their likeness recreated. I don’t think that any safeguard would sway somebody from using recordings to clone public figures. I do believe there should be punishment for using this technology to produce misinformation, or using it for fraudulent purposes.
+
+I used a public figure’s voice instead of my own, so I still don’t really know what it would feel like having my voice recreated with AI. My hesitance to use my own voice in the first place may be telling of how I feel and would feel about it. I do believe it should be my right to recreate my voice if I want. In the situation where I could no longer speak, it may be beneficial to have a way to recreate my voice. But of course this could be used negatively to make me say things I wouldn’t. I think families should have the right to create AI simulated personalities of deceased family members, but I don’t know if you should actually do that. I don't think there is much of a difference between interacting with an AI generated personality of the past and reenactors/ reenactments. I do believe there are some parts of history that are hard to relive, which introduces some issues of ethicality.
+
+</details>
+
+<details>
 <summary>5/16/24 Thursday Lab</summary>
 
 2.6 Sampling
