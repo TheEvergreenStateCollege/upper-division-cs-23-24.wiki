@@ -4,6 +4,8 @@
 
 [Create a dev diary here](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki#developer-diaries) if you don't have one first, and link to a page or section called `## <today's date> <yourusername>-SC-HW-09`
 
+You will submit a link to this wiki page to the Canvas assignment.
+
 This homework is complete when you complete the following parts and document them in your dev diary entry,
 which should include code snippets and screenshots
 similar to those shown below, taken from the computer that you work on and your own code.
