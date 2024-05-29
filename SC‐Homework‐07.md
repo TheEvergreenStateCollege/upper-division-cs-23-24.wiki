@@ -78,7 +78,15 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 cargo install cargo-generate
 ```
+4. Webpack Dev Server Host Check
+Add this to the end of your `webpack.config.js`
+```
+devServer: {
+    compress: true,
+    disableHostCheck: true,   // That solved it
 
+ }      
+```
 Follow the instructions in the Rustwasm Book's setup, including running `cargo generate`.
 
 This part of the homework is complete when you can take a screenshot like the following,
