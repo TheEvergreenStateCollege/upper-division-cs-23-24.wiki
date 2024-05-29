@@ -869,3 +869,26 @@ app.use((req, res, next) => {
     res.send('Nope')
 })
 ```
+
+
+# Tasks
+Log into your AWS server. Use your registered subdomain with dynamic DNS if you have completed[ Week 2 of the AWS Server Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/docs/AWS-EC2-Setup.md#week-3), otherwise you can use the public IPv4 address.
+
+Create a directory in your assignments folder and commit your work there. <repo_root> is wherever you cloned the monorepo upper-division-cs on your AWS server.
+
+cd <repo_root>/web24-wi/assignments/<your_github_username>
+mkdir -p infra/week3
+cd infra/week3
+
+Create an Express API server in here, which we started in class together on Thursday, January 25th, following these notes and[ in these Discord messages](https://discord.com/channels/1025093480848035850/1195432037818040391/1200188847640821760).
+https://hendrixer.github.io/API-design-v4/ 
+
+* Install Postgres via a docker container following[ Week 3 of the AWS Server Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/docs/AWS-EC2-Setup.md#week-3).
+* Add Prisma data mappings and migrations up to and including this video https://frontendmasters.com/courses/api-design-nodejs-v4/migrations/
+  * Use your local Postgres URL at localhost:5432 instead of the render.com platform
+* Add custom middleware to your Express API server up to and including this video https://frontendmasters.com/courses/api-design-nodejs-v4/creating-a-custom-middleware/ 
+* Start your database a systemd unit file.
+  * [Example of starting any dockerized service with systemd](https://blog.container-solutions.com/running-docker-containers-with-systemd)
+  * [@poperigby's systemd example for running any unix command](https://discord.com/channels/1025093480848035850/1195432037818040391/1199074394505486346) this is almost enough, but we want to add[ restarting if the service crashes](https://freshman.tech/snippets/linux/auto-restart-systemd-service/).
+* UPDATE: Don't worry about making a systemd file for the API server with node/npm. The original version of this assignment asked you to do this, but there are issues with using `nvm` in a production deploy when it is meant for single-user installs. We are investigating dockerizing the API service.
+Commit and push these changes on a branch to the monorepo, create a pull request. Ask a classmate to be a reviewer.
