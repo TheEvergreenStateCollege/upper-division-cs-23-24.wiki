@@ -1235,7 +1235,7 @@ restart node server
 ubuntu@ip-172-31-33-213:~/workspace/upper-division-cs/web-24wi/assignments/MAK/infra/Web Infra HW 03$ node server.js
 Example app listening at http://localhost:5000
 ```
-go to http://mak.arcology.builders:5000/ 
+http://mak.arcology.builders:5000/ 
 
 http://mak.arcology.builders:5000/search-hit/1 
 
