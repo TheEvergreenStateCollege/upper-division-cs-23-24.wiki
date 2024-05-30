@@ -468,8 +468,10 @@ Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
 
 <details>
 <summary>Lab-9 🚧</summary>
+I had some issues initially getting the gpt_train.py to run, alas it was another issue with Github Codespaces. I will never use Codespaces again. I was then able to run the GPT using my Betty Crocker cookbook as the training data, and the GPT started to generate new words.
 
-![Screenshot 2024-05-30 145234](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2c6ebf08-1d6a-4738-97b7-30fdb6da1427)
+![Screenshot 2024-05-30 145709](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/12a5954c-58fa-4866-8d3a-df1845160cd4)
+
 
 </details>
 
