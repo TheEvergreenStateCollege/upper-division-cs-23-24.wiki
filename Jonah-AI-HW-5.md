@@ -82,5 +82,5 @@ Creativity, as defined above, is dependent on this meaning-making faculty. Creat
 
 ------
 
-I'm interested in the use of GPT-like chat bots for therapeutic use. Bots could introduce patients with social phobias, anxiety, or developmental disorders to social situations which might be overstimulating or intense if encountered in the real world. Essentially, they could be used to provide patients with safe, relatively-controlled environments for exposure therapy and social experimentation.
+I'm interested in the use of GPT-like chat bots for therapeutic use. Bots could introduce patients with social phobias, anxiety, or developmental disorders to social situations which might be overstimulating or intense if encountered in the real world. Essentially, they could be used to provide patients with safe, relatively-controlled environments for exposure therapy and social experimentation. This could be combined with voice-generation and new developments in 3D character rendering to reproduce semi-realistic social situations chosen to meet the needs of the specific patient. Some of these principles are already in use, for instance in any one of the infamous "virtual girlfriend" apps which have become popular over the past few years.
 
