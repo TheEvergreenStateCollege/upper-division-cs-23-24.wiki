@@ -7,8 +7,12 @@ Our goals today:
 
 * Moving ahead to Chapter 5 code, we will train our GPT on our chosen dataset
   * We will start with the seed phrase "Every effort moves you" at first as shown in class.
-  * 
-* We will download pre-trained OpenAI weights, and 
+  * Adapt it to accept a custom chat prompt from you as a command-line argument
+  * Loop indefinitely and
+    * print the model-generated text to the user
+    * accept new input from the user
+    * keep submitting the entire current chat into your model with the new user input, and repeat
+* Download and use the pre-trained OpenAI model, and compare with one that you train.
 
 Don't worry if you haven't finished the previous lab. Start fresh with today's lab.
 
@@ -56,6 +60,7 @@ which looks like
 tiktoken
 torch
 numpy
+matplotlib
 ```
 Install these packages with this command
 
