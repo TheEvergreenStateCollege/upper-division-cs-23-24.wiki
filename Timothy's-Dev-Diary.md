@@ -41,6 +41,7 @@
 - #### [AI Pre Lab #5](#ai-pre-lab-5)
 - #### [AI Lab #7](#ai-lab-7)
 - #### [AI Homework #8](#ai-hw-8)
+- #### [AI Lab #9](#ai-lab-9)
 
 </td>
 <td>
@@ -2063,6 +2064,35 @@ In your dev diary, write an essay responding to one or more of the following pro
 
 #### My essay response: 
 
+___
+</div>
+</details>
+</div>
+
+<div align = "center">
+<a name="ai-lab-9"></a>
+<details><summary>AI Lab 9</a></summary>
+<div align = "left">
+
+## 2024-05-30 AI Lab #9
+
+Read Chapter 5 of the Raschka book on LLMs, starting from the beginning and up to and including Section 5.
+
+Your goal is to adapt the files `gpt_train.py` and `previous_chapters.py` to measure
+
+* Validation and training loss on your chosen dataset, reading Section 5.1
+  * Compare your validation and training loss to that shown in class yesterday.
+  * Does your validation loss remain higher than training loss? How can we close this gap?
+* Read the section "5.4 Loading and saving model weights in PyTorch" to make sure you don't have to train each time
+  * you may wish to have a command-line argument, or copy and paste a new python script that loads a model for inference instead of training it
+* Adapt the Python code so you can pass it a command-line argument seed phrase to start a conversation
+  * so you don't have to use the hard-coded phrase "Every effort moves you"
+* Read Section "5.5 Loading pretrained weights from OpenAI" and try chatting with both the OpenAI model and your own model.
+  * How are they different or the same?
+
+#### The validation loss and training loss are different from class yesterday because the training set is different. The training loss should decrease and the validation loss will even out at an average amount. They both start at about 12 which is close to where they started in class. After two more steps, the validation loss is slightly larger than the training loss. Both numbers are slowly decreasing except when they slightly get further apart and become almost the same number again. There is not a gap and if there was I am not sure on how to close that gap.
+
+I did not get to chat with my model.
 ___
 </div>
 </details>
