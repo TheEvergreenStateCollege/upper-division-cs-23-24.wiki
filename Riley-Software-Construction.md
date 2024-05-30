@@ -120,6 +120,11 @@ Git-Tac-Toe: <br />
 </details>
 
 <details>
+<summary>Lab-4 🚧</summary>
+WIP
+</details>
+
+<details>
 <summary>HW-6 ✅</summary>
 
 Chapter 8:
