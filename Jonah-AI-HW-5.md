@@ -40,11 +40,13 @@
 
    **TRUE**
 
-7.
+7. **[A]** GPT uses existing words in a sentence it has produced in the past as input.
 
-8.
+8. Link to chat: https://chatgpt.com/share/1dc03e02-4c6c-4df5-aefb-593c2e168892
 
-9.
+   Both answering questions from provided question-answer pairs and identifying spam emails function using the next-word text completion capabilities of GPT. Both of these problems are solvable using text completion. This is how large GPT models are able to correctly respond to a wide variety of inputs that are not included in their training data.
+
+9. 
 
 10.
 
