@@ -1,7 +1,7 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Software Construction
 <details>
-<summary>HW 1</summary>
+<summary>HW-1 ✅</summary>
 
 Chapter 1:
 ![Screenshot 2024-05-18 135640](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/c4e2bcba-10af-49bc-a3a7-1e85d2203ed1)
@@ -66,7 +66,7 @@ Rustlings:
 </details>
 
 <details>
-<summary>HW 2</summary>
+<summary>HW-2 ✅</summary>
 
 Chapter 5: <br />
 ![Screenshot 2024-05-18 153736](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/6b4819e5-6002-48bd-975f-f252f4da0106)
@@ -120,7 +120,7 @@ Git-Tac-Toe: <br />
 </details>
 
 <details>
-<summary>HW 6</summary>
+<summary>HW-6 ✅</summary>
 
 Chapter 8:
 
@@ -158,7 +158,7 @@ Rustlings:
 </details>
 
 <details>
-<summary>HW 7</summary>
+<summary>HW-7 ✅</summary>
 
 **Chapter 10:**
 
@@ -214,5 +214,9 @@ I got started on programming the Game of Life, which was a lot more streamlined 
 
 ![Screenshot 2024-05-29 175001](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/113f6e6d-6a5a-4899-9c9a-70344cea6644)
 
+</details>
 
+<details>
+<summary>HW-8 🚧</summary>
+WIP
 </details>
