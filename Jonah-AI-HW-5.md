@@ -52,6 +52,16 @@
 
 11. Zero-shot learning is the capability of an LLM to generate responses to inputs on which it hasn't been specifically trained. In few-shot learning, the user includes a few examples of desired input-response pairs to model the behavior.
 
-12.
+12. GPT-3 uses 175 billion model parameters.
+
+# Chapter 2 Questions
+
+1. LLMs cannot operate on words directly as the operations used to train and implemented neural networks assume numerical data.
+
+2. An embedding is a representation of categorical data (e.g. words, sentences, images) in the form of "continuous" vectors.
+
+3. 
+
+4.
 
 # Human Writing
