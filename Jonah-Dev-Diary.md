@@ -2,7 +2,7 @@
 
 Week 1
 
-[Week 2](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jonah-SC-HW-2)
+[Week 2]()
 
 Week 3
 
