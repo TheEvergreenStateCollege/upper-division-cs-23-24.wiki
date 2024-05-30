@@ -73,3 +73,7 @@
    A. Adding position embeddings to the token word embeddings
 
 # Human Writing
+
+David Deutsch understands creativity to be the mental faculty of creation, often "a bold conjecture that goes somewhere." A creative intelligence is capable of creating concepts and ideas which do not yet exist, or are inconceivable within the dominant ideological, intellectual frameworks. These concepts and ideas are not produced at random but are a logical development on their predecessors. Still, truly creative works aren't merely a continuation of or a cumulative development on what has come before, but constitute qualitative leaps which have the ability to transform fields in their entirety. This is analogous to what Kuhn describes as revolutionary periods of scientific research in *The Structure of Scientific Revolutions*.
+
+It's not unusual today to hear AGI-optimists make bold predictions about the imminent explosion of true artificial *intelligence*. An LLM, on receiving an input, converts this into a numerical representation within its feature space. What it "perceives" are numbers and their quantitative relationships; common patterns in its training data represented as points and vectors in high-dimensional space. Humans differ in that we can think and understand meanings. Humans can think what we perceive, transforming sense data into complexes of beings rather than networks of quantities.
