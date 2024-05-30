@@ -260,6 +260,14 @@ The <|unk|> token is added to represent new and unknown words that were not part
 4) 
  It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano". - I think this is an advantage. 
 
- This approach can work in any language, not just English-
+ This approach can work in any language, not just English- I am not sure weather this is a disadvantage or advantage 
 
+All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.-disadvantage, I think longer words are better cause then it can make new words and can be broken down more. 
+
+The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.-Advantage, <|endoftext|> is used for dealing with unknown words and does it's job. 
+
+5)
+Smaller integer token IDs tend to correspond to more common words or characters. This is because these tokens are encountered more frequently in the training data.
+
+Larger integer token IDs tend to correspond to less common words or characters. These tokens are encountered less frequently in the training data,
 
