@@ -104,3 +104,19 @@ and there is a column for each embedding dimension. <br>
 
 I.e. each token is represented by a vector, and and each dimension is input and has an associated weight.
 
+Each word has an input vector (token embedding) and a weight
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/9838570a-575d-413a-9628-9e5d86c5a717)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d6d0e675-ab81-435c-a493-c1b09eb6512a)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/2a5d089e-7fa2-454a-b196-30d46ac1a5de)<br>
+-in other words, the embedding layer is indexed by token ID
+
+We need to give provide the LLM aditional position information. There are two broad categories of position-aware embeddings: <br>
+* Absolute positional embeddings<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7e1dd849-6541-4be6-b7b8-07dfd5dd35e8) <br>
+
+ 
+* Relative positional embeddings -- with relative positional embedding the models learns the relationships in terms of "how far apart" instead of "at which exact position." <br>
+the ad
