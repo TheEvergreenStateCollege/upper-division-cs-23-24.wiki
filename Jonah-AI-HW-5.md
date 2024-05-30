@@ -44,7 +44,7 @@
 
 8. Link to chat: https://chatgpt.com/share/1dc03e02-4c6c-4df5-aefb-593c2e168892
 
-   Both answering questions from provided question-answer pairs and identifying spam emails function using the next-word text completion capabilities of GPT. Both of these problems are solvable using text completion. This is how large GPT models are able to correctly respond to a wide variety of inputs that are not included in their training data.
+   Both answering questions from provided question-answer pairs and identifying spam emails function using the next-word text completion capabilities of GPT. Both of these problems are solvable using text completion. GPT models are able to solve a wide variety of problems related to text processing and generation just because next-word prediction with a sufficient amount of training is so versatile.
 
 9. Both *[A]* and *[C]*, the encoder and the decoder, can be implemented as neural networks, as these are used to identify features in texts and convert features to text. The tokenizer can be implemented using simple text-processing tools. Tokenizing does not require the use of a neural network.
 
