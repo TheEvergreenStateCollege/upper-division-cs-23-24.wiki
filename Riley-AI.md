@@ -296,6 +296,26 @@ I used a public figure’s voice instead of my own, so I still don’t really kn
 ***
 
 <details>
+<summary>HW-5 🚧</summary>
+1. An LLM, a large language model, is a neural network designed to understand, generate, and respond to human-like text
+
+A GPT, a generative pre-trained transformer, is a type of large language model and a prominent framework for generative artificial intelligence.
+
+They can be synonymous.
+
+2. We believe ABCD most closely resembles a question and answer model, in particular StackOverflow, Reddit, and Quora since they are most commonly used for getting questions answered. They have multiple labels for data points and they can be ranked by getting upvoted, liked, or even verified as being correct by the website.
+
+3. C
+
+4. 3 or more layers
+
+5. Yes
+
+</details>
+
+***
+
+<details>
 <summary>5/16/24 Thursday Lab ✅</summary>
 
 2.6 Sampling
