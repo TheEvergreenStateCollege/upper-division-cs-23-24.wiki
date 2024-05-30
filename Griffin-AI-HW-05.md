@@ -94,7 +94,13 @@ This is the process of splitting input text up into words and special characters
 
 1. text is categorical, i.e. incompatible with mathematical operations used to implement and train neural networks
 
-2. an embedding is a sequence of words converted to token IDs? An embedding is created by encoding text using a token vocabulary. An embeddings dimensions 
+2. an embedding is a vector that represents a token? It has multiple dimensions, and is used as input to LLM for training --similar to how the pixels in the MNIST classifier were input as an array, and each pixel is a node
 
-no, an embedding is a vector, and each dimension 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6726209d-34e2-4b1c-9587-bf2a07ffa22b) <br>
+for context, the vocabulary is 6 in this example, and the dimension of the embedding is 3
+
+So that means each token in the vocabulary is represented by a row, <br>
+and there is a column for each embedding dimension. <br>
+
+I.e. each token is represented by a vector, and and each dimension is input and has an associated weight.
 
