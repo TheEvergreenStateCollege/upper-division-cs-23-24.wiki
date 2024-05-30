@@ -1,5 +1,23 @@
 # Paul Pham Dev Diary
 
+## 2024-05-30 AI Week 09
+
+My goal today was to generate text in a loop based on user input.
+[I added a command-line option to switch between training and inference to gpt_train.py](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1561/commits/d4896313a87c649da04d493ca77f560547278e5c).
+
+I was able to train 10 epochs, but I'm not sure whether it was the Mark Twain autobiography or
+another dataset because I was working on a shared GitPod workspace.
+
+```
+Ep 10 (Step 000195): Train loss 0.459, Val loss 7.429
+Every effort moves you don't have the secrets, the answers, so this question still rings true, Jon looks up and I was youthful, and I was looking for... this is the kind of thing I'm talking about.    These are the things from
+```
+
+The validation loss still remains high relative to the training loss,
+so the next thing I want to try is to see how the validation data is
+sliced from the main training data, or to give it a seed phrase
+taken from the original text.
+
 ## 2024-05-20 SC Week 08 Prep
 
 I found the step I was missing [from the tutorial](https://rustwasm.github.io/docs/book/game-of-life/hello-world.html#putting-it-into-a-web-page)
