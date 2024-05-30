@@ -4,11 +4,11 @@
 
 1. GPT (an acronym for "generative pretrained transformer") is a specific kind of LLM, specialized for text completion. LLM is a broader category of deep learning models based on transformers.
 
-2. **[Answer: A]** Posts and responses from StackOverflow best resemble question/answer pairs.
+2. **[A]** Posts and responses from StackOverflow best resemble question/answer pairs.
 
    Each response constitutes a label for the training datapoint. Votes on each response could be used to evaluate and compare the responses' correctness.
 
-3. **[Answer: C]** The architecture described in *Attention Is All You Need* was designed to translate human languages.
+3. **[C]** The architecture described in *Attention Is All You Need* was designed to translate human languages.
 
 4. The neural network of a deep learning model must have at least three layers.
 
@@ -46,11 +46,11 @@
 
    Both answering questions from provided question-answer pairs and identifying spam emails function using the next-word text completion capabilities of GPT. Both of these problems are solvable using text completion. This is how large GPT models are able to correctly respond to a wide variety of inputs that are not included in their training data.
 
-9. 
+9. Both *[A]* and *[C]*, the encoder and the decoder, can be implemented as neural networks, as these are used to identify features in texts and convert features to text. The tokenizer can be implemented using simple text-processing tools. Tokenizing does not require the use of a neural network.
 
-10.
+10. *[A, B, C]* as these models have been given no prior specific examples related to the inputs.
 
-11.
+11. Zero-shot learning is the capability of an LLM to generate responses to inputs on which it hasn't been specifically trained. In few-shot learning, the user includes a few examples of desired input-response pairs to model the behavior.
 
 12.
 
