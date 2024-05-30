@@ -25,3 +25,17 @@ no
 * What would you better like to understand about the voice cloning process?
 
 I would like to see how adding more and more data would help.
+
+### Making our own GPT Thursday 5/30/24
+
+Dante and I trained our AI on the text of the book "Gadsby" which significantly does not use the letter 'E' meaning our chat does not use the letter when replying or making up sentences. The final result can be talked to like ChatGPT but does not provide coherent sentences and is more or less just trying to predict what it thinks should come next. Basically a very bad predictive auto suggest. 
+
+our last of the training epoch looked like this: 
+
+``Ep 10 (Step 001190): Train loss 0.375, Val loss 7.022
+Ep 10 (Step 001195): Train loss 0.399, Val loss 7.025
+grown in that way down on a big choir loft which a big world, singing with its way, and forth; and, and, at a man of Natural History, and, and unload an outfit as stubborn a good a child who, squint out of mood`` 
+
+the Val loss steadily went up after dropping initially and I am not entirely sure why. 
+
+We added a loop that lets us type in what we want and it will use it as generative text to keep talking. but since we only trained it on a relatively limited dataset with very limited epochs.
