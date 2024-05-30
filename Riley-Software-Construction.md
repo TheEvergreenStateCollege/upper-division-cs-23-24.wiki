@@ -160,7 +160,7 @@ Rustlings:
 <details>
 <summary>HW 7</summary>
 
-Chapter 10:
+**Chapter 10:**
 
 ![Screenshot 2024-05-22 143000](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/e10ba258-11eb-4533-8633-157c01707f73)
 ![Screenshot 2024-05-22 143032](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/d1ec64d2-ea34-45f2-ae89-29323553a090)
@@ -181,12 +181,38 @@ Chapter 10:
 ![Screenshot 2024-05-22 162155](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/29790464-328f-45d8-a0bd-03b4b325468c)
 ![Screenshot 2024-05-22 162251](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/324bc519-aef7-4769-971f-8115ce683581)
 
-Chapter 11:
+**Chapter 11:**
 
 ![Screenshot 2024-05-23 160448](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/56bb9a89-4bbe-4cf0-a1d4-b953f0694169)
 ![Screenshot 2024-05-23 155200](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/d6862d6f-bfa2-4233-96ce-7372d3519c4a)
 ![Screenshot 2024-05-23 153637](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/8e1d6396-cca3-48c9-b821-01ad74b87b8e)
 ![Screenshot 2024-05-23 153610](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a4c12c8a-7309-44af-85e2-0a5549c9c9ae)
 
-Rustlings: Already Done in HW-6
+**Rustlings:** 
+
+Already Done in HW-6
+
+**Rustwasm GOL:**
+
+So I got stuck during the initial setup. It was an issue with the Node Version Manager, I thought I had it figured out, I was able to switch to Node v14 as the instructions say. But when I would try and run ```npm run start``` in ```/www``` I would get an error regarding my npm version not being compatible with nvm v14. I tried troubleshooting over the weekend, but couldn't figure it out. I met with Paul and he tried helping me troubleshoot, but it turns out to have been an error with Github Codespaces. The changing of the nvm version wasn't applying to the system no matter what, so I just migrated my work to Gitpod, which solved this issue immediately. I then was having an issue with the webpack, and the greeting popup wasn't appearing. I was instead getting an error message displayed on the page: "Invalid Host Check". Paul also helped me troubleshoot this, which ended up being a pretty simple solution. I just had to add the following to my webpack.config.js.
+
+```
+
+ devServer: {
+    compress: true,
+    disableHostCheck: true,   // That solved it
+
+ }
+
+```
+
+This then got everything running:
+
+![Screenshot 2024-05-29 163524](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0e30f5de-7c61-4b31-8463-9afe7e0615b7)
+
+I got started on programming the Game of Life, which was a lot more streamlined than the initial setup. I followed along with the code, while the program is pretty big, I felt that I had a good understanding of how everything was working. I was trying to keep in mind the ways that Rust and JS were working together, which I thought was pretty cool. The code compiles, and produces the expected visualization:
+
+![Screenshot 2024-05-29 175001](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/113f6e6d-6a5a-4899-9c9a-70344cea6644)
+
+
 </details>
