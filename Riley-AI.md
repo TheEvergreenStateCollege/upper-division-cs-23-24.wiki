@@ -466,3 +466,12 @@ Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
 
 ***
 
+<details>
+<summary>Lab-9</summary>
+
+![Screenshot 2024-05-30 145234](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2c6ebf08-1d6a-4738-97b7-30fdb6da1427)
+
+</details>
+
+***
+
