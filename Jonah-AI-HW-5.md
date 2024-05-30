@@ -56,12 +56,20 @@
 
 # Chapter 2 Questions
 
-1. LLMs cannot operate on words directly as the operations used to train and implemented neural networks assume numerical data.
+1. LLMs cannot operate on words directly as the operations used to train and implement neural networks are designed to use numerical data.
 
 2. An embedding is a representation of categorical data (e.g. words, sentences, images) in the form of "continuous" vectors.
 
-3. 
+3. At the end of the chapter, the author implements 256-dimensional embeddings.
 
-4.
+4. These steps in order:
+
+   C. Breaking up natural human text into tokens
+
+   B. Giving unique token IDs (numbers) to each token
+
+   D. Converting token IDs to their embeddings, for example, using Word2Vec
+
+   A. Adding position embeddings to the token word embeddings
 
 # Human Writing
