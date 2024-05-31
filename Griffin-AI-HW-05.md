@@ -136,4 +136,4 @@ Of course. There is an art to using AI to generate stuff. It's like any other to
 
 Also a major argument against generative AI is that they comb through art that other humans have created. I can understand people being frustrated by this, but it's not like this hasn't been done for all of human history already. People steal other people's art. Humans are individual, but ultimately we are a collaborative species, and the world we live in is a collaboration. I feel like humans may never live in space, maybe we just send artificial bodies with artificial intelligence, trained on the human dataset.
 
-Creativity is maybe my favorite thing in life. Humans express themselves in creative ways, unique to themselves and their situation. Through art we can share experience. 
+Creativity is maybe my favorite thing in life. Humans express themselves in creative ways, unique to themselves and their situation. Through art we can share experience. We can make abstract ideas reality. Even if you believe there is nothing more to life than survival, creativity is key to survival.
