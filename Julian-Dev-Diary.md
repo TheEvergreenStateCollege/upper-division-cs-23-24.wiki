@@ -2,7 +2,9 @@
 ---
 ## Lab Work
 [5](#LW5) <br>[6](#LW6) <br>
-[7](#LW7)
+[7](#LW7) <br>
+[9](#LW9)<br>
+
 
 
 
@@ -109,8 +111,15 @@ KeyError: 'Hello'
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/564643b2-27c8-4651-92e6-e67b5683530a)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/1204569e-695c-4ea8-aed2-c90d2e70aa81)
 ### Section 2.7 embeddings.py
-
-
+---
+## Lab week 9
+<a id="LW9"></a>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/2152bfad-c4ca-489a-b188-421af2bed5bc)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/a6bd42e9-b22a-47ad-9541-8fa9c3214981)
+Train.py output: <br>
+After running train.py I a killed message from the terminal after one epoch.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/aa2a0ef6-0f87-4cb5-9f98-133bb7421dd9)
+WSL2 is automatically configured to use 50% of the physical RAM of the machine. I added a memory=48GB to a .wslconfig file in my Windows home directory 
 ---
 
 <a id="HW1"></a>
