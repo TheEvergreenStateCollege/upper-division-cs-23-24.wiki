@@ -270,7 +270,7 @@ Question 5: Your vocabulary has 7 token IDs in it, and the embedding output dime
 
 Question 6: **Writing**
 
-*
+
 
 
 **Lab 05/16/24**/**HW 8**
@@ -322,4 +322,13 @@ tensor([[0.2996, 0.8053],
         [0.2990, 0.8040]], grad_fn=<MmBackward0>)
 Traceback (most recent call last):
 
+multi_head_attention = MultiHeadAttentionWrapper(d_in=4, num_heads=2, d_out=2)
 
+
+ keys shape: torch.Size([32, 128, 512])
+queries shape: torch.Size([32, 128, 512])
+values shape: torch.Size([32, 128, 512])
+attn_scores shape: torch.Size([32, 128, 128])
+attn_weights shape: torch.Size([32, 128, 128])
+
+**Writing goes here**
