@@ -120,3 +120,14 @@ We need to give provide the LLM aditional position information. There are two br
  
 * Relative positional embeddings -- with relative positional embedding the models learns the relationships in terms of "how far apart" instead of "at which exact position." <br>
 the advantage of relative positioning is that it can generalize better to sequences of varying length, even if it hasn't seen those lengths during training.
+
+3. 256 dimensions
+
+4.
+C.
+B.
+D.
+A.
+
+### Human Writing
+
