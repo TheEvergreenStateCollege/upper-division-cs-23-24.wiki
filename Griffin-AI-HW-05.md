@@ -130,4 +130,10 @@ D.
 A.
 
 ### Human Writing
+What is creativity? <br>
+* Is content produced through generative AI creative? <br>
+Of course. There is an art to using AI to generate stuff. It's like any other tool. You still need to come up with ideas about what to create. As technology becomes more complex, humans need ways to simplify it for the next generation. When I was in elementary school my teachers would tell me that using a calculator is cheating because people don't use calculators in the real world.. well, that was a lie. I can see value in learning how to do arithmetic so you can understand how to use the calculator, but if you are otherwise avoiding a calculator, then it is probably because you are too stubborn at this point, not for a valid reason. 
 
+Also a major argument against generative AI is that they comb through art that other humans have created. I can understand people being frustrated by this, but it's not like this hasn't been done for all of human history already. People steal other people's art. Humans are individual, but ultimately we are a collaborative species, and the world we live in is a collaboration. I feel like humans may never live in space, maybe we just send artificial bodies with artificial intelligence, trained on the human dataset.
+
+Creativity is maybe my favorite thing in life. Humans express themselves in creative ways, unique to themselves and their situation. Through art we can share experience. 
