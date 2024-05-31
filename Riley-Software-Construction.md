@@ -210,16 +210,14 @@ Already Done in HW-6
 
 **Rustwasm GOL:**
 
-So I got stuck during the initial setup. It was an issue with the Node Version Manager, I thought I had it figured out, I was able to switch to Node v14 as the instructions say. But when I would try and run ```npm run start``` in ```/www``` I would get an error regarding my npm version not being compatible with nvm v14. I tried troubleshooting over the weekend, but couldn't figure it out. I met with Paul and he tried helping me troubleshoot, but it turns out to have been an error with Github Codespaces. The changing of the nvm version wasn't applying to the system no matter what, so I just migrated my work to Gitpod, which solved this issue immediately. I then was having an issue with the webpack, and the greeting popup wasn't appearing. I was instead getting an error message displayed on the page: "Invalid Host Check". Paul also helped me troubleshoot this, which ended up being a pretty simple solution. I just had to add the following to my webpack.config.js.
+So I got stuck during the initial setup. It was an issue with the Node Version Manager, I thought I had it figured out, I was able to switch to Node v14 as the instructions say. But when I would try and run ```npm run start``` in ```/www``` I would get an error regarding my npm version not being compatible with nvm v14. I tried troubleshooting over the weekend, but couldn't figure it out. I met with Paul and he helped me troubleshoot, it turns out to have been an error with Github Codespaces. Changing of the nvm version wasn't applying to the system no matter what, so I just migrated my work to Gitpod, which solved this issue immediately. I then was having an issue with the webpack, and the greeting popup wasn't appearing. I was instead getting an error message displayed on the page: "Invalid Host Check". Paul also helped me troubleshoot this, which ended up being a pretty simple solution. I just had to add the following to my webpack.config.js.
 
 ```
-
  devServer: {
     compress: true,
     disableHostCheck: true,   // That solved it
 
  }
-
 ```
 
 This then got everything running:
