@@ -264,7 +264,13 @@ Match the following terms (A,B,C) with its definition below (1,2,3):
 Question 3: Weights Matrix Size
 The size of the weights matrix is 3x4
 
+Question 4: batch matrix (8x6) by the embeddings matrix (6x12)
 
+Question 5: Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4
+
+Question 6: **Writing**
+
+*
 
 
 **Lab 05/16/24**/**HW 8**
@@ -307,8 +313,6 @@ tensor([1.2705, 1.8524, 1.8111, 1.0795, 0.5577, 1.5440])
 tensor([0.1500, 0.2264, 0.2199, 0.1311, 0.0906, 0.1820])
 tensor([0.3061, 0.8210])
 
-
-**HW 8**
 inputs = torch.tensor(
 tensor([[0.2996, 0.8053],
         [0.3061, 0.8210],
@@ -317,3 +321,5 @@ tensor([[0.2996, 0.8053],
         [0.2927, 0.7891],
         [0.2990, 0.8040]], grad_fn=<MmBackward0>)
 Traceback (most recent call last):
+
+
