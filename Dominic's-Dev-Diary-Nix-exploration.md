@@ -54,3 +54,5 @@ In my previous nix config for WASM, I was using fenix, fe as in iron, nix as in.
 It also might be possible to tell nix to use an old version of clap, the thing that is failing to build. 
 
 further inspecting the rustlings repo, this was fixed already! Interestingly. all just by changing the .lock file. soo. I need to figure out what that means. 
+
+SO. getting back to this. Rustlings moved forward and the flake,lock wasn't updated. All one needed to do was tell nix to force it to update. But this should be used sparingly as it could destroy reproducibility. So useful 
