@@ -344,4 +344,56 @@ This project is to create a word guessing game where the player has six attempts
   
 * Added utility functions and configured key event listeners.
 
-# ## ### Homework 6 ### ## # 
+# ## ### Dark-modal ### ## # 
+
+------------ theme.js-----------
+This script handles the functionality to toggle between dark and light modes on a web page.
+ **Initialize Document Element**:
+  - The `doc` variable is set to the document's root element using `document.documentElement`. This typically refers to the `<html>` element of the document.
+
+ ```javascript
+  const doc = document.documentElement;
+  ```
+
+** Define `toggleDarkMode` Func **:
+  - This func changes the theme of the webpage when it is called.
+** Get the Current Theme **:
+   - The current value of the `data-theme` attribute from the document root.
+
+```javascript
+    const currentTheme = doc.getAttribute('data-theme');
+    ```
+ ** Determine the New Theme **:
+    - It checks if the current theme is 'dark'. If it is, the new theme will be 'light'. Otherwise, it will be 'dark'.
+```javascript
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    ```
+**Update the Theme**:
+    - It sets the `data-theme` attribute to the new theme, toggling between 'dark' and 'light'.
+ ```javascript
+    doc.setAttribute('data-theme', newTheme);
+    ```
+**Get Toggle Element**:
+  - The `toggle` variable is set to the element with the ID `toggle`. This is likely a checkbox or a similar control element that will be used to toggle the theme.
+  ```javascript
+  const toggle = document.getElementById('toggle');
+  ```
+**Add Event Listener to Toggle Element**:
+  - An event listener is added to the `toggle` element. When the element's value changes (like checkbox is checked or unchecked), the `toggleDarkMode` function is called.
+ ```javascript
+  toggle.addEventListener("change", toggleDarkMode);
+  ```
+----------------modal.js---------------
+This script defines two classes, `Form` and `Modal`, which together handle the creation and display of a modal dialog with a form inside it.
+**Define `Form` Class**:
+  - This class creates a form element with a heading and a close button.
+    -- `element`: A form element.
+    -- `heading`: An `h2` element for the form title.
+    -- `closeButton`: A button element to close the form.
+```javascript
+  class Form {
+    element = document.createElement('form');
+    heading = document.createElement('h2');
+    closeButton = document.createElement('button');
+  ```
+
