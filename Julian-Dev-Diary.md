@@ -555,23 +555,34 @@ Ville-Matias also highlights community and local solutions. This aligns with the
 ---
 ## Human Writing 
 ### What is cybernetics? 
-
-
+"Zero order cybernetics" occurs when an activiity becomes structured. Cybernetics is implicit when behaviors and actions are carried out without the why/ how reflection. 
+Cybernetics is defined as " when effectors (say, a motor, an engine, our muscles, etc.) are connected to a sensory organ which in turn acts with its signals upon the effectors" "“Cybernetics is a branch of mathematics dealing with problems of control,
+recursiveness and information." Different perspectives define it variously as the science of effective organization, a branch of mathematics, or even as the science of "defensible metaphors."
+“Cybernetics is the science of effective organization.
 ### What is the relationship of cybernetics to artificial intelligence?
+Cybernetics and AI are interrelated through their focus on control systems, feedback loops, and information processing. Cybernetics provides the theory's and methods that influence AI. Specifically, how AI systems can be made adaptive and capable of learning from their environment to achieve a goal. 
 ### What is ethics...
 ...in your personal understanding before reading this essay? <br>
 To act ethically means to make morally sounds decision's. From my perspective this involves compassion, thoughtfulness and being forthright. 
 ...as described in this essay? <br>
-separation of the observer from the observed. It is the principle of objectivity
-How has your view developed ? <br>
-### What is the cybernetics of cybernetics? 
-Cybernetics is defined as " when effectors (say, a motor, an engine, our muscles, etc.) are connected to a sensory organ which in turn acts with its signals upon the effectors" "“Cybernetics is a branch of mathematics dealing with problems of control,
-recursiveness and information"
-### What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions?
-### For non-verbal experiences which are currently impossible to have with an LLM, do you think it will ever be possible, and how will you know?
-### How can cybernetics affect artificial intelligence, in particular language interactions and recent LLM progress?
-### How can artificial intelligence, in particular LLM progress, affect cybernetics?
+Ethics is presented as an inherent part of dialogic interactions, where ethical considerations become implicit through language and action without becoming explicitly moralized.  “It is clear that ethics cannot be articulated.” "separation of the observer from the observed. It is the principle of objectivity"
+Metaphysics: Branch of philosophy that explores the nature of reality and the relationship between mind and matter. <br> 
+ Dialogics: Study of dialogue as a fundamental aspect of communication. langauge, There is a word for language, namely “language.” There is a word for word, namely “word.” If you don’t know what
+word means, you can look it up in a dictionary. I did that. I found it to be an “utterance.” I asked myself, “What is
+an utterance?” I looked it up in the dictionary. The dictionary said that it means “to express through words.” So here
+we are back where we started. Circularity; A implies A.
 
+
+### What is the cybernetics of cybernetics? 
+2nd order cybernetics involves including the observer in what they are observing. We may come closer to answering the question, “What is human?” when we come to understand him as the being in whose dialogic, in his mutually present
+two-getherness, the encounter of the one with the other is realized and recognized at all times. The field is recursive and self referential. 
+### What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions?
+Non verbal interactions with a text based LLM are limited. However, non-verbal aspects can be experienced through interpretations of tone, emotion or style. I cant recall a specific example, but there has been times where an AI's response to a question was unintentionally humorous. 
+### For non-verbal experiences which are currently impossible to have with an LLM, do you think it will ever be possible, and how will you know?
+In the not so distant future, we may see llm's with visual or auditor capabilities. 
+
+### How can artificial intelligence, in particular LLM progress, affect cybernetics?
+Developments in LLMs contribute to cybernetics through ways to model complex systems and by providing empirical data on system behaviors.
 
 
 
