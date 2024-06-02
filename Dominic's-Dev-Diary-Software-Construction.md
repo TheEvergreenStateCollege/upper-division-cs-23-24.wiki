@@ -56,7 +56,20 @@ I see now that I was just not understanding there question. The function doesn't
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/c4cc3add-9806-4e2a-ab3d-006fa9696028)
 This is like, why, we like references. This is kinda the whole point. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/59719024-2079-4b84-a25d-f4cd826c864a)
+This t is in charge now, s cannot change. that makes sense. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/04c86b5c-733b-405b-8c9e-0127970773a9)
+Borrowing is really just.. always finicky. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/e8b978b1-ddfb-459e-83bd-141281fc5a13)
+I dislike the borrow checker. thought this is really a design issue of the program. Silly cases don't make a lot of sense. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a5a2c47d-752e-4c2d-b5f9-b13e9ebdad09)
+yea these don't compile because you guessed it.. the borrow checker. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6db76ba2-eeaf-412d-8242-ed25ce5c14c7)
+These ones are really difficult because, this is like, the design of rust. To avoid these. So its really hard to think of what the syntax would be doing. To much abstraction for my C brain. 
 
 ## Rust Book Quizzes Ch 5
 
