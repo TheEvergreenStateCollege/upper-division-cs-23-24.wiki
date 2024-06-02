@@ -561,9 +561,8 @@ recursiveness and information." Different perspectives define it variously as th
 
 ### What is the relationship of cybernetics to artificial intelligence?
 Cybernetics and AI are interrelated through their focus on control systems, feedback loops, and information processing. Cybernetics provides the theory's and methods that influence AI. Specifically, how AI systems can be made adaptive and capable of learning from their environment to achieve a goal. 
-### What is ethics...
-...in your personal understanding before reading this essay? <br>
-To act ethically means to make morally sounds decision's. From my perspective this involves compassion, thoughtfulness and being forthright. 
+### What is ethics... prior reading this essay? <br>
+To act ethically means to make morally sound decision's. From my perspective this involves compassion, thoughtfulness and being forthright. 
 ...as described in this essay? <br>
 Ethics is presented as an inherent part of dialogic interactions, where ethical considerations become implicit through language and action without becoming explicitly moralized.  “It is clear that ethics cannot be articulated.” "separation of the observer from the observed. It is the principle of objectivity"
 Metaphysics: Branch of philosophy that explores the nature of reality and the relationship between mind and matter. <br> 
@@ -577,12 +576,12 @@ we are back where we started. Circularity; A implies A.
 2nd order cybernetics involves including the observer in what they are observing. We may come closer to answering the question, “What is human?” when we come to understand him as the being in whose dialogic, in his mutually present
 two-getherness, the encounter of the one with the other is realized and recognized at all times. The field is recursive and self referential. 
 ### What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions?
-Non verbal interactions with a text based LLM are limited. However, non-verbal aspects can be experienced through interpretations of tone, emotion or style. I cant recall a specific example, but there has been times where an AI's response to a question was unintentionally humorous. 
+Non verbal interactions with a text based LLM are limited. However, non-verbal aspects can be experienced through interpretations of tone, emotion or style. I cant recall a specific example, but there have been times where an AI's response to a question was unintentionally humorous. 
 ### For non-verbal experiences which are currently impossible to have with an LLM, do you think it will ever be possible, and how will you know?
-In the not so distant future, we may see llm's with visual or auditor capabilities. 
+In the not so distant future, we may see llm's integrate other forms of sensory input. Example, visual or auditory capabilities. 
 
 ### How can artificial intelligence, in particular LLM progress, affect cybernetics?
-Developments in LLMs contribute to cybernetics through ways to model complex systems and by providing empirical data on system behaviors.
+Developments in LLMs contribute to cybernetics through ways to model complex systems and by providing empirical data on the systems behaviors.
 
 
 
