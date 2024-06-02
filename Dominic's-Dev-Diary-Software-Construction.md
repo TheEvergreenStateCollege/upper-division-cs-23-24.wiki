@@ -27,15 +27,21 @@ fsize isn't a type. rip.
 cant mix types because of memory. If you needed this you could make an array of an enum sense enums are part enum part union. 
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/919fe2f0-4134-4f1d-95eb-527ab7d83ad9)
-Not how formating works haha.
+These kinda feel a little too "well yea, thats how its defined" to speak too much about it. 
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a34369b4-6021-445f-aebe-9419673a5c3b)
+Not sure what to say. tbh..
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/7cc369ad-2914-440d-bd4a-092e34c1e60c)
+I do kinda wish it did have 0 false all else true. But. whatever. That's ok. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/92721b80-d752-4d6e-9b18-61e20659c0c3)
+*sigh* right. its saying 5 is the value, 10 of them. Right. Rust is weird.  
 
 ## Rust Book Quizzes Ch 4
 Good to know if you take a look you can no longer submit something...
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5ff37311-5da2-4093-b89b-b290337e3502)
-You can *have* it. just dont *use* it.
+You can *have* it. just don't *use* it.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5dff8f02-6c89-48a4-b33e-0117e34aed17)
 Append appends. I don't know what else to say. 
@@ -45,6 +51,12 @@ I mean, it explains it better then I can. Like, no sense in shortening that.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/718a4bf7-78c3-4511-abc5-417585637750)
 I see now that I was just not understanding there question. The function doesn't do anything. therefor, who knows what happens to it. It takes ownership and then instantly poofs the data. It doesn't borrow. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/eaf66e46-e9b3-4036-89ce-4ca9afddd5f0)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/c4cc3add-9806-4e2a-ab3d-006fa9696028)
+This is like, why, we like references. This is kinda the whole point. 
+
+
 
 ## Rust Book Quizzes Ch 5
 
