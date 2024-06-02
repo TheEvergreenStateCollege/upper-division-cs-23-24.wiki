@@ -29,6 +29,9 @@ cant mix types because of memory. If you needed this you could make an array of 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/919fe2f0-4134-4f1d-95eb-527ab7d83ad9)
 Not how formating works haha.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a34369b4-6021-445f-aebe-9419673a5c3b)
+
+
 ## Rust Book Quizzes Ch 4
 Good to know if you take a look you can no longer submit something...
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5ff37311-5da2-4093-b89b-b290337e3502)
