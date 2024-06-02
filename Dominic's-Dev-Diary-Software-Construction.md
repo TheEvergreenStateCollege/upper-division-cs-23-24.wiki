@@ -119,6 +119,21 @@ frees on this function and its return value.
 I don't like the notion that this can happen. Like. It cant know. But, it should be ok. So if you warped this in unsafe it would be fine. 
 
 ## Rust Book Quizzes Ch 5
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/de9dd570-0625-4227-9f72-3dc2e287fa38)
+Ok that tripped me up the ..a syntax but .. to a is just one so. thats fine. Should be a warning.. imo.. let me see.. Nope. not a warning. *sigh*
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d26d78dd-8242-4532-b208-bada0e547989)
+Different data members. Very glad this works this way. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/acbf5a38-638c-4d26-a3ca-9fce9577bb9a)
+ownership! uuuuggggh ok. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/48a050ba-554c-4d63-b2b5-f70ea76ab9f8)
+debug imo is also ya know. Faster to define. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/69a04591-cd2c-40f9-9635-668898ee6674)
+p isnt a type. and new() is only a suggestion. neat. Of all things NOT to enforce though... why?
+
 
 ## Rust Book Quizzes Ch 6
 
