@@ -23,6 +23,11 @@ Shadowing is weird. But it lets us do some neat things. In this case the shadow 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/23016a8d-21f1-4129-a3b2-9f8d5d78d978)
 fsize isn't a type. rip.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/2eed93a9-72aa-4569-a4bc-ab07a9de9813)
+cant mix types because of memory. If you needed this you could make an array of an enum sense enums are part enum part union. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/919fe2f0-4134-4f1d-95eb-527ab7d83ad9)
+Not how formating works haha.
 
 ## Rust Book Quizzes Ch 4
 Good to know if you take a look you can no longer submit something...
