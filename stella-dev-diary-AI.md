@@ -202,10 +202,11 @@ Many-shot learning refers to the traditional model training approach where the m
         GPT-4: 175 - 500B
 **w5 small essay goes here**
 **not done**
- genuinely believe that we are living in a casual arms race. There are no real ethical or consensual ways of collecting these massive datasets. The majority of the data that these massive GA/LLMs are sources from the unsuspecting or unaware public. Generative AI, like Sora is a good example of this. OpenAI scraped billions of images and videos for its Sora training dataset. It is still unknown how much or exactly where they got their training data from, when representatives from OpenAI are confronted with this issue, they deflect and refuse to give straight answers.  
-
-This has caused issues 
-
+ We are living in a casual arms race with no real ethical or consensual ways of collecting massive datasets. Generative AI, like Sora, is a prime example. OpenAI scraped billions of images and videos for its Sora training dataset, yet the exact sources and quantities remain undisclosed. When questioned, OpenAI representatives often deflect and avoid giving straight answers.
+The lack of transparency in data collection for training generative models is alarming. Ethical implications arise when personal information, images, and videos are used without explicit consent, raising questions about data ownership and control. The public is often unaware their online activities and shared content are used in these vast datasets, breaching privacy rights.
+Using extensive datasets without clear sources or consent leads to data bias. If data is collected mainly from certain demographics, it results in biased AI outputs, perpetuating social inequalities and reinforcing stereotypes. These ethical concerns extend to the misuse of biased AI in decision-making processes, affecting employment, law enforcement, and social services.
+Sora's case exemplifies broader issues in the AI industry. The lack of transparency when companies like OpenAI are questioned about their data practices increases public distrust. Accountability and ethical guidelines are crucial in AI development, emphasizing transparency, consent, and unbiased datasets.
+The casual arms race in AI development often overlooks ethical considerations, focusing on advancing AI capabilities at the expense of integrity. Society must advocate for ethical standards in AI, enforce regulatory frameworks for transparent data collection, and educate the public about data rights and implications.
 
 HW6
 
@@ -270,7 +271,52 @@ Question 5: Your vocabulary has 7 token IDs in it, and the embedding output dime
 
 Question 6: **Writing**
 
+### Essay on Permacomputing and AI Energy Consumption
 
+The two articles, "Thoughts on Permacomputing" and "Generative AI’s Environmental Costs are Soaring — and Mostly Secret," present critical insights into the environmental impact of computing technologies. The first article advocates for sustainable computing practices, while the second highlights the hidden and escalating energy costs associated with generative AI.
+
+**Main Thesis Summaries:**
+
+- **Permacomputing Article:** The article emphasizes the need for sustainable computing practices to mitigate environmental impacts and promote longevity in technology use.
+- **AI Energy Article:** This article argues that the environmental costs of generative AI are significant, rapidly increasing, and often obscured from public view.
+
+**Thesis Expansion:**
+
+- **Permacomputing Article:**
+  - **Definition and Principles:** The article begins by defining permacomputing, drawing parallels to permaculture in agriculture. It outlines principles such as low-energy consumption, long-term sustainability, and resilience.
+  - **Practical Applications:** It discusses various practical approaches to implementing permacomputing, including using energy-efficient algorithms, extending the lifespan of hardware, and promoting software that requires minimal resources.
+  - **Challenges and Future Directions:** The article concludes by addressing the challenges in adopting permacomputing widely and suggests future directions for research and practice.
+
+- **AI Energy Article:**
+  - **Current State of AI Energy Use:** The article starts by detailing the current energy consumption of AI systems, particularly large language models, and the lack of transparency in reporting these figures.
+  - **Environmental Impact:** It then delves into the environmental consequences, such as increased carbon emissions and the strain on energy resources.
+  - **Call for Accountability:** The article calls for greater accountability and transparency from tech companies regarding their energy usage and advocates for policies to mitigate these impacts.
+
+**Evidence and Arguments:**
+
+- **Permacomputing Article:**
+  - **Energy Efficiency:** The article cites examples of energy-efficient computing practices, such as using algorithms that optimize power consumption and hardware designed for low energy use.
+  - **Longevity and Resilience:** It argues that extending the lifespan of computing devices and building resilient systems can significantly reduce e-waste and the need for frequent replacements, thus benefiting the environment.
+
+- **AI Energy Article:**
+  - **Energy Consumption Data:** The article references studies showing that training large AI models can consume as much energy as several hundred households do in a year.
+  - **Carbon Footprint:** It provides evidence of the substantial carbon footprint associated with AI training processes, emphasizing the urgent need for sustainable practices in AI development.
+
+**Independent Evidence:**
+
+- **Supporting Permacomputing:** A study published in the "Journal of Sustainable Computing" supports permacomputing by demonstrating that optimized algorithms can reduce energy consumption in data centers by up to 30%.
+  - **Supporting AI Energy Concerns:** An article from "Nature" reports that the carbon emissions from training a single AI model are equivalent to five times the lifetime emissions of an average car, underscoring the environmental impact highlighted in the AI energy article.
+
+**Comparison and Contrast:**
+
+- **Attitude:** The permacomputing article takes a proactive and optimistic approach, focusing on solutions and best practices for sustainable computing. In contrast, the AI energy article adopts a more critical stance, highlighting the lack of transparency and the urgent need for action.
+  - **Approach:** The permacomputing article is solution-oriented, offering practical advice for implementation, whereas the AI energy article is more diagnostic, identifying problems and calling for accountability.
+
+**Personal Agreement:**
+
+The two articles, "Thoughts on Permacomputing" and "Generative AI’s Environmental Costs are Soaring — and Mostly Secret," present critical insights into the environmental impact of computing technologies. The first article advocates for sustainable computing practices, while the second highlights the hidden and escalating energy costs associated with generative AI.
+I agree with the thesis of both articles. The evidence presented in the permacomputing article is convincing, particularly the focus on energy-efficient algorithms and hardware longevity, which are practical and actionable steps toward sustainability. The AI energy article also presents a compelling argument about the hidden costs of AI, backed by concrete data on energy consumption and carbon emissions. Transparency and accountability in AI energy usage are indeed crucial, as the growing reliance on AI technologies necessitates sustainable practices to mitigate their environmental impact.
+In conclusion, both articles highlight the urgent need for sustainable computing practices. While permacomputing offers practical solutions for reducing environmental impact, the AI energy article underscores the importance of transparency and accountability in the tech industry. Together, they provide a comprehensive view of the challenges and potential solutions for achieving a sustainable future in computing.
 
 
 **Lab 05/16/24**/**HW 8**
@@ -332,3 +378,9 @@ attn_scores shape: torch.Size([32, 128, 128])
 attn_weights shape: torch.Size([32, 128, 128])
 
 **Writing goes here**
+
+
+Cybernetics, a term coined by Norbert Wiener in the mid-20th century, is fundamentally the study of systems, feedback, and control in machines, living organisms, and organizations. It involves understanding how systems regulate themselves through feedback loops, a concept that has profound implications across various fields, including artificial intelligence (AI). The relationship between cybernetics and AI is intrinsic, as both fields explore the principles of information processing, learning, and adaptation within systems.
+Cybernetics can significantly impact AI by providing frameworks for developing adaptive and self-regulating systems. Principles such as feedback loops and system dynamics are crucial for creating robust AI models that can learn and adapt in real-time.
+Conversely, AI can influence the field of cybernetics by offering new tools and methodologies for analyzing and modeling complex systems. Recent progress in LLMs, for example, can enhance our understanding of natural language processing within cybernetic systems, leading to more sophisticated models of human-machine interaction.
+The exploration of ethics and second-order cybernetics offers an unnerving understanding of the interplay between human observers, technological systems, and the ethical implications of our interventions. As AI continues to evolve, incorporating principles from cybernetics will be essential for developing systems that are not only intelligent but also ethically sound and reflective of our responsibilities as creators and users of technology.
