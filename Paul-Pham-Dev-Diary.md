@@ -1,5 +1,168 @@
 # Paul Pham Dev Diary
 
+## 2024-06-01
+
+I attempted to set up SSH forwarding to allow GPU access for classmates who want to train larger datasets for their GPT.
+
+I created a `systemd` service that looks like this
+
+```
+[Unit]
+Description=AutoSSH for AI
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/home/ppham/src/upper-division-cs/ai-24sp/scripts/autossh-ai.sh
+RemainAfterExit=true
+
+[Install]
+WantedBy=default.target
+```
+
+with the script `autossh-ai.sh` looking like this using [advice from this Stackoverflow answer](https://serverfault.com/a/1066184)
+
+```
+#!/bin/sh
+
+# Allow logins on indira port 8888 to anti-villain 8888
+autossh -M 30000 \
+        -o "ServerAliveCountMax=3" \
+        -o "ServerAliveInterval=60" \
+        -o "ExitOnForwardFailure=yes" \
+        -v -N -R 9999:localhost:8888 ubuntu@indira.arcology.builders
+```
+
+The `ExitOnForwardFailure` command-line option seems key for killing remote `sshd` server upon disconnect,
+which appears to happen soon after the systemd service and was preventing it from re-establishing a connection.
+
+I was able to load a jupyter notebook server locally on `anti-villain`, my office computer
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/786f9560-1a5d-4ebc-b0e3-67326aeac393)
+
+and detect the GPU with PyTorch.
+
+Unfortunately, even after opening two different TCP ports for my AWS EC2 instance,
+`telnet` to the public domain or the public IPv4 address resulted in a refused connection.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/1d1fa791-ed92-4016-a555-bdb3806fbadf)
+
+Running `autossh-ai.sh` manually appears to show the connection getting broken and re-established.
+```
+debug1: Local connections to LOCALHOST:30000 forwarded to remote address 127.0.0.1:30000
+debug1: Local forwarding listening on ::1 port 30000.
+debug1: channel 0: new [port listener]
+debug1: Local forwarding listening on 127.0.0.1 port 30000.
+debug1: channel 1: new [port listener]
+debug1: Remote connections from LOCALHOST:30000 forwarded to local address 127.0.0.1:30001
+debug1: Remote connections from LOCALHOST:9999 forwarded to local address localhost:8888
+debug1: ssh_init_forwarding: expecting replies for 2 forwards
+debug1: Requesting no-more-sessions@openssh.com
+debug1: Entering interactive session.
+debug1: pledge: filesystem
+debug1: client_input_global_request: rtype hostkeys-00@openssh.com want_reply 0
+debug1: client_input_hostkeys: searching /home/ppham/.ssh/known_hosts for indira.arcology.builders / (none)
+debug1: client_input_hostkeys: searching /home/ppham/.ssh/known_hosts2 for indira.arcology.builders / (none)
+debug1: client_input_hostkeys: hostkeys file /home/ppham/.ssh/known_hosts2 does not exist
+debug1: client_input_hostkeys: no new or deprecated keys from server
+debug1: Remote: /home/ubuntu/.ssh/authorized_keys:7: key options: agent-forwarding port-forwarding pty user-rc x11-forwarding
+debug1: Remote: /home/ubuntu/.ssh/authorized_keys:7: key options: agent-forwarding port-forwarding pty user-rc x11-forwarding
+debug1: remote forward success for: listen 30000, connect 127.0.0.1:30001
+debug1: remote forward success for: listen 9999, connect localhost:8888
+debug1: forwarding_success: all expected forwarding replies received
+debug1: client_input_channel_open: ctype forwarded-tcpip rchan 4 win 2097152 max 32768
+debug1: client_request_forwarded_tcpip: listen localhost port 9999, originator 127.0.0.1 port 51706
+debug1: connect_next: host localhost ([127.0.0.1]:8888) in progress, fd=6
+debug1: channel 2: new [127.0.0.1]
+debug1: confirm forwarded-tcpip
+debug1: channel 2: connected to localhost port 8888
+debug1: channel 2: free: 127.0.0.1, nchannels 3
+debug1: Connection to port 30000 forwarding to 127.0.0.1 port 30000 requested.
+debug1: channel 2: new [direct-tcpip]
+debug1: client_input_channel_open: ctype forwarded-tcpip rchan 5 win 2097152 max 32768
+debug1: client_request_forwarded_tcpip: listen localhost port 30000, originator 127.0.0.1 port 55752
+debug1: connect_next: host 127.0.0.1 ([127.0.0.1]:30001) in progress, fd=7
+debug1: channel 3: new [127.0.0.1]
+debug1: confirm forwarded-tcpip
+debug1: channel 3: connected to 127.0.0.1 port 30001
+debug1: channel 2: free: direct-tcpip: listening port 30000 for 127.0.0.1 port 30000, connect from 127.0.0.1 port 34994 to 127.0.0.1 port 30000, nchannels 4
+debug1: channel 3: free: 127.0.0.1, nchannels 3
+```
+
+Starting a jupyter notebook like this on `anti-villain` gives a clue, that despite the command-line flag to listen for
+connections incoming to any hostname, we may still need to add the correct config to the file (and to `c.ServerApp.ip`)
+```
+$ jupyter notebook --port 8888 --ip '0.0.0.0'
+[I 2024-06-01 14:29:25.832 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2024-06-01 14:29:25.834 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2024-06-01 14:29:25.837 ServerApp] jupyterlab | extension was successfully linked.
+[W 2024-06-01 14:29:25.838 JupyterNotebookApp] 'ip' has moved from NotebookApp to ServerApp. This config will be passed to ServerApp. Be sure to update your config before our next release.
+[I 2024-06-01 14:29:25.840 ServerApp] notebook | extension was successfully linked.
+[I 2024-06-01 14:29:26.042 ServerApp] notebook_shim | extension was successfully linked.
+[I 2024-06-01 14:29:26.065 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2024-06-01 14:29:26.067 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2024-06-01 14:29:26.068 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2024-06-01 14:29:26.071 LabApp] JupyterLab extension loaded from /home/ppham/.pyenv/versions/llama/lib/python3.10/site-packages/jupyterlab
+[I 2024-06-01 14:29:26.071 LabApp] JupyterLab application directory is /home/ppham/.pyenv/versions/llama/share/jupyter/lab
+[I 2024-06-01 14:29:26.071 LabApp] Extension Manager is 'pypi'.
+[I 2024-06-01 14:29:26.111 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2024-06-01 14:29:26.112 ServerApp] notebook | extension was successfully loaded.
+[I 2024-06-01 14:29:26.113 ServerApp] Serving notebooks from local directory: /home/ppham/src
+[I 2024-06-01 14:29:26.113 ServerApp] Jupyter Server 2.14.0 is running at:
+[I 2024-06-01 14:29:26.113 ServerApp] http://anti-villain:8888/tree?token=7f7aa47e0c412d28bd48c58a3c1efde6e3b191c54eb92ada
+[I 2024-06-01 14:29:26.113 ServerApp]     http://127.0.0.1:8888/tree?token=7f7aa47e0c412d28bd48c58a3c1efde6e3b191c54eb92ada
+[I 2024-06-01 14:29:26.113 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2024-06-01 14:29:26.176 ServerApp]
+
+    To access the server, open this file in a browser:
+        file:///home/ppham/.local/share/jupyter/runtime/jpserver-3020350-open.html
+    Or copy and paste one of these URLs:
+        http://anti-villain:8888/tree?token=7f7aa47e0c412d28bd48c58a3c1efde6e3b191c54eb92ada
+        http://127.0.0.1:8888/tree?token=7f7aa47e0c412d28bd48c58a3c1efde6e3b191c54eb92ada
+```
+
+[Here's a Stackoverflow describing how to generate the jupyter config file](https://stackoverflow.com/a/43500232)
+
+After running this command initially
+
+```
+jupyter notebook --generate-config
+```
+This generates the file
+
+```
+~/.jupyter/jupyter_notebook_config.py
+```
+and the following line should be added at the end
+
+Still no luck.
+It's not Jupyter notebook, even a `netcat` listener is not receiving requests.
+
+### Solution
+
+Some stackoverflow answers about `sshd_config` provided the solution.
+
+The two options we need to enable in `/etc/ssh/sshd_config` on the public AWS jump server is
+
+```
+TcpForwarding=yes
+EnableGateway
+```
+and restarting
+```
+sudo systemctl restart sshd
+```
+
+Now after runnnig `autossh-ai.sh` and installing jupyterhub
+
+```
+jupyterhub --ip 0.0.0.0
+```
+And reverse-proxying with nginx to use our TLS certs, we have success
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/2aa6b4e3-e11a-4705-af58-f2485f64047f)
+
+Well, after fashion. I can't reset the admin password, and still can't log in. But until next time.
+
 ## 2024-05-30 AI Week 09
 
 My goal today was to generate text in a loop based on user input.
