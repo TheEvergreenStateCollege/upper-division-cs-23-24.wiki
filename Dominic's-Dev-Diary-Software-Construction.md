@@ -10,11 +10,33 @@ Not really sure there is a lot to explain here.. Though, its strange cargo doesn
 ## Rust Book Quizzes Ch 2
 No quizzes for 2.
 
-
 ## Rust Book Quizzes Ch 3
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/dfc334aa-20df-4f37-9f29-256010f45bed)
+Pretty boilerplate. x isnt mutable, mut is the keyword.. yada yada..
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/19d3cabc-c572-4967-9ee5-c90e08616add)
+For a moment I thought a constant value sense it evals it a compile time it wouldnt allow math but. eh. just means it can be in global scope. Whatevs. Thats Ok.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/cbc06b87-8e04-484e-bc6d-976ac8cd52ed)
+Shadowing is weird. But it lets us do some neat things. In this case the shadow dies with the scope and it reverts. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/23016a8d-21f1-4129-a3b2-9f8d5d78d978)
+fsize isn't a type. rip.
 
 
 ## Rust Book Quizzes Ch 4
+Good to know if you take a look you can no longer submit something...
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5ff37311-5da2-4093-b89b-b290337e3502)
+You can *have* it. just dont *use* it.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5dff8f02-6c89-48a4-b33e-0117e34aed17)
+Append appends. I don't know what else to say. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/93e9e899-e48d-4495-9458-81810576eb44)
+I mean, it explains it better then I can. Like, no sense in shortening that. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/718a4bf7-78c3-4511-abc5-417585637750)
+I see now that I was just not understanding there question. The function doesn't do anything. therefor, who knows what happens to it. It takes ownership and then instantly poofs the data. It doesn't borrow. 
 
 ## Rust Book Quizzes Ch 5
 
