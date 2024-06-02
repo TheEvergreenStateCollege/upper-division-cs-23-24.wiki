@@ -71,6 +71,53 @@ yea these don't compile because you guessed it.. the borrow checker.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6db76ba2-eeaf-412d-8242-ed25ce5c14c7)
 These ones are really difficult because, this is like, the design of rust. To avoid these. So its really hard to think of what the syntax would be doing. To much abstraction for my C brain. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/1124e6b8-35e8-4545-bdba-862767a98bb8)
+So, you can't do that. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/45e9fbc2-2ace-451e-924d-3e5fa2a368b0)
+clone is our friend. Just a shallow copy I believe. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/8db597cb-1668-45ef-915a-23838e7c948c)
+it mutates the vector. So.. its needs to be mutable. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/e6083b0e-8449-4e89-9871-2b96bb33d92a)
+No reason to have primitive types on the heap. like, you wouldn't maloc a int. Why bother? So rusts abstraction isn't going to either. 
+All things die from scope, so when there's a copy it goes kaput.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/0d5f9a55-dc66-40af-b312-228ed4fc06ba)
+Ok you got me that time. I just thought, it must be an index out of bounds. But the compiler doesnt do that. Which.. ok fine. Thought that was the point but ok. `The issue is that Rust doesn't know for sure that v[i] and v[i - 1] are referring to different elements.`  I.. I don't quite get that but uh. Sure. Ok. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/ea30d174-5cb4-458f-a790-4fda7cf67fee)
+Honestly I felt like I understood ownership more before this. Name now owns the input and thus dies. Without the rust analyser I cannot code rust for exactly this kinda thing. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f704b582-487b-4f12-951d-72e422f48011)
+yea because string has overhead. &str is bare minimum. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/9f08afcd-35e7-456c-a6c7-1f6b075dfa83)
+This has to do with knowledge of the function calls a little much for my taste. But that makes enough sense as its just a reinterpretation that needs a different interface.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/b4688570-9dd6-48dd-bf69-be5058000f55)
+This makes sense. that was the only one that was mut and didnt return. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/80337830-dc23-4474-99d7-38b8d2182cfe)
+doesnt show the whole thing `fn find_contains(haystack: &[String], needle: &str) -> Vec<&String>;`
+reminds me how 'a' == 'a' is ok in c but "a" == "a" isn't. because the second one sees if the memory segment is the same. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/656f761c-1cc0-4884-9fbf-4bf98a07c283)
+It obi needs unsafe code but this answer is more specific in why. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f790aeef-0155-47d9-8323-4951344fc31c)
+doesnt own because own lets you move. and.. well you can read the thing on screen. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/db982477-5715-41b6-a2f5-1aa7e1052640)
+Just.. kinda the definition. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6019fc80-eb0b-4177-8cc4-7818c4b9013b)
+frees on this function and its return value. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/9fe1bd0c-c24d-4a7b-8897-8e49730c42e0)
+I don't like the notion that this can happen. Like. It cant know. But, it should be ok. So if you warped this in unsafe it would be fine. 
+
 ## Rust Book Quizzes Ch 5
 
 ## Rust Book Quizzes Ch 6
