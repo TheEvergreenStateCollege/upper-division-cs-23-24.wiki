@@ -276,7 +276,40 @@ we cant assume anything
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5b7cbed1-f6d8-4b0e-9d79-353ef31210c1)
 rust doesnt have function identity. I know. weird right?
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/770b8b95-60d3-4e74-9d56-283047572ca9)
+you would think its bark(silence) but it sneaks a new line in there. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/0577ed66-a5d0-40e7-a4fc-0249212abb9f)
+Imagine if you could just link any two things together in a stray file unrelated to these two things?
+That's why we wouldn't do that.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/b5f1a787-8421-43c7-b9eb-3a9fa8046a1e)
+Im pretty sure this is basically a function pointer. so that makes sense. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/1fe5c900-8477-4fb8-8992-23e859ba81d0)
+it displays and it clones...
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/70d4ba58-8eb5-47d4-b26c-d17603048b2e)
+thats what they are...
+cant returrn something with different lifetimes
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/cad6ff62-8237-4de3-a79e-e859dceba9e4)
+Long live static, long live the program!
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/8362a6aa-4b64-46ec-8841-8dd5504dd247)
+needs to permiate the entire thing. How would it do it otherwise?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f1b25b98-b6dd-40c2-8a24-2fbf3d689b55)
+Ah neat. doesn't know what do with the syntax.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6f564f2f-4444-4d25-b4e7-88f78c3c2698)
+I wonder if its things like this why const correctness is never done correctly in c/c++
+Obviously you need to have a mutable ting to sort it.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6d4f18db-c83d-4c29-9e3a-6c16f22ebf3b)
+needs swap but cant d
+
+ 
 
 ## Rust Book Quizzes Ch 11
 
