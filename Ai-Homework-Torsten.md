@@ -272,3 +272,18 @@ Smaller integer token IDs tend to correspond to more common words or characters.
 Larger integer token IDs tend to correspond to less common words or characters. These tokens are encountered less frequently in the training data,
 
 ### Human Writing
+
+How does this case relate to selecting training datasets for GPTs, such as our final project in this class?
+ A: When selecting training datasets for GPTs, you must be aware of copyright issues. Using copyrighted material without proper permissions can lead to legal consequences. So when choosing text to train your LLM, make sure the material is public to people.  
+
+Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged).
+ A: The main point of view of Hachette and the other publishers on the plaintiff side of the Hachette v. Internet Archive case is that the Internet Archive's Controlled Digital Lending (CDL) program violates their copyrights and has caused significant financial harm to their businesses.
+
+Describe the main point of view of Internet Archive, the founder Brewster Kahle, the Electronic Frontier Foundation, or other parties on the defendant side of this case (the party defending against claims that they have done anything wrong).
+ A: The main point of view of the Internet Archive, its founder Brewster Kahle, the Electronic Frontier Foundation (EFF), and other parties on the defendant side of the Hachette v. Internet Archive case is centered on the belief that the Controlled Digital Lending (CDL) program is a lawful extension of traditional library lending, serving the public good by ensuring continued access to books.
+
+What other news event or legal case is similar to this case that is interesting to you
+ A: I think it is similar to the case about the StarWars character being brought back to life using CGI. Whether it is right or wrong to bring back the deceased. 
+
+Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion?
+ A: I think the defendants have a strong answer depending their opinion. Their system is just like a regular library from what I understand, but digital and they have said there is no Financial harm done. As of right now, I would side with them.  
