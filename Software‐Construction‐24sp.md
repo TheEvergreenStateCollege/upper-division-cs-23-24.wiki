@@ -67,4 +67,4 @@ Specification, Documentation, rustdoc
 ### Week 10
 
 * [2024-06-03 Monday Morning TBD]()
-* [2024-06-03 Monday Morning TBD]()
+* [2024-06-03 Monday Afternoon](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC%E2%80%9024sp%E2%80%902024%E2%80%9006%E2%80%9003%E2%80%90Afternoon)
