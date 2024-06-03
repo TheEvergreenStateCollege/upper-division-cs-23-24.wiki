@@ -307,7 +307,24 @@ I wonder if its things like this why const correctness is never done correctly i
 Obviously you need to have a mutable ting to sort it.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6d4f18db-c83d-4c29-9e3a-6c16f22ebf3b)
-needs swap but cant d
+needs swap. cant edit in place.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a1bcc277-576d-4998-baea-33998191776e)
+not suppose to make a copy.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f1326d94-c75f-42c4-b0ae-4866ba6427b8)
+More ownership
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a39647d1-594c-4df8-8b8c-98fe08081556)
+That dang borrow checker making it so we cant have nice things.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d56f1ee8-7d05-43f8-b99f-85ca0d64cfeb)
+Were internal so we can look at it directly and not mess up ownership. 
+
+
+
+
+
 
  
 
