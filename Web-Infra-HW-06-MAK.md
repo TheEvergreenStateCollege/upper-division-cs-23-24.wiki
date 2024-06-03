@@ -4,7 +4,7 @@ page index
 * [Readings and Watchings](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#readings-and-watchings)
   * [Authentication](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#authentication)
   * [Route & Error Handlers](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#route--error-handlers)
-* [Code and Submit on GitHub](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#route--error-handlers)
+* [Code and Submit on GitHub](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#code-and-submit-on-github)
 
 # [Web Infrastructure - Homework 06](https://canvas.evergreen.edu/courses/6249/assignments/115288?module_item_id=496961)  
 ### Setup
