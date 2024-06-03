@@ -8,4 +8,4 @@ Here was the final performance result
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/125422388/ec9c2ca7-3124-4811-9f43-bc255f0ee436)
 
-I didn't optimize the rust code because it was only 3.5% of the performance cost
+I didn't optimize the rust code because it was only 5% of the performance cost
