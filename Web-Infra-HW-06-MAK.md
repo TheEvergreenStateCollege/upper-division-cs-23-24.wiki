@@ -1,10 +1,10 @@
 ### [<- back to MAK Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/MAK-Dev-Diary)
 
 page index
-* [Readings and Watchings](https://docs.google.com/document/d/1yXDExd0Ll17vjHUrmD5OCGH70LN4nN861SlBq8GqLjc/edit#heading=h.aq53deq06j2h)
-  * [Authentication](https://docs.google.com/document/d/1yXDExd0Ll17vjHUrmD5OCGH70LN4nN861SlBq8GqLjc/edit#heading=h.e4qlaz1wmclt)
-  * [Route & Error Handlers](https://docs.google.com/document/d/1yXDExd0Ll17vjHUrmD5OCGH70LN4nN861SlBq8GqLjc/edit#heading=h.3w0yf4ncxsfy)
-* [Code and Submit on GitHub](https://docs.google.com/document/d/1yXDExd0Ll17vjHUrmD5OCGH70LN4nN861SlBq8GqLjc/edit#heading=h.kfdpeoiyzq42)
+* [Readings and Watchings](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#readings-and-watchings)
+  * [Authentication](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#authentication)
+  * [Route & Error Handlers](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#route--error-handlers)
+* [Code and Submit on GitHub](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#route--error-handlers)
 
 # [Web Infrastructure - Homework 06](https://canvas.evergreen.edu/courses/6249/assignments/115288?module_item_id=496961)  
 ### Setup
