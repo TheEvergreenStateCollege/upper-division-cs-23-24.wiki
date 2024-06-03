@@ -135,5 +135,10 @@ The new project name will be:<br>
 
 `wasm-game-of-life`
 
+## 06/03/2024
+
+Rustlings progress
+
+![Screenshot (590)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/9eaf23c1-327c-4dec-bb66-eb60f94cf702)
 
 
