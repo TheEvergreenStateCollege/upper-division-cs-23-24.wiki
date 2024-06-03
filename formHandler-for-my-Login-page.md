@@ -106,7 +106,8 @@ Rust toolchain:<br>
 
 
 ` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
-
+- Source the environement file:
+ 
 ` . "/workspace/.cargo/env" `
 
 ```
