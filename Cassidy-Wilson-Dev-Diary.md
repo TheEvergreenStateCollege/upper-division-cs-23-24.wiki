@@ -77,3 +77,9 @@ import { memory } from "wasm-game-of-life/wasm_game_of_life_bg.wasm";
 ![Screenshot_20240528_183448](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/20866468/91b2f4ee-57ea-4280-af11-35bc5fd98423)
 * I then added a FPS counter
 * I also added a timer to see how long each `tick was taking, which turned out to be an average of 2ms.
+* Benchmarking:
+  * I had actually already made a similar change in my code to make tick faster.
+  * Before:
+    
+![Screenshot_20240603_141227](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/20866468/e1026cdd-edee-4d93-8e7b-8cad7477fb94)
+
