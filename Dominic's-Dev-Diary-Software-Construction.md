@@ -217,10 +217,64 @@ and, man. don't do that. Why does it even allow that?
 Well where else would it be?
 
 ## Rust Book Quizzes Ch 8
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/68f14342-2022-4c10-8239-ddb07dbc7f77)
+Ownership! again! 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f82e9969-6f1a-4498-83be-ab5ae8b8979a)
+This one is a bit tricky but the important part from the one above is how its not weirdly recursive.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d0b387d0-e84f-4dce-bdaf-5777c9e22541)
+Its all bytes at the end of the day and &str cant be invalid. byte slice knows nothing.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5669e515-f45f-45c9-99f2-7cfe1cd00428)
+Ownership again! muhahaha. I think you need to drop them or something I am unsure. either way still a design issue. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/43c27e11-e3d5-4de4-94d7-1a3fb42779bb)
+Im going to be honest, that one had me going for a bit. But mostly due to the de structuring.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/641ee50f-0ad7-48ab-a79f-603299b0714e)
+remove requires mutable.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/205a9ffb-82c9-4acb-9939-07f36f5185e2)
+cant have more then one mutable handle at a time. Something like that?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d145db5e-f90f-4605-ab44-d3170fabb779)
+We don't want to make a new vector and we also need to be able to index properly.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d0084d7e-7e82-4063-861b-fcb229ab714a)
+cant mut barrow something more then once and the compiler doesn't look if something is the same element only if it could be. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/acefbfe3-23f3-4c58-b9a1-41133fb7bdd6)
+Honestly just none of them looked right. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/7d32b0a8-bd3a-4394-a3ad-cbdc666f9a04)
+This is actually kinda mind blowing. But it does make sense. But, I could just, know this. If it were C/C++. 
 
 ## Rust Book Quizzes Ch 9
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5a960b0a-19c8-4b27-986a-e1d7523f0434)
+Didn't know about that first one actually. Cool. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/273522be-0d36-4385-a6ee-800080c6b728)
+Cant pass around pointers for return so we have option (or result)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/cbb9baf2-2924-4a18-b42d-11998d96676a)
+you need to handle errs
+option and err are not the same. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/1f13f4d3-fe8e-413d-aa36-d3ca57830e57)
+we probably wanna at least try to recover.
 
 ## Rust Book Quizzes Ch 10
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a490fa37-d31a-4e43-b83e-820dac42032c)
+Ok ive done some reading and as far as I can tell.. I think it needs to be either usize or i32 or whatever the most general is. But I really don't know what it would be. and I cant find it mentioned in the article. So. Not sure. but thats the thing. I dont need to know. SO.. *shrug*
+
+it asks for the value, the value is 3. nvm. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/022f286f-9822-4fde-a8bd-737c8d8d57ab)
+we cant assume anything
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/e50339cc-e74b-4e4a-86d7-3610302220ad)
+
 
 ## Rust Book Quizzes Ch 11
 
