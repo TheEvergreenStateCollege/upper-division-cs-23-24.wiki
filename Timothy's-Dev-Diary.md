@@ -359,6 +359,11 @@ ___
 #### WASM end result
 <img width="1440" alt="Screenshot 2024-05-13 at 2 24 34 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/574fdfdf-e79b-43f7-ba01-91e092a64906">
 
+#### WASM Reference Image
+
+<img width="1052" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/892c875b-8892-4913-b495-31773954843f">
+
+
 
 ___
 </div>
@@ -511,15 +516,15 @@ ___
 </details>
 </div>
 
-<!--div align = "center">
+<div align = "center">
 <a name="sc-hw-8"></a>
 <details><summary>SC Homework #8</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters 10 and 11.
+#### Rust Book Chapters 12 and 13.
 
 
-10. 
+12. 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a7a8351f-85b1-446a-a559-e1b4290a6448)
 ####
 
@@ -541,7 +546,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d0f71f9b-7d2c-43f3-be7b-790145127d70)
 ####
 
-11.
+13.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd3cab8e-ec73-4af9-b3fb-94e90a249c24)
 ####
 
@@ -553,21 +558,30 @@ ___
 
 #### Complete Rustlings 
 
+#### Warm Cells
+
+
+
+#### Paused Cells at end of 4.7. You can press a button made in HTML displayed on the canvas to play or pause the cells. By pressing on a cell you can switch its state to alive or dead depending on its previous state.
+
+#### Code Uploaded here: [Pull Request[End of 4.7]](https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1573)
+
+<img width="1440" alt="Screenshot 2024-06-02 at 6 55 05 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4b1bd387-1309-42b0-b3b3-3b11fddb5d0a">
+
+
 ___
 </div>
 </details>
-</div-->
+</div>
 
 <div align = "center">
 <a name="sc-hw-9"></a>
 <details><summary>SC Homework #9</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters if 9
+#### Rust Book Chapters 16 and 17
 
-12. 
-
-####
+16. 
 
 ####
 
@@ -583,8 +597,10 @@ ___
 
 ####
 
+####
 
-13. 
+
+17. 
 
 ####
 
@@ -595,7 +611,7 @@ ___
 
 ####
 
-#### Complete Rustlings 16, 17, and 18.
+#### Complete Rustlings 20-Threads.
 
 ___
 </div>
