@@ -107,6 +107,7 @@ Rust toolchain:<br>
 
 ` curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh `
 
+` . "/workspace/.cargo/env" `
 
 ```
 rustup --version
@@ -117,6 +118,7 @@ cargo --version
 next:<br>
 
 ` curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh `
+
 
 next:<br>
 
