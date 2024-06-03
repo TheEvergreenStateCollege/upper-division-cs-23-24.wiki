@@ -84,3 +84,9 @@ import { memory } from "wasm-game-of-life/wasm_game_of_life_bg.wasm";
 ![Screenshot_20240603_141227](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/20866468/e1026cdd-edee-4d93-8e7b-8cad7477fb94)
 
 https://github.com/TheEvergreenStateCollege/upper-division-cs/pull/1584
+
+* Optimizing size:
+  * Before: 22204
+  * After: 23166
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/20866468/f39d7b7f-9fff-4dc2-9ed7-5a1282d2b13c)
