@@ -197,11 +197,24 @@ Thought if it were C we could make .o files we can compile faster by organizing 
 mmhm that's the keyword. 
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/47b85add-dede-4bfd-a011-d88141bcf723)
-A little convoluted but that's ok. Easy enough to follow. 
+The compiler doesnt know about that. bar isnt public.
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6a9dcb62-4d68-494c-8bd8-ff43ff8d2e68)
 A little convoluted but that's ok. Easy enough to follow. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6748fde2-7d16-4de6-aec7-ba6f35fe7131)
+why... *sigh* ok. Just because you can, doesn't mean you should. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/988005b0-ecc2-4477-b05b-d9714e43c727)
+It doesn't compile because the data members are not public. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/34c82dc8-e019-4c50-9f18-a8911e0f6354)
+that is the use keyword. 
+
+and, man. don't do that. Why does it even allow that?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a8fc036b-b56b-454a-9927-79aedb3eacd2)
+Well where else would it be?
 
 ## Rust Book Quizzes Ch 8
 
