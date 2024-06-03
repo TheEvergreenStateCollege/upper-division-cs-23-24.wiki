@@ -273,7 +273,9 @@ it asks for the value, the value is 3. nvm.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/022f286f-9822-4fde-a8bd-737c8d8d57ab)
 we cant assume anything
 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/e50339cc-e74b-4e4a-86d7-3610302220ad)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5b7cbed1-f6d8-4b0e-9d79-353ef31210c1)
+rust doesnt have function identity. I know. weird right?
+
 
 
 ## Rust Book Quizzes Ch 11
