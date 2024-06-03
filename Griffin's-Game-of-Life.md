@@ -37,3 +37,20 @@ I get this error: <br>
 Now I want to edit the alert to say "Hello, Wizard!" <br>
 To do this I've gotta add a parameter "name" to the Rust function greet in src/lib.rs, and I need to edit the greet output to print name. Then I need to pass "Wizard" as an argument in www/index.js.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/476363d6-e824-4b95-839e-6c31ef8cdd95)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/cea61fe7-27d1-4ca3-98c2-d996a96085d4)
+
+I've done both of those things, but the alert output won't change: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/b8692a59-89ca-426b-b5d9-7a5b7aa74262)
+
+-I accidentally put @ instead of & for the type of parameter. After fixing this it still doesn't change though. <br>
+-also I didn't add in the &format! macro which inputs the variable into the string and returns a string? <br>
+-finally, I missed this part: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a058bfb2-f858-433e-9b52-b8185428ba1f)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7f89db76-9d0c-45ea-827d-77b2a3c91559)
+
+
+
+
