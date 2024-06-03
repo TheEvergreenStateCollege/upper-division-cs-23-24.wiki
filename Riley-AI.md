@@ -297,10 +297,10 @@ I used a public figure’s voice instead of my own, so I still don’t really kn
 
 <details>
 <summary>HW-5 🚧</summary>
+
+**Chapter 1:**
 1. An LLM, a large language model, is a neural network designed to understand, generate, and respond to human-like text
-
 A GPT, a generative pre-trained transformer, is a type of large language model and a prominent framework for generative artificial intelligence.
-
 They can be synonymous.
 
 2. We believe ABCD most closely resembles a question and answer model, in particular StackOverflow, Reddit, and Quora since they are most commonly used for getting questions answered. They have multiple labels for data points and they can be ranked by getting upvoted, liked, or even verified as being correct by the website.
@@ -311,7 +311,38 @@ They can be synonymous.
 
 5. Yes
 
+6.
+a. T, pre-training uses a large diverse dataset.
+b. F, swapped definitions.
+c. T, if the pre-fine-tuned model is available.
+d. T, pretraining generates labels itself, categorization can be added for certain tasks.
+e. T, Pretraining uses more data than fine-tuning
+f. T, Fine-tuning requires a pre-trained model.
+
+7. A, B, E?
+
+8. [Chat](https://chatgpt.com/c/35a5d5c3-e873-4d6c-b0c8-5c2184f6c3d4)
+
+9. Tokenizer, it takes in input and breaks it into different sections, like the images that were used to determine the handwritten number.
+
+10. B, I think this is the only one that isn't based on any data prior, it just generates.
+
+11. Generation without prior exampels.
+
+12. GPT-3 has 96 transformer layers and 175 billion parameters in total
 </details>
+
+**Chapter 2:**
+1. Text is categorical, which isn't compatible with math operations that are used to train neural networks.
+
+2. An embedding is a mapping from words, images, etc. to points in a continuous vector space. Dimensions capture relationships between embeddings, so an embedding can have many embeddings.
+
+3. 256, 12288
+
+4. C, B, D, A
+
+**Human Writing:**
+
 
 ***
 
