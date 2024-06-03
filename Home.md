@@ -51,6 +51,7 @@ Your dev diary entries should be useful and interesting to
 * [Annie's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Annie's-Dev-Diary)
 * [Cassidy's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Cassidy-Wilson-Dev-Diary)
 * [Jonah's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Jonah-Dev-Diary)
+* [Gavin's Dev Diary](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Gavin-Dev-Diary)
 
 
 List of wiki pages
