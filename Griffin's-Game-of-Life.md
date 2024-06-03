@@ -28,4 +28,7 @@ Setup npm: https://docs.npmjs.com/getting-started <br>
 or use command: npm install -g npm
 
 ### Hello, World!
+When I run: npm run start<br>
+I get this error: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a114f7f9-db56-4126-9553-d75f2b4a652a)
 
