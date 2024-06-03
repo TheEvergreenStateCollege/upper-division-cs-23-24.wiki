@@ -134,10 +134,74 @@ debug imo is also ya know. Faster to define.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/69a04591-cd2c-40f9-9635-668898ee6674)
 p isnt a type. and new() is only a suggestion. neat. Of all things NOT to enforce though... why?
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/704f6486-d2e7-44fb-b764-760e73396c80)
+again this is like.. how to define things. Not sure what else to say. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/ca9aede9-bad8-4c2e-abcc-2cd70862eddb)
+dont copy when you dont need to but also it takes ownership because rust. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/db832f5a-5f8b-488b-b3f4-04e6ac244cb3)
+syntax works idk what you want me to say. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/159fe68d-ea3e-42c8-94fc-1a818c8797bd)
+x takes ownership. Yay..
 
 ## Rust Book Quizzes Ch 6
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f64b6df7-5aab-4ed1-84fc-e4bbc2086bfc)
+trying to put null. Nice try.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d8cc843c-62b4-4274-b67b-1d52c6eaa4b5)
+Not the point of option.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5eb0ea7c-222f-4e9c-bbc3-72fd81f17b82)
+I don't like the syntax but. This is similar to drop through in C and better..sorta? Would have overhead without compiler optimization stuff. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/91bf1547-24a0-4f7c-a3d2-514cf2e36573)
+I guess that's one way of one lining it. Sure. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/9d269163-a4d6-47f0-ae73-807c9cf19587)
+Ownership changed.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/77653ca1-0bc8-4d22-8c4d-198fc308081e)
+Its pretty odd. but you could see how that's the same. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/3eb9044e-d0ce-4276-be53-bb745994686b)
+I like match but if there is nothing to match against. Of course.. you want if. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/ca8e66df-e9ea-4ce0-b5c6-efc11624946d)
+You say it rust book. you say it. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/e330a090-2918-42bb-9eac-e73e162dce81)
+yea that would be bad. Darn borrow checker. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/575bad9b-4c25-4a7b-9be2-ad2862af7732)
+Copy on write is great. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/624515f0-098c-4c5a-af92-23ac624aa00e)
+I mean if you have the arguments at this point why not be able to change them. Tough.. if this was legit main, there's some fun problems there. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/3dbf947a-a070-4f47-b52e-ae93e601af13)
+I sorta feel like unwrap should just be avoided as much as you can. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/828ac28e-dc5a-4136-9766-807897170f58)
+Not really sure what you want me to say anymore. Match is good.
 
 ## Rust Book Quizzes Ch 7
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/51b05f67-21c1-412d-9ae6-9b8d886bd9ea)
+Yep. that's what they are. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/372b22b5-1b1f-45e3-a3c5-10bf1b165d70)
+Thought if it were C we could make .o files we can compile faster by organizing code in development. From what I can tell. rust needs to make multiple passes through code and I dont think the borrow checker can cross check somethings usability so I don't think we get that. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/56c4f1a7-0158-4e9f-8b72-31371a08cb99)
+mmhm that's the keyword. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/47b85add-dede-4bfd-a011-d88141bcf723)
+A little convoluted but that's ok. Easy enough to follow. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6a9dcb62-4d68-494c-8bd8-ff43ff8d2e68)
+A little convoluted but that's ok. Easy enough to follow. 
+
 
 ## Rust Book Quizzes Ch 8
 
