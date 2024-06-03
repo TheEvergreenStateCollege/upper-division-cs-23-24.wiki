@@ -330,7 +330,6 @@ f. T, Fine-tuning requires a pre-trained model.
 11. Generation without prior exampels.
 
 12. GPT-3 has 96 transformer layers and 175 billion parameters in total
-</details>
 
 **Chapter 2:**
 1. Text is categorical, which isn't compatible with math operations that are used to train neural networks.
@@ -343,6 +342,7 @@ f. T, Fine-tuning requires a pre-trained model.
 
 **Human Writing:**
 
+</details>
 
 ***
 
