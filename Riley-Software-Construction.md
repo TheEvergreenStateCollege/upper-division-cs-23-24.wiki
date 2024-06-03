@@ -234,7 +234,30 @@ I got started on programming the Game of Life, which was a lot more streamlined 
 
 <details>
 <summary>HW-8 🚧</summary>
-WIP
+Chapter 12:
+
+I followed along the instructions throughout the chapter, I had some errors but overall understood the content.
+![Screenshot 2024-06-01 192736](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/80e2bf8f-c7c4-4d2e-bf13-aaffe335786b)
+![Screenshot 2024-06-01 192707](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/3e9694f2-66c3-4719-a6fd-9ed12f4a7b0b)
+
+Chapter 13:
+![Screenshot 2024-06-01 185011](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/18563681-f487-475d-ba88-4d9c37d38ac4)
+![Screenshot 2024-06-01 185052](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/9d315ce5-f3ba-47fa-ad7a-02122039bebc)
+![Screenshot 2024-06-01 185429](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/d883d5f0-280e-4d97-8f87-9e229cb27546)
+![Screenshot 2024-06-01 185449](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/03acfc40-a9eb-4bb2-862f-f1ec6a056a70)
+![Screenshot 2024-06-01 185509](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/5998dd4b-8e28-451a-a364-ca734b77d031)
+![Screenshot 2024-06-01 185536](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/90f2041c-5af5-48a8-bb47-b3d955c81659)
+![Screenshot 2024-06-01 190523](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/3a6bdba7-02b6-4268-9002-fc1482e15fb9)
+![Screenshot 2024-06-01 190547](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0f0f4d3f-6f96-4571-99d4-1df9993afa64)
+![Screenshot 2024-06-01 190626](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/aedb7668-c423-4e40-84c7-c7379f76d137)
+
+Rustlings:
+![Screenshot 2024-06-01 194450](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2f6187db-cbac-461e-9473-5a3415ad9979)
+
+Rustwasm GOL:
+![Screenshot 2024-06-02 194819](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/44bc3dec-f5d1-4ecf-a3c0-c46ea08b80bd)
+I haven't gotten the chance to do the exercises at the end of 4.7, and honestly have no clue if I have the time before the end of the quarter to complete them. How difficult/time-consuming are they?
+
 </details>
 
 ***
