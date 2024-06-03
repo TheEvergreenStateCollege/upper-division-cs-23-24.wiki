@@ -32,3 +32,8 @@ When I run: npm run start<br>
 I get this error: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/a114f7f9-db56-4126-9553-d75f2b4a652a)
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/43f641c5-7d88-41e0-a28e-83617bed228a)
+
+Now I want to edit the alert to say "Hello, Wizard!" <br>
+To do this I've gotta add a parameter "name" to the Rust function greet in src/lib.rs, and I need to edit the greet output to print name. Then I need to pass "Wizard" as an argument in www/index.js.
+
