@@ -60,5 +60,13 @@ I don't fully understand this, but I'll leave it here to wrap my head around it.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6d200a06-baa8-417a-a019-977626b2c84a)
 
 I'm still confused what usize is. It is returned by the get_index function. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8aa59316-41b7-4f65-9d8b-277f7bb38a0c) <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/ff3b7dcb-06ab-4472-8940-f8eff3be6015)<br>
+okay, so usize is unsigned and the size depends on if the architecture is 32 or 64 bits. <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7a642005-cffd-4afd-bb6e-0ded35d1cf46) <br>
+this matters because the different architectures have different sized memory addresses
+
+
+
 
 
