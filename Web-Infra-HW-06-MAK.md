@@ -2,9 +2,9 @@
 
 page index
 * [Readings and Watchings](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#readings-and-watchings)
+* [Code and Submit on GitHub](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#code-and-submit-on-github)
   * [Authentication](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#authentication)
   * [Route & Error Handlers](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#route--error-handlers)
-* [Code and Submit on GitHub](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Infra-HW-06-MAK#code-and-submit-on-github)
 
 # [Web Infrastructure - Homework 06](https://canvas.evergreen.edu/courses/6249/assignments/115288?module_item_id=496961)  
 ### Setup
@@ -22,6 +22,19 @@ Log into your AWS server and make changes to your API server from Infra HW 03 an
 The entire course for reference, to give context to those sections, let you review previous sections, or look ahead to upcoming sections.[ https://frontendmasters.com/courses/api-design-nodejs-v4/](https://frontendmasters.com/courses/api-design-nodejs-v4/)
 
 Some short notes accompanying the above.[ https://hendrixer.github.io/API-design-v4/](https://hendrixer.github.io/API-design-v4/)
+
+
+
+
+# Code and Submit on GitHub
+You should use this assignment to begin work on your final project. It is okay if you are still looking for teammates or only have a rough idea of your project. As you go, you will develop your idea further, attract teammates that are right for you, or grow your confidence as a solo programmer.
+You can apply the code that you type from the videos and in class, and adapt them for your project in the following directory.
+You will need to use the cd and mkdir commands to change to correct directory and create the new directory as necessary.
+<repo_dir>/web-24wi/projects/<your_project_name>
+
+In either case, follow our[ Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow)
+.
+If you get stuck outside of class times or office hours, reach out on the class discord.
 
 doing reading and watching 
 
@@ -1514,256 +1527,4 @@ process.on('uncaughtException', () => {
 process.on('unhandledRejection', () => {
    
 })
-```
-
-
-# Code and Submit on GitHub
-You should use this assignment to begin work on your final project. It is okay if you are still looking for teammates or only have a rough idea of your project. As you go, you will develop your idea further, attract teammates that are right for you, or grow your confidence as a solo programmer.
-You can apply the code that you type from the videos and in class, and adapt them for your project in the following directory.
-You will need to use the cd and mkdir commands to change to correct directory and create the new directory as necessary.
-<repo_dir>/web-24wi/projects/<your_project_name>
-
-In either case, follow our[ Git Workflow](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/GitWorkflow)
-.
-If you get stuck outside of class times or office hours, reach out on the class discord.
-
-# task
-work on combining frontend HW 6 to back end HW 6 to make a functional login system for my project
-
-codespace I will be working in https://literate-spork-9rr64g5rv942jg4.github.dev/ 
-
-installing needed stuff
-```terminal
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm install cors
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm i jsonwebtoken bcrypt dotenv
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm i express-validator --save
-```
-
-move first layer files from api-server out 
-
-```terminal
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm run dev
-
-> codespaces-blank@1.0.0 dev
-> ts-node src/index.ts
-
-sh: 1: ts-node: not found
-```
-
-[reinstall ts-node](https://stackoverflow.com/questions/44764004/ts-node-is-not-recognized-as-an-internal-or-external-command-operable-program) 
-
-```terminal
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm install -g ts-node
-
-added 20 packages in 2s
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm run dev
-
-> codespaces-blank@1.0.0 dev
-> ts-node api-server/src/index.ts
-
-/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:859
-	return new TSError(diagnosticText, diagnosticCodes, diagnostics);
-       	^
-TSError: ⨯ Unable to compile TypeScript:
-api-sever/src/server.ts:1:21 - error TS2307: Cannot find module 'express' or its corresponding type declarations.
-
-1 import express from 'express'
-                  	~~~~~~~~~
-api-server/src/server.ts:3:20 - error TS2307: Cannot find module 'morgan' or its corresponding type declarations.
-
-3 import morgan from 'morgan'
-                 	~~~~~~~~
-
-	at createTSError (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:859:12)
-	at reportTSError (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:863:19)
-	at getOutput (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:1077:36)
-	at Object.compile (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:1433:41)
-	at Module.m._compile (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:1617:30)
-	at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
-	at Object.require.extensions.<computed> [as .ts] (/usr/local/share/nvm/versions/node/v20.13.1/lib/node_modules/ts-node/src/index.ts:1621:12)
-	at Module.load (node:internal/modules/cjs/loader:1208:32)
-	at Function.Module._load (node:internal/modules/cjs/loader:1024:12)
-	at Module.require (node:internal/modules/cjs/loader:1233:19) {
-  diagnosticCodes: [ 2307, 2307 ]
-}
-```
-
-going through and fix errors
-
-```terminal
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm i express-validator --save
-
-added 96 packages, changed 2 packages, and audited 174 packages in 4s
-
-16 packages are looking for funding
-  run `npm fund` for details
-
-found 0 vulnerabilities
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm run dev
-
-> codespaces-blank@1.0.0 dev
-> ts-node api-server/src/index.ts
-
-/workspaces/codespaces-blank/node_modules/.prisma/client/default.js:43
-	throw new Error('@prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.');
-      	^
-Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
-	at new PrismaClient (/workspaces/codespaces-blank/node_modules/.prisma/client/default.js:43:11)
-	at Object.<anonymous> (/workspaces/codespaces-blank/api-server/src/db.ts:3:16)
-	at Module._compile (node:internal/modules/cjs/loader:1358:14)
-	at Module.m._compile (/workspaces/codespaces-blank/node_modules/ts-node/src/index.ts:1618:23)
-	at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
-	at Object.require.extensions.<computed> [as .ts] (/workspaces/codespaces-blank/node_modules/ts-node/src/index.ts:1621:12)
-	at Module.load (node:internal/modules/cjs/loader:1208:32)
-	at Function.Module._load (node:internal/modules/cjs/loader:1024:12)
-	at Module.require (node:internal/modules/cjs/loader:1233:19)
-	at require (node:internal/modules/helpers:179:18)
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npx prisma generate
-Environment variables loaded from .env
-prisma:warn We could not find your Prisma schema in the default locations (see: https://pris.ly/d/prisma-schema-location.
-If you have a Prisma schema file in a custom path, you will need to run
-`prisma generate --schema=./path/to/your/schema.prisma` to generate Prisma Client.
-If you do not have a Prisma schema file yet, you can ignore this message.
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ prisma generate --schema=./api-server/prisma/schema.prisma
-bash: prisma: command not found
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npx prisma generate
-Environment variables loaded from .env
-prisma:warn We could not find your Prisma schema in the default locations (see: https://pris.ly/d/prisma-schema-location.
-If you have a Prisma schema file in a custom path, you will need to run
-`prisma generate --schema=./path/to/your/schema.prisma` to generate Prisma Client.
-If you do not have a Prisma schema file yet, you can ignore this message.
-
-┌─────────────────────────────────────────────────────────┐
-│  Update available 5.14.0 -> 5.15.0                  	│
-│  Run the following to update                        	│
-│	npm i --save-dev prisma@latest                   	│
-│	npm i @prisma/client@latest                      	│
-└─────────────────────────────────────────────────────────┘
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm i --save-dev prisma@latest
-
-changed 6 packages, and audited 174 packages in 6s
-
-16 packages are looking for funding
-  run `npm fund` for details
-
-found 0 vulnerabilities
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm i @prisma/client@latest  
-
-changed 1 package, and audited 174 packages in 4s
-
-16 packages are looking for funding
-  run `npm fund` for details
-
-found 0 vulnerabilities
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm run dev
-
-> codespaces-blank@1.0.0 dev
-> ts-node api-server/src/index.ts
-
-/workspaces/codespaces-blank/node_modules/.prisma/client/default.js:43
-	throw new Error('@prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.');
-      	^
-Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
-	at new PrismaClient (/workspaces/codespaces-blank/node_modules/.prisma/client/default.js:43:11)
-	at Object.<anonymous> (/workspaces/codespaces-blank/api-server/src/db.ts:3:16)
-	at Module._compile (node:internal/modules/cjs/loader:1358:14)
-	at Module.m._compile (/workspaces/codespaces-blank/node_modules/ts-node/src/index.ts:1618:23)
-	at Module._extensions..js (node:internal/modules/cjs/loader:1416:10)
-	at Object.require.extensions.<computed> [as .ts] (/workspaces/codespaces-blank/node_modules/ts-node/src/index.ts:1621:12)
-	at Module.load (node:internal/modules/cjs/loader:1208:32)
-	at Function.Module._load (node:internal/modules/cjs/loader:1024:12)
-	at Module.require (node:internal/modules/cjs/loader:1233:19)
-	at require (node:internal/modules/helpers:179:18)
-@MKrause-code ➜ /workspaces/codespaces-blank $ npx prisma generate
-Environment variables loaded from .env
-prisma:warn We could not find your Prisma schema in the default locations (see: https://pris.ly/d/prisma-schema-location.
-If you have a Prisma schema file in a custom path, you will need to run
-`prisma generate --schema=./path/to/your/schema.prisma` to generate Prisma Client.
-If you do not have a Prisma schema file yet, you can ignore this message.
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npx prisma generate --schema=./api-server/prisma/schema.prisma
-Environment variables loaded from .env
-Prisma schema loaded from api-server/prisma/schema.prisma
-
-✔ Generated Prisma Client (v5.15.0) to ./node_modules/@prisma/client in 67ms
-
-Start using Prisma Client in Node.js (See: https://pris.ly/d/client)
-```
-import { PrismaClient } from '@prisma/client'
-const prisma = new PrismaClient()
-```
-or start using Prisma Client at the edge (See: https://pris.ly/d/accelerate)
-```
-import { PrismaClient } from '@prisma/client/edge'
-const prisma = new PrismaClient()
-```
-
-See other ways of importing Prisma Client: http://pris.ly/d/importing-client
-
-┌─────────────────────────────────────────────────────────────┐
-│  Deploying your app to serverless or edge functions?    	│
-│  Try Prisma Accelerate for connection pooling and caching.  │
-│  https://pris.ly/cli/--accelerate                       	│
-└─────────────────────────────────────────────────────────────┘
-
-@MKrause-code ➜ /workspaces/codespaces-blank $ npm run dev
-
-> codespaces-blank@1.0.0 dev
-> ts-node api-server/src/index.ts
-
-hello on http://localhost:3001
-```
-npm run dev works now!
-
-updated index.ts for easyer port changes
-
-```ts
-import * as dotenv from 'dotenv'
-dotenv.config()
-
-
-import app from './server'
-
-
-const port = 3002;
-
-
-app.listen(port, () => {
-    console.log('hello on http://localhost:'+port)
-})
-```
-
-test thunder client 
-
-thunder client 
-POST[ http://localhost:3002/](http://localhost:3001/api/product/)signin 
-body -> json 
-{ "username": "name", "password": "pass" }
-Status: 200 OK
-Size: 200 Bytes
-Time: 374 ms
-{
-  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImIwMGE3ZDA3LTg4NTQtNGRkZi04ZTFiLWI4ZGY2MWMzYTg5NSIsInVzZXJuYW1lIjoibmFtZSIsImlhdCI6MTcxNzUxOTA5Nn0.PxpFHljESC_cJMPPQH9-fXLrCy7HsT1l3PTv2L_zAYg"
-}
-
-still works 
-
-start server
-go live
-
-register account 
-
-look in npx prisma studio
-
-```terminal
-@MKrause-code ➜ /workspaces/codespaces-blank $ npx prisma studio
-Environment variables loaded from .env
-Error: Could not find a schema.prisma file that is required for this command.
-You can either provide it with --schema, set it as `prisma.schema` in your package.json or put it into the default location ./prisma/schema.prisma https://pris.ly/d/prisma-schema-location
 ```
