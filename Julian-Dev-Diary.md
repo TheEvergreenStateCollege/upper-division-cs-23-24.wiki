@@ -546,11 +546,26 @@ Ville-Matias also highlights community and local solutions. This aligns with the
 ## Homework 8
 <a id="HW8"></a>
 ### 3_4_1_manual_attention.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/dc23b818-9913-4f99-946a-58ed1315e893)
 
 ### 3_4_2_compact_class.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/743fdfdf-0e11-4314-8f56-d8a3cededd73)
+
+
 ### 3_5_1_causal_mask.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/d9805c8c-ac72-4972-bf2d-ec77e679b736)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/fa5a36fc-7c91-4056-8088-f5f93b7a236c)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/63d4d948-abaf-45d6-9484-27de36a9a7be)
+
 ### 3_5_2_dropout.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/893fdf05-8994-4f32-bf62-519efc4dd435)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/bda55257-3a37-432b-8c3f-47a17a44a1d0)
+
+
+
 ### 3_5_3_causal_class.py
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/83c12ecc-4d71-4545-9a8c-e4080eab3120)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/57913387/17aab667-978b-4483-86f9-dc3f8135262a)
 
 ---
 ## Human Writing 
