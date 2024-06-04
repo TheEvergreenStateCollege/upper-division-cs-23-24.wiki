@@ -67,6 +67,11 @@ okay, so usize is unsigned and the size depends on if the architecture is 32 or 
 this matters because the different architectures have different sized memory addresses
 
 
+After making the render loop this is what I get: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/27729d7e-7621-4a4f-878b-0022e1ddabc2)
+
+### Rendering to Canvas Directly from Memory
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/eb2133b4-c5fe-4c89-af13-2424f509ca5a)
 
 
 
