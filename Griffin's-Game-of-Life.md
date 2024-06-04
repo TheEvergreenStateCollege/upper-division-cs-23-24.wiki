@@ -51,6 +51,14 @@ I've done both of those things, but the alert output won't change: <br>
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7f89db76-9d0c-45ea-827d-77b2a3c91559)
 
+### Implementing Life
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/aa4ca903-75db-4263-bdf9-90eb8220f883)
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/250fc183-2775-471a-938b-3c2fa0b8aceb) <br>
+I don't fully understand this, but I'll leave it here to wrap my head around it.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6d200a06-baa8-417a-a019-977626b2c84a)
+
+I'm still confused what usize is. It is returned by the get_index function. 
 
 
