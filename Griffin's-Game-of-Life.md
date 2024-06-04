@@ -80,4 +80,9 @@ I'm getting this warning from the server: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/c3670a7d-50f6-4ee6-b82c-ddffe12737d5)
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/dff571ef-fb0c-4bb5-bc6d-18403a7014e4)<br>
-I don't have a wasm_game_of_life_bg file
+I don't have a wasm_game_of_life_bg file<br>
+-nvm, it is in the pkg folder?
+
+I added .wasm to the end of the path and got this: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1317e6b4-fc24-4298-ad08-cfca6c645813) <br>
+-I didn't add /pkg/ into the path
