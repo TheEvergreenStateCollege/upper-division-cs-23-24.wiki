@@ -298,7 +298,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6ee9da2d-78b7-4462-a0c1-5f223a20f68e)
 ####
 
-#### Complete Rustlings 14, 15, and quiz 3.
+#### Complete Rustlings 14
 
 ___
 </div>
@@ -354,7 +354,7 @@ ___
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/1bee1a64-b176-478b-9bef-36f8a7098259)
 ####
 
-#### Complete Rustlings 14 and 15.
+#### Complete Rustlings 15 and quiz 3
 
 #### WASM end result
 <img width="1440" alt="Screenshot 2024-05-13 at 2 24 34 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/574fdfdf-e79b-43f7-ba01-91e092a64906">
@@ -521,42 +521,27 @@ ___
 <details><summary>SC Homework #8</a></summary>
 <div align = "left">
 
-#### Rust Book Chapters 12 and 13.
-
-
-12. 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a7a8351f-85b1-446a-a559-e1b4290a6448)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/829ca6f8-18eb-4027-b78f-b8539096bcec)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/97beaa17-8ce0-4a19-aa69-ca50bc0044d6)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/24ae1cb5-b230-4fea-9113-41f3f933b725)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/90b3342a-c182-4fc1-8450-3ab87e4df19b)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/715e1f9d-8fda-4ef7-87fd-d9778e41817a)
-####
-
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d0f71f9b-7d2c-43f3-be7b-790145127d70)
-####
+#### Rust Book Chapter 13.
 
 13.
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/dd3cab8e-ec73-4af9-b3fb-94e90a249c24)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/8ee26651-d5f8-4d22-bf5d-b87ebd7c0969)
 ####
 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e298fa41-c412-4920-b8b6-59a3e819b7d7)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/398fa261-dcaf-459e-8d99-1243c11566d4)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/fe23dc53-4e97-484c-9f2b-fd3711a07948)
+
+####
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/2da87cee-8011-4716-b0d7-e818843b2dfb)
 ####
 
-![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/32ae7d5b-4305-4b60-85c5-87715c7afc8c)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/46baedb1-965d-49b9-8065-a7ac4ec65964)
 ####
 
-#### Complete Rustlings 
+#### Complete Rustlings 16, 17, 18
+
+
 
 #### Warm Cells
 
@@ -582,36 +567,77 @@ ___
 #### Rust Book Chapters 16 and 17
 
 16. 
-
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d677032b-bd04-44e5-addf-69513e3bee42)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/5f45a27c-d595-4f7f-99cc-d84de95ff707)
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/a7d36c26-ed69-410a-b51e-20ccc2e512bd)
 ####
 
-####
-
-####
-
-####
-
-####
-
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d34a080f-132f-4ef9-8f09-76c50bcbbfd8)
 ####
 
 
 17. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/b2946b0d-d463-4c71-baff-c71d13f224cc)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ed362778-4b28-4256-84ad-e4bbb5ca5d77)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/470da6b8-09f2-4052-b945-145ca7533ff5)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/d9e3697a-8e30-4dc2-8559-87ccd1960426)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6ab0b6ef-fe1a-48d6-840c-e22d2f61ea51)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/94447881-a2fc-4ec2-8aa5-efe9037fbf4f)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/bebb0d11-f8df-4604-b13b-d5f8845e6cd1)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/384a0ad9-3b5e-44c0-b924-b8d953c63390)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ff782bb2-4011-411e-b3c1-0d6c4824ddc7)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/69b69a67-c6b8-4205-871e-8b7fa1f7c7d8)
 
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/6baacee1-2ed2-4391-a55d-dc5424d3ba62)
 
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/05e9d1dd-44f1-450d-ad06-cb999ab89e23)
+
 ####
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/bf86f8f4-cb15-4eba-8f72-eb0217a3c465)
+
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/ec7b11fa-a17a-4b19-bf66-3f382b2f6b83)
 ####
 
 #### Complete Rustlings 20-Threads.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/cf4b16d4-980d-45df-9ade-cfd94a4aed1f)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/4ac39e1b-560a-48b6-a02a-a1b1f70abb38)
+####
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/856da5a6-f989-414f-8b35-202e6ebe40b4)
+####
+
 
 ___
 </div>
