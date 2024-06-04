@@ -138,9 +138,6 @@ The new project name will be:<br>
 
 `wasm-game-of-life`
 
-{o.o}<br>
- /|\<br>
- _|_<br>
 
 Next,
 - Navigate into `wasm-game-of-life`
