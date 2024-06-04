@@ -73,5 +73,11 @@ After making the render loop this is what I get: <br>
 ### Rendering to Canvas Directly from Memory
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/eb2133b4-c5fe-4c89-af13-2424f509ca5a)
 
+It should now be alive, but instead I have an empty grid: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6f5f29b5-eab0-4d82-9593-5122975a98cc)
 
+I'm getting this warning from the server: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/c3670a7d-50f6-4ee6-b82c-ddffe12737d5)
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/dff571ef-fb0c-4bb5-bc6d-18403a7014e4)<br>
+I don't have a wasm_game_of_life_bg file
