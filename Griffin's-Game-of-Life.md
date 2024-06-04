@@ -86,3 +86,5 @@ I don't have a wasm_game_of_life_bg file<br>
 I added .wasm to the end of the path and got this: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/1317e6b4-fc24-4298-ad08-cfca6c645813) <br>
 -I didn't add /pkg/ into the path
+
+but it still doesn't move..
