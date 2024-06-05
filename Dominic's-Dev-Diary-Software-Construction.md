@@ -354,18 +354,87 @@ The add is called after. Whats the point of that?
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/53861c63-750c-4975-af36-29fb4fd21948)
 FnMut is more descriptive
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5bb7ce13-b5bc-445b-9397-fcf15d6515f5)
+Fn is the most acurate description still.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6997c587-f304-4d2b-b32c-799368356ed1)
+oh lovely...
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/72c5a1ba-4668-4fcd-876d-8850eaeeb818)
+Like.. sure.. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d7132853-8146-4855-83b1-f1d41a691f0a)
+Itterators are like that. its nice. Check out how for_each() in cpp works. 
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6a116e18-53ae-4283-94f4-79fcea6bb851)
+This was hard to follow, and I don't think I can make a shorter answer then there answer. Don't write code like this. 
 
 ## Rust Book Quizzes Ch 14
-
+We don't do this one,
 ## Rust Book Quizzes Ch 15
-
+Or this one.
 ## Rust Book Quizzes Ch 16
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/aa1d6bef-4d0a-4c23-b7cd-43599d1a7f5a)
+n gets copied and thus moves away. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/7442a96b-4d38-4acb-b601-e10f6210f372)
+More borrow checker shenanigans for ownership and stuff. I think threads absolutely need there stuff in arc. I cant find a good way not to at this point. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/7a9073cc-ef7e-421c-a4d4-a585e0a834d1)
+mpsc is a thing for sharing information between threads. its pretty cool. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/1bc7cc78-36db-4fae-9d49-3cc071b72ec1)
+we don't mutate unless we tell it to explicitly.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/2bc33585-a6a8-4203-a13f-858dde3ba2dd)
+mutex unlocks when it goes out of scope. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/3145db5d-1d54-4b53-aeb8-d0d8854f3062)
+arc is only atomic for the counter. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/fb3ede46-ce5d-44ea-bc53-99a885f1ff06)
+Send trait is the most valid. 
+
 ## Rust Book Quizzes Ch 17
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/64e14409-1016-4b93-9459-d570813e398b)
+That's just how it works. But no inheritance.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/93033071-1445-47ed-af0b-6a8411a23b50)
+No inheritance. but like, again. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/2dec3af7-a831-4aeb-b0d1-dd865f8287ea)
+Don't do that.. why.. why would you do that? If your worried about compile time and binary size your using the wrong language. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f8e1801b-56e0-4f75-99f7-07e36cdb228e)
+What am I even doing anymore... Like. I think rust just wants to work simpler then this. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/069c8aa0-56cc-4402-9e6b-fb99c18c3879)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/6f78d211-3bad-4a86-aaf9-21dcd4bf3d5f)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/2ee5a3d5-93f5-4c97-b0c3-cd08c23f9628)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/9f0bacc4-38bb-4670-9ed6-9d765e25781d)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/d982b866-1722-44c3-80c8-0512d9c29335)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/9fdd3c27-1211-4d0a-b109-b166cc5fad83)
+OK so these were failing to load properly so you just get them all in one chunk. 
+
+Ok. heres the first question
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/932c54c1-1b43-4e83-864a-2c4617a2dfbd)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/026f42ba-a8cb-4f36-aeb9-22850ddc71bf)
+cant be mut
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f2fe8a38-65f0-4234-ad7c-78bbfce9e0a0)
+we weither RC or clone / copy over and over again. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/05ed0f77-486e-4113-9770-b1798c00837b)
+if RC then you lose control over its allocation completely.
 
 
 
