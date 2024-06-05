@@ -396,4 +396,166 @@ This script defines two classes, `Form` and `Modal`, which together handle the c
     heading = document.createElement('h2');
     closeButton = document.createElement('button');
   ```
+- The constructor initializes the form by setting its attributes and appending child elements.
+**Set Form Type**:
+   - The form's type is set based on the `type` parameter.
 
+```javascript
+      this.element.setAttribute('type', type);
+      ```
+
+**Set Heading Text**:
+  - The heading's text content is set to the `title` parameter.
+
+```javascript
+      this.heading.textContent = title;
+      ```
+**Close Button**:
+   - The close button's type is set to 'submit'.
+   - The button is given a CSS class 'secondary'.
+   - The button's text content is set to 'Close'.
+
+```javascript
+      this.closeButton.setAttribute('type', 'submit');
+      this.closeButton.classList.add('secondary');
+      this.closeButton.textContent = 'Close';
+```
+**Append Child Elements**:
+      - The heading, content, and close button are appended to the form.
+     
+
+ ```javascript
+      this.element.appendChild(this.heading);
+      this.element.appendChild(content);
+      this.element.appendChild(this.closeButton);
+      ```
+  
+  
+
+```javascript
+    constructor(type, title, content) {
+      this.element.setAttribute('type', type)
+      this.heading.textContent = title;
+      this.closeButton.setAttribute('type', 'submit')
+      this.closeButton.classList.add('secondary');
+      this.closeButton.textContent = 'Close';
+      this.element.appendChild(this.heading);
+      this.element.appendChild(content);
+      this.element.appendChild(this.closeButton);
+    }
+  }
+  ```
+ 
+
+**Define `Modal` Class**:
+  - This class creates a modal dialog with an open button and a dialog element.
+  - `openButton`: A button element that will open the modal dialog.
+  - `dialog`: A dialog element that contains the form.
+
+ ```javascript
+  class Modal {
+    openButton = document.createElement('button');
+    dialog = document.createElement('dialog');
+  ```
+ - The constructor initializes the modal by setting its properties and calling internal methods to set up the form and register event listeners.
+**Set Modal Name and Parent**:
+  - The modal's name is set to the `name` parameter.
+  - The parent element is set to the `parentElement` parameter.
+  - The content element is set to the `contentElement` parameter.
+
+ ```javascript
+      this.name = name;
+      this.parent = parentElement;
+      this.content = contentElement;
+      ```
+ **Open Button**:
+ - The open button's ID and text content are set to the modal's name.
+     
+ ```javascript
+      this.openButton.setAttribute('id', name);
+      this.openButton.textContent = name;
+      ```
+    
+**Call Internal Methods**: 
+  - `#setupForm` method is called to set up the form inside the modal.
+  - `#registerOpenListener` method is called to add an event listener to the open button.
+
+  ```javascript
+      this.#setupForm();
+      this.#registerOpenListener();
+      ```
+**Internal Method `#setupForm`**:
+  - This method creates the form and appends it to the dialog.
+**Create Article Element**:
+  - An article element is created to contain the form.
+  ```javascript
+      const article = document.createElement('article');
+      ```
+**Create Form Instance**:
+   - A new `Form` instance is created with the dialog type, modal name, and content.
+   - The form element is appended to the article.
+ ```javascript
+      const form = new Form('dialog', this.name, this.content);
+      article.appendChild(form.element);
+ ```
+  
+**Append Article to Dialog**:
+   - The article is appended to the dialog.
+ ```javascript
+      this.dialog.appendChild(article);
+ ```
+**Add Submit Event Listener**:
+    - An event listener is added to the form's submit event to close the dialog when the form is submitted.
+    
+ ```javascript
+      form.element.addEventListener('submit', function (event) {
+        event.preventDefault();
+        dialog.close();
+      });
+ ```
+ 
+ ```javascript
+    #setupForm() {
+      const article = document.createElement('article');
+      const form = new Form('dialog', this.name, this.content);
+      article.appendChild(form.element);
+      this.dialog.appendChild(article);
+  
+      const dialog = this.dialog;
+      form.element.addEventListener('submit', function (event) {
+        event.preventDefault();
+        dialog.close();
+      });
+    }
+  ```
+**Internal Method `#registerOpenListener`**:
+    - In this method adds an event listener to the open button to show the dialog when clicked.
+    ```javascript
+    #registerOpenListener() {
+      const dialog = this.dialog;
+      this.openButton.addEventListener("click", () => {
+        dialog.showModal();
+      });
+    }
+  ```
+**Method `render`**:
+    - This method replaces the parent's children with the open button and appends the dialog to the parent.
+
+  ```javascript
+    render() {
+      this.parent.replaceChildren(this.openButton);
+      this.parent.appendChild(this.dialog);
+    }
+  ```
+**Modal Instance**:
+  - The `parent` variable is set to the `nav` element.
+  - The `content` variable is set to the element with the ID `dark-mode`.
+  - A new `Modal` instance is created with the name 'Settings', parent element, and content element.
+  - The `render` method is called on the `Modal` instance to display the modal.
+
+  ```javascript
+  const parent = document.querySelector('nav');
+  const content = document.getElementById('dark-mode');
+  const darkModal = new Modal('Settings', parent, content);
+  darkModal.render();
+  ```
