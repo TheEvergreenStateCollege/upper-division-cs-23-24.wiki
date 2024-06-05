@@ -353,6 +353,63 @@ I think that in some circumstances, AI use can be creative. At just the surface 
 ***
 
 <details>
+<summary>HW-6 ✅</summary>
+1.
+Blue - Encryption
+
+Red - Decryption
+
+2.
+
+<|unk|> - token for words not in vocabulary
+
+<|endoftext|> - start/end of segment
+
+3. <|endoftext|>, you can tell how many original documents were in the dataset by analyzing how many of these special tokens there are.
+
+4.
+
+It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano".
+
+Advantage, actual language learning, can be applied to different words with same common parts.
+
+This approach can work in any language, not just English.
+
+Advantage, same as above, but would need to specify a language
+
+All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
+
+Disadvantage, makes it harder to produce dissimilar words.
+
+The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
+
+Disadvantage for typos
+
+It is easier than looking up the word in a hashtable, not finding it, and using a single <|unk|> unknown special token.
+
+Advantage, less special tokens
+
+5. Common words have smaller integers, less common have longer ones. Words that can be split into parts receive their own IDs. They are not always separated with a space from the token before them. I would write a function that would look up the token to see if it is a word, if it isn’t it would split the word into sub parts to determine what words are present in sequence.
+
+**Human Writing:**
+
+The case of Hachette v. Internet Archive relates to our training data sets for the final project because we are using literary works that are available on the internet. There are many sites that provide free ebooks, the one I am using for my final project is a Betty Crocker cookbook I found on Project Gutenberg. The similarity comes in that the Internet Archive is providing a similar service. I am assuming that the books on Project Gutenberg are in the public domain, which may not be the case with the Internet Archive.
+
+I believe the main point for the publishers is that they make no profit from the works they publish, since their publications are being accessed for free, the exact same as a library. They feel as though there is a difference between a book being physical and digital. When a book is physically in a library and people can access it for free, it is fine because it is likely going through a government agency, and they likely receive some financial gain from providing books to libraries. When this process is done digitally without the government oversight providing them financial gain, it becomes a problem because they are gasp providing information for free.
+
+The counter point, in defense of the Internet Archive (which I have an extreme bias towards) do not see a difference between a physical library and the service they are providing. It is unsure the methods in which the Internet Archive are procuring their digital versions of cultural artifacts, but it is very likely that someone pays for them, since they only allow one person to have possession of them at a time. Despite this, they are being attacked by publishing houses for doing the exact same thing a physical library does. They view themselves as being in the right because there is some double-standard they view as being apparent.
+
+This whole case reminds me of the overall copyright system that is in place to protect the intellectual property of a company or person. It’s about the possession of an idea, or atleast gatekeeping the ability for anyone else to make money off of an idea. The publishing houses view themselves as in the right because of systems like intellectual property, they do not want others to benefit off of the thing that makes them money, because this in turn makes them lose profit if someone is accessing their product without initially buying it.
+
+I wouldn’t be able to act as a judge because my decision-making would not be supported by the law. I am fully aware that the publishing houses are likely in the right and the verdict in the end will be in favor of them. There will have to be some form of legislation in order to protect the rights of internet libraries to function in order for them to do it legally, which will provide publishing houses with the financial motivation to provide their books for them.
+
+If I were to train a GPT based on the work of my classmates, ethical questions like: do they consent to having their work used and in some sense, replicated, would come up.
+
+</details>
+
+***
+
+<details>
 <summary>5/16/24 Thursday Lab ✅</summary>
 
 2.6 Sampling
