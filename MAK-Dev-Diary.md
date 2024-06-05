@@ -1,3 +1,8 @@
+# My GitHub
+### [frontend](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments/MAK/frontend)
+### [infra](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/assignments/MAK/infra)
+### [twigMAK](https://github.com/TheEvergreenStateCollege/upper-division-cs/tree/main/web-24wi/projects/twigMAK)
+
 # Mika Krause Dev Diary
 
 ### [Web Front-End HW 02](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Web-Front-End-%E2%80%90-Homework-02-MAK)
