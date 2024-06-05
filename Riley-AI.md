@@ -1,5 +1,5 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
-### AI Self Hosting
+### AI Self Hosting 🚧
 
 ***
 
@@ -296,7 +296,7 @@ I used a public figure’s voice instead of my own, so I still don’t really kn
 ***
 
 <details>
-<summary>HW-5 🚧</summary>
+<summary>HW-5 ✅</summary>
 
 **Chapter 1:**
 1. An LLM, a large language model, is a neural network designed to understand, generate, and respond to human-like text
@@ -341,6 +341,12 @@ f. T, Fine-tuning requires a pre-trained model.
 4. C, B, D, A
 
 **Human Writing:**
+
+I think my general philosophy when sourcing a data set will take into consideration the subject matter of the data. I think that the data set should be used respectfully, meaning that data sets including personal data shouldn’t be used when not permitted to. In cases where human metrics are sold by companies, my philosophical beliefs will tend to go against using data sets that contain that data. Past experiences of data breaches and news where a person’s identity was compromised due to their data containing identifiable information has led me to this philosophy. David Deautsch seems in favor of AI use as a tool, and draws many parallels to the ways in which humans learn to how AI learns. He didn’t really say anything I thought that affected my philosophy on AI use.
+
+I think using AI to generate things that haven’t been created before is fascinating. I saw a Twitch streamer use AI to create new cooking recipes, and then he actually followed the recipes to create the AI generated dish. The outcome always came out bad, since taste isn’t something that AI can understand. I think using AI in ways that are fun, and in ways that point out their incapability at performing certain tasks are really interesting, which may be the opposite of how most people view AI, and why AI is being seen as such an important technology. Another interesting use of AI is in creativity. I have had a couple of fun experiences of using AI to create new worlds, or asking how our current lives would be different had certain historical events not taken place, or had they.
+
+I think that in some circumstances, AI use can be creative. At just the surface level of use, I don’t believe that AI can create anything ground-breaking or new. But when you are really able to use AI in a way that digs deep with prompts that are extremely detailed and pulls from ideas that haven’t been connected yet, I think that AI could be used to create some cool ideas. This forces the question, are humans creative? Aren't our new ideas just recreated old-ideas? I believe that David Deautsch has a similar or adjacent definition of creativity, saying that once you define creativity, you have already confined it. I think that instead of asking if AI is creative or not, we should be asking how AI creativity is any different from human creativity. I think for AI to be intelligent it has to have some creative capability. I believe that creativity is important, but it shouldn’t be viewed as just creating a completely original idea, because I don’t think that there are any completely original ideas that aren’t in some way influenced by other concepts. I think generally any use of creativity that produces hate or prejudice are examples of the negative effect of creative freedom. Just as much creativity is capable of producing good ideas, it is just as capable of producing bad ones.
 
 </details>
 
