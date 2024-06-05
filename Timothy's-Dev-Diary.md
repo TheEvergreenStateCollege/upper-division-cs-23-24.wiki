@@ -639,6 +639,11 @@ ___
 ####
 
 
+#### WASM Timing Profiling
+
+<img width="1440" alt="Screenshot 2024-06-03 at 1 53 58 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/62497825/e0df4b6f-d3fb-4134-aa6f-fe6bf6ae3a33">
+
+
 ___
 </div>
 </details>
