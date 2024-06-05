@@ -38,7 +38,7 @@ _-_ Homework _-_
 - [X] :trophy:  [SC Homework 6 Response](SC_Homework6_Response) :trophy:
 - [ ] :+1: [SC Homework 7 Response](SC_Homework7_Response) :+1:
 - [X] :new_moon_with_face:  [SC Homework 6 Response](SC_Homework8_Response) :new_moon_with_face:
-- [ ] :+1: [SC Homework 7 Response](SC_Homework9_Response) :+1:
+- [ ] :1st_place_medal:  [SC Homework 7 Response](SC_Homework9_Response) :1st_place_medal: 
 
 _-_ Labwork _-_
 - [X] :sparkles:  [SC Lab Report (Week 1)](SC_LabReport_Week1) :sparkles:
