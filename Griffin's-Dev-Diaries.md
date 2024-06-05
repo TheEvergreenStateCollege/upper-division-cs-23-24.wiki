@@ -8,6 +8,7 @@
 * AI HW 04: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-HW-04
 * AI HW 05: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-HW-05
 * AI 04/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-04-24
+* AI HW 06: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-HW-06-Griffin
 * AI 5/8/24: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-AI-5-8-2024
 * Building LLM: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Griffin-LLM
 * AI HW 08: https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-HW-08
