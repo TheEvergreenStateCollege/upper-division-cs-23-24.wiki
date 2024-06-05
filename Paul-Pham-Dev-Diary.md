@@ -1,5 +1,18 @@
 # Paul Pham Dev Diary
 
+## 2024-06-04
+
+I tried to learn how to make something as seemingly simple as a binary search tree in Rust and
+was mostly utterly defeated.
+
+[This is the current score, with some lovely compiler feedback, showing how my ass is being
+handed to me.](https://gist.github.com/learner-long-life/15b89bd860872e2f76394b90f4b0a47d)
+
+I've also been reading through [Too Many Linked Lists](https://rust-unofficial.github.io/too-many-lists/)
+which seems to zero in on the issues I've been having, the tone is ... interesting, and the technical
+perspective seems unique in that none of the official Rust books talk about making data structures from
+scratch (which is kind of my main thing).
+
 ## 2024-06-01
 
 I attempted to set up SSH forwarding to allow GPU access for classmates who want to train larger datasets for their GPT.
