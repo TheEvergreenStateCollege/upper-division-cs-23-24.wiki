@@ -109,6 +109,10 @@ python3 gpt_train.py train
 
 * Run `nvidia-smi -a` in another pane. How much does power consumption go up? Memory?
 
+[Join our HuggingFace organization](https://huggingface.co/organizations/Sp24TescSoSAI/share/AgINmqURHJYzLDmwNOjQVrvGqpDBTnCdVL)
+
+Upload your `model.pth` to share it between computers, or exchange with your classmates.
+
 #### 4. Finetune OpenAI's GPT-2
 
 Create a directory for `week10` work in your assignments directory and change into it
