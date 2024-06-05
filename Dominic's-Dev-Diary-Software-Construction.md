@@ -363,6 +363,9 @@ FnMut is more descriptive
 
 ## Rust Book Quizzes Ch 15
 
+## Rust Book Quizzes Ch 16
+
+## Rust Book Quizzes Ch 17
 
 
 
