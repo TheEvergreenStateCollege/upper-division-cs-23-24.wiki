@@ -26,6 +26,9 @@
 - #### [SC Lab #6](#sc-lab-6)
 - #### [SC Homework #8](#sc-hw-8)
 - #### [SC Homework #9](#sc-hw-9)
+- #### [Place Holder](#place-holder)
+- #### [Place Holder](#place-holder)
+- #### [Place Holder](#place-holder)
 
 </td>
 <td>
@@ -55,6 +58,8 @@
 - #### [Condition Variables](#os-con-var)
 - #### [Deadlock](#os-dead)
 - #### [Semaphores](#os-sem)
+- #### [Place Holder](#place-holder)
+- #### [Place Holder](#place-holder)
 - #### [Place Holder](#place-holder)
 
 </td>
