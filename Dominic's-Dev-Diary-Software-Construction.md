@@ -322,17 +322,42 @@ That dang borrow checker making it so we cant have nice things.
 Were internal so we can look at it directly and not mess up ownership. 
 
 
-
-
-
-
- 
-
 ## Rust Book Quizzes Ch 11
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/21c1f946-f5b1-4fb0-a1b7-89c209f57d84)
+That's how it works. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/24b7a26a-c999-45a3-b4b9-4974ba42daba)
+uuuuggggh. OK. fine. h is exclusive to the other test. though I cant say this is like that helpful. I don't feel like that should matter.
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/1a44a9c5-1857-4f02-8bb0-2887a81df917)
+I would like to mention how, this is exactly the kind of thing we should be thinking about when organizing tests. like, Rust supports those test directories. But internal functions are also probably worth testing and knowing the limits of. So. There are things to think about here. IT should test interfaces not the real meat of something. At least that's my takeaway. 
 
 ## Rust Book Quizzes Ch 12
 
+No quizzes in this chapter.
+
 ## Rust Book Quizzes Ch 13
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/aab02906-9645-4a70-8a3d-1a60b36bc283)
+This makes perfect sense really. In terms of interface it should be clear by looking at a function what it takes and what it returns. Python is very frustrating due to this. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/eb01de71-e1c2-4bae-ad2f-2cc48074c944)
+S gets moved into actually nothing. Aptly named. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/5f144e0f-cf5e-4509-b3ad-c105e38e0175)
+That borrow checker is out to get ya. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/8e905e67-8edb-4fa9-89c2-1f1f112a1d11)
+The add is called after. Whats the point of that?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/53861c63-750c-4975-af36-29fb4fd21948)
+FnMut is more descriptive
+
+
+
+
+
 
 ## Rust Book Quizzes Ch 14
 
