@@ -360,7 +360,6 @@ Blue - Encryption
 Red - Decryption
 
 2.
-
 <|unk|> - token for words not in vocabulary
 
 <|endoftext|> - start/end of segment
@@ -368,7 +367,6 @@ Red - Decryption
 3. <|endoftext|>, you can tell how many original documents were in the dataset by analyzing how many of these special tokens there are.
 
 4.
-
 It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano".
 
 Advantage, actual language learning, can be applied to different words with same common parts.
