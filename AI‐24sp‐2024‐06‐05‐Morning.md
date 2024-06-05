@@ -58,7 +58,7 @@ Week 10, Wednesday Morning
   * Run the command `id`
 
 * Try activating the Python virtual environment
-  * Run the command `. /opt/virtualenv/ai-24sp/bin/activate` (you can tab to autocomplete)
+  * Run the command `. /opt/virtualenvs/ai-24sp/bin/activate` (you can tab to autocomplete)
   * Run `which pip3` and `which python3` 
 
 #### 2. Get GPU stats
