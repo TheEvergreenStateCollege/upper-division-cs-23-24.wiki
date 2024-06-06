@@ -26,7 +26,6 @@ Q. so does the context vector z2, replace x2 as the input embedding? <br>
 
 Here is my simplified self attention mechanism: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/e166c18a-ce4e-4568-839c-d93a9805f818) <br>
-I'm assuming the input is the positional embeddings
 
 
 
