@@ -24,6 +24,10 @@ So here we are creating attention weights. These weights are used to create a co
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8cce9556-251c-4815-9512-be5433d8bc15) <br>
 Q. so does the context vector z2, replace x2 as the input embedding? <br>
 
+Here is my simplified self attention mechanism: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/e166c18a-ce4e-4568-839c-d93a9805f818) <br>
+I'm assuming the input is the positional embeddings
+
 
 
 Question 0: <br>
