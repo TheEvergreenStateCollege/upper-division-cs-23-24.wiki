@@ -11,6 +11,8 @@ cargo run....pls
 * [Rustling HW 1](https://github.com/ndeanon25/rustlings/tree/main/exercises)
 * [SC Homework 2](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/Ef6oQm_9FgZFipQULWdx_PoBFE3r6cMKAD4_qJPUpbQl8A?e=8mTdKC)
 * [Rustling HW 2](https://github.com/ndeanon25/rustlings/tree/main/exercises)
+* [SC Homework 6](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EclrwoVMsY5LoazL-LyyL9kBad9mMZ2XN11qXZoG8ZOLBw?e=NV3Cyk)
+* [Rustling HW 6](https://github.com/ndeanon25/rustlings/tree/main/exercises)
 
 
 
