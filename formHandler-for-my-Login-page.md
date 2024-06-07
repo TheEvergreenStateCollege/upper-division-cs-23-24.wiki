@@ -216,4 +216,8 @@ Rustlings progress
 
 ![Screenshot (590)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/9eaf23c1-327c-4dec-bb66-eb60f94cf702)
 
+## 06/07/2024
+Rustlings progress:<br>
+![Screenshot (599)](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/129904249/7c20fc78-007a-418d-8d2d-55877bd74cee)
+
 
