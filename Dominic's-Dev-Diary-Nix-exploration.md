@@ -55,4 +55,35 @@ It also might be possible to tell nix to use an old version of clap, the thing t
 
 further inspecting the rustlings repo, this was fixed already! Interestingly. all just by changing the .lock file. soo. I need to figure out what that means. 
 
-SO. getting back to this. Rustlings moved forward and the flake,lock wasn't updated. All one needed to do was tell nix to force it to update. But this should be used sparingly as it could destroy reproducibility. So useful 
+SO. getting back to this. Rustlings moved forward and the flake,lock wasn't updated. All one needed to do was tell nix to force it to update. But this should be used sparingly as it could destroy reproducibility. So useful but dangerous. 
+
+OK, Today were going to start exploring a nix config for a series of servers. These nix files include hashed passwords and credentials. Were going to explore how it does that safely.
+
+Lets start by looking at the repos root
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/98cd0b03-c4c1-48ee-85c7-3b01ea404fb3)
+ 
+Were going to care a lot about this folder labeled secrets but we need to start by looking at its root flake, if you will. 
+
+In inputs for the base nix flake. we have a few things. 
+The first two are different nixpkgs. The next two are two different niche fixes that are more or less self explained.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/4e1a818a-bc5e-4742-bf9c-cea9a3f775d7)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/57ecc31d-f212-40d9-8956-250ea6475a84)
+Here we have rage (rust age) and age two versions of age. an encription algorithm  
+
+Lets talk about Follows. Follows means that this particular "instantiation" uses this particular instance of something, in this case, nixpkgs, instead of trying to use its own.
+
+Some other fun things. Nix is immutable. so, we have all these big things like this line: 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/627a52dd-708f-4fef-b12c-0c272c4f64b6)
+This syntax `{self, ...}` is a set, that contains self. if the splat `...` was not there, then it would be exclusively the set that contains self. What is self? great question. Self is from flakes specifically. 
+
+Self basically exists like this:
+```
+let 
+  flake = import ./flake.nix;
+  result = flake.outputs (flake.inputs // { self=result; });
+in
+  result
+```
+Self is then our inputs combined with the result of outputs. Set theory is fun.  ( // means concatenate these two sets )
+
