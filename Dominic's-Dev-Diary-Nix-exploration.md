@@ -87,3 +87,16 @@ in
 ```
 Self is then our inputs combined with the result of outputs. Set theory is fun.  ( // means concatenate these two sets )
 
+Alright, lets see what and where age and rage are being used. 
+While rage doesnt seem to be used in this file (ill need to ask Nina about that) age is used within the outputs function and it looks a little like this 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/f1ceffd5-deeb-4a42-b2b8-a49aa7e48028)
+So lets see what these repos say about set up. 
+
+In agenix. We have this little sliver of info 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/55217680/a998e52c-1695-42f7-a552-48ca70e73100)
+This last bit is really interesting. It kinda sounds scarry on paper. I wasnt sure what that means. But after a little more research, what it's actually saying is that its using ssh keys to gain permission to other keys that the server in question needs. 
+
+its worth mentioning that this repository, is not just a nix config for one server. Its a config for A series of servers, and Nina's personal computer, all in one repo. Its user settings and tools that need to be put onto systems. The scope of this repo is wide and a bit cumbersome but very flexible. 
+
+From agenix-rekey we can see that  is for making it so secrets.nix isn't needing to manually maintained. Ideal for something set and forget like nix wants to be. It automatically re-encrypts secrets if they change. You then have a master key to decrypt all secrets.
+
