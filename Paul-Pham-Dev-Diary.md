@@ -1,5 +1,17 @@
 # Paul Pham Dev Diary
 
+## 2024-06-10
+
+Here's an example of code that will save your PyTorch model file at the end of every epoch,
+instead of waiting for all epochs .
+
+<img width="710" alt="image" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/148553/bab00aeb-043d-408d-8821-4730632e0e57">
+
+in the function `train_model_simple`.
+
+Then you can Ctrl+C to kill your training job when the training loss stops improving
+(probably after 100 or 200 epochs) and not worry about losing your model.
+
 ## 2024-06-04
 
 I tried to learn how to make something as seemingly simple as a binary search tree in Rust and
