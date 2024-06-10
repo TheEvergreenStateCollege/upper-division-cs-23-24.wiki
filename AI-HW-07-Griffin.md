@@ -27,6 +27,10 @@ Q. so does the context vector z2, replace x2 as the input embedding? <br>
 Here is my simplified self attention mechanism: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/e166c18a-ce4e-4568-839c-d93a9805f818) <br>
 
+After normalizing the output this is what I get: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/bbb99638-28ab-4ded-8e02-11ce4de853cb) <br>
+Q. Why does one element have a 1 and all of the other elements have a zero?<br>
+A.
 
 
 Question 0: <br>
