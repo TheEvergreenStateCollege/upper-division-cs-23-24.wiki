@@ -1625,7 +1625,28 @@ You may wish to use other sources only to check your own understanding, knowing 
 work outside of this conversation to make sure the contributions are usable, true, and support your
 main point.
 
-#### Not in this hw
+#### Response
+
+It is important to break down large articles like this. Here is one sentence summarizing each point:
+Permaculture emphasizes resource-sensitivity which means that computers need to manage their energy usage especially while computing large data sets.
+Observation is crucial to computers for making difficult-to-see changes visible, as information becomes a resource when acted upon.
+Linear progress is misleading as progress in technology isn't always led by hardware, but also by the advancements we make with the hardware, allowing us to create new things and further our creativity.
+Programming is essential to communities as they should be able to access and create software to address solutions and by not relying on larger systems we can utilize smaller building blocks to assemble something with only the necessary features.
+Programs can function as tools, problem-solvers, engine components, or entirely unique entities and should be easy to use, automate generic tasks, as well as perform maintenance which enhances code to make it smaller and faster.
+The AI industry is facing an energy crisis as the next generation of generative AI systems will consume vastly more power than current energy systems can handle.
+
+The first piece of evidence from the first article is: "Current consumer-oriented computing systems often go to ridiculous lengths to actually prevent the user from knowing what is going on." this means that users will continue to use devices without thinking about the actual concern for nature or our societies electricity use and overall wellbeing. This proves that users focus more on their selves and use devices to escape reality. This means they will be no help in saving our energy crisis and do something before the users use up all of their power.
+Another piece of evidence is: "The fossil-industrial story of linear progress has made many people believe that the main driver for computer innovation would be the constant increase of computing capacity". This proves that the "industry" does not really know facts and just assumes what the users do and think. We should focus on getting evidence and tracking what data is actually true to help us fix any issues that we can.
+
+The first piece of evidence from the second article is: "It remains very hard to get accurate and complete data on environmental impacts." This means that even as scientists we can not 100% confirm the exact impact of these specific actions. It is hard to identify but there are ways to narrow down the data. We should be focusing our time and efforts on preventing these impacts as best as we can.
+
+The second piece of evidence from the second article is: "Researchers could optimize neural network architectures for sustainability and collaborate with social and environmental scientists to guide technical designs towards greater ecological sustainability." This could be problematic as neural networks need lots of data to train. This would take a lot of effort from software engineers to work with technical designers towards improving the overall structure of neural networks.
+
+A related piece of evidence from both articles is in the first section 2.1 Energy: it states that computers must adapt to energy conditions. This means that if we do not have enough energy but it must adapt to twice as much input as before then it will wipe out our electric grids. This is evident in the second article because it also tells us that "Within years, large AI systems are likely to need as much energy as entire nations." We will not have enough power to do this and so we must find new ways to reinvent electricity or how we store electricity.
+
+These two readings are very similar as they touch upon the topic of energy and computing large amounts of data with many resources. The first article is more informative as it tries to teach the reader about each topic and how it affects the larger picture. The second article is more argumentative and focuses on getting its point across that we need to do something about this energy crisis and the impacts it will produce.
+
+I agree with these articles that energy constraints are a very huge problem. I do not believe this will be an immediate problem as we do not need to use more power to create larger models as the ones we have known are as advanced as they get. Once we get to that roadblock then we will hopefully have a solution on how to get more energy or to optimize the neural network architectures.
 
 ___
 </div>
@@ -2214,9 +2235,19 @@ In your dev diary, write an essay responding to one or more of the following pro
 * How can cybernetics affect artificial intelligence, in particular language interactions and recent LLM progress?
 * How can artificial intelligence, in particular LLM progress, affect cybernetics?
 
+#### Response
 
-#### My essay response: 
+Cybernetics is the study of systems in machines and living organisms. When we study how things work, we combine different principles from aspects of engineering, computer science, and biology. Using this knowledge and the things we know about cybernetics we can learn how things work and the decisions that are made based on feedback in each given situation. It explains in the reading that it is required to have a brain write a theory of a brain, and for it to feel complete, it must know it wrote the story. By entering your own space or “domain” as they called it, the cybernetician must account for their own ability, giving them the parameters or descriptions initially hidden. That is when cybernetics becomes second-order cybernetics. The observer is being observed in a larger microscope making the universe seem extremely large, even infinite. It is important to focus on our role in the universe as we must see the bigger picture to find our way. By observing and describing a system we directly influence the system itself.
 
+
+In the case of whether the chicken or the egg came first: if there is a chicken is the possibility there is an egg 100%?  Does the chicken know it came from the egg?
+The egg is the only viable option as either it came first, or the chicken would know it came from that egg. Otherwise, the chicken would not know what an egg is as it did not come from one... or it did not see what it came out of.
+
+The idea is that we have feedback loops that take in an input and send it to the next input to create a feeling of activeness or aliveness in a system when working from one part to the next. It is crucial to manage these systems with one control mechanism that uses your inputs to alter the system's behavior. These inputs can cause positive or negative effects on the system depending on the desired output. By signaling and learning the system can communicate globally to identify different changes, altering its behavior based on those inputs.
+
+Using cybernetics in cybernetics we can use principles from the field itself to identify higher-level concepts. This helps us improve our research in cybernetics as we can broaden the terms of what it means to study systems and organisms to bridge the gap between nature and technology.
+
+It is very important to focus on ethics when it comes to anything related to computer science as the future of technology is held in each person’s hand. By learning and creating we can work together to build the greater future we envision with improved systems. When designing new systems you should always keep in mind to think of others personal privacy as well as the impact it might have on them for using it. Keeping user's data secure and staying transparent about the system will increase the usability and lifetime of the product.
 ___
 </div>
 </details>
