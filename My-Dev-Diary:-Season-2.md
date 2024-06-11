@@ -622,3 +622,15 @@ WARNING: perf not found for kernel 5.15.146.1-microsoft
     linux-tools-standard-WSL2
     linux-cloud-tools-standard-WSL2
 ```
+
+Optimization result before applying optimization
+```
+chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs/sc-24sp/assignments/AkinaS/wasm-game-of-life$ wc -c pkg/wasm_game_of_life_bg.wasm
+24471 pkg/wasm_game_of_life_bg.wasm
+```
+Optimization result after applying optimization
+```
+chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs/sc-24sp/assignments/AkinaS/wasm-game-of-life$ wc -c pkg/wasm_game_of_life_bg.wasm
+18486 pkg/wasm_game_of_life_bg.wasm
+```
+not too much but it's the best
