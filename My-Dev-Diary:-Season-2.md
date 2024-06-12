@@ -1,3 +1,5 @@
+[SC Reading Assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-Book-Reading)
+
 ## Apr 13, 2024
 Although it was pretty late by now, I managed to finish the guide for saving yourself out of the sticky AWS situation where people got locked out of their instance using a misconfigured firewall that blocks ssh access or the lost of PEM files, which could only solve by create a new instance and switch volumes. Anyways, it was finished
 
