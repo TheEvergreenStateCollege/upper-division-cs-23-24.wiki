@@ -235,9 +235,298 @@ export default Results;
 
 <details>
 <summary>HW 6</summary>
-Description </br />
-Image
-</br />
+
+I am finally coming back to this homework, and alas: I lost all of my work because my Codespace expired. I rewatched all of the Frontend Masters content and followed coding the tutorial. I added the login form to the index.html, as well as the registration form. I then added the endpoints to server.js, like the login post request. I also coded along the registration post request, and was interested by the findUser function, since it checks if a user already exists. Overall this assignment was interesting, but I am pretty overwhelmed by how all of the pieces work together. Does anything change when React is used for the front-end? How do we connect what we learned in this homework to the protected routes we learn about in Infra?
+
+```
+import express from 'express'
+import { Low } from 'lowdb'
+import { JSONFile } from 'lowdb/node'
+import * as url from 'url';
+import bcrypt from 'bcryptjs';
+import * as jwtJsDecode from 'jwt-js-decode';
+import base64url from "base64url";
+import SimpleWebAuthnServer from '@simplewebauthn/server';
+
+const __dirname = url.fileURLToPath(new URL('.', import.meta.url));
+
+const app = express()
+app.use(express.json())
+
+const adapter = new JSONFile(__dirname + '/auth.json');
+const db = new Low(adapter);
+await db.read();
+db.data ||= { users: [] }
+
+const rpID = "localhost";
+const protocol = "http";
+const port = 5050;
+const expectedOrigin = `${protocol}://${rpID}:${port}`;
+
+app.use(express.static('public'));
+app.use(express.json());
+app.use(express.urlencoded({
+  extended: true
+}));
+
+app.post("/auth/login", (req, res) => {
+  const user = findUser(req.body.email);
+  if (user) {
+      // user exists, check password
+      if (bcrypt.compareSync(req.body.password, user.password)) {
+          res.send({ok: true, email: user.email, name: user.name});
+      } else {
+          res.send({ok: false, message: 'Data is invalid'});            
+      }
+  } else {
+      // User doesn't exist
+      res.send({ok: false, message: 'Data is invalid'});
+  }
+});
+
+function findUser(email) {
+  const results = db.data.users.filter(u=>u.email==email);
+  if (results.length==0) return undefined;
+  return results[0];
+}
+
+app.post("/auth/register", (req, res) => {
+  var salt = bcrypt.genSaltSync(10);
+  var hash = bcrypt.hashSync(req.body.password, salt);
+
+  const user = {
+      name: req.body.name,
+      email: req.body.email,
+      password: hash
+  };
+  const userFound = findUser(req.body.email);
+
+  if (userFound) {
+      // User already registered
+      res.send({ok: false, message: 'User already exists'});
+  } else {
+      // New User
+      db.data.users.push(user);
+      db.write();
+      res.send({ok: true});
+  }
+});
+
+
+
+app.get("*", (req, res) => {
+    res.sendFile(__dirname + "public/index.html"); 
+});
+
+app.listen(port, () => {
+  console.log(`App listening on port ${port}`)
+});
+```
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Coffee Masters</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="app.webmanifest">
+    <link rel="apple-touch-icon" href="images/icons/icon.png">
+    <link rel="icon" href="images/icons/icon.png">
+
+    <script src="scripts/app.js" type="module"></script>
+
+</head>
+
+<body>
+    <header>
+        <h1><img src="images/logo.svg" width="140" alt="Coffee Masters"></h1>
+        <nav>
+            <a class="navlink material-symbols-outlined" id="linkHome" href="/">
+                    local_cafe
+            </a>
+            <a class="navlink material-symbols-outlined" id="linkOrder" href="/account">
+                    account_box
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page" id="home">
+            <header>
+                <h2>Welcome!<h2>
+            </header>
+
+            <section class="logged_out">
+                <p>You are currently logged out.</p>
+                <p><a href="/login" class="navlink">Log in</a>.</p>
+            </section>
+      
+            <section class="logged_in">
+                <p>You are currently logged in as <span class='account_name' class="navlink"></span>.</p>
+                <p>You can see details of your <a href='/account' class="navlink">Account</a></p>
+            </section>       
+        </section>
+
+        <section class="page"  id="register">
+            <h2>Register</h2>
+            <form id="formRegister" onsubmit="Auth.register(event)">
+                <fieldset>
+                    <label for="register_name">Name</label>
+                    <input placeholder="Name" id="register_name"
+                            required autocomplete="name">
+                    <label for="register_email">E-mail (your username)</label>
+                    <input placeholder="Email" id="register_email" 
+                            required type="email" autocomplete="username">
+                    
+                    <label for="register_password">Your Password</label>
+                    <input type="password" id="register_password"
+                            required autocomplete="new-password">
+                </fieldset>
+            
+                <button>Register Account</button>
+            </form>
+        </section>
+
+        <section class="page" id="login">
+            <h2>Log In</h2>
+
+            <form id="formLogin" onsubmit="Auth.login(event)">
+                <fieldset>
+                    <label for="login_email">E-mail</label>
+                    <input placeholder="email" id="login_email"
+                        required autocomplete="webauthn username">      
+                    <section hidden id="login_section_password">              
+                        <label for="login_password">Password</label>
+                        <input type="password" id="login_password"
+                            autocomplete="webauthn current-password">
+                    </section>                                      
+                    <section hidden id="login_section_webauthn">
+                        <a href="#" class="navlink" onclick="Auth.webAuthnLogin(); event.preventDefault">Log in with your Authenticator</a> 
+                    </section>                                      
+                </fieldset>
+                <button>Continue</button>
+            
+                <p>
+                    <a href="/register" class="navlink">Register a new account instead</a> 
+                </p>                   
+            
+            </form>           
+        </section>
+
+         
+        <section class="page"  id="account">
+            <h2>My Account</h2>
+            <dl>
+                <dt>Name</dt>
+                <dd class="account_name"></dd>
+                <dt>Email</dt>
+                <dd class="account_username"></dd>
+            </dl>
+
+            <button onclick="Auth.logout()">Log out</button>
+        </section>
+    </main>
+</body>
+</html>
+```
+
+```
+import API from "./API.js";
+import Router from "./Router.js";
+
+const Auth = {
+    isLoggedIn: false,
+    account: null,
+    updateStatus() {
+        if (Auth.isLoggedIn && Auth.account) {
+            document.querySelectorAll(".logged_out").forEach(
+                e => e.style.display = "none"
+            );
+            document.querySelectorAll(".logged_in").forEach(
+                e => e.style.display = "block"
+            );
+            document.querySelectorAll(".account_name").forEach(
+                e => e.innerHTML = Auth.account.name
+            );
+            document.querySelectorAll(".account_username").forEach(
+                e => e.innerHTML = Auth.account.email
+            );
+
+        } else {
+            document.querySelectorAll(".logged_out").forEach(
+                e => e.style.display = "block"
+            );
+            document.querySelectorAll(".logged_in").forEach(
+                e => e.style.display = "none"
+            );
+
+        }
+    },    
+    init: () => {
+        
+    },
+    login: async (event) => {
+        if (event) event.preventDefault();
+        const user = {
+            email: document.getElementById("login_email").value,
+            password: document.getElementById("login_password").value
+    
+        };
+        const response = await API.login(user);
+        Auth.postLogin(response, { 
+            ...user,
+            name: response.name
+        });
+    
+    },
+    register: async  (event) => {
+        event.preventDefault();
+        const user = {
+            name: document.getElementById("register_name").value,
+            email: document.getElementById("register_email").value,
+            password: document.getElementById("register_password").value
+        }
+        const response = await API.register(user);
+        Auth.postLogin(response, user);
+    },
+    postLogin: (response, user) => {
+        if (response.ok) {
+            Auth.isLoggedIn = true;
+            Auth.account = user;
+            Auth.updateStatus();
+    
+            Router.go("/account");        
+        } else {
+            alert(response.message)
+        }           
+    },    
+    logout: () => {
+        Auth.isLoggedIn = false;
+        Auth.account = null;
+        Auth.updateStatus();
+        Router.go("/");
+    },
+}
+Auth.updateStatus();
+
+export default Auth;
+
+// make it a global object
+window.Auth = Auth;
+
+```
+![Screenshot 2024-06-12 144139](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/44889ddc-f3cb-415b-9a2e-8909c5aaac6b)
+
 </details>
 
 <details>
