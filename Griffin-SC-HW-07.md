@@ -12,3 +12,5 @@ A. <br>
 
 generic type T as parameter, and notice syntax after function name. Also returns generic type T: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/58c167bb-ab4b-4ad0-8052-16fca3e2d0f2) <br>
+
+
