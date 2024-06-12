@@ -131,9 +131,146 @@ export const createWord = async ( req: Request, res: Response ) => {
 
 <details>
 <summary>HW 6</summary>
-Description </br />
-Image
-</br />
+I am coming back to this and was able to follow along all of both the authentication and route and error handling tutorials. I adapted the code to be compatible with my final project, since my project is based on random words I wanted users to be able to save random words that were their favorites. It also saves the language of the words, since in theory I would like to adapt this project to also generate random words in other languages. This is a feature I have not yet added. Overall I still find this pretty confusing, it’s a lot of working parts and I feel like we didn’t cover it at the depth that was required during last quarter.
+
+```
+import { User } from '@prisma/client'
+import { Response, NextFunction } from 'express'
+import { Request } from '../types/express'
+import jwt from 'jsonwebtoken'
+import bcrypt from 'bcrypt'
+
+export const comparePasswords = (password: string, hash: string) => {
+    return bcrypt.compare(password, hash)
+}
+
+export const hashPassword = (password: string) => {
+    return bcrypt.hash(password, 5)
+}
+
+export const createJWT = (user: User) => {
+    const token = jwt.sign({
+            id: user.id,
+            username: user.username
+        },
+        process.env.JWT_SECRET!
+    );
+    return token;
+}
+
+export const protect = (req: Request, res: Response, next: NextFunction) => {
+    const bearer = req.headers.authorization;
+
+    if (!bearer) {
+        res.status(401);
+        res.json({ message: 'not authorized' });
+        return;
+    }
+
+    const [, token] = bearer.split(' ');
+
+    if (!token) {
+        res.status(401);
+        res.json({ message: 'not valid token' });
+        return;
+    }
+
+    try {
+        // add payload from Paul's auth.ts
+        const user = jwt.verify(token, process.env.JWT_SECRET!)
+        //req.user = user
+        next()
+    } catch (e) {
+        console.error(e)
+        res.status(401)
+        res.json({message: 'not valid token'})
+        return
+    }
+}
+```
+
+```
+import express, { Request, Response, NextFunction } from 'express';
+import router from './router'
+import morgan from 'morgan'
+import cors from 'cors'
+import { protect } from './modules/auth';
+import { createNewUser, signin } from './handlers/users'
+import * as path from 'path';
+
+
+const app = express()
+app.use(cors())
+app.use(morgan('dev'))
+app.use(express.static("pages"));
+app.use(express.json());
+app.use(express.urlencoded({extended: true}));
+
+app.get('/', async (req: Request, res: Response, next: NextFunction) => {
+  res.sendFile(path.resolve("pages/index.html"));
+});
+
+app.use('/api', protect, router);
+
+app.use(async (err: any, req: Request, res: Response, next: NextFunction) => {
+  console.log(err);
+  res.json({message: `had an error: ${err.message}`});
+});
+
+app.use((err:any, req: Request, res: Response, next: NextFunction) => {
+  if (err.type == 'auth') {
+    res.status(401).json({message: 'unauthorized'})
+  } else if (err.type === 'input') {
+    res.status(400).json({message: 'invalid input'})
+  } else {
+    res.status(500).json({message: 'oops, thats on us'})
+  }
+})
+
+app.post('/signup', createNewUser);
+app.post('/signin', signin);
+
+
+export default app
+```
+
+```
+import { Router } from "express";
+import { body, validationResult } from "express-validator"
+import { createWord, deleteWord, getOneWord, getWords } from './handlers/words';
+import { getAllUsers } from './handlers/users';
+import { create } from "domain";
+const path = require('path');
+const router = Router();
+
+
+const wordValidators = [
+  body('name').isString(),
+  body('define').isString(),
+  body('language').isString(),
+  body('authorId').isNumeric(),
+]
+const deleteValidator = [
+  body('id').isNumeric()
+]
+
+router.get('/word', getWords);
+router.get('/word/:name', getOneWord);
+router.post('/word', ...wordValidators,
+  createWord
+);
+
+router.delete('/word', ...deleteValidator,
+  deleteWord
+);
+
+export default router;
+```
+
+![Screenshot 2024-06-12 160324](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/7c6f5afb-c4cf-4ad2-a642-a8daedd72c28)
+
+![Screenshot 2024-06-12 160344](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/8e8d8a4a-108e-4a23-a0b5-fdf270c6660d)
+
 </details>
 
 <details>
