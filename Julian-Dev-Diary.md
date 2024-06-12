@@ -1,7 +1,6 @@
 # **AI-24sp**
 ---
-## Web 24 Winter
-[API'S In NODE JS](#API'S in NODE JS) <br>
+
 ## Lab Work
 [5](#LW5) <br>[6](#LW6) <br>
 [7](#LW7) <br>
@@ -601,7 +600,7 @@ In the not so distant future, we may see llm's integrate other forms of sensory 
 Developments in LLMs contribute to cybernetics through ways to model complex systems and by providing empirical data on the systems behaviors.
 
 ## API's In NODE JS 
-<a id="API's In NODE JS"></a>
+
 
 
 
