@@ -232,6 +232,17 @@ We ignore biases for now, or assume they are biases of all zeros.
 The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. **Using the rules of matrix multiplication, what is the size of this weights matrix?**
 
 7 x 128
+
+**Question 4. In the above problem, we can treat the input to this [4,3] neural network as a singletoken ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional feature space). To embed a batch of 8 chunks, we form a matrix from the column vectors of each chunk, and multiply that by the embeddings matrix. If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12, what is the shape of the output matrix when we embed a batch of 8 chunks?**
+
+8 x 12
+
+**Question 5. A) Which token ID did you get an embedding for? (Remember it is 0-based indexing) B) Which of the following is true? i) Your vocabulary has 4 token IDs in it, and the embedding output dimension is 7 ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4 iii) Both iv) Neither**
+
+3, ii
+
+Human Writing:
+
 </details>
 
 ***
