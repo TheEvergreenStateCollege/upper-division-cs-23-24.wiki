@@ -193,61 +193,6 @@ Output 8: Encoding a sentence using both known and unknown tokens
 ***
 
 <details>
-<summary>AI Morning Exercises 07 ✅</summary>
-
-**Question 0. Which of the following vectors is a one-hot encoding?**
-
-The vector to the right is a one-hot encoding.
-
-How would you describe a one-hot encoding in English?
-
-Converting categorical information into a format that can be used in a learning algorithm.
-
-**Question 1. What is an (x,y) training example (in English)?**
-
-Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.
-
-An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.
-
-**Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the**
-
-**text in a sliding window (or batches of words).**
-
-Match the following terms (A,B,C) with its definition below (1,2,3):
-
-A. max_length in = ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
-
-B. stride = i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
-
-C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
-
-**Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored**
-
-**in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.**
-
-For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
-
-We ignore biases for now, or assume they are biases of all zeros.
-
-The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. **Using the rules of matrix multiplication, what is the size of this weights matrix?**
-
-7 x 128
-
-**Question 4. In the above problem, we can treat the input to this [4,3] neural network as a singletoken ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional feature space). To embed a batch of 8 chunks, we form a matrix from the column vectors of each chunk, and multiply that by the embeddings matrix. If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12, what is the shape of the output matrix when we embed a batch of 8 chunks?**
-
-8 x 12
-
-**Question 5. A) Which token ID did you get an embedding for? (Remember it is 0-based indexing) B) Which of the following is true? i) Your vocabulary has 4 token IDs in it, and the embedding output dimension is 7 ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4 iii) Both iv) Neither**
-
-3, ii
-
-Human Writing:
-
-</details>
-
-***
-
-<details>
 <summary>HW-4 ✅</summary>
 
 **0.**
@@ -564,6 +509,104 @@ tensor([[0.4421, 0.5931, 0.5790],
         [0.4177, 0.6503, 0.5645]])
 Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
 ```
+
+</details>
+
+***
+
+<details>
+<summary>HW-7 ✅</summary>
+
+**Question 0. Which of the following vectors is a one-hot encoding?**
+
+The vector to the right is a one-hot encoding.
+
+How would you describe a one-hot encoding in English?
+
+Converting categorical information into a format that can be used in a learning algorithm.
+
+**Question 1. What is an (x,y) training example (in English)?**
+
+Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.
+
+An (x,y) training example is represented as a tuple where x is the data as a whole, and y is a single label in that set.
+
+**Question 2. We call large texts for training a GPT "self-labeling" because we can sample from the**
+
+**text in a sliding window (or batches of words).**
+
+Match the following terms (A,B,C) with its definition below (1,2,3):
+
+A. max_length in = ii. chunk size, or number of token IDs to group together into one x or y of a training example (x,y)
+
+B. stride = i. the number of token IDs to "slide" forward from one (x,y) training example to the next (x,y) training example
+
+C. batch size = iii. the number of (x,y) training examples returned in each call to next of our dataloader's iterator.
+
+**Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored**
+
+**in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.**
+
+For example, this neural network has layers of [4,3] meaning 4 nodes in the first layer and 3 nodes in the 2nd layer.
+
+We ignore biases for now, or assume they are biases of all zeros.
+
+The weights for the above neural network are a matrix that takes column vectors of size 4 to column vectors of size 3. **Using the rules of matrix multiplication, what is the size of this weights matrix?**
+
+7 x 128
+
+**Question 4. In the above problem, we can treat the input to this [4,3] neural network as a singletoken ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional feature space). To embed a batch of 8 chunks, we form a matrix from the column vectors of each chunk, and multiply that by the embeddings matrix. If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12, what is the shape of the output matrix when we embed a batch of 8 chunks?**
+
+8 x 12
+
+**Question 5. A) Which token ID did you get an embedding for? (Remember it is 0-based indexing) B) Which of the following is true? i) Your vocabulary has 4 token IDs in it, and the embedding output dimension is 7 ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4 iii) Both iv) Neither**
+
+3, ii
+
+**Human Writing:**
+
+**How would you summarize the main point or thesis of each article?**
+
+* The first article introduces the idea of perma-computing, which I had never heard of. It seems to be summarized as nature doing most of the work, while humans design, build and maintain it.
+
+* The second article discusses the massive impact that AI can have on the environment, and insists that more needs to be done by both their makers to make AI more sustainable, as well as by legislators to incentivize sustainable energy.
+
+**How would you divide and expand the thesis of each article above into two or three main parts? That is:**
+**for the permacomputing article, how would you summarize its main sections?**
+
+* The permacomputing article discusses several ideas of autonomous systems between humans and technology. It's separated into topics of energy consumption of technology, computers need to be able to be observable, and how to design and maintain these computers.  
+
+**for the AI energy article, how would you summarize its main sections?**
+
+* This article summarizes recent events regarding AI's massive energy consumption, as well as discussing what is being done and what needs to be done in order to make AI sustainable.
+
+**What are two pieces of evidence or arguments that each article provides to support their thesis?**
+
+* Permacomputing: [Evidence 1](https://en.wikipedia.org/wiki/Transflective_liquid-crystal_display) [Evidence 2](https://en.wikipedia.org/wiki/Flywheel_energy_storage)
+
+* AI: [Evidence 1](https://www.nature.com/articles/d41586-024-00478-x) [Evidence 2](https://www.markey.senate.gov/news/press-releases/markey-heinrich-eshoo-beyer-introduce-legislation-to-investigate-measure-environmental-impacts-of-artificial-intelligence)
+
+**What is a related piece of evidence or arguments that you've found independently (e.g. through reading / watching the news, search engines)?**
+
+* Permacomputing: I found this article on the actual website for [permacomputing](https://permacomputing.net/permacomputing/), and it gives a good explanation and introduction to the concept.
+
+* AI: I found this [article](https://e360.yale.edu/features/artificial-intelligence-climate-energy-emissions) also in support of the original article, discussing the same concern of AI's both energy and water consumption.
+
+**How would you describe the overall attitude of each article?**
+
+* I would describe the first article as more hypothetical or describing the ideals of how tech should be. I would describe the second as more based on reality. I still offers hypothetical solutions and "how things should be", but mainly focuses on things that are actually happening.
+
+**How would you describe the approach each article takes?**
+
+* This first article describes how things should be, and the second article describes how things are.
+
+**To what extent do you agree or disagree with the thesis of each article, as you've stated it above?**
+
+* Both articles seem to be progressive in terms of sustainability and how technology isn't sustainable and that it should be. I agree with both.
+
+**Do you find the pieces of evidence or arguments that you provide convincing? Why or why not?**
+
+* I find both of the pieces of evidence I provided convincing, while I think that permacomputing seems a little over-ambitious and over-idealic, I still agree with it.
 
 </details>
 
