@@ -613,7 +613,7 @@ The weights for the above neural network are a matrix that takes column vectors 
 ***
 
 <details>
-<summary>HW-8</summary>
+<summary>HW-8 ✅</summary>
 
 **AI Reading and Questions**
 
@@ -815,12 +815,166 @@ tensor([[[ 0.2548, -0.1170],
 context_vecs.shape: torch.Size([2, 6, 2])
 ```
 
+**When we call this class later in the section, what exact numbers do we give for each parameter value?**
+
+**d_in**
+* 3
+
+**d_out**
+* 2
+
+**context_length**
+* 6
+
+**dropout**
+* Unknown
+
+**Give the values of the variables on line 16:**
+
+**b**
+* 2
+
+**num_tokens**
+* 6
+
+**d_in**
+* 3
+
+**Give the shape of the variables on lines 18-20:**
+
+**keys**
+*2 x 6 x 2
+
+**values**
+*2 x 6 x 6
+
+**queries**
+*2 x 6 x 6
+
+**Give the shape of the variable on line 22**
+
+**attn_scores**
+*2 x 6 x 2 (?)
+
+**and line 25**
+**attn_weights**
+* Don't know
+
+**Exercise 3.2***
+```
+torch.Size([2, 6, 3])
+true tensor([[[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]],
+
+        [[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]]],
+       grad_fn=<MaskedFillBackward0>)
+after tensor([[[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]],
+
+        [[ 0.1143,    -inf,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2433,  0.3102,    -inf,    -inf,    -inf,    -inf],
+         [ 0.2413,  0.3057,  0.2955,    -inf,    -inf,    -inf],
+         [ 0.1402,  0.1980,  0.1899,  0.1253,    -inf,    -inf],
+         [ 0.1385,  0.1384,  0.1366,  0.0701,  0.0651,    -inf],
+         [ 0.1674,  0.2514,  0.2401,  0.1637, -0.0316,  0.2814]]],
+       grad_fn=<MaskedFillBackward0>)
+tensor([[[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]],
+
+        [[-0.1263, -0.4881],
+         [-0.2705, -0.5097],
+         [-0.3103, -0.5140],
+         [-0.3055, -0.4562],
+         [-0.2315, -0.4149],
+         [-0.2854, -0.4101]]], grad_fn=<UnsafeViewBackward0>)
+context_vecs.shape: torch.Size([2, 6, 2])
+true tensor([[[0.3111,   -inf,   -inf,   -inf,   -inf,   -inf],
+         [0.1655, 0.2602,   -inf,   -inf,   -inf,   -inf],
+         [0.1667, 0.2602, 0.2577,   -inf,   -inf,   -inf],
+         [0.0510, 0.1080, 0.1064, 0.0643,   -inf,   -inf],
+         [0.1415, 0.1875, 0.1863, 0.0987, 0.1121,   -inf],
+         [0.0476, 0.1192, 0.1171, 0.0731, 0.0477, 0.0966]],
+
+        [[0.3111,   -inf,   -inf,   -inf,   -inf,   -inf],
+         [0.1655, 0.2602,   -inf,   -inf,   -inf,   -inf],
+         [0.1667, 0.2602, 0.2577,   -inf,   -inf,   -inf],
+         [0.0510, 0.1080, 0.1064, 0.0643,   -inf,   -inf],
+         [0.1415, 0.1875, 0.1863, 0.0987, 0.1121,   -inf],
+         [0.0476, 0.1192, 0.1171, 0.0731, 0.0477, 0.0966]]],
+       grad_fn=<MaskedFillBackward0>)
+after tensor([[[0.3111,   -inf,   -inf,   -inf,   -inf,   -inf],
+         [0.1655, 0.2602,   -inf,   -inf,   -inf,   -inf],
+         [0.1667, 0.2602, 0.2577,   -inf,   -inf,   -inf],
+         [0.0510, 0.1080, 0.1064, 0.0643,   -inf,   -inf],
+         [0.1415, 0.1875, 0.1863, 0.0987, 0.1121,   -inf],
+         [0.0476, 0.1192, 0.1171, 0.0731, 0.0477, 0.0966]],
+
+        [[0.3111,   -inf,   -inf,   -inf,   -inf,   -inf],
+         [0.1655, 0.2602,   -inf,   -inf,   -inf,   -inf],
+         [0.1667, 0.2602, 0.2577,   -inf,   -inf,   -inf],
+         [0.0510, 0.1080, 0.1064, 0.0643,   -inf,   -inf],
+         [0.1415, 0.1875, 0.1863, 0.0987, 0.1121,   -inf],
+         [0.0476, 0.1192, 0.1171, 0.0731, 0.0477, 0.0966]]],
+       grad_fn=<MaskedFillBackward0>)
+tensor([[[-0.4519,  0.2216],
+         [-0.5874,  0.0058],
+         [-0.6300, -0.0632],
+         [-0.5675, -0.0843],
+         [-0.5526, -0.0981],
+         [-0.5299, -0.1081]],
+
+        [[-0.4519,  0.2216],
+         [-0.5874,  0.0058],
+         [-0.6300, -0.0632],
+         [-0.5675, -0.0843],
+         [-0.5526, -0.0981],
+         [-0.5299, -0.1081]]], grad_fn=<CatBackward0>)
+context_vecs.shape: torch.Size([2, 6, 2])
+```
+
+**Human Writing**
+
+**What is cybernetics?**
+* I am not really sure what cybernetics is, as they do not give a very clear or singular definition of what it is. Gregory Bateson says:"Cybernetics is a branch of mathematics dealing with problems of control, recursiveness and information". Another definition says:"cybernetics arises when effectors (say, a motor, an engine, our muscles, etc.) are connected to a sensory organ which in turn acts with its signals upon the effectors. It is this circular organization which sets cybernetic systems apart from others that are not so organized".
+
+**What is the relationship of cybernetics to artificial intelligence?**
+* I would say they are related in their replication of human features. It seems cybernetics is when effectors(like our body) is connected to a sensory organ, which acts from the effectors. AI is the attempt to generate human intelligence, by using neurons to generate decision making and make connections between data. These are both focused on our relationship with technology, and trying to adapt our bodies to be like technology and vice versa.
+
+**What is ethics...**
+**...in your personal understanding before reading this essay?**
+* Ethics are the way people determine right from wrong. There are certain things that we as humans determine are right and wrong for us to do in the context of personal belief, religion, and general societal taboo.
+
+**...as described in this essay?**
+* This reading is extremely hard for me to read. Between all of the rambling, he says "ethics does not become explicit and that language does not
+degenerate into moralizations". I barely understand what this means, but it gives a definition of ethics.
+
+**As far as your personal view is similar to or different from the meaning of ethics implied in the essay, say more about how your view developed**
+* My views didn't develop because I could barely understand what they were saying. Between the french poems and tangents, this essay was frustrating to read so I wasn't able to get a good sense of what definition of ethics were being implied in this essay.
+
+
 
 </details>
 
 ***
 <details>
-<summary>Lab-9 🚧</summary>
+<summary>Lab-9 ✅</summary>
 I had some issues initially getting the gpt_train.py to run, alas it was another issue with Github Codespaces. I will never use Codespaces again. I was then able to run the GPT using my Betty Crocker cookbook as the training data, and the GPT started to generate new words.
 
 ![Screenshot 2024-05-30 145709](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/12a5954c-58fa-4866-8d3a-df1845160cd4)
