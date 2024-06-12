@@ -275,7 +275,69 @@ export default router;
 
 <details>
 <summary>HW 8</summary>
-Description </br />
-Image
-</br />
+
+I completed the tutorial on creating environment configurations and creating and running tests with jest. Overall I think I am still very confused on how to implement both of these things into my final project. There are a lot of moving parts and I am still confused on how everything works together. I do not have the time to create jest tests for my final project, but I am wondering how I would implement that. We only go over how to test to post to User, I am unsure how I would implement that for my word model. Oh well.
+
+```
+import app from "../server";
+import request from "supertest";
+
+describe("POST /user", function () {
+  it("responds with json", async () {
+    const res = await request(app)
+      .post("/user")
+      .send({ username: "hello", password: "hola" })
+      .set("Accept", "application/json")
+
+    expect(res.headers["Content-Type"]).toMatch(/json/);
+    expect(res.status).toEqual(200);
+  });
+});
+```
+
+```
+import app from "../server";
+import request from "supertest";
+
+describe("GET /", function () {
+  it("should send back some data", async () => {
+    const res = await supertest(app)
+    .get('/')
+
+    expect(res.body.message).toBe('hello')
+  })
+})
+```
+
+```
+import merge from "lodash.merge";
+
+// make sure NODE_ENV is set
+process.env.NODE_ENV = process.env.NODE_ENV || "development";
+
+const stage = process.env.STAGE || "local";
+let envConfig;
+
+// dynamically require each config depending on the stage we're in
+if (stage === "production") {
+  envConfig = require("./prod").default;
+} else if (stage === "staging") {
+  envConfig = require("./staging").default;
+} else {
+  envConfig = require("./local").default;
+}
+
+const defaultConfig = {
+  stage,
+  dbUrl: process.env.DATABASE_URL,
+  jwtSecret: process.env.JWT_SECRET,
+  port: process.env.PORT,
+  logging: false,
+};
+
+export default merge(defaultConfig, envConfig);
+```
+![Screenshot 2024-06-12 165307](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/30b6f2ae-48d7-46d3-ab71-5145948f0c64)
+
+
 </details>
