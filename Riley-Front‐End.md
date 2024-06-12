@@ -532,8 +532,11 @@ window.Auth = Auth;
 <details>
 <summary>HW 8</summary>
 I followed a part of the D3.js tutorial, but was not able to finish the whole tutorial because of time constraints. Overall I had a lot of issues with the method we were doing our work in, the website was extremely confusing on how to use it. I was able to replicate the code to generate a smiley face, and was able to understand the coordinates and how they were working to draw the smiley face. I then had issues with getting the website to generate a flower petal, but understood how that worked as well. Here are some screenshots of the work I did.
+
 ![Screenshot 2024-06-12 152017](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/61da1ec0-f20c-474f-ab4c-73ada02d8d1e)
+
 ![Screenshot 2024-06-12 152305](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/25ce8e10-a588-4ba0-a905-a047dc1c7d39)
+
 ![Screenshot 2024-06-12 152619](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/3e8a4b70-d757-49a3-a273-5311be9035b8)
 
 </details>
