@@ -1,5 +1,5 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
-### AI Self Hosting 🚧
+### AI Self Hosting
 
 ***
 
