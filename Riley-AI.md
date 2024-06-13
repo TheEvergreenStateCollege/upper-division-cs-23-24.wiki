@@ -515,7 +515,7 @@ Previous 2nd context vector: tensor([0.4419, 0.6515, 0.5683])
 ***
 
 <details>
-<summary>HW-7 ✅</summary>
+<summary>HW-7 ✔️</summary>
 
 **Question 0. Which of the following vectors is a one-hot encoding?**
 
