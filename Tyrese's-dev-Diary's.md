@@ -56,5 +56,14 @@ The encoder in the GPT architecture converts words into high-dimensional vectors
 
 OpenAI's GPT-3 model has 175 billion parameters. LLMs do not operate directly on words but convert them into numerical embeddings for processing. Embeddings are numerical representations of text, with dimensions reflecting semantic information detail. GPT-3 embeddings have high dimensions, like 1,024 or 2,048. The steps to prepare a dataset for LLM training include breaking up text into tokens, assigning unique token IDs, converting token IDs to embeddings, and adding position embeddings to token word embeddings.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
+![Screenshot 2024-06-12 235028](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/618a85b3-d0e6-4e42-b484-eb92be13f7f8)
+
+![Screenshot 2024-06-12 235034](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/f325548b-4e57-47b3-8dd8-b7f1b750d04c)
+
+![Screenshot 2024-06-12 235044](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/9097e7d6-5026-47b1-a90f-01fb4961c19f)
+![Screenshot 2024-06-13 000754](https://gith
+![Screenshot 2024-06-13 000806](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/18d0714b-f9b4-4d52-a0d6-5f7553ca2d93)
+ub.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/4d434223-46dd-4ae2-9c2b-8e693143b0bb)
