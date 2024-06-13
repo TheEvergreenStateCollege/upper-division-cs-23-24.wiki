@@ -1,5 +1,8 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Front-End
+
+***
+
 <details>
 <summary>3/12/24 Tuesday ✔️</summary>
 I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.<br />
