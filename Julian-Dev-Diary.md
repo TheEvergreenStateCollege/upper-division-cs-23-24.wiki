@@ -148,12 +148,12 @@ Connectionism: A large number of single computational units can achieve intellig
 ### Question 2 What are some factors that has led to recent progress in the ability of deep learning to mimic intelligent human tasks?
 AI's ability to mimic intelligent tasks is a result of a number of factors: Availability of large data and diverse datasets, more powerful hardware, Better optimization algorithms (SGD)
 
-###Q3 How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate? 
+### Q3 How many neurons are in the average human brain, versus the number of simulated neurons in the biggest AI supercomputer described in the book chapter? Now in the year 2024, how many neurons can the biggest supercomputer simulate? 
 
 average human brain contains about 86 billion neurons
 AI supercomputer described in the book chapter simulated around 1.7 billion neurons.
 
-###Q4 Why does the neural network, before you've trained it on the first input 
+### Q4 Why does the neural network, before you've trained it on the first input 
 ,x output "trash", or something that is very far from the corresponding y ?
 
 the model starts out with random weights. Until weights and bias are adjusted the models performance will vary. 
@@ -163,7 +163,7 @@ the first dimension has one 2d element
 each layer has 3 rows. Four columns 
 1,3,4 
 
-###q6
+### q6
 For the weights between the first hidden layer (13 neurons) and the output layer (2 neurons), the shape is (2, 13).
 
 ### Q8 What is the effect of changing the learning rate (the Greek letter 
@@ -177,14 +177,14 @@ the stochastic means that the algorithm uses randomness. In normal gradient desc
 ### Q1 What is framing and the "standard story" in terms of journalism?
 Framing refers to the how a story is portrayed. The "standard story" :lead, supporting details, background information, and quotes from relevant sources. The standard story aims to give a clear, concise and objective depiction of an event/ story. 
 
-###Q2 How does journalistic framing relate to system prompts?
+### Q2 How does journalistic framing relate to system prompts?
 Journalistic framing and system prompts go hand in hand as they both relate to how information is conveyed. Journalists may highlight information while other details are downplayed or ignored. This influences the perception of their audience. System prompts on the other hand guide text generation of AI models. Tone and diction impact the models output shaping how information is presented to the user. System prompts and journalistic framing both invoke a degree of control over a narrative. 
 
-###Q3 How does the "standard story" relate to the kinds of information that is likely to be expressed by AI chat systems like ChatGPT?
+### Q3 How does the "standard story" relate to the kinds of information that is likely to be expressed by AI chat systems like ChatGPT?
 
 The format of the standard story aims to provide unbiased information to the reader. Similarly, GPT's objective is to take an input and prove a relevant & concise response.
 
-###Q4 How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?
+### Q4 How can research assistance for a critical essay be connected to using AI chat to learn technical topics or for assistance with programming languages?
 How could AI assist in learning a programming language & research assistance:
 Quickly access information. The things you can learn are infinite. Using AI which can improve and learn throughout the process means that it will adapt as your research/ programming needs evolve.
  
@@ -469,7 +469,7 @@ The model handling words it has not seen during training could be beneficial whe
 5. It is easier than looking up the word in a hashtable, not finding it, and using a single unknown special token.<br>
 Looking up an unrecognized word in a hash table and providing an '<unk>' token provides no insight into the words meaning. Breaking down words into sub-units could potentially allow the model to understand context/ semantics <br>
 
-###Question 5 
+### Question 5 
 What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?  <br>
 
 The tokens that have smaller integers are associated with frequently used words. Larger token ID's correspond with more rare words. Suffixes  (like "lit" in "sunlit") do not have a space before them when decoded.
