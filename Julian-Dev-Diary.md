@@ -600,7 +600,7 @@ In the not so distant future, we may see llm's integrate other forms of sensory 
 Developments in LLMs contribute to cybernetics through ways to model complex systems and by providing empirical data on the systems behaviors.
 
 ## API's In NODE JS 
-
+### Config files 
 ### Index.ts
 ```
 import merge from 'lodash.merge'
@@ -628,6 +628,621 @@ export default merge({
     }
 }, envConfig)
 ```
+### local.ts
+```
+export default {
+    port: 3001
+}
+```
+
+### prod.ts
+```
+export default {
+    port: process.env.PORT
+}
+``` 
+### tests
+### routes.test.ts
+```
+import app from '../server'
+import supertest from 'supertest'
+
+describe('GET /', () => {
+    it('should send data', async () => {
+        const res = await supertest(app)
+        .get('/')
+    })
+
+})
+```
+In the Routes.test file I got this error: Cannot find module '../server' or its corresponding type declarations.ts(2307) <br>
+I tried adding the .ts extension. I also tried giving it the path to the modules folder where server.ts is located. 
+
+### user.tests.ts 
+```
+import * as user from '../user'
+
+describe('user handler', () => {
+    it('should create user', async () => {
+        const req = {body: {username: 'hello', password: 'hi'}}
+        const res = {json({token}) {
+            expect(token).toBeTruthy()
+        }}
+
+        await user.createNewUser(req, res, () => {})
+    })
+})
+```
+In the user.tests file I got the error: Expected 2 arguments, but got 3.ts(2554) <br>
+To fix this, I tried adding a optional & non optional parameter to the createNewUser function
+
+### Handlers 
+### product.ts
+```
+import prisma from "../db"
+
+// Get all
+export const getProducts = async (req, res) => {
+  const user = await prisma.user.findUnique({
+    where: {
+      id: req.user.id
+    },
+    include: {
+      product: true
+    }
+  })
+
+  res.json({data: user.products})
+}
+
+// Get one
+export const getOneProduct = async (req, res) => {
+  const id = req.params.id
+
+  const product = await prisma.product.findFirst({
+    where: {
+      id,
+      belongsToId: req.user.id
+    }
+  })
+
+  res.json({data: product})
+}
+
+// Create one
+export const createProduct = async (req, res) => {
+  const product = await prisma.product.create({
+    data: {
+      name: req.body.name,
+      belongsToId: req.user.id
+    }
+  })
+
+  res.json({data: product})
+}
+
+
+// Update one
+export const updateProduct = async (req, res) => {
+  const updated = await prisma.product.update({
+    where: {
+      id_belongsToId: {
+        id: req.params.id,
+        belongsToId: req.user.id
+      }
+    },
+    data: {
+      name: req.body.name
+    }
+  })
+
+  res.json({data: updated})
+}
+
+// Delete one
+export const deleteProduct = async (req, res) => {
+  const deleted = await prisma.product.delete({
+    where: {
+      id_belongsToId: {
+        id: req.params.id,
+        belongsToId: req.user.id
+      }
+    }
+  })
+
+  res.json({data: deleted})
+}
+```
+In the product.ts file, I got an error with the id_belongsToId object: Object literal may only specify known properties, but 'id_belongsToId' does not exist in type 'ProductWhereInput'. <br>
+index.d.ts(3128, 5): The expected type comes from property 'where' which is declared here on type '{ select?: ProductSelect<DefaultArgs>; include?: ProductInclude<DefaultArgs>; where: ProductWhereUniqueInput; }' <br>
+Changing this to belongsToID created additional issues with the id object 
+
+### update.ts
+```
+import prisma  from "../db"
+
+export const getOneUpdate = async (req, res) => {
+  const update = await prisma.update.findUnique({
+    where: {
+      id: req.params.id
+    }
+  })
+
+  res.json({data: update})
+}
+
+export const getUpdates = async (req, res) => {
+  const products = await prisma.product.findMany({
+    where: {
+      belongsToId: req.user.id
+    },
+    include: {
+      updates: true
+    }
+  })
+
+  const updates = products.reduce((allUpdates, product) => {
+    return [...allUpdates, ...product.updates]
+  }, [])
+
+  res.json({data: updates})
+}
+export const createUpdate = async (req, res) => {
+  
+
+  const product = await prisma.product.findUnique({
+    where: {
+      id: req.body.productId
+    }
+  })
+
+  if (!product) {
+    // does not belong to user
+    return res.json({message: 'nope'})
+  }
+
+  const update = await prisma.update.create({
+    data: {
+      title: req.body.title,
+      body: req.body.body,
+      product: {connect: {id: product.id}}
+    }
+  })
+
+  res.json({data: update})
+}
+
+export const updateUpdate = async (req, res) => {
+  const products = await prisma.product.findMany({
+    where: {
+      belongsToId: req.user.id,
+    },
+    include: {
+      updates: true
+    }
+  })
+
+  const updates = products.reduce((allUpdates, product) => {
+    return [...allUpdates, ...product.updates]
+  }, [])
+
+  const match = updates.find(update => update.id === req.params.id)
+
+  if (!match) {
+    // handle this
+    return res.json({message: 'nope'})
+  }
+
+
+  const updatedUpdate = await prisma.update.update({
+    where: {
+      id: req.params.id
+    },
+    data: req.body
+  })
+
+  res.json({data: updatedUpdate})
+}
+
+export const deleteUpdate = async (req, res) => {
+  const products = await prisma.product.findMany({
+    where: {
+      belongsToId: req.user.id,
+    },
+    include: {
+      updates: true
+    }
+  })
+
+  const updates = products.reduce((allUpdates, product) => {
+    return [...allUpdates, ...product.updates]
+  }, [])
+
+  const match = updates.find(update => update.id === req.params.id)
+
+  if (!match) {
+    // handle this
+    return res.json({message: 'nope'})
+  }
+
+  const deleted = await prisma.update.delete({
+    where: {
+      id: req.params.id
+    }
+  })
+
+  res.json({data: deleted})
+}
+```
+In the update.ts file i had an error with the .updates property: Property 'updates' does not exist on type '{ id: string; createdAt: Date; name: string; belongsToID: string; }'.ts(2339)
+
+I experienced this error with the data property: Type '{ title: any; body: any; product: { connect: { id: string; }; }; }' is not assignable to type '(Without<UpdateCreateInput, UpdateUncheckedCreateInput> & UpdateUncheckedCreateInput) | (Without<...> & UpdateCreateInput)'.
+  Type '{ title: any; body: any; product: { connect: { id: string; }; }; }' is not assignable to type 'Without<UpdateUncheckedCreateInput, UpdateCreateInput> & UpdateCreateInput'.
+    Property 'updatedAt' is missing in type '{ title: any; body: any; product: { connect: { id: string; }; }; }' but required in type 'UpdateCreateInput'.ts(2322)
+index.d.ts(5656, 5): 'updatedAt' is declared here.
+index.d.ts(4039, 5): The expected type comes from property 'data' which is declared here on type '{ select?: UpdateSelect<DefaultArgs>; include?: UpdateInclude<DefaultArgs>; data: (Without<UpdateCreateInput, UpdateUncheckedCreateInput> & UpdateUncheckedCreateInput) | (Without<...> & UpdateCreateInput); }'
+(property) data: (Prisma.Without<Prisma.UpdateCreateInput, Prisma.UpdateUncheckedCreateInput> & Prisma.UpdateUncheckedCreateInput) | (Prisma.Without<Prisma.UpdateUncheckedCreateInput, Prisma.UpdateCreateInput> & Prisma.UpdateCreateInput)
+
+### user.ts 
+```
+import prisma from '../db'
+import { comparePasswords, createJWT, hashPassword } from '../modules/auth'
+
+export const createNewUser = async (req, res) => {
+  const user = await prisma.user.create({
+    data: {
+      username: req.body.username,
+      password: await hashPassword(req.body.password)
+    }
+  })
+
+  const token = createJWT(user)
+  res.json({ token })
+}
+
+export const signin = async (req, res) => {
+  const user = await prisma.user.findUnique({
+    where: {
+      username: req.body.username
+    }
+  })
+
+  const isValid = await comparePasswords(req.body.password, user.password)
+
+  if (!isValid) {
+    res.status(401)
+    res.json({message: 'nope'})
+    return
+  }
+
+  const token = createJWT(user)
+  res.json({ token })
+}
+```
+
+### modules 
+### auth.ts
+```
+import jwt from 'jsonwebtoken'
+import bcrypt from 'bcrypt'
+
+export const comparePasswords = (password, hash) => {
+  return bcrypt.compare(password, hash)
+}
+
+export const hashPassword = (password) => {
+  return bcrypt.hash(password, 5)
+}
+
+export const createJWT = (user) => {
+  const token = jwt.sign({
+      id: user.id,
+      username: user.username
+    }, 
+    process.env.JWT_SECRET
+  )
+  return token
+}
+
+export const protect = (req, res, next) => {
+  const bearer = req.headers.authorization
+
+  if (!bearer) {
+    res.status(401)
+    res.json({message: 'not authorized'})
+    return
+  }
+
+  const [, token] = bearer.split(' ')
+
+  if (!token) {
+    res.status(401)
+    res.json({message: 'not valid token'})
+    return
+  }
+
+  try {
+    const user = jwt.verify(token, process.env.JWT_SECRET)
+    req.user = user
+    next()
+  } catch (e) {
+    console.error(e)
+    res.status(401)
+    res.json({message: 'not valid token'})
+    return
+  }
+}
+```
+
+### middlewares.ts
+```
+import { validationResult } from "express-validator";
+
+
+
+export const handleInputErrors = (req, res, next) => {
+  const errors = validationResult(req)
+
+  if (!errors.isEmpty()) {
+    res.status(400);
+    res.json({ errors: errors.array() });
+  } else {
+    next()
+  }
+}
+```
+
+### schema.prisma
+```
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String    @id @default(uuid())
+  createdAt DateTime  @default(now())
+  username  String    @unique
+  password  String
+  products  Product[]
+}
+
+model Product {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+
+  name        String   @db.VarChar(255)
+  belongsToId String
+  belongsTo   User     @relation(fields: [belongsToId], references: [id])
+  updates     Update[]
+  @@unique([id, belongsToId])
+}
+
+enum UPDATE_STATUS {
+  IN_PROGRESS
+  SHIPPED
+  DEPRECATED
+}
+
+model Update {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  title   String
+  body    String
+  status  UPDATE_STATUS @default(IN_PROGRESS)
+  version String?
+  asset   String?
+
+  productId   String
+  product     Product       @relation(fields: [productId], references: [id])
+  updatePoints UpdatePoint[]
+}
+
+model UpdatePoint {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  updatedAt DateTime
+
+  name        String @db.VarChar(255)
+  description String
+
+  updateId String
+  update   Update @relation(fields: [updateId], references: [id])
+}
+```
+
+### db.ts
+```
+import { PrismaClient } from '@prisma/client'
+
+const prisma = new PrismaClient()
+
+export default prisma
+```
+
+### Error.js
+```
+import { PrismaClient } from '@prisma/client'
+
+const prisma = new PrismaClient()
+
+export default prisma
+```
+
+### index.ts
+```
+//import * as dotenv from 'dotenv'
+//dotenv.config()
+//import config from './config'
+//import app from './server'
+
+//app.listen(config.port, () => {
+  //  console.log('hello on http://localhost:${config.port}')
+//})
+
+import * as dotenv from 'dotenv'
+dotenv.config()
+
+import app from './server'
+
+app.listen(3001, () => {
+  console.log('hello on http://localhost:3001')
+})
+```
+
+### router.ts 
+```
+import {Router} from 'express'
+import { body, oneOf, validationResult } from "express-validator"
+import { createProduct, deleteProduct, getOneProduct, getProducts } from './handlers/product'
+import { createUpdate, deleteUpdate, getOneUpdate, getUpdates, updateUpdate } from './handlers/update'
+import { handleInputErrors } from './modules/middleware'
+
+const router = Router()
+
+/**
+ * Product
+ */
+router.get('/product', getProducts)
+router.get('/product/:id', getOneProduct)
+router.put('/product/:id', body('name').isString(), handleInputErrors, (req, res) => {
+  
+})
+router.post('/product', body('name').isString(), handleInputErrors, createProduct)
+router.delete('/product/:id', deleteProduct)
+
+/**
+ * Update
+ */
+
+router.get('/update', getUpdates)
+router.get('/update/:id', getOneUpdate)
+router.put('/update/:id', 
+  body('title').optional(),
+  body('body').optional(),
+  body('status').isIn(['IN_PROGRESS', 'SHIPPED', 'DEPRECATED']).optional(),
+  body('version').optional(),
+  updateUpdate
+)
+router.post('/update',
+  body('title').exists().isString(),
+  body('body').exists().isString(),
+  body('productId').exists().isString(),
+  createUpdate
+)
+router.delete('/update/:id', deleteUpdate)
+
+/**
+ * Update Point
+ */
+
+router.get('/updatepoint', () => {})
+router.get('/updatepoint/:id', () => {})
+router.put('/updatepoint/:id', 
+  body('name').optional().isString(), 
+  body('description').optional().isString(),
+  () => {}
+)
+router.post('/updatepoint', 
+  body('name').isString(), 
+  body('description').isString(),
+  body('updateId').exists().isString(),
+  () => {}
+)
+router.delete('/updatepoint/:id', () => {})
+
+export default router
+```
+In my router.ts file, I had an error importing handleInputErrors: Cannot find module './modules/middleware' or its corresponding type declarations.ts(2307)
+
+### server.ts 
+```
+import express from 'express'
+import router from './router'
+import morgan from 'morgan'
+import cors from 'cors'
+import { protect } from './modules/auth'
+import { createNewUser, signin } from './handlers/user'
+
+const app = express()
+
+app.use(cors())
+app.use(morgan('dev'))
+app.use(express.json())
+app.use(express.urlencoded({extended: true}))
+
+app.get('/', (req, res, next) => {
+  setTimeout(() => {
+    next(new Error('hello'))
+  },1)
+})
+
+app.use('/api', protect, router)
+
+app.post('/user', createNewUser)
+app.post('/signin', signin)
+
+app.use((err, req, res, next) => {
+  console.log(err)
+  res.json({message: `had an error: ${err.message}`})
+})
+
+export default app
+```
+
+### tsconfig.json
+```
+{
+    "compilerOptions": {
+      "sourceMap": true,
+      "outDir": "dist",
+      "lib": ["esnext"],
+      "esModuleInterop": true
+    }
+  }
+```
+
+### jest.config.js
+```
+/** @type {import('ts-jest').JestConfigWithTsJest} */
+module.exports = {
+  preset: 'ts-jest',
+  testEnvironment: 'node',
+};
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
