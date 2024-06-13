@@ -267,7 +267,57 @@ I haven't gotten the chance to do the exercises at the end of 4.7, and honestly 
 
 <details>
 <summary>HW-9 🚧</summary>
-WIP
+Ch.16:
+
+![Screenshot 2024-06-12 234139](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/bfa3b24c-aab6-4491-8e9b-054893808ac8)
+![Screenshot 2024-06-12 234219](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/50f5c666-8262-43d2-ae8c-e881e1b955c7)
+![Screenshot 2024-06-12 234309](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/7651ddb1-f5de-4ec7-8b62-88c332f3803c)
+![Screenshot 2024-06-12 234325](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/293493b1-0d80-421e-a8a2-530bc702b4b2)
+![Screenshot 2024-06-12 234418](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a993b8b4-315c-4eb3-a16e-0144e0afe455)
+![Screenshot 2024-06-12 234433](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/86c1cd67-71db-4547-8723-1545c98dae56)
+![Screenshot 2024-06-12 234510](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/f7b88d15-0f0a-4f08-bb75-7e8c5679ebe3)
+
+Ch.17:
+
+![Screenshot 2024-06-12 235420](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0ada7984-15ee-4a48-8904-8b02bfb9c7ac)
+![Screenshot 2024-06-12 235434](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/41a060a6-a83e-429e-a641-9e72174cb104)
+![Screenshot 2024-06-12 235549](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/b74237e6-d309-4efb-b682-2ec7fc52cda4)
+![Screenshot 2024-06-12 235604](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/05133e04-fbc6-46c6-aa4f-dc4992dca998)
+![Screenshot 2024-06-12 235619](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a5348d38-062a-4b5f-948f-47d8d27eb2d4)
+![Screenshot 2024-06-12 235653](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0118b2e3-ebf3-4b20-a375-d97edd7cd3c1)
+![Screenshot 2024-06-12 235711](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0e9e517d-eca1-4320-acdd-8d5e13091463)
+![Screenshot 2024-06-12 235726](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a7c9ade3-243e-49a4-ae67-34982975f16c)
+![Screenshot 2024-06-12 234556](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/ae7c0495-be6b-4783-9227-faf1639f4c83)
+![Screenshot 2024-06-12 234640](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/797ec45a-a421-48cd-b221-a1840b208ec8)
+![Screenshot 2024-06-12 234656](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/052a4ec1-105b-48cb-9860-f0453139fae6)
+![Screenshot 2024-06-12 234808](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/21e2f5df-862f-4e99-bf58-da49c559a713)
+![Screenshot 2024-06-12 234954](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0b034d4a-9cb4-4fa1-82d1-b647a7d3b944)
+![Screenshot 2024-06-12 235026](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/e751173a-5bd4-49a2-bcbf-a9047f66aa01)
+![Screenshot 2024-06-12 235043](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/80d71dbc-52ec-4fc9-a8b6-05cbd22f7d0f)
+![Screenshot 2024-06-12 235059](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/2e69dfd8-5bc9-45f5-a598-253666131f10)
+![Screenshot 2024-06-12 235123](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/752a248c-55af-4f5e-8f5a-7fee99c3c0db)
+![Screenshot 2024-06-12 235139](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/b4d8b057-0312-4b5f-81f7-5d5e06b0d4f0)
+![Screenshot 2024-06-12 235251](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/b189f027-a642-4eff-bf8b-17e983eab9df)
+![Screenshot 2024-06-12 235308](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/ccc04923-a478-4e1b-82d3-02e91bc11bd2)
+![Screenshot 2024-06-12 235323](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/409adcc8-bb9f-40a5-8b30-56d757d9a749)
+![Screenshot 2024-06-12 235405](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/a3859d8f-56d1-4360-8a9c-9b0f35a40e88)
+
+Rustlings:
+![Screenshot 2024-06-13 001210](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/1950aad3-5d74-4abf-99a4-7caddc8af216)
+
+Rustwasm GOL:
+
+I got about half way through the time profiling section fine, here is the progress I ended up making.
+
+![Screenshot 2024-06-03 133904](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0e8e8bb0-0108-418b-9714-f2c1fe619946)
+![Screenshot 2024-06-03 134737](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/7301b7a9-acb6-4b6f-9695-a60a80a9e99f)
+![Screenshot 2024-06-03 135214](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/c6375c83-8d72-4d00-a386-b7595f8864c4)
+
+I then got to the cargo bench section where I would be doing testing in order to increase performance. I followed along the book, and all went wrong. I now cannot even compile my code with ```npm run start``` and am getting this error.
+
+![Screenshot 2024-06-13 000041](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/d9c91f14-450a-4aee-9638-67870c515230)
+I may try and work on this more but I have a graduation party to organize lol.
+
 </details>
 
 ***
