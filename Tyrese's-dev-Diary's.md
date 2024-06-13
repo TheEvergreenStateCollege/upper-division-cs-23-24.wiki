@@ -3,7 +3,7 @@ In the legal saga dissected in the blog post, divergent viewpoints emerge over t
 This scenario shares similarities with the debate surrounding the CGI resurrection of James Dean for an upcoming film. Both cases stir discussions about the ethical implications of digitally resurrecting deceased performers and the legal complexities surrounding the use of their likenesses without explicit consent. However, subtle differences may exist, such as the specifics of contractual arrangements or the degree of public interest in preserving the legacies of these iconic figures, shaping the legal arguments and public discourse in distinct ways.
 
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Cybernetics:
 - Studies system structure, function, and regulation, focusing on feedback, self-regulation, and adaptation in biological and artificial systems.
