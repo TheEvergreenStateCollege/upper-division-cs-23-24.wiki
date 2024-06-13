@@ -1,7 +1,7 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Infrastructure
 <details>
-<summary>HW 3</summary>
+<summary>HW-3 ✔️</summary>
 So coming back to this way later, I was able to implement my prisma schema into my final project, specifically to my project and my goals with it. It saves a user model like the username and password, as well as a word model that is used in the user model. This is because I want each user to have a list of favorite words they have. I followed along the tutorial and was able to create typescript handlers for both my words model, as well as the user model. I was having issues getting these actually working, but a couple months back Paul, Duc, Torsten and I were able to get it working(ish) in an 4 hour discord call!
 
 ```
@@ -126,11 +126,12 @@ export const createWord = async ( req: Request, res: Response ) => {
 
 ![Screenshot 2024-06-12 154637](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/fe0d1763-1767-4906-8765-44aba9f6cf5b)
 
-
 </details>
 
+***
+
 <details>
-<summary>HW 6</summary>
+<summary>HW-6 ✔️</summary>
 I am coming back to this and was able to follow along all of both the authentication and route and error handling tutorials. I adapted the code to be compatible with my final project, since my project is based on random words I wanted users to be able to save random words that were their favorites. It also saves the language of the words, since in theory I would like to adapt this project to also generate random words in other languages. This is a feature I have not yet added. Overall I still find this pretty confusing, it’s a lot of working parts and I feel like we didn’t cover it at the depth that was required during last quarter.
 
 ```
@@ -273,8 +274,10 @@ export default router;
 
 </details>
 
+***
+
 <details>
-<summary>HW 8</summary>
+<summary>HW-8 ✔️</summary>
 
 I completed the tutorial on creating environment configurations and creating and running tests with jest. Overall I think I am still very confused on how to implement both of these things into my final project. There are a lot of moving parts and I am still confused on how everything works together. I do not have the time to create jest tests for my final project, but I am wondering how I would implement that. We only go over how to test to post to User, I am unsure how I would implement that for my word model. Oh well.
 
