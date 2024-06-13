@@ -487,7 +487,6 @@ The tokens that have smaller integers are associated with frequently used words.
 ```
 ---
 ## Human Writing 
-
 Describe the main point of view of Hachette and other publishers on the plaintiff side of this case (the party who claim they have been wronged). <br>
 
 From the perspective of Hachette and the publishers the CDL lending program is costing them "millions of dollars in revenue." Readers who would otherwise purchase the book full price are instead renting the title for free. The publishers argue that issuing temporary digital licenses is not equivalent to standard library lending. <br>
