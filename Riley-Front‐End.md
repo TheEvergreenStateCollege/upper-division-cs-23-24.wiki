@@ -1,7 +1,7 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Front-End
 <details>
-<summary>3/12/24 Tuesday</summary>
+<summary>3/12/24 Tuesday ✔️</summary>
 I followed along with the instructions to create a "profile.html". I am having issues on conceptualizing how to implement this in React instead of HTML, and also how to implement it into my specific project.<br />
 <img src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/02301dab-df4c-4f93-91e3-b6f0ec7e36f5")>
 <br />
@@ -14,8 +14,10 @@ collections of data is to iterate over a collection such as this code which crea
 https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/web-24wi/assignments/ddnsc/frontend/week03/AdoptMe/src/Carousel.jsx#L28
 </details>
 
+***
+
 <details>
-<summary>HW 2</summary>
+<summary>HW-2 ✔️</summary>
 So it is spring and I am just now coming back to do this dev diary (sorry). I ended up completing all of the components of the Adopt Me React project last quarter, so I was struggling trying to figure out how I was going to show that I had done the work. Then I remembered that GitHub has this amazing feature called commit history, so I found the work I had committed for HW 2 and opened it in codespaces, problem solved. So I was able to get everything running on the website besides getting the individual pet pages to work once they are clicked. I tried many things to get this to work: changing the API calls from HTTP to HTTPS worked in some cases but in this case I would just indefinitely load until an error was thrown. Months later and I finally found the answer, I had the link in the API call wrong, I fixed it and everything started working! I am still getting an error regarding Details with the pets constant, since it is a reference to a reference to a reference. It doesn't seem to be causing issues with the pet page being loaded, so I will leave it.
 
 ```
@@ -89,7 +91,7 @@ export default function useBreedList(animal) {
 </details>
 
 <details>
-<summary>HW 3</summary>
+<summary>HW-3 ✔️</summary>
 So it turns out that a codespace repo gets automatically deleted after a certain length of inactivity, so the repo I did this assignment with is gone (karma for procrastination). I believe I completed up to the end of the Complete Intro to React, and will now carry on with the first three sections of Intermediate React, despite me knowing what Tailwind CSS is and having already implemented it into my final project. I actually really enjoy using Tailwind because it feels more implemented into React, like CSS is just a part of React. Also, I feel like you can write style in almost shorthand, a lot of abbreviations are used which makes it quicker. But also, it may not be as intuitive as fully writing it like in a CSS file.
 
 ```
@@ -232,6 +234,8 @@ export default Results;
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/0c04434b-4040-4aa0-bb18-d87bfc6d5492)
 
 </details>
+
+***
 
 <details>
 <summary>HW 6</summary>
@@ -529,8 +533,10 @@ window.Auth = Auth;
 
 </details>
 
+***
+
 <details>
-<summary>HW 8</summary>
+<summary>HW-8 ✔️</summary>
 I followed a part of the D3.js tutorial, but was not able to finish the whole tutorial because of time constraints. Overall I had a lot of issues with the method we were doing our work in, the website was extremely confusing on how to use it. I was able to replicate the code to generate a smiley face, and was able to understand the coordinates and how they were working to draw the smiley face. I then had issues with getting the website to generate a flower petal, but understood how that worked as well. Here are some screenshots of the work I did.
 
 ![Screenshot 2024-06-12 152017](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/61da1ec0-f20c-474f-ab4c-73ada02d8d1e)
