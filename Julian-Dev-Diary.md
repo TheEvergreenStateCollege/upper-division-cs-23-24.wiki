@@ -602,7 +602,7 @@ Developments in LLMs contribute to cybernetics through ways to model complex sys
 ## API's In NODE JS 
 
 ### Index.ts
-"""
+```
 import merge from 'lodash.merge'
 
 process.env.NODE_ENV = process.env.NODE_ENV || "development";
@@ -627,7 +627,7 @@ export default merge({
         dbUrl: process.env.DATABASE_URL
     }
 }, envConfig)
-"""
+```
 
 
 
