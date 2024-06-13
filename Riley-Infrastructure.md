@@ -1,5 +1,8 @@
 [Back](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Riley-Dev-Diary) <br />
 ### Infrastructure
+
+***
+
 <details>
 <summary>HW-3 ✔️</summary>
 So coming back to this way later, I was able to implement my prisma schema into my final project, specifically to my project and my goals with it. It saves a user model like the username and password, as well as a word model that is used in the user model. This is because I want each user to have a list of favorite words they have. I followed along the tutorial and was able to create typescript handlers for both my words model, as well as the user model. I was having issues getting these actually working, but a couple months back Paul, Duc, Torsten and I were able to get it working(ish) in an 4 hour discord call!
@@ -344,3 +347,5 @@ export default merge(defaultConfig, envConfig);
 
 
 </details>
+
+***
