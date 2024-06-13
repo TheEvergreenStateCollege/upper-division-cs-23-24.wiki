@@ -39,7 +39,22 @@ David Deutsch’s philosophy on AI focuses on creativity and problem-solving, su
 
 Creativity is deemed essential for AI in solving complex problems and driving innovation. However, unchecked creative freedom can lead to harmful technologies and misinformation, necessitating a balance with ethical constraints.
 
-in summary, ethical, diverse data sourcing and fostering creativity in AI, guided by principles of responsibility and societal impact, are crucial for the positive advancement of AI technology.
+in summary, ethical, diverse data sourcing and fostering creativity in AI, guided by principles of responsibility and societal impact, are crucial for 
+the positive advancement of AI technology.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+GPT (Generative Pre-trained Transformer) is a specific type of large language model (LLM). While GPT refers to a particular architecture developed by OpenAI, LLM is a broader term encompassing any large-scale model trained on extensive language data. The labeled training pairs in "InstructGPT" are most similar to Quora posts and their replies, where structured question-answer pairs help train the model to generate relevant responses. On platforms like Stackoverflow, Reddit, and Quora, the quality of multiple answers to a single question can be ranked by community votes or expert validation.
+
+The GPT architecture was initially designed for machine translation, aiming to improve text translation between languages using attention mechanisms. In Rashka's text, deep learning typically involves neural networks with more than three layers, qualifying the MNIST classifier as a deep learning neural network.
+
+Pre-training is more expensive and time-consuming than fine-tuning. Pre-training uses large amounts of unlabeled data, while fine-tuning is done on meticulously labeled data. Fine-tuning can be performed by different individuals than those who conducted the pre-training. Pre-training creates a general-purpose model, and fine-tuning specializes it for specific tasks, usually using less data. Pre-training creates a model from scratch, while fine-tuning modifies an existing model.
+
+GPTs predict the next word in a sequence using existing words in sentences, user prompts, system prompts, and the trained model components. Tasks like predicting the next word, classifying items, and answering questions share foundational elements, with predicting the next word being a general-purpose task that supports other functions.
+
+The encoder in the GPT architecture converts words into high-dimensional vectors, similar to feature extraction in neural networks, while the decoder translates feature vectors back into words. Zero-shot learning involves using a model for tasks it hasn't been explicitly trained on, such as using ChatGPT to answer new questions without prior examples. It differs from few-shot learning, which provides a small number of examples, and many-shot learning, which uses a large number of examples for robust learning.
+
+OpenAI's GPT-3 model has 175 billion parameters. LLMs do not operate directly on words but convert them into numerical embeddings for processing. Embeddings are numerical representations of text, with dimensions reflecting semantic information detail. GPT-3 embeddings have high dimensions, like 1,024 or 2,048. The steps to prepare a dataset for LLM training include breaking up text into tokens, assigning unique token IDs, converting token IDs to embeddings, and adding position embeddings to token word embeddings.
 
 
 
