@@ -602,6 +602,8 @@ Developments in LLMs contribute to cybernetics through ways to model complex sys
 ## API's In NODE JS 
 ### Config files 
 ### Index.ts
+Configures environment variables and merges them with stage-specific settings. Supports three environments: local, testing, and production, setting configurations based on the active stage.
+
 ```
 import merge from 'lodash.merge'
 
@@ -629,6 +631,9 @@ export default merge({
 }, envConfig)
 ```
 ### local.ts
+Define environment-specific configurations. Local.ts configures for local development, while prod.ts adapts to production settings, using environment variables for port settings.
+
+
 ```
 export default {
     port: 3001
@@ -643,6 +648,9 @@ export default {
 ``` 
 ### tests
 ### routes.test.ts
+Tests the basic endpoint of the application. 
+
+
 ```
 import app from '../server'
 import supertest from 'supertest'
@@ -656,9 +664,12 @@ describe('GET /', () => {
 })
 ```
 In the Routes.test file I got this error: Cannot find module '../server' or its corresponding type declarations.ts(2307) <br>
-I tried adding the .ts extension. I also tried giving it the path to the modules folder where server.ts is located. 
+I tried adding the .ts extension.  <br>
+I ensured the path in the import statement correctly leads to the server.ts file. <br>
+server.ts exports an express application object.
 
 ### user.tests.ts 
+Tests user creation functionality
 ```
 import * as user from '../user'
 
@@ -678,6 +689,7 @@ To fix this, I tried adding a optional & non optional parameter to the createNew
 
 ### Handlers 
 ### product.ts
+These files contain functions to handle CRUD operations on products and updates.
 ```
 import prisma from "../db"
 
@@ -755,7 +767,9 @@ export const deleteProduct = async (req, res) => {
 ```
 In the product.ts file, I got an error with the id_belongsToId object: Object literal may only specify known properties, but 'id_belongsToId' does not exist in type 'ProductWhereInput'. <br>
 index.d.ts(3128, 5): The expected type comes from property 'where' which is declared here on type '{ select?: ProductSelect<DefaultArgs>; include?: ProductInclude<DefaultArgs>; where: ProductWhereUniqueInput; }' <br>
-Changing this to belongsToID created additional issues with the id object 
+Changing this to belongsToID created additional issues with the id object. <br>
+Errors related to Prisma queries indicate issues with my Prisma schema or incorrect usage of Prisma client methods. <br>
+I checked that id_belongsToId is defined in my schema. A prisma schema requires correctly defined relations and unique constraints. 
 
 ### update.ts
 ```
@@ -881,7 +895,10 @@ I experienced this error with the data property: Type '{ title: any; body: any; 
     Property 'updatedAt' is missing in type '{ title: any; body: any; product: { connect: { id: string; }; }; }' but required in type 'UpdateCreateInput'.ts(2322)
 index.d.ts(5656, 5): 'updatedAt' is declared here.
 index.d.ts(4039, 5): The expected type comes from property 'data' which is declared here on type '{ select?: UpdateSelect<DefaultArgs>; include?: UpdateInclude<DefaultArgs>; data: (Without<UpdateCreateInput, UpdateUncheckedCreateInput> & UpdateUncheckedCreateInput) | (Without<...> & UpdateCreateInput); }'
-(property) data: (Prisma.Without<Prisma.UpdateCreateInput, Prisma.UpdateUncheckedCreateInput> & Prisma.UpdateUncheckedCreateInput) | (Prisma.Without<Prisma.UpdateUncheckedCreateInput, Prisma.UpdateCreateInput> & Prisma.UpdateCreateInput)
+(property) data: (Prisma.Without<Prisma.UpdateCreateInput, Prisma.UpdateUncheckedCreateInput> & Prisma.UpdateUncheckedCreateInput) | (Prisma.Without<Prisma.UpdateUncheckedCreateInput, Prisma.UpdateCreateInput> & Prisma.UpdateCreateInput) <br>
+My Prisma schema might be missing definitions or have mismatched types <br>
+Update model is correctly defined. Properties passed to the Prisma client methods match what the schema expects 
+
 
 ### user.ts 
 ```
@@ -922,6 +939,7 @@ export const signin = async (req, res) => {
 
 ### modules 
 ### auth.ts
+Implements authentication functionalities such as password hashing, token generation, and authentication middleware.
 ```
 import jwt from 'jsonwebtoken'
 import bcrypt from 'bcrypt'
@@ -975,6 +993,7 @@ export const protect = (req, res, next) => {
 ```
 
 ### middlewares.ts
+middleware for handling validation errors.
 ```
 import { validationResult } from "express-validator";
 
@@ -1097,6 +1116,8 @@ app.listen(3001, () => {
 ```
 
 ### router.ts 
+Defines routes and associates them with their respective handlers for products, updates, and authentication operations.
+
 ```
 import {Router} from 'express'
 import { body, oneOf, validationResult } from "express-validator"
@@ -1162,6 +1183,8 @@ export default router
 In my router.ts file, I had an error importing handleInputErrors: Cannot find module './modules/middleware' or its corresponding type declarations.ts(2307)
 
 ### server.ts 
+Sets up the Express application, configures middleware, routes, and error handling.  Structure binding route handling and authentication processes.
+
 ```
 import express from 'express'
 import router from './router'
@@ -1216,6 +1239,26 @@ module.exports = {
   testEnvironment: 'node',
 };
 ```
+### Challenges & learning 
+1. Asynchronous Operations:
+Using asynchronous operations was challenging, especially when interfacing with Prisma. Ensuring that database operations completed before sending responses required careful handling of promises and async/await syntax.
+
+2. Environment Configuration:
+Setting up different environments for development, testing, and production initially seemed straightforward but proved complex due to the need for different configurations. Management of environment variables is core to a scalable application
+
+
+3. Testing Setups:
+Implementing tests exposed me to the practical build functional and sustainable code. I struggled with correctly mocking services and managing test databases. 
+
+4. Schema Management:
+Defining and managing the schema with Prisma was a key component. I learned the significance of accurately defining relationships and constraints to reflect the application's requirements. 
+
+5. Error Handling and Security:
+Integrating error handling and authentication mechanisms prevents crashes &  enhances the user experience with meaningful error messages. Authentication using JWTs highlighted the importance of protecting user data and ensuring secure access to resources.
+
+Conclusion:
+This project was a real eye-opener into the complexities of backend development. Each challenge provided a learning opportunity, emphasizing the importance of careful design, security considerations, and the ability to troubleshoot and debug effectively. I now appreciate how these elements come together to create robust and user-friendly APIs.
+
 
 
 
