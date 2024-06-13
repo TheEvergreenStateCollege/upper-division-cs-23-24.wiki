@@ -4,7 +4,7 @@
 ***
 
 <details>
-<summary>HW-1 ✅</summary>
+<summary>HW-1 ✔️</summary>
 
 Chapter 1:
 ![Screenshot 2024-05-18 135640](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/c4e2bcba-10af-49bc-a3a7-1e85d2203ed1)
@@ -71,7 +71,7 @@ Rustlings:
 ***
 
 <details>
-<summary>HW-2 ✅</summary>
+<summary>HW-2 ✔️</summary>
 
 Chapter 5: <br />
 ![Screenshot 2024-05-18 153736](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/6b4819e5-6002-48bd-975f-f252f4da0106)
@@ -134,7 +134,7 @@ WIP
 ***
 
 <details>
-<summary>HW-6 ✅</summary>
+<summary>HW-6 ✔️</summary>
 
 Chapter 8:
 
@@ -174,7 +174,7 @@ Rustlings:
 ***
 
 <details>
-<summary>HW-7 ✅</summary>
+<summary>HW-7 ✔️</summary>
 
 **Chapter 10:**
 
@@ -233,7 +233,7 @@ I got started on programming the Game of Life, which was a lot more streamlined 
 ***
 
 <details>
-<summary>HW-8 ✅</summary>
+<summary>HW-8 ✔️</summary>
 Chapter 12:
 
 I followed along the instructions throughout the chapter, I had some errors but overall understood the content.
@@ -266,7 +266,7 @@ I haven't gotten the chance to do the exercises at the end of 4.7, and honestly 
 ***
 
 <details>
-<summary>HW-9 ✅</summary>
+<summary>HW-9 ✔️</summary>
 Ch.16:
 
 ![Screenshot 2024-06-12 234139](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/bfa3b24c-aab6-4491-8e9b-054893808ac8)
