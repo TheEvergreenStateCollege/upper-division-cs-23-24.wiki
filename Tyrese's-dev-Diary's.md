@@ -28,6 +28,7 @@ impact of Cybernetics on AI:
 Enhances AI through robust feedback mechanisms, adaptive systems, and better communication and control.
 
 Impact of AI on Cybernetics
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Cybernetics, AI, and Ethical Data Sourcing
