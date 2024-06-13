@@ -266,7 +266,7 @@ I haven't gotten the chance to do the exercises at the end of 4.7, and honestly 
 ***
 
 <details>
-<summary>HW-9 🚧</summary>
+<summary>HW-9 ✅</summary>
 Ch.16:
 
 ![Screenshot 2024-06-12 234139](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/bfa3b24c-aab6-4491-8e9b-054893808ac8)
