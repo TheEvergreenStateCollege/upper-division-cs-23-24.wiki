@@ -90,6 +90,8 @@ export default function useBreedList(animal) {
 
 </details>
 
+***
+
 <details>
 <summary>HW-3 ✔️</summary>
 So it turns out that a codespace repo gets automatically deleted after a certain length of inactivity, so the repo I did this assignment with is gone (karma for procrastination). I believe I completed up to the end of the Complete Intro to React, and will now carry on with the first three sections of Intermediate React, despite me knowing what Tailwind CSS is and having already implemented it into my final project. I actually really enjoy using Tailwind because it feels more implemented into React, like CSS is just a part of React. Also, I feel like you can write style in almost shorthand, a lot of abbreviations are used which makes it quicker. But also, it may not be as intuitive as fully writing it like in a CSS file.
@@ -238,7 +240,7 @@ export default Results;
 ***
 
 <details>
-<summary>HW 6</summary>
+<summary>HW-6 </summary>
 
 I am finally coming back to this homework, and alas: I lost all of my work because my Codespace expired. I rewatched all of the Frontend Masters content and followed coding the tutorial. I added the login form to the index.html, as well as the registration form. I then added the endpoints to server.js, like the login post request. I also coded along the registration post request, and was interested by the findUser function, since it checks if a user already exists. Overall this assignment was interesting, but I am pretty overwhelmed by how all of the pieces work together. Does anything change when React is used for the front-end? How do we connect what we learned in this homework to the protected routes we learn about in Infra?
 
@@ -546,3 +548,5 @@ I followed a part of the D3.js tutorial, but was not able to finish the whole tu
 ![Screenshot 2024-06-12 152619](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/115034721/3e8a4b70-d757-49a3-a273-5311be9035b8)
 
 </details>
+
+***
