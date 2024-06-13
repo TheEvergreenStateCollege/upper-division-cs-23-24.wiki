@@ -240,7 +240,7 @@ export default Results;
 ***
 
 <details>
-<summary>HW-6 </summary>
+<summary>HW-6 ✔️</summary>
 
 I am finally coming back to this homework, and alas: I lost all of my work because my Codespace expired. I rewatched all of the Frontend Masters content and followed coding the tutorial. I added the login form to the index.html, as well as the registration form. I then added the endpoints to server.js, like the login post request. I also coded along the registration post request, and was interested by the findUser function, since it checks if a user already exists. Overall this assignment was interesting, but I am pretty overwhelmed by how all of the pieces work together. Does anything change when React is used for the front-end? How do we connect what we learned in this homework to the protected routes we learn about in Infra?
 
