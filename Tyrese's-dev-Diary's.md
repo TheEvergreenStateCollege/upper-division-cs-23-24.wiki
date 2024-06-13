@@ -28,6 +28,15 @@ Impact of Cybernetics on AI:
 
 Impact of AI on Cybernetics
 - AI advancements, especially in LLMs, can improve human-computer interaction, system analysis, and adaptive system design.
+---------------------------------------------------------------------------------------------------------------------------------------------------------Cybernetics, AI, and Ethical Data Sourcing
+
+This exploration discusses the relationship between cybernetics and artificial intelligence (AI), emphasizing ethical data sourcing for training AI models. A proposed philosophy advocates for ethical considerations, data diversity, and relevance, ensuring privacy, consent, and reduced bias in data collection. The importance of diverse datasets is highlighted to prevent biased AI predictions, drawing from past experiences with inadequate datasets.
+
+David Deutsch’s philosophy on AI focuses on creativity and problem-solving, suggesting AI should foster innovation. While AI can produce content that seems creative, true creativity involves generating novel ideas independently of existing data, a capability current AI lacks.
+
+Creativity is deemed essential for AI in solving complex problems and driving innovation. However, unchecked creative freedom can lead to harmful technologies and misinformation, necessitating a balance with ethical constraints.
+
+In summary, ethical, diverse data sourcing and fostering creativity in AI, guided by principles of responsibility and societal impact, are crucial for the positive advancement of AI technology.
 
 
 
