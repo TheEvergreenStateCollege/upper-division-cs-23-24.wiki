@@ -25,6 +25,44 @@ to implement a mask look at page 86 of raschka
 Dropout -- a technique used to prevent overfitting, where random attention weights are masked during training <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d94ea696-6f42-44f5-bb44-4b17eac3f805)
 
+### Questions:
+d_in = 3 the num of dimensions for each token embedding
+d_out = 2 the num of dimensions for each context vector
+context_length = 6 the num of tokens considered for each context vector
+dropout = 0.0 or 0% the percentage of tokens masked when calculating the context vector
+
+
+b =
+num_tokens =
+d_in =
+
+
+### Human Writing
+
+What is cybernetics? <br>
+I think that cybernetics is how our bodies **communicate** within ourselves, i.e. how our brain and nervous system communicate with the rest of the body, and also how machines can replace/enhance and interface with these bodily communication systems.
+
+What is the relationship of cybernetics to artificial intelligence? <br>
+humans are already like cyborgs in the sense that we use phones to enhance/replace functionality in our own brains, for example, we use calculators when our brains can't compute large or complex operations. Cybernetics studies how the brain intefaces with new technology. Technology like Neurolink that aims to interface directly with the brain. 
+
+What is ethics? <br>
+I accidentally read the text before the question, so I'm not sure what I thought before, but I believe ethics, as they describe in the lecture, is the rules that a person creates for themselves to follow. Many people might have similar lists, and also people are often unethical by their own rules.
+
+What is the cybernetics of cybernetics? <br>
+it is "the profound insight that a brain is required to write a theory of a brain." In other words, "you reflect upon your reflections." <br>
+for example, a person may have an idea of how their brain works, but they also reflect on why they have that idea?
+
+What kinds of non-verbal experiences is it possible to have with a large language model that is focused mostly on verbal interactions? <br>
+you can show an LLM a picture and it can describe what it sees, but it still translates what it sees into text
+
+How can cybernetics affect artificial intelligence, in particular language interactions and recent LLM progress? <br>
+cybernetics is important to understand how humans and artificial intelligence interface. Humans already see stuff, write it down, upload it to the internet, and then an LLM trains on that; but what if instead a computer is connected directly to a person's brain, so the images they see are translated to words and fed into an LLM. 
+
+How can artificial intelligence, in particular LLM progress, affect cybernetics? <br>
+it brings up the question of what happens when two intelligent beings interface, assuming artificial intelligence is actually intelligence. What is intelligence? <br>
+imagine a brain and an LLM connected directly. Are we already doing this, but with a slow feedback loop between the brain and LLMs on a computer? <br>
+
+
 
 
 
