@@ -26,15 +26,15 @@ Dropout -- a technique used to prevent overfitting, where random attention weigh
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d94ea696-6f42-44f5-bb44-4b17eac3f805)
 
 ### Questions:
-d_in = 3 the num of dimensions for each token embedding
-d_out = 2 the num of dimensions for each context vector
-context_length = 6 the num of tokens considered for each context vector
-dropout = 0.0 or 0% the percentage of tokens masked when calculating the context vector
+d_in = 3 the num of dimensions for each token embedding <br>
+d_out = 2 the num of dimensions for each context vector <br>
+context_length = 6 the num of tokens considered for each context vector <br>
+dropout = 0.0 or 0% the percentage of tokens masked when calculating the context vector <br>
 
 
-b =
-num_tokens =
-d_in =
+b = <br>
+num_tokens = <br>
+d_in = <br>
 
 
 ### Human Writing
