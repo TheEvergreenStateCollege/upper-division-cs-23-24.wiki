@@ -32,10 +32,18 @@ context_length = 6 the num of tokens considered for each context vector <br>
 dropout = 0.0 or 0% the percentage of tokens masked when calculating the context vector <br>
 
 
-b = <br>
-num_tokens = <br>
-d_in = <br>
+b = 2 # number of batches<br>
+num_tokens = 6 # of tokens per batch<br>
+d_in = 3 # of dimensions per token <br>
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/68d960d4-329c-43b4-bf4d-62c321898d50)
+
+* keys 
+* values
+* queries <br>
+I believe all of these are the same as x.shape, so they all have dimensions of [2, 6, 3]
+
+so we have queries = [2, 6, 3] and keys = [2, 6, 3], then we transpose (to swap the places of) the second and third elements in keys, i.e. keys = [2, 3, 6], then we matrix multiply them together and get [2, 6, 6]
 
 ### Human Writing
 
