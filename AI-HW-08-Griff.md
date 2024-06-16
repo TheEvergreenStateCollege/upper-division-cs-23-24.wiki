@@ -1,3 +1,5 @@
+https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%90Homework%E2%80%9008
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7f1d5f74-016a-4044-8fce-5a9db7978b9b)
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/07200ad4-af92-49f4-abf4-a1993bf2496d) <br>
