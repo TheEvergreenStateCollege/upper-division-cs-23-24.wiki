@@ -74,6 +74,7 @@ body {
 --6/16/24
 
 I finished the calculator. It works as intended, including the backspace key. The code is probably a bit inefficient, but it's nothing world ending. Implementing the calculator was a bit easier than I expected, to be honest, as implementing the order of operations wasn't actually that hard.
+
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/16f77344-58cb-4f9e-893b-d4e3956a4d2d)
 
 ```
