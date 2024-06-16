@@ -2,7 +2,8 @@
 Today I did some work on my project. Currently I am figuring out how to get the csv -> js -> html pipeline going.
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/73fdc4c4-b9dd-40e4-b9ab-06bca9ad23c5)
 
-```body {
+```
+body {
     background-color: black;
     background-image: url(../images/orange.jpeg);
     background-size: cover;
