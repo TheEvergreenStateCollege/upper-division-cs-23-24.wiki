@@ -72,4 +72,7 @@ ub.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/4d434223-46dd-
 ## Music Project
 
 Dev log 1:
-the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen. It seems to fix the issue the script tag wasn't closed properly for ace to be called so the resources wasn't showing up on the live server.
+the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen. It seems to fix the issue the script tag wasn't closed properly for ace to be called so the resources werent showing up on the live server.I finnaly fixed the editor to have it call the ace library.
+![Screenshot 2024-06-17 135500](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/c0abb5d3-f52a-4ba2-9c09-727a72fc0a91)
+
+Dev log 2:I restarted the code so now the play button is at the bottom but the editor is there and added on click to the id="go" to make it become active.
