@@ -67,3 +67,9 @@ OpenAI's GPT-3 model has 175 billion parameters. LLMs do not operate directly on
 ![Screenshot 2024-06-13 000754](https://gith
 ![Screenshot 2024-06-13 000806](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/18d0714b-f9b4-4d52-a0d6-5f7553ca2d93)
 ub.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/4d434223-46dd-4ae2-9c2b-8e693143b0bb)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+## Music Project
+
+Dev log 1:
+the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen.
