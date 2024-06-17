@@ -1,3 +1,5 @@
+# Work in progress
+
 [SC Reading Assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-Book-Reading)
 
 ## Apr 13, 2024
