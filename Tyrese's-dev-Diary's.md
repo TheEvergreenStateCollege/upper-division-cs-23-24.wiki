@@ -72,4 +72,4 @@ ub.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/4d434223-46dd-
 ## Music Project
 
 Dev log 1:
-the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen.
+the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen. It seems to fix the issue the script tag wasn't closed properly for ace to be called so the resources wasn't showing up on the live server.
