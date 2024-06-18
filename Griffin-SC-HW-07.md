@@ -86,6 +86,44 @@ So basically, we know that the type passed to the function implements display, b
 whatever type is passed as an argument must be able to call .clone() and also must be able to be displayed i.e. printed, so the parameter needs to contain the traits clone + display
 
 ### Validating References with Lifetimes
+every reference has a lifetime, which is the scope that the reference is valid
+
+Dangling References -- when a program references data other than the data it intends
+
+i.e. if something goes out of scope and we try to reference it, it will no longer be valid
+
+Rust uses something called a borrow checker to see if a reference has gone out of scope.
+
+Lifetime parameters have an apostrophe. For example: &'a i32
+
+<img width="687" alt="Screen Shot 2024-06-18 at 5 28 38 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/42aa0178-0dd2-4e7d-b41f-0345b0d1ecc7">
+
+notice that both the x and y parameters, and the return type, share 'a (the same lifetime). I think this means that the lifetime of x and y are the same as the return value. I'm assuming this means that x and y are still in scope when the return value is returned?
+
+Note!!! <br>
+<img width="687" alt="Screen Shot 2024-06-18 at 5 34 29 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/4b021342-80e3-4d45-90d1-3e94efa0d943">
+
+so basically, we aren't creating lifetimes, but we are insuring that the parameters we pass to functions have matching lifetimes so the function doesn't reference out of scope data
+
+life time is equal to the argument with the shortest lifetime passed to a function
+
+a static lifetime ('static) means that a reference lives as long as the program. String literals have a static lifetime by default
+
+<img width="682" alt="Screen Shot 2024-06-18 at 5 55 35 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d2b5aff4-3a4f-40be-8bc6-013825092c6e">
+
+<img width="682" alt="Screen Shot 2024-06-18 at 5 56 26 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/3352669d-2d78-4c9b-91c8-20b1df5ca76f">
+
+It doesn't compile because y will go out of scope because it doesn't have the same lifetimes as the return value
+
+<img width="682" alt="Screen Shot 2024-06-18 at 6 02 20 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/61cf6877-43dc-4d65-857d-fc11d398084f">
+
+<img width="682" alt="Screen Shot 2024-06-18 at 6 07 55 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/0a850d02-8dfe-4ae8-a26c-b317c1ac9604">
+
+because there is only a single input, the return value is given the same lifetime. This is rule 1.
+
+<img width="663" alt="Screen Shot 2024-06-18 at 6 08 57 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/2d0cbed9-b2f3-4a53-ab5e-d08cefa7acff">
+
+I don't understand this one, but it says Rust won't compile because it's ambiguous whether the reference @Foo refers to the field bar, or the struct Foo. So does this mean that structs and the fields within a struct have separate lifetimes.
 
 
 
