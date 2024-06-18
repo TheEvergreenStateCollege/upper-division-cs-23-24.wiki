@@ -85,6 +85,8 @@ So basically, we know that the type passed to the function implements display, b
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/24592a16-7ac6-4eb2-ac5f-7d61c2519480) <br>
 whatever type is passed as an argument must be able to call .clone() and also must be able to be displayed i.e. printed, so the parameter needs to contain the traits clone + display
 
+### Validating References with Lifetimes
+
 
 
 ### Game Of Life:
