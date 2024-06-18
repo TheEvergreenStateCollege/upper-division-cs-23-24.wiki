@@ -167,3 +167,88 @@ Unrelated but this is the first time I saw that the author was so overwhelmed th
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/fb1a798f-6a6c-4c80-aac3-177a07342dd8)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/379b51f4-a1f3-4003-8295-c9191b94f5bc)
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/af9d06ce-e4ef-4f85-a527-d5d62aad47aa)
+
+## Chapter 11
+### 11.1
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/deca40b6-e301-41d9-8bb7-2c1a59f56dbd)
+
+### 11.2
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/a0949e9d-7184-401f-a49e-3a8ba708e7b7)
+
+I did the second question with my friend, who tested things out first and tried different results. Needless to say, we were surprised with this particular answer, which is different from what I thought it would be. It's a bit dumb, I know, but unarguably correct at the same time. It just makes sense so yeah
+
+### 11.3
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/7530bb42-b586-42eb-b72d-d05b4fde66c7)
+
+## Chapter 13
+### 13.1
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/07fc6dbc-7673-48f3-8dae-c504e3712f13)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/aacc7b34-464a-488f-bfd7-f3c947ba6a22)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/3556e3af-12a7-4ea2-81ae-25946a0b2544)
+
+### 13.2
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/59e301a1-0972-448c-a052-3a16f1e0d3ff)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/9272b0bf-f33b-4781-8b9c-8f9aea6289f3)
+
+## Chapter 16
+### 16.1
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/d90578b3-54ff-437a-b2c3-46b3eac635af)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/4ff31dbd-c8b9-46d7-ade3-f3f087d2a947)
+
+### 16.2
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/beecffd5-2e74-4c85-9e1c-a9ba02e9cb6a)
+
+This is one of the hardest quizzes so far since there's a lot of stuff. But the important bit is to look at the ClientMessage enums and the vectors that have the type coming along
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/e0c31acc-eb55-45da-b2b9-b96109bcb124)
+
+### 16.3
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/e08db31f-c780-4f4c-b57a-e4bb69b0e197)
+
+## Chapter 17
+### 17.1
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/0f7b8bb7-1551-4d9f-8f6a-7ff456950877)
+
+This is just focusing on the OOP principle which I have known so far
+
+### 17.2
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/3c1475c7-b76f-4ca3-9bcc-4657a5b6e755)
+
+I thought it was supposed to be something about matching taking a longer time to process, which in reality is not. I also did this with a friend
+
+### 17.3
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/48c3e784-ab45-48b9-8960-9b437382da9f)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/e85ec723-2069-43b3-aca0-4c6073b3fae0)
+
+I think I misremembered but I also thought that enums provided more feature
+
+### 17.4 (Ownership Inventory #4)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/9a8fb8c3-4b15-4adb-9954-235ad453838b)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/8846eb98-e4c6-4686-bc6a-74f0e1c8857d)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/fca2f2c0-9739-4507-b616-b3d63b82f70a)
+
+### 17.5
+I think this is like actually, the hardest one so far since I don't understand the true design aspect that's necessary, me and my friend struggling quite a while with this and we decided to call it finished here
+
+#### **References**
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/fd460cde-38ed-4fbf-a938-1cb70c85ed5a)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/ca0c1efc-b529-4d58-a6a1-5b8342c5c509)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/080989a8-d61f-435d-8d87-84b53a8a095d)
+
+#### **Trait Trees**
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/27d11368-e0c5-42cf-b406-0300b4a26df8)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/a1b5b2d9-22d0-46a0-ac91-b3e4c1d45500)
+
+I admit me and my friend don't understand this very well since it's not covered in class, but we learn more when we make mistakes and see the answers when it's end. It makes sense, I amend that.
+
+#### **Dispatch**
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/810ca696-091f-45e5-9845-280d42e45f1f)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/ea611dcf-d1e6-4165-9e67-1ab38c2f9859)
+
+I think I got this well enough but not too great in general, it's just based on what we saw so far
+
+#### **Intermediates**
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/b8a576be-e340-4cc6-aff9-61d9ff492fce)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/26500e59-21b8-4ccd-80f6-ff9169fd18c2)
+
+Somehow I understand this the most, probably because it's juggling around the use of enums and traits
