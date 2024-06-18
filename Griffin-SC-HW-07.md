@@ -73,7 +73,18 @@ here is the second question: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d0a32f34-2549-4250-b5d7-478bbebc87ac) <br>
 the only option not selected is an external type and an external trait. At least one of them needs to be local.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/818607e6-0a67-4bb2-9190-513da9fa3fdd)
+
+basically we can specify the traits for a parameter type. For example, we have to specify the type of a parameter, and it's the same with generic types, but now we can specify that only when a type with matching traits is passed will it satisfy the parameter type
+
 Quiz 2: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/69b1080e-66f9-474f-ab45-655f89448b30) <br>
+Why does it make a difference to change the return type to T? <br>
+So basically, we know that the type passed to the function implements display, but we don't know if it implements .push_string. 
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/24592a16-7ac6-4eb2-ac5f-7d61c2519480) <br>
+whatever type is passed as an argument must be able to call .clone() and also must be able to be displayed i.e. printed, so the parameter needs to contain the traits clone + display
+
 
 
 ### Game Of Life:
