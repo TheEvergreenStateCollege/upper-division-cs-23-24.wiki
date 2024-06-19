@@ -75,7 +75,7 @@ Dev log day 1:
 the bugs I ran into seem to be a combination of the editor and the syntax used in the video.The directory with src to the links seems to not be recognized within code pen. It seems to fix the issue the script tag wasn't closed properly for ace to be called so the resources werent showing up on the live server.I finnaly fixed the editor to have it call the ace library.
 ![Screenshot 2024-06-17 135500](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/c0abb5d3-f52a-4ba2-9c09-727a72fc0a91)
 
-Dev log day 2:I restarted the code so now the play button is at the bottom but the editor is there and added on click to the id="go" to make it become active.I also had trouble with making the sound work within the video the method with tone.js for the synth was not being called correctly toDestonation() is a better method.
+Dev log day 2:I restarted the code so now the play button is at the bottom but the editor is there and added on click to the id="go" to make it become active.I also had trouble with making the sound work within the video the method with tone.js for the synth was not being called correctly to Destination() is a better method.
 
 Dev log day 3: 
 It seems like the sampler wont work my theory is that either one of the syntax like start() isn't working the connection to the destination to the volume isn't established or the links aren't the correct library.
