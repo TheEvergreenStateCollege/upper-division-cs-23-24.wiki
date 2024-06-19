@@ -5,8 +5,7 @@
 * [AI Software Setup TBD]()
 * [Textbook 1: Building Large Language Models from Scratch](https://www.manning.com/books/build-a-large-language-model-from-scratch)
 * [Textbook 2: Deep Learning](https://www.deeplearningbook.org/)
-* [Syllabus TBD]()
-* [Final Project TBD]()
+* [Syllabus](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI%E2%80%9024sp%E2%80%90Syllabus)
 
 ## Schedule
 
