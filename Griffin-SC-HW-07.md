@@ -125,7 +125,28 @@ because there is only a single input, the return value is given the same lifetim
 
 I don't understand this one, but it says Rust won't compile because it's ambiguous whether the reference @Foo refers to the field bar, or the struct Foo. So does this mean that structs and the fields within a struct have separate lifetimes.
 
+<img width="675" alt="Screen Shot 2024-06-19 at 3 34 30 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/8f88fca2-cdc7-48b7-bfe3-6b7a03b84971">
 
+attributes -- meta data about pieces of code
+
+we add #[test] to change a function into a test function
+
+run tests using: cargo test
+
+Macros: <br>
+assert! checks if a condition is true<br>
+panic! prints out an error message and ends the program? <br>
+assert_eq! checks if the value returned from a function is equal to a value <br>
+assert_ne!
+
+<img width="676" alt="Screen Shot 2024-06-19 at 3 57 27 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/0b8e2491-e887-46e3-adfd-3c5f0063650a">
+
+Tests run parallel using multi threading
+
+if we set the number of threads to 1, then the tests one at a time
+
+if we want to run only a subset of the tests then we can specify which tests to run as arguments to cargo test. For example: cargo test one_hundred <br>
+in this example, only the function named "one_hundred" is tested. 
 
 ### Game Of Life:
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/23d30119-91de-491c-9c3c-5846c8fb625e)
