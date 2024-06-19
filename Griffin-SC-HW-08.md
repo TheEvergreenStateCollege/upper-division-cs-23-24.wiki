@@ -14,6 +14,8 @@ providing types for top level functions gives clarity, so why isn't this importa
 
 <img width="641" alt="Screen Shot 2024-06-19 at 5 38 52 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/44b68eb5-f21c-4268-a0c3-4c683575681e">
 
+
+
 ### Iterators
 
 example: <br>
