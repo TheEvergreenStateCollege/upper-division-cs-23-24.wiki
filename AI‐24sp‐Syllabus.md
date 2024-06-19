@@ -34,8 +34,8 @@ Topics
 * The history of artificial intelligence technology and research.
 * Introduction to multi-modal learning with text-to-speech (TTS) synthesis
 
-Students are evaluated based on 7 weekly homeworks asking them to write an original essay
+Students are evaluated based on 4 afternoon labs, 2 morning exercises, and
+5 weekly homeworks asking them to write an original essay
 prompted by article readings on AI ethics and social impact, submitting written answers
-based on readings from the class texts in dev diaries, coding two projects
+based on readings from the class texts in dev diaries, coding two projects (MNIST classifier and GPT autocomplete)
 in Python submitted with the git version control system, and presenting at a final project fair.
-
