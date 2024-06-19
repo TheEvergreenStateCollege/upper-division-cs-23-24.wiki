@@ -80,3 +80,9 @@ Dev log day 2:I restarted the code so now the play button is at the bottom but t
 Dev log day 3: 
 It seems like the sampler wont work my theory is that either one of the syntax like start() isn't working the connection to the destination to the volume isn't established or the links aren't the correct library.
 ![Screenshot 2024-06-17 144009](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/bd26e05f-36de-484b-bac3-3e2aa772e2f2)
+
+Dev log day 4:
+the bugs I ran into today were trying to call the strings with the url links into the go() function. I took a look online and it seems like not secure links with http wont work plus the library has to be specific for Tone.JS. I tried to look at the updated code for the sampler which was a quick fix but some links still weren't constant. My next attempt was to create each induvial variable with the var function and do it that way and connect it but it wont resolve.
+        
+![Screenshot 2024-06-18 211859](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/23390998/443d8ab7-a750-478b-920f-0ccc376b00c8)
+
