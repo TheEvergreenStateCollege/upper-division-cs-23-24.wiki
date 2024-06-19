@@ -1,4 +1,4 @@
-**HW1**
+## **HW1**
 
 4/17/24
 Input Data: Presenting the 784-pixel image (MNIST dataset) to the input layer.
@@ -72,7 +72,7 @@ The legal case involving the resurrection of actor Peter Cushing in "Rogue One" 
 6. Connecting research assistance to learning technical topics or programming languages:
    AI chat tools can assist in summarizing content, and refining essays but they shoul not be used as much for finding credible sources. There are some instances, Chat GPT3.5 /4, will 'create' sources and anotations that do not acctually exist.
 
-**HW4**
+## **HW4**
 
 Symbols
 
@@ -132,7 +132,7 @@ E. iii. Activations of the current layer
     Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating.
 
 
-**AI LAB 04**
+## **AI LAB 04**
 Make progress on the AI Lab 04 on Voice Cloning before attempting this writing exercise. (You don't have to complete it first).
 
 Use the questions below to choose a topic about AI ethics.
@@ -167,7 +167,7 @@ If generative AI allows us another ay to interact with a personality of a person
 
 It's the same thing, you aren't interacting with the person, just the idea of the person and what little we know about them.
 
-**HW5**
+## **HW5**
 1. A GPT is a type of LLM, they may be synonymous based on the context.
 2. D
 3. C
@@ -208,7 +208,7 @@ Using extensive datasets without clear sources or consent leads to data bias. If
 Sora's case exemplifies broader issues in the AI industry. The lack of transparency when companies like OpenAI are questioned about their data practices increases public distrust. Accountability and ethical guidelines are crucial in AI development, emphasizing transparency, consent, and unbiased datasets.
 The casual arms race in AI development often overlooks ethical considerations, focusing on advancing AI capabilities at the expense of integrity. Society must advocate for ethical standards in AI, enforce regulatory frameworks for transparent data collection, and educate the public about data rights and implications.
 
-HW6
+## HW6
 
 1.
     Red -Encoding text from words to token IDs (integers).
@@ -238,7 +238,7 @@ HW6
 6.
 The legal battle between the Internet Archive and major publishers over the Controlled Digital Lending (CDL) program highlights important issues about digital rights and the ethical use of digital resources, crucial for selecting training datasets for AI models like GPT. Hachette, HarperCollins, Wiley, and Penguin Random House argue that the Internet Archive’s CDL program infringes on their copyrights by digitizing and lending books without permission. They claim this practice undermines sales, causes financial losses, and disincentivizes the production of new works by violating their exclusive rights to reproduce and distribute content. The Internet Archive, led by founder Brewster Kahle and supported by the Electronic Frontier Foundation (EFF), argues that CDL is an extension of traditional library lending. They contend that CDL, which allows digital lending only as many times as physical copies are owned, benefits public access to knowledge and preserves texts, operating under fair use principles without significant financial harm to publishers. The Google Books Project faced similar lawsuits for scanning millions of books and providing searchable snippets. Courts ruled this as fair use due to its transformative nature and public benefit, contrasting with the ruling against the Internet Archive's CDL. The Internet Archive’s argument that CDL is an extension of traditional library practices is compelling, emphasizing fair use and public benefit. If I were the judge, I would consider the educational and non-commercial intent, alongside the controlled nature of digital lending, as strong factors in favor of fair use. Training a GPT model based on classmates' work would involve similar ethical considerations, obtaining explicit permissions and transparency would be ideal in a perfect world.
 
-**HW7**
+## **HW7**
 
 Question 0. Which of the following vectors is a one-hot encoding?
 How would you describe a one-hot encoding in English?
@@ -319,7 +319,9 @@ I agree with the thesis of both articles. The evidence presented in the permacom
 In conclusion, both articles highlight the urgent need for sustainable computing practices. While permacomputing offers practical solutions for reducing environmental impact, the AI energy article underscores the importance of transparency and accountability in the tech industry. Together, they provide a comprehensive view of the challenges and potential solutions for achieving a sustainable future in computing.
 
 
-**Lab 05/16/24**/**HW 8**
+## **Lab 05/16/24**/**HW 8**
+
+```
 tensor([0.9544, 1.4950, 1.4754, 0.8434, 0.7070, 1.0865])
 tensor(0.9544)
 tensor(0.9544)
@@ -376,6 +378,7 @@ queries shape: torch.Size([32, 128, 512])
 values shape: torch.Size([32, 128, 512])
 attn_scores shape: torch.Size([32, 128, 128])
 attn_weights shape: torch.Size([32, 128, 128])
+```
 
 **Writing goes here**
 
