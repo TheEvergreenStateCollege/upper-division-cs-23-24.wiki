@@ -296,7 +296,7 @@ I have no idea what else the output would be, unless somehow it is `Hello World`
 
 #### Game of Life:
 
-I have a working Game of Life model that you can interact with. I should have pushed all of my code to the repo in the `fauldf` folder somewhere within `sc-24`
+I have a working Game of Life model that you can interact with. I should have pushed all of my code to the repo in the `faulkdf` folder somewhere within `sc-24`
 Again, I cannot add a screenshot because I think I am maxed out, but if anyone wants one I can send one via email. 
 
 # Thanks everyone for a great class! 
