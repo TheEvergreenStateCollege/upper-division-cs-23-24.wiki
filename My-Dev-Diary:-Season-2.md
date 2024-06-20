@@ -117,6 +117,11 @@ pub struct TokyoAddresser {
 }
 ```
 
+### May 12, 2024
+I learned that the zero-shot learning example is just using ChatGPT with no answer in particular since we can say anything without it being know
+
+That's all I can remember. It's a while now but I should have record it in some semblance
+
 ## May 15, 2024
 
 [I finalize the entire chapter code and compress them into this python notebook for archive purpose]()
@@ -654,3 +659,8 @@ chikathetougemaster@LAPTOP-8U2KT215:~/upper-division-cs/sc-24sp/assignments/Akin
 18486 pkg/wasm_game_of_life_bg.wasm
 ```
 not too much but it's the best
+
+## June 20, 2024
+I just finished the Software Construction section of this class, my after-thought for the Rust programming language is it's fun but the syntax's very different from what I have learned so far, it looks like a mixed of C with Haskell, imperative programming to functional programming (They even have fold types, I haven't heard of that in like a year ago when I was learning Haskell in class). But it's fun in general.
+
+Unrelated but I also learned that the Rustlings folder can't be deleted, same with the submodules system because it's a repo in another repo, it was embedded inside. I got tired of how to deal with them so I've updated the `.gitmodules` to add `ignore = all` for the Rustlings repo to not tag in with the main upper-division repo. [Changes can be seen here.](https://github.com/TheEvergreenStateCollege/upper-division-cs/blob/main/.gitmodules)
