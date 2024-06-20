@@ -89,6 +89,20 @@ fn main() {
 }
 ```
 
+## Apr 25, 2024
+Today I made some changes to the training data we have. I also finished the data training, it was late and I also got burnt out and lazy so I didn't record the last portion of the training but published the model in the release section inside the repo. [You can view it here.](https://github.com/TheEvergreenStateCollege/upper-division-cs/releases/tag/mnist-unoptimized-models-DuckTor)
+
+```
+import mnist_loader
+import network
+
+training_data, validation_data, test_data = mnist_loader.load_data_wrapper()
+
+net = network.Network([784, 30, 10])
+net.SGD(training_data, 30, 10, 3.0, test_data=test_data)
+
+```
+
 ## May 06, 2024
 
 I got bored after finishing the city addresses Rust code so I propose this TokyoAddresser struct for the Tokyo Address System
