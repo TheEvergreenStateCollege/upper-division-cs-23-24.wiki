@@ -1,6 +1,7 @@
 # Work in progress
 
 [SC Reading Assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/SC-Book-Reading)
+
 [SC Rustlings Assignment](https://github.com/AkinaSS/rustlings-assignment)
 
 ## Apr 13, 2024
