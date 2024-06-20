@@ -256,10 +256,47 @@ This one seemed redundant, as all tests have access to private functions.
 
 I had some good progress with the project this week, and I was able to get it to properly animate using canvas instead of unicode characters. The book is hard to follow but I managed to figure it out. Working on continuing to implement code from the book this week. 
 
+## 19-JUN-2024
+### The Last Two
 
+### AI HW 8:
+#### Human Writing:
+The relationship between cybernetics and artificial intelligence is deeply intertwined, with cybernetics serving as a foundational discipline that has significantly influenced the development and conceptualisation of AI. Both fields share a common goal of understanding and creating systems that can process information, learn, and adapt. However, they approach this goal from different perspectives.
 
+Cybernetics provides the theoretical supports for understanding feedback mechanisms, control systems, and adaptive behaviour. These concepts are crucial for the development of AI, which seeks to create machines that can perform tasks requiring human-like intelligence. The feedback loops and adaptive processes studied in cybernetics are essential for developing AI systems capable of adjusting their behaviour based on new information and experiences.
 
+Moreover, cybernetics has influenced the development of key AI technologies and methodologies. For example, the concept of feedback is central to the design of neural networks, which are computational models inspired by the structure and function of the human brain. Neural networks learn by adjusting the connections between nodes based on the feedback received during training. This process mirrors the self-regulating mechanisms studied in cybernetics.
 
+Additionally, cybernetics' focus on the interaction between systems and their environments is reflected in AI's emphasis on creating intelligent agents that can perceive and act upon their surroundings. This is evident in fields such as robotics, where AI-driven machines must navigate and interact with complex environments, and in machine learning, where algorithms must adapt to changing data patterns.
 
+Cybernetics provides a good baseline that we need to continue studying, in order to have a better concept of Artificial Intelligence as the field continues to evolve. 
 
+### SC HW 8:
 
+#### Rust Book:
+
+I did fairly well on all of the quizzes in the rust book, I was just confused about this one, and could not figure out what the answer was supposed to be (even after consulting an AI) 
+
+GitHub isn't letting me upload images (I must have reached my limit) but I will copy out the question and my answer here: 
+
+**Question 2:**
+Determine whether the program will pass the compiler. If it passes, write the expected output of the program if it were executed.
+```rust
+fn main() {
+    let mut s = String::from("Hello");
+    let add_suffix = |s: &mut String| s.push_str(" world");
+    println!("{s}");
+    add_suffix(&mut s);  
+}
+```
+I said that the program **Does Compile** (which the book says is true)
+and that the **Output** would be `{s}` (which the book says is incorrect)
+
+I have no idea what else the output would be, unless somehow it is `Hello World` which doesn't make sense to me. 
+
+#### Game of Life:
+
+I have a working Game of Life model that you can interact with. I should have pushed all of my code to the repo in the `fauldf` folder somewhere within `sc-24`
+Again, I cannot add a screenshot because I think I am maxed out, but if anyone wants one I can send one via email. 
+
+# Thanks everyone for a great class! 
