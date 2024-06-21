@@ -4,7 +4,7 @@
 
 [SC Rustlings Assignment (Only check exercises folder)](https://github.com/AkinaSS/rustlings-assignment)
 
-[AI homework Assignment]()
+[AI homework Assignment](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/AI-Homework)
 
 ## Apr 3, 2024
 1. Draw a hand-drawn digit in the first demo box and click "check digit".
