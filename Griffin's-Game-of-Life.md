@@ -92,3 +92,30 @@ but it still doesn't move..<br>
 in the inspector I get this warning: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/f76ff2aa-9b24-4e09-ba4e-2c2928f060ac)
 
+### Debugging:
+after implementing a debugger I should be seeing console logs like this: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/881fac23-1363-4117-a8cc-ef73204f58d7)<br>
+but instead I am seeing errors like this: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/0889026e-6808-4c0e-bf76-f09da1f16605)<br>
+I'm going to move on for the moment
+
+### Play/Pause
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/587d8fe9-b799-4bb7-bf9d-98dace080613)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/78af212a-139e-44b6-8168-53c5e2065dde)
+
+
+### Interactivity
+when I go to build I get this error: <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/3e8f64ff-06dc-4edc-b7f3-d75ac0a7535a)
+
+for now I'm going to remove panic hook from the dependencies in cargo.toml <br>
+I cut these lines: <br>
+[features] <br>
+default = ["console_error_panic_hook"]
+
+I ran wasm-pack build successfully now, but when I load the page in my browser nothing is showing anymore and I get this error:<br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/edabb69c-5d85-48d7-b06f-aeabf5d2a6aa) <br>
+it looks like I misspelled event Listener in index.js
+
+I fixed that, but now my pause button won't show/work and when I click around in browser it lags now
