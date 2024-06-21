@@ -56,3 +56,242 @@ Increasing the learning rate will create bigger steps and quicker to find the mi
 Stochastic means randomly determined, something akin of a pseudo-random. Stochastic gradient descent means the gradient is computed using a random example or position. It's better because with randomize finding, it can converge to the gradient descent quicker.
 
 ### Human Writing
+In my opinion, the essays handled by 2 different ChatGPT version are both coming out very well. I can say that albeit it has some improvements, it could still make mistake or handles things a bit less poetic as comparing 2 different version altogether, the 3.5 version has a more fluent tone in expressing the essay albeit lack of textual information in some form. In the 4 version, the essay feels more factual but less poetic when talking about expressing the essay. Personally for me, the poetic expression is one of the important point when evaluating the essay as it's create a more humane tone and it helps the reader visualize the emotions you depict while doing it. The 4 version will come out a lot more like "using chatgpt" than the 3.5 version because of this fact. But I would say that in general, both can be used as a template or study guide about how to write, but not applicable if you submit it as it is because of the previous fact.
+
+Journalism framing is an attempting to highlight or move focus away from something else through the use of messages. I think that "Standard story" means a template that use in journalism usually as a guide for journalist to write about certain subjects.
+
+Because chatGPt is also learning by its own using data that OpenAI feeds in or through user input, including previous-known works and citation, the "standard story" could be used as a template for chatgpt when it reviewed through multiple article to find key points and summarize the idea, applying back to machine learning and deep learning, it gains a sense of understanding by its own and represented in to the user as an answer
+
+I think that not just using chatgpt to create a template of what you want to write, it could also help you research the article and find key points to learned technical topic or lend assistance to the user. It would help to some extend but not fully since we still need to review the information before processed through.
+
+## AI Homework 4
+0. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/45ee4300-7727-40ae-a203-e9837abb6bff)
+
+1. The cost of this "trash" output is 3.3585
+2. Increase the bias associated with the digit-2 neuron and decrease the biases associated with all the other neurons.
+3. Increasing the weight, in this case, will help past identify node that shoots correctly to be stronger, hence enhancing the identical connection that it previously have
+4. Changes to the weights of all the neurons "requested" by each training data. Additionally, changes to the biases of all the neurons "requested" by each training data can also be one of the case when backpropagation used them to the neural network
+5. a drunk stumbling quickly down a hill. Additionally, "asking a random-sized group of people to make a small chance to any law in the country, repeated 
+ times, allowing a person the possibility to be chosen multiple times" is a possible analogy to this method
+6. 12 x 4
+
+### Backpropagation calculus
+1. (784 * 100) + (100 * 10)
+Adding 3 each?
+
+2. 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/8aa99c76-7a4d-4b65-b3e7-d5bf02188eb1)
+
+3. These are the 3 choice:
+2. The bottom half of the second diagram is the same as the first diagram
+
+3. The second diagram extends backward into the neural network, showing a previous layer L-2 whose outputs the layer L-1depends on
+
+4. Drawing a path between two quantities in either diagram will show you which partial derivatives to "chain together" in calculating gradient c
+
+### Human Writing
+I remember that I recorded this in my dev diary somewhere but to be precise I'll put it here
+
+- What thoughts or feelings do you have right now, before hearing your synthesized voice?
+I would feel a bit ecstatic but feels weird since I recognize my own voice as something very cringy.
+
+- Should you have the right to synthesize your own voice? What are possible advantages or misuses of it?
+As the owner of the voice, you should have the right to do so, but the only advantage so far is to fake yourself as a person and replace me in some task like setting an appointment. But it also have a disadvantages to be using as deepfake, which is AI video fake to be so real that other person can be easily midleaded. 
+
+- Photographs, video and audio recordings are technologies that changed the way we remember loved ones who have died.
+  - Should family members have the right to create AI simulated personalities of the deceased?
+    It steps in a grey area in my opinion. But to be safe, unless there're pre conditions, where that person previous strongly the will to live, or has been written in the will to the descendant, it's best to based on those condition to create AI simulation
+  - If generative AI allows us another way to interact with a personality of a person in the past, how does this compare with historical re-enactors, or movies depicting fictional events with real people?
+    I think that although we have generative AI, sometimes it doesn't depict as accurate as historical re-enactors, about the movies, there's a specific word I think that fits to the scenario, namely "canon"
+
+## AI Homework 5
+#### Chapter 1
+1. What is the difference between a GPT and an LLM? Are the terms synonymous?
+A GPT and an LLM have different architectures and applications. GPTs are trained using unsupervised learning on large amounts of text data, including user input. While LLM learns to predict the next word in a sequence given the previous words. To me, they're not completely synonymous, having some resemblance as a Large Language Model but not the same applicably
+
+2. Labeled training pairs of questions and answers, in the model of "InstructGPT" are most similar to which of the following?
+
+A. Posts from Stackoverflow which have responses to them.
+
+B. Posts on Twitter/X and their replies
+
+C. Posts on Reddit and their replies
+
+**_D. Posts on Quora and their replies_**
+
+E. Images of handwritten digits and a label of 0 through 9 in the MNIST classification task
+
+For each one, are there multiple labels for a training datapoint, and if so, is there a way to rank the quality or verity (closeness to the truth) of the labels with respect to their training datapoint?
+
+They could have multiple labels for a training data point, the only way to rank the quality is through intense deep learning methods, which is a harder way to do, or to be verified by members of the social media, similar to the community notes system on Twitter/X or Reddit's upvote/downvote
+
+3. The GPT architecture in the paper "Attention is All You Need" was originally designed for which task
+
+A. Passing the Turing test
+
+B. Making up song lyrics
+
+**_C. Machine translation from one human language to another_**
+
+D. Writing a novel
+
+4. How many layers of neural networks are considered "deep learning" in the Rashka text?
+
+3 or more layers in a neural network
+
+5. Is our MNIST classifier a deep learning neural network by this definition?
+
+Yes, it is. It has 3-4 layers depends on the configuration
+
+6. For each statement about how pre-training is related to fine-tuning for GPTs:
+
+- If the statement is true, write "True" and give an example.
+- If the statement is false, write "False" and give a counter-example.
+
+A. Pre-training is usually much more expensive and time-consuming than fine-tuning.
+
+True, Pre-training LLMs require access to significant resources and are very expensive in both time and computation. While fine-tuning requires less than that since it already has data to train, we just continuously train more while giving new information every time. The example is out MNIST data
+
+B. Pre-training is usually done with meticulously labeled data while finetuning is usually done on large amounts of unlabeled or self-labeling data.
+
+True. An example is our MNIST 
+
+C. A model can be fine-tuned by different people than the ones who originally pre-trained a model.
+
+True, A model can be fine-tuned by different people than the ones who originally pre-trained a model. IRL there're a lot of LLM models, with one of them is GPT-2 as being open-sourced for different people to try. The Example is our MNIST when we swap people to different prototype
+
+D. Pre-training is to produce a more general-purpose model, and fine-tuning specializes it for certain tasks.
+
+True. Our GPT were train to do so
+
+E. Fine-tuning usually uses less data than pre-training.
+
+True, because it's already labeled back in pre-training, this is more of testing
+
+F. Pre-training can produce a model from scratch, but fine-tuning can only change an existing model.
+
+True, There's no way to fine-tuning without an already exist model
+
+7. GPTs work by predicting the next word in a sequence, given which of the following as inputs or context?
+
+**_A. The existing words in sentences it has already produced in the past._**
+
+B. Prompts from the user
+
+C. A system prompt that frames the conversation or instructs the GPT to behave in a certain role or manner
+
+D. New labeled pairs that represent up-to-date information that was not present at the time of training
+
+E. The trained model which includes the encoder, decoder, and the attention mechanism weights and biases
+
+8. The reading distinguishes between these three kinds of tasks that you might ask an AI to do:
+
+- Predicting the next word in a sequence (for a natural language conversation)
+- classifying items, such as a piece of mail as spam, or a passage of text as an example of Romantic vs. realist literature
+- Answering questions on a subject after being trained with question-answer examples
+Open your favorite AI chat (these are probably all GPTs currently) such as OpenAI ChatGPT, Google's Gemini, Anthropic's Claude, etc.
+
+Have a conversation where you try to understand how these three tasks are the same or different. In particular, is one of these tasks general-purpose enough to implement the other two tasks?
+
+All 3 of them are actually mutual inclusive? to each other, Predicting can only be generalize for Classifying, Classifying can only be generalize for Predicting and Answering can only be generalize for Predicting
+
+Copy and paste a link to your chat into your dev diary entry.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/556dd7eb-2357-4af3-91d1-c5d3e85b3a42)
+
+9. Which of the following components of the GPT architecture might be neural networks, similar to the MNIST classifier we have been studying? Explain your answer.
+
+A. Encoder, that translates words into a higher-dimensional vector space of features
+
+B. Tokenizer, that breaks up the incoming text into different textual parts
+
+_**C. Decoder, the translates from a higher-dimensional vector space of features back to words**_
+
+10. What is an example of zero-shot learning that we have encountered in this class already? Choose all that apply and explain.
+
+A. Using an MNIST classifier trained on numeric digits to classify alphabetic letters instead.
+
+B. Using the YourTTS model for text-to-speech to clone a voice the model has never heard before
+
+**_C. Using ChatGPT or a similar AI chat to answer a question it has never seen before with no examples_**
+
+D. Using spam filters in Outlook by marking a message as spam to improve Microsoft's model of your email reading habits
+
+11. What is zero-shot learning, and how does it differ from few-shot or many-shot learning?
+
+Zero-shot learning is the ability for the model to generalize to completely unseen tasks without any prior specific examples. Unlike both, they were only provided with an test data
+
+12. What is the number of model parameters quoted for any of the OpenAI models: GPT-3, GPT-3.5, or GPT-4?
+
+gpt 3 has 175 billion parameters, for 3.5 and 4, OpenAI didn't specifically disclose these information but it could be more than that particular number
+
+#### Chapter 2
+1. Why can't LLMs operate on words directly? (Hint: think of how the MNIST neural network works, with nodes that have weighted inputs, that are converted with a sigmoid, and fire to the next layer. These are represented as matrices of numbers, which we practiced multiplying with Numpy arrays. The text-to-speech system TTS similarly does not operate directly on sound data.)
+
+Because without splitting it into separate toke, the information feed in the LLM is just gibberish sentence to the LLM that doesn't make any sense
+
+2. What is an embedding? What does the dimension of an embedding mean?
+
+Embedding is the process of turning data such as raw text into a vector format storing in token. In this case, it's just a case of dimension of vectors I think
+
+3. What is the dimension of the embedding used in our example of Edith Wharton's short story "The Verdict"? What is it for GPT-3?
+
+The short story has 2500 words, so that's the dimension of the embedding? In GPT-3, it uses an embedding size of 12,288 dimensions.
+
+4. Put the following steps in order for processing and preparing our dataset for LLM training
+
+A. Adding position embeddings to the token word embeddings B. Giving unique token IDs (numbers) to each token. C. Breaking up natural human text into tokens, which could include punctuation, whitespace, and special "meta" tokens like "end-of-text" and "unknown" D. Converting token IDs to their embeddings, for example, using Word2Vec
+
+A-> C -> B -> D
+
+### Human Writing
+As for my research, I don't have a specific reason for gathering and sourcing data for my AI training currently. However I believe that there should be some consideration regarding ethics like how to train while keeping data privacy or data quality, and also keeping transparency and accountability. It's just based on my experience with AI technology in the past. Back then I was met with a lof of mischief relating to the use of AI, there was one a time when deepfake is spreading through the social media. Not just that but also I got interested in AI technology when I first played some open-world game, it's not a big task, usually revolves around pathfinding and how they move and act in a range. Later on the most prominent case for me was how the bots move in Counter Strike series. David Deutsch, a physicist and philosopher, emphasizes the potential of AI to augment human creativity and problem-solving capabilities rather than viewing it as a threat. To me his perspective about the potential of AI was somehow correct since currently and probably in a few more years to the future, the AI wasn't sentient enough to cause troubles like how the Terminator movies or Detroit: Become Human video game depicts. It still doesn't have the capabilities of emotions. However, it's still better to keep an eye on it. David Deutsch views creativity as fundamentally human, involving the ability to create new knowledge and explanations that expand our understanding of the universe. He contrasts creativity with routine problem-solving, emphasizing its role in advancing scientific knowledge and cultural evolution. One compelling use of AI is in creative fields such as art and music generation. Generative AI algorithms can autonomously produce artworks, compositions, or literature that mimic human creativity. There has been a big debate about whether or not using generative AI to create artworks has been deem as creative, some agree that it's a novel expression while the others object to it and the reason is very much apparent, there has been a lot of cases where people using generative AI to plagiarise the work of a less famous individual and claim it's their own. It has been sparking outrages throughout the media to the point that person has to close their account and justice's served to the original creator. To me this is the case that we should keep in mind while if it's happen to be great to have AI accompanied us.
+
+## AI Homework 6
+1. Match each of the red or the blue diagram below with one of the following processes:
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/a692e6d6-3044-4346-96c4-501197a51b14)
+Encoding text from words to token IDs (integers)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/731eb97b-4e64-4049-b00d-0aca04dbd194)
+Decoding from token IDs (integers) to words.
+
+2. What are the two special tokens added to the end of the vocabulary shown in the tokenizer below? What are their token IDs?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/45928141-f484-4b95-b117-1512144cd8fc)
+
+The |unk| is a special token that identifies token of word that the LLM doesn't know or haven't train for. While the |endoftext| token representing the end of a sentences, paragraph or the whole work in general. They usually take the last few spaces of the token array, in this case is 783 and 784
+
+3. The following diagram shows multiple documents being combined (concatenated) into a single large document to provide a high-quality training dataset for a GPT.
+What is the special token that separates the original documents in the final combined dataset? How can you tell how many original documents were combined into this dataset?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/d061b916-9f86-4200-997f-67f27ac6359e)
+
+the end of text token, by the numbers of those tokens, we can tell how many original document it has, in this case, there's 3 token, means 4 original documents has been used.
+
+4. Using the byte-pair-encoding tokenizer, unknown words are broken down into single and double-letter pairs.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/b221720f-eb64-4403-bfde-51db7864d949)
+
+What are some of the advantages of this approach? Let's use the example of a long, but unusual word, "Pneumonoultramicroscopicsilicovolcanoconiosis" which might be broken down into smaller word parts like "Pn-eu-mono-ul-tra-micro-scopic-silico-volcano-conio-sis".
+
+For each choice below, explain why it is an advantage or disadvantage of this approach.
+
+- It lets the GPT learn connections between the long word and shorter words based on common parts, like "pneumonia", "microscope", or "volcano".
+- This approach can work in any language, not just English.
+- All words are broken down in the same way, so the process is deterministic and results from repeated runs will be similar.
+- The system will handle any word it encounters in chat or inference, even if it has never seen the word during training.
+- It is easier than looking up the word in a hashtable, not finding it, and using a single <|unk|> unknown special token.
+
+It helps to learn the connections between long words and shorter words based on common parts, each token can also be append with other nouns or adjectives that has the same end or beginning, therefore it helps the model to learn to predict word quicker with accuracy based on how much it's training. I think that this approach might work on other language based on their grammatical context and how the word is spelled. If all word is broken down in the same way, it's not a good idea as it'll create harder ways to generalize, the system can handle any word it encounters as a fine-tuning method and making a hash table is not easy to implement, therefore it's a disadvantage
+
+5. BPE tokenized encoding is shown below with successively longer lists of token IDs.
+What kind of words (tokens) do you think tend to have smaller integers for token IDs, and what kind of words (tokens) tend to have larger integers?
+
+The most common words using in the training is usually having smaller integers for token IDs, and larger integers are reserved for uncommon words
+
+What tokens smaller than words receive their own IDs? Are they always separated with a space from the token before them? If you were the Python programmer writing the tokenizer.decode method that produced the English string below from a list of integers, how would you implement the feature of letting these "sub-word" tokens join the sentence with or without a space?
+
+"Terr" in "Terrace" has its own IDs, in this case they're just a missing piece of a word so they're not usually separated with a space for the token.
+
+### Human Writing
+This case is about sharing/distributing digital copies of books. It's makes sense that whether when we train and used the data for training or you acquired it for your own usage, It's best to check out the copyright laws or legal issue related to it. In this case, because we extract most of our data from a free source that provides book, if any we can adhere to it and be fine on our own. In this case, the publishers are arguing that the Internet Archive is violating their copyright on the books and has cost them millions of dollars. On the other hand, the side of Internet Archive said that they are ensuring the public can continue to make use of the books that libraries have bought and paid for and that current libraries are investing in digitizing texts as a means to preserve them. They also claim to be functioning the same way libraries do, only lending out a single 'copy' at a time. In my opinion, I agree with this decision on the Internet Archive side, books may have different legal terms on how the publishers and authors working together to release it and Internet Archive functions the way that we can preserved the work of the author in cases when the original has been lost, the author's passed away or the publishers decide to not releasing it anymore. This could also be alluding to video games, especially racing games where car manufacture's license is the heard of these racing games. When the license ended, the publisher pulled the plug out of these games. It's a very common things that happens for the duration of these and Internet Archive, as well as many other preserved efforts from different people, also work to preserved these kind of games and work, so that we can have a long heritage of it. Suppose that I wanted to train a GPT based on the code and written work of you and your classmates, for ethical questions, I would ask for their permission, and only gather what they have or want and not changing them.
