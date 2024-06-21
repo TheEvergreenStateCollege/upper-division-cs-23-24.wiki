@@ -14,6 +14,8 @@ cargo run....pls
 * [SC Homework 6](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EclrwoVMsY5LoazL-LyyL9kBad9mMZ2XN11qXZoG8ZOLBw?e=NV3Cyk)
 * [Rustling HW 6](https://github.com/ndeanon25/rustlings/tree/main/exercises)
 * [SC Homework 7](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EdlXtkWMmrdIgFDOpERVhPMB248iwdFpUrJnoRYOq6MyJg?e=lrOyRg)
+* [SC Homework 8](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EWpVXajGqlxBsKFupKE0pp0B4DScoHdHz0JmKdCJ50-g0g?e=4j88sR)
+* [Rustling HW 8](https://github.com/ndeanon25/rustlings/tree/main/exercises)
 
 
 ## AI Hosting Homework
