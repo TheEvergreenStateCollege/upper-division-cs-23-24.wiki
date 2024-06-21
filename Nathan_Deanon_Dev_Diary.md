@@ -21,5 +21,7 @@ cargo run....pls
 ## AI Hosting Homework
 * [AI Homework 01](NDeanon_AI_Homework_01)
 * [AI Homework 07](NDeanon_AI_Homework_07)
+* [AI Homework 08](https://evergreen0-my.sharepoint.com/:w:/g/personal/nathan_deanon_evergreen_edu/EbIvoGvL_2ZEs06eThSSkU0BhTBPCYGR04XhnwaonLLFPQ?e=Qr4PrU)
+
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHFxYjQ1eDlvOGdvczF4MmFnZDB6ZjUwNnc0eWQ4b3Z2Z20wbmdtciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" alt="Logo" width="400" height="300" img align="right">
