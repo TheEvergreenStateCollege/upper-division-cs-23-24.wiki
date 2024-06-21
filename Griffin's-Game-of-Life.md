@@ -128,4 +128,3 @@ now it shows the fps
 
 I added in functionality for time profiling, but inspect is greyed out. I think it is because I'm on a library computer and dev tools are disabled by admin.
 
-
