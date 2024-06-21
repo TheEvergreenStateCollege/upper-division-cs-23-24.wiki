@@ -118,4 +118,14 @@ I ran wasm-pack build successfully now, but when I load the page in my browser n
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/edabb69c-5d85-48d7-b06f-aeabf5d2a6aa) <br>
 it looks like I misspelled event Listener in index.js
 
-I fixed that, but now my pause button won't show/work and when I click around in browser it lags now
+I fixed that, but now my pause button won't show/work and when I click around in browser it lags now. <br>
+I walked away and had lunch, when I came back the button had returned and the interactivity works! Epic. I will fix the lag in the next section.
+
+### Time profiling
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6b7ecb00-6fae-43df-a49a-77e4db7cfe6f)
+
+now it shows the fps
+
+I added in functionality for time profiling, but inspect is greyed out. I think it is because I'm on a library computer and dev tools are disabled by admin.
+
+
