@@ -2,6 +2,14 @@
 
 <img width="735" alt="Screen Shot 2024-06-20 at 8 44 04 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/12ca0ea0-5e8d-4f0f-8b94-9b37a6767020">
 
+<img width="721" alt="Screen Shot 2024-06-20 at 9 18 04 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/c309a293-7f15-4322-98ff-1993c0d2e501"> <br>
+
+<img width="404" alt="Screen Shot 2024-06-20 at 9 24 57 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/2f9f76b0-495c-4772-9fd2-278adfe51fe9">
+
+<img width="680" alt="Screen Shot 2024-06-20 at 9 25 30 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/7f7ecfa2-109a-49b4-a9fc-a65dc84329dc">
+
+<img width="716" alt="Screen Shot 2024-06-20 at 9 27 27 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6d294707-c5f7-4cbf-abb8-fd80f3bcb5d5">
+
 
 ### Object Oriented Programming
 
