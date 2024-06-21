@@ -139,3 +139,15 @@ I got it to time the first tick. My browser is running super slow to the point I
 I'm not sure why but everytime I implement the timer struct my pause button breaks.
 
 ### Shrinking .wasm Size
+in cargo toml I added lto = true to profile.release. This is supposed to reduce the size of functions during compilation?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/cba6420c-f51a-4245-b3ee-91a25c528e07)
+
+in cargo.toml I changed opt level from "s" to "z" <br>
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/e33b6455-2a96-46a6-8c49-bacbdade9939) <br>
+after changing this setting, I tried to run wasm-opt -Oz but it says it is not found, so I used "sudo apt install wabt"
+I also tried: cargo install wasm-bindgen-cli
+and I tried adding $PATH:$HOME/.cargo/bin to my PATH, but still it says command not found.
+
+
+
