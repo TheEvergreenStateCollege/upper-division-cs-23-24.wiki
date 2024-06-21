@@ -128,3 +128,14 @@ now it shows the fps
 
 I added in functionality for time profiling, but inspect is greyed out. I think it is because I'm on a library computer and dev tools are disabled by admin.
 
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/27e94b0f-62ad-47b8-b917-5f683717ea48)
+<br>
+I got it to time the first tick. My browser is running super slow to the point I can barely open the inspect. It only times the first tick, but I'm not sure if this is because of how slow it is. It also pauses in debug mode?
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/89542af0-6b9c-4b61-a25a-4afedbba7dbf)
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/cdc10fc0-a6ca-4e22-a043-9d0b50e52f28)
+
+I'm not sure why but everytime I implement the timer struct my pause button breaks.
+
+### Shrinking .wasm Size
