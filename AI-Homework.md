@@ -295,3 +295,90 @@ What tokens smaller than words receive their own IDs? Are they always separated 
 
 ### Human Writing
 This case is about sharing/distributing digital copies of books. It's makes sense that whether when we train and used the data for training or you acquired it for your own usage, It's best to check out the copyright laws or legal issue related to it. In this case, because we extract most of our data from a free source that provides book, if any we can adhere to it and be fine on our own. In this case, the publishers are arguing that the Internet Archive is violating their copyright on the books and has cost them millions of dollars. On the other hand, the side of Internet Archive said that they are ensuring the public can continue to make use of the books that libraries have bought and paid for and that current libraries are investing in digitizing texts as a means to preserve them. They also claim to be functioning the same way libraries do, only lending out a single 'copy' at a time. In my opinion, I agree with this decision on the Internet Archive side, books may have different legal terms on how the publishers and authors working together to release it and Internet Archive functions the way that we can preserved the work of the author in cases when the original has been lost, the author's passed away or the publishers decide to not releasing it anymore. This could also be alluding to video games, especially racing games where car manufacture's license is the heard of these racing games. When the license ended, the publisher pulled the plug out of these games. It's a very common things that happens for the duration of these and Internet Archive, as well as many other preserved efforts from different people, also work to preserved these kind of games and work, so that we can have a long heritage of it. Suppose that I wanted to train a GPT based on the code and written work of you and your classmates, for ethical questions, I would ask for their permission, and only gather what they have or want and not changing them.
+
+## AI Homework 7
+Question 0. Which of the following vectors is a one-hot encoding?
+How would you describe a one-hot encoding in English?
+
+Vector on the right is the one-hot encoding on the left. Based on my understanding, the one-hot encoding is a method to hard-coded a matrix with a vector indexing where the position add, I think this is to reduce spaces and make transition between matrixes and vectors easier
+
+Question 1. What is an (x,y) training example (in English)?
+Hint: In MNIST, x is a 784-pixel image, and y is a single character label from 0 to 9.
+
+An input and a label?, or an input and an output, either way it's relating to that
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/c88b6fe2-56c1-4852-b934-8e67195e4369)
+
+Question 3. Because embedding is stored as a matrix, and we studied how neural network weights can also be stored in a matrix, we can view the operation of transforming an input vector into an embedding as a two-layer neural network.
+What if the embeddings matrix took you from a vocabulary size of 7 to an output dimension of 128. What is the shape of that matrix?
+
+7x128 or [7, 128]
+
+Question 4. In the above problem, we can treat the input to this [4,3] neural network as a single token ID (as a one-hot encoding) that we wish to convert to its embedding (in a higher-dimensional feature space).
+
+To embed a batch of 8 chunks, we form a matrix from the column vectors of each chunk, and multiply that by the embeddings matrix.
+
+If the embeddings matrix goes from a vocabulary of size 6 to an output dimension of 12, what is the shape of the output matrix when we embed a batch of 8 chunks?
+
+8x6x128, something like this
+
+Question 5. Suppose your embedding matrix (created in Section 2.7 of the book) looks like the example below:
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/9a979a6f-9d34-4848-8091-a10902073235)
+
+If you select and print out the embedding for a particular token ID, you get
+
+tensor([[ 1.8960, -0.1750,  1.3689, -1.6033]], grad_fn=<EmbeddingBackward0>)
+(Ignored the requires_grad and grad_fn parameters for now).
+
+A) Which token ID did you get an embedding for? (Remember it is 0-based indexing) 
+3 I think
+
+B) Which of the following is true? 
+_**i) Your vocabulary has 4 token IDs in it, and the embedding output dimension is 7 **_
+ii) Your vocabulary has 7 token IDs in it, and the embedding output dimension is 4 
+iii) Both 
+iv) Neither
+
+## AI Homework 8
+In Section 3.5.3, there is a code listing for a compact self-attention class.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/73b13eb3-95e3-4c36-8e83-f800d7e6812c)
+On line 2 are the parameters of the constructor.
+
+When we call this class later in the section, what exact numbers do we give for each parameter value?
+d_in: 3
+d_out: 2
+context_length: 6
+dropout: 0
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/70a1bb18-e468-4db7-9436-c4eb938e6217)
+
+Give the values of the variables on line 16:
+b: 2
+num_tokens: 6
+d_in: 3
+
+Give the shape of the variables on lines 18-20:
+keys
+values
+queries
+
+They both have the same shape of 2x6x2
+
+Give the shape of the variable on line 22
+attn_scores
+and line 25
+attn_weights
+
+They both have the same shape of 2x6x6
+
+Use Python3's print function in your 3_5_3_causal_class.py to verify your answers, and copy and paste the output into your dev diary.
+
+```
+2 6 3
+keys:  torch.Size([2, 6, 2])
+queries:  torch.Size([2, 6, 2])
+values:  torch.Size([2, 6, 2])
+attn:  torch.Size([2, 6, 6])
+attn:  torch.Size([2, 6, 6])
+context_vecs.shape: torch.Size([2, 6, 2])
+```
