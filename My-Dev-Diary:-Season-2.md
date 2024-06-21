@@ -4,6 +4,62 @@
 
 [SC Rustlings Assignment (Only check exercises folder)](https://github.com/AkinaSS/rustlings-assignment)
 
+## Apr 3, 2024
+1. Draw a hand-drawn digit in the first demo box and click "check digit".
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/8011c3ea-0969-4c98-b448-ad6573a933f4)
+
+2. Click on several of the input nodes (in the first layer) and see a corresponding pixel light-up yellow on your input hand-drawn digit.
+- If you had to guess, describe in English one possible connection between nodes and pixels.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/bdd2e618-b32e-4648-a8cb-1c9140fbcf19)
+The node and the pixel correlate to each other position, pixel as in the drawing and node as in 2D array representation
+
+3. Click on several of the hidden nodes (in the second layer) and see two images pop up, one with all red/blue pixels, and one masked to just your hand-written digit.
+- If you had to guess, describe in English what the two images might mean.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/e8f3aeae-ceff-428d-ba7f-d5df66a633ef)
+The first image is when the nodes are firing up through a specific recognition following an epoch of training and the second image is the shape of it
+
+* See the incoming edges light up between your selected nodes and the input nodes in the first layer.
+* What does a bright blue edge mean in terms of the numerical weight on that edge? Is it less than zero, greater than zero, or equal to zero?
+
+In this case, a bright blue edge means the node at that position firing the strongest. In terms of numerical weight, it could be anywhere between 0.9 and 1. It's greater than zero.
+
+* What does a bright red edge mean in terms of the numerical weight on that edge? Is it less than zero, greater than zero, or equal to zero?
+
+A bright red edge means the node at that position doesn't fire at the weakest. It could be anywhere between 0 and 0.1. It's less than zero
+
+* Answer the above questions for a slightly blue or slightly red edge.
+
+For slightly blue or slightly red, it's firing at a neutral amount, not the strongest but not the weakest. it could be equal to zero or a little bit bigger or smaller than that, it could be anywhere between 0.1 and 0.9
+
+4. Click on your hand-drawn digit to reset the demo, and draw a new digit.
+* Click on some hidden nodes (in the second layer). Do you think the color (weight) of these edges is the same as from your previous hand-drawn digit?
+* Reset the demo and draw another hand-drawn digit to test your theory.
+* Whether it's the same or different, describe in English why this is the case.
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/4ad0b89c-61c3-40c0-95aa-114fb707b10b)
+No, they're not, this is because each drawing is processed differently, each drawing firing a different node and processed with different information
+
+5. Reset the demo and draw a digit to be as ambiguous as possible (for example, halfway between a 4 and a 9).
+* Run the network forward to check the digit. See if you can get a halfway gray color between two or more output nodes (in the last layer), indicating equal (un)certainty.
+* What would you do in this case, if you needed this network to classify the digit definitely? (e.g. if you work for the U.S. Postal Service)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114690470/67b50c1c-0a0d-4151-bd8d-48e0c6cd8305)
+In this case, it looks like it tries to differ between 1, 2, 5, and 9 for some reason. 
+The results gave out a 9 but if I need to classify the digit, I'll based on my recognition and say it's a 4. After all, it's not my fault that they want a 9 but write like a 4
+
+6. A machine learning model is trained from data like a binary executable file compiled from source files.
+* In what ways could this be a valid analogy? Consider this prediction:
+  * if I give you a binary executable program that doesn't need the internet to run (for example, a tic-tac-toe game), and you airgap yourself from the internet, do you have everything you need to run the game?
+
+If you have been taught how to play in the past or previously have access to it on the internet, that's all you need to play the game.
+
+  * if I give you an ML model and all input images that I need to have classified on the same computer, and you airgap yourself from the internet, do you have everything you need to classify the input images?
+
+Depends on the technique and ways to solve, in general, it's needed more than that.
+
+* Name some differences in this analogy; that is, how is an ML model trained from data different than a compiled binary file?
+
+A compiled binary file is usually encapsulated with instructions on how to execute a function, for the ML model, it trains all by itself, the only thing we give is data, which is pictures with separate tags, and hope that it will generalize on a newer model. I would say it falls between supervised and unsupervised learning.
+
+
 ## Apr 13, 2024
 Although it was pretty late by now, I managed to finish the guide for saving yourself out of the sticky AWS situation where people got locked out of their instance using a misconfigured firewall that blocks ssh access or the lost of PEM files, which could only solve by create a new instance and switch volumes. Anyways, it was finished
 
