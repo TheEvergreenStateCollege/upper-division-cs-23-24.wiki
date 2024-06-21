@@ -46,6 +46,8 @@ example: <br>
 
 <img width="679" alt="Screen Shot 2024-06-20 at 7 59 05 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6b10813b-abc8-475a-bbf6-02754dd350bf">
 
+.next() returns the next item and if there isn't one then it returns none, so the while loop works fine because 
+
 <img width="735" alt="Screen Shot 2024-06-20 at 8 03 58 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/f0c1d9d3-a810-48d3-8797-3eed5061a4bf">
 
 
