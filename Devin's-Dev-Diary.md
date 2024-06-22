@@ -854,4 +854,12 @@ function input(inputKey) {
 
 document.addEventListener("keydown", input)
 ```
+6/21/24
+
+I only managed to finish a bit of the website authentication assignment. Mostly I just added some scripts and replaced some old ones. I changed a few things here and there to fit what I was going for more effectively, but ultimately not too much was accomplished. 
+What I have done can be viewed here. https://github.com/TheEvergreenStateCollege/upper-division-cs/commit/9070442231b4c1f063d417008e563b2c47641c53
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/a1ffd4a0-d63d-4aa5-8a94-b4b5ef15ec0c)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/4b89ec24-b7f6-4a91-8234-098a30660e27)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/3508bc37-c28f-4781-9ba2-e795946a7512)
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/bdd31b4a-9f29-4a6d-9f78-1a856703509b)
 
