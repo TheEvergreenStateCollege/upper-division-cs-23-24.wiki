@@ -608,3 +608,250 @@ function action(action, val) {
     }
 }
 ```
+
+
+--6/21/24
+
+![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/146136375/c19da713-567a-43d9-9768-e8c04433105b)
+
+
+I finished the wordle exercise! This was a bit annoying in a lot of ways, because I got stuck on a nasty bug for a few days. However, I managed to fix it, and have completed it to satisfaction. It's been committed to the de02-website branch.
+
+The start of the project began very similarly to the calculator, in fact, I reused a lot of the code! However, I only created one line-holder div and one letter-holder div, and simply duplicated them to fill the 5x6 grid. This was a little difficult, but I think I managed it quite nicely. After that, I set up some events for typing in letters to the document, and constructed a system for filling in each row, using a 2 length array for position. 
+
+I believe the hardest part by far was getting the fetch to work. I was getting an incredibly unhelpful error that the "solution" to seemed to be to edit some settings on the server side. After a lot of looking into fetch requests, I finally figured out that the packet I was sending was malformed, being just the json itself and nothing more. To fix that, I added a method and header item, and turned the previous packet into an item. This fixed my woes, and allowed me to actually finish this project.
+
+After that, it was mostly trial and error getting the tiles to turn green/yellow, and setting up the win conditions. Overall, a fun project, although it hit a nasty snag in the middle.
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="wordle.js"></script>
+    <link rel="stylesheet" href="wordle.css">
+</head>
+<body>
+    <div class = "wordle" id = "wordle">
+        <div class = "line" id = "line1">
+          <div class = "letter" id = line1letter1></div>
+        </div>
+    </div>
+    <div id = "congrats"></div>
+</body>
+</html> 
+```
+```
+
+.wordle {
+    background-color: rgb(221, 221, 221);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 400px;
+    width: 300px;
+    transform: translate(-50%, -50%);
+  }
+  .line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(184, 184, 184);
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    height: 55px;
+    width: 295px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 40px;
+    overflow: visible;
+  }
+  .letter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(150, 150, 150);
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    height: 40px;
+    width: 40px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 40px;
+  }
+```
+```
+let wordle
+let rows = []
+let position = [0,0]
+let letters = Array(6).fill(0).map(x => Array(5).fill(0))
+let regex =  /^[a-zA-Z]+$/
+const WORDS_URL = "https://words.dev-apis.com/validate-word"
+const SOLUTION_URL = "https://words.dev-apis.com/word-of-the-day"
+
+
+function validateWord(word) {
+    let json = {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({word: word})
+    }
+    const promise = fetch(WORDS_URL,json)
+    promise
+        .then(function(response) {
+            const processingResponse = response.json()
+            return processingResponse
+        })
+        .then(function (processedResponse) {
+            if (processedResponse.validWord) {
+                compareWord(word)
+            }
+            return processedResponse.validWord
+        })
+}
+
+
+let solution
+async function getSolution() {
+    const promise = await fetch(SOLUTION_URL)
+    const processedResponse = await promise.json()
+    solution = processedResponse.word
+    return processedResponse.word
+}
+getSolution()
+
+function compareWord(word) {
+    console.log(word)
+    console.log(solution)
+    if (word == solution) {
+        for (let i = 0; i < 5; i++) {
+            letters[position[0]-1][i].style.backgroundColor = "green"
+            document.removeEventListener("keydown", input)
+            document.getElementById("congrats").innerText = "Congratulations! You win!"
+        }
+    }
+    let wordLetters = word.split("")
+    let solLetters = solution.split("")
+    let colorArray = [0,0,0,0,0]
+    for (let i = 0; i < wordLetters.length; i++) {
+        console.log(wordLetters[i])
+        console.log(solLetters[i])
+        if (solLetters[i] == wordLetters[i]) {
+            colorArray[i] = 2
+        }
+    }
+    console.log(colorArray)
+    for (let i = 0; i < wordLetters.length; i++) {
+        if (colorArray[i] == 0) {
+            for (j = 0; j < wordLetters.length; j++) {
+                if (colorArray[j] == 0) {
+                    if (solLetters[j] == wordLetters[i]) {
+                        colorArray[i] = 1
+                        solLetters[j] = ""
+                    } 
+                }
+                
+            }
+        }
+    }
+    for (let i = 0; i < wordLetters.length; i++) {
+        if (colorArray[i] == 0) {
+            console.log(colorArray)
+
+        } else if (colorArray[i] == 1) {
+            letters[position[0]-1][i].style.backgroundColor = "yellow"
+        } else if (colorArray[i] == 2) {
+            letters[position[0]-1][i].style.backgroundColor = "green"
+        }
+    }
+    
+}
+
+function load() {
+    wordle = document.getElementById("wordle")
+    rows.push(document.getElementById("line1"))
+    for (let i = 0; i < 6; i++) {
+        console.log(i)
+        if (i == 0) {
+            for (let j = 1; j < 5; j++) {
+                let letterClone = document.getElementById("line1letter1").cloneNode(true)
+                let left = 10 + (20*j)
+                letterClone.style.left = left + "%"
+                letterClone.id = "line" + (i+1) + "letter" + (j+1)
+                rows[i].appendChild(letterClone)
+            }
+        } else {
+            let lineClone = rows[0].cloneNode(true)
+            let height = 10 + ((96/6)*i)
+            lineClone.style.top = height + "%"
+            lineClone.id = "line" + (i+1)
+            rows.push(lineClone)
+            let children = []
+            children.push(...rows[i].getElementsByClassName("letter"))
+            for (let j = 0; j < 5; j++) {
+                children[j].id = "line" + (i+1) + "letter" + (j+1)
+            }
+            wordle.appendChild(lineClone)
+        }
+    }
+    for (let k = 0; k < 6; k++) {
+        for (let j = 0; j < 5; j++) {
+          console.log(k)
+            letters[k][j] = document.getElementById("line" + (k+1) + "letter" + (j+1))
+        }
+    }
+  console.log(letters)
+}
+document.addEventListener("DOMContentLoaded",load)
+
+function input(inputKey) {
+  inputKey = inputKey.key
+  console.log(position)
+    if (inputKey == "Backspace") {
+        if (position[1] > 0 && position[1] < 4) {
+            letters[position[0]][position[1]-1].innerText = ""
+            position[1]--
+        } else if (position[1] == 4) {
+              if (letters[position[0]][position[1]].innerText == "") {
+                  letters[position[0]][position[1]-1].innerText = ""
+                  position[1]--
+              } else {
+                  letters[position[0]][position[1]].innerText = ""
+              }
+            
+        }
+    } else if (inputKey == "Enter") {
+        if (position[1] == 4) {
+            if (position[0] == 5) {
+                document.removeEventListener("keydown", input)
+            document.getElementById("congrats").innerText = "Congratulations! You lose!"
+                return
+            }
+            if (letters[position[0]][position[1]].innerText != "") {
+                let lineWord = ""
+                for (let i = 0; i < 5; i++) {
+                    lineWord = lineWord + letters[position[0]][i].innerText
+                }
+                // API business
+                validateWord(lineWord)
+                position[1] = 0
+                position[0]++
+            }
+        }
+
+    } else if (regex.test(inputKey) && inputKey.length == 1) {
+      console.log("array is: " + letters[0][0])
+        letters[position[0]][position[1]].innerText = inputKey
+        if (position[1] < 4) {
+          position[1] +=1
+        }
+    }
+}
+
+document.addEventListener("keydown", input)
+```
+
