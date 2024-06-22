@@ -31,12 +31,12 @@ Okay, so embeddings are a vector--like a real long vector with a ton of dimensio
 I'm running gpt_train.py using python gpt_train.py train, but it only runs part of the first epoch. The furthest I got was step 000005 in the first epoch before it terminates--usually it only makes it to step 0000000.
 
 <img width="610" alt="Screen Shot 2024-06-21 at 10 53 53 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/49691c5f-6aba-441d-a304-3ccaedc8790f">
-
+<br>
 <img width="213" alt="Screen Shot 2024-06-21 at 10 57 06 PM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/f0c88d5f-96ba-4ed7-a20d-81c4662dd619">
 
-The number of epochs is good so it can't be that.
+The number of epochs is good, i.e. > 1
 
-I've tried using three different datasets.
+I've tried using different datasets
 
 I'm wondering if it's a memory issue and is just running out of memory <br>
 so I used the command htop to monitor Gitpod's resources while running the program: <br>
