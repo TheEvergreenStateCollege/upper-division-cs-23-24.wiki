@@ -106,6 +106,8 @@ I'm going to move on for the moment
 
 
 ### Interactivity
+Note: the play/pause button and fps counter are only visible in the inspect. They used to be visible otherwise, but something happened. I've tried troubleshooting it but it's taken a while and I need to move on. When the program is paused you can click on a cell to bring it to life.
+
 when I go to build I get this error: <br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/3e8f64ff-06dc-4edc-b7f3-d75ac0a7535a)
 
@@ -119,7 +121,7 @@ I ran wasm-pack build successfully now, but when I load the page in my browser n
 it looks like I misspelled event Listener in index.js
 
 I fixed that, but now my pause button won't show/work and when I click around in browser it lags now. <br>
-I walked away and had lunch, when I came back the button had returned and the interactivity works! Epic. I will fix the lag in the next section.
+I walked away and had lunch, when I came back the button had returned and the interactivity works! Epic. I will fix the lag in the next section. --it's broken again :'(
 
 ### Time profiling
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/6b7ecb00-6fae-43df-a49a-77e4db7cfe6f)
@@ -133,10 +135,14 @@ I added in functionality for time profiling, but inspect is greyed out. I think 
 I got it to time the first tick. My browser is running super slow to the point I can barely open the inspect. It only times the first tick, but I'm not sure if this is because of how slow it is. It also pauses in debug mode?
 
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/89542af0-6b9c-4b61-a25a-4afedbba7dbf)
+<br>
 
+FPS counter:<br>
 ![image](https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/cdc10fc0-a6ca-4e22-a043-9d0b50e52f28)
 
-I'm not sure why but everytime I implement the timer struct my pause button breaks.
+the timer only shows when I pause the program. It should be showing up every after every tick, but instead I see this:
+
+<img width="499" alt="Screen Shot 2024-06-22 at 1 31 08 AM" src="https://github.com/TheEvergreenStateCollege/upper-division-cs/assets/114694086/d75973d5-c111-4a7a-9dda-d1b17a859487">
 
 ### Shrinking .wasm Size
 in cargo toml I added lto = true to profile.release. This is supposed to reduce the size of functions during compilation?
