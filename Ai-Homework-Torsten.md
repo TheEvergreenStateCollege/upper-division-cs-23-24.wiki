@@ -287,3 +287,9 @@ What other news event or legal case is similar to this case that is interesting 
 
 Which of the above arguments are convincing to you? If you were the judge in this case, how would you form your opinion?
  A: I think the defendants have a strong answer depending their opinion. Their system is just like a regular library from what I understand, but digital and they have said there is no Financial harm done. As of right now, I would side with them.  
+
+# Ai Homework 07
+
+### Human Writing 
+
+# Ai Homework 08
