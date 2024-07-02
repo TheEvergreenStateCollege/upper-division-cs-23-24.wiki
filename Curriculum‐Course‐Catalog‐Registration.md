@@ -29,9 +29,28 @@ graph LR
 
 ### Faculty
 
-* Jessica Carey - TBD (Joining in Autumn 2024)
-* Catherine Kehl - TBD (Joining in Autumn 2024)
+* Jessica Carey - (Joining in Autumn 2024)
+* Catherine Kehl - (Joining in Autumn 2024)
 * Richard Noke - Web Programming
 * Arlen Speights - Web Design I and II
 * Paul Pham - Student-Originated Software, Advanced Computing
 * Richard Weiss - Computer Science Foundations, Student-Originated Software, Advanced Computing, Cybersecurity
+
+### 2024-2025 Planning
+
+|                             | Fall 2024                                       | Winter 2025                                 | Spring 2025                                                                  |
+| --------------------------- | ----------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------- |
+| Lower Division              | **Computer Science Foundations**                | **Computer Science Foundations**            | **Computational Linguistics**<br>16 credits                                  |
+| 4 credits                   | DMath I<br>*Richard*                            | DMath II<br>*Richard*                       | *Richard*<br>*Rachel*                                                        |
+| 4 credits                   | Digital Logic<br>*Richard*                      | Computer Systems<br>*Richard*               | *Richard*<br>*Rachel*                                                        |
+| 6 credits                   | Programming in Python<br>*Catherine*            | Programming in OOP / C / C++<br>*Catherine* | *Richard*<br>*Rachel*                                                        |
+| 2 credits                   | Seminar: Ethics                                 | Seminar: Ethics                             | *Richard*<br>*Rachel*                                                        |
+|                             |                                                 |                                             |                                                                              |
+| Lower Division<br>4 credits | Design Justice<br>*Jess*                        |                                             |                                                                              |
+| Lower Division<br>4 credits | Web Design I<br>*Arlen*                         |                                             |                                                                              |
+| Lower Division<br>4 credits | Database Systems<br>*Omar*                      |                                             |                                                                              |
+|                             |                                                 |                                             |                                                                              |
+| Upper Division              | **Data Structures & Algorithms**                | **Advanced Computing & Machine Learning**   | **Advanced Computing & Machine Learning**                                    |
+| 4 credits                   | Core DS&A<br>*Paul*                             | Reinforcement Learning<br>*Richard*         | Formal Languages<br>*Paul?*                                                  |
+| 4 credits                   | Computational Problem Solving<br>*Paul*         | Web Front-End<br>*Paul*                     | Deep Learning / Computational Neuroscience / Bio-informatics<br>*Catherine?* |
+| 4 credits                   | Parallel & Distributed Computation<br>*Richard* | Web Infrastructure<br>*Paul*                | Robotics<br>*Catherine?*                                                     |
