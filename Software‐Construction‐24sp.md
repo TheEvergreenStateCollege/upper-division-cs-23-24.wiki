@@ -5,7 +5,6 @@
 * [Rust Setup](https://github.com/TheEvergreenStateCollege/upper-division-cs/wiki/Rust%E2%80%90Setup)
 * [Online Textbook 1: The Interactive Rust Book (with Quizzes)](https://doc.rust-lang.org/book/)
 * [Online Textbook 2: Rust By Example](https://doc.rust-lang.org/rust-by-example/)
-* [Syllabus]()
 * Final Project TBD
   * Our final project in this class will be implementing and modifying the [Game of Life in Rust and WebAssembly]()
 
