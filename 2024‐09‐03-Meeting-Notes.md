@@ -2,6 +2,9 @@
 
 Dom and Paul
 
+* -1 hour Paul 
+* -1 hour Dom
+
 Code review, merging Taylor's property check for suffix trees.
 
 https://github.com/TheEvergreenStateCollege/smarty-plants/pull/49
