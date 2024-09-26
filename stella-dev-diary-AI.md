@@ -380,7 +380,7 @@ attn_scores shape: torch.Size([32, 128, 128])
 attn_weights shape: torch.Size([32, 128, 128])
 ```
 
-**Writing goes here**
+**Writing**
 
 
 Cybernetics, a term coined by Norbert Wiener in the mid-20th century, is fundamentally the study of systems, feedback, and control in machines, living organisms, and organizations. It involves understanding how systems regulate themselves through feedback loops, a concept that has profound implications across various fields, including artificial intelligence (AI). The relationship between cybernetics and AI is intrinsic, as both fields explore the principles of information processing, learning, and adaptation within systems.
